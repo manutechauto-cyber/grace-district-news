@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:25:37Z",
+  "updated_at": "2026-12-28T21:35:17.679Z",
   "articles": [
     {
       "id": "2026-12-28-lebanon-winter-support",
@@ -12,37 +12,91 @@
       "locales": {
         "en-US": {
           "title": "Christian ministry supports families through Lebanon's winter",
-          "summary": "Heart for Lebanon is supplying shelter and winter necessities while building relationships with refugees and local families through Christian care."
+          "summary": "Heart for Lebanon is supplying shelter and winter necessities while building relationships with refugees and local families through Christian care.",
+          "body": [
+            "When temperatures fall, recovery becomes harder for displaced families. In its December 28 report, Mission Network News describes how Heart for Lebanon combines winter supplies and shelter assistance with home visits and ongoing Christian discipleship.",
+            "The ministry's own program description outlines food assistance, seasonal supplies and spiritual support. Separately, UNHCR estimated that 280,000 people in Lebanon would need additional help this winter. That is a national estimate, not a measure of the ministry’s reach."
+          ],
+          "editorial": "Faith can speak through practical compassion. Consider praying for families facing the cold and finding trustworthy ways to serve people in need, regardless of their background."
         },
         "pt-BR": {
           "title": "Missão cristã apoia famílias durante o inverno no Líbano",
-          "summary": "A Heart for Lebanon oferece abrigo e itens essenciais de inverno, aproximando-se de refugiados e famílias locais por meio do cuidado cristão."
+          "summary": "A Heart for Lebanon oferece abrigo e itens essenciais de inverno, aproximando-se de refugiados e famílias locais por meio do cuidado cristão.",
+          "body": [
+            "Quando as temperaturas caem, a recuperação de famílias deslocadas se torna ainda mais difícil. Em reportagem de 28 de dezembro, a Mission Network News descreveu como a Heart for Lebanon une abrigo e itens de inverno a visitas domiciliares e discipulado cristão contínuo.",
+            "A própria missão apresenta ações de assistência alimentar, apoio sazonal e acompanhamento espiritual. Separadamente, o ACNUR estimou que 280 mil pessoas no Líbano precisariam de ajuda adicional neste inverno. O número é uma estimativa nacional, não o alcance da missão."
+          ],
+          "editorial": "A fé pode se expressar em compaixão prática. Vale orar pelas famílias que enfrentam o frio e buscar formas confiáveis de servir quem precisa, independentemente de sua origem."
         },
         "es-ES": {
           "title": "Ministerio cristiano apoya a familias durante el invierno libanés",
-          "summary": "Heart for Lebanon proporciona refugio y artículos de invierno, fortaleciendo sus vínculos con refugiados y familias locales mediante la atención cristiana."
+          "summary": "Heart for Lebanon proporciona refugio y artículos de invierno, fortaleciendo sus vínculos con refugiados y familias locales mediante la atención cristiana.",
+          "body": [
+            "Cuando bajan las temperaturas, la recuperación resulta aún más difícil para las familias desplazadas. En su reportaje del 28 de diciembre, Mission Network News describe cómo Heart for Lebanon combina refugio y artículos de invierno con visitas domiciliarias y discipulado cristiano continuo.",
+            "La propia misión describe su asistencia alimentaria, ayuda estacional y acompañamiento espiritual. Por separado, ACNUR estimó que 280.000 personas en el Líbano necesitarían apoyo adicional este invierno. Es una estimación nacional, no del alcance del ministerio."
+          ],
+          "editorial": "La fe puede expresarse mediante la compasión práctica. Oremos por las familias que afrontan el frío y busquemos formas fiables de ayudar a quienes lo necesitan, sin importar su origen."
         },
         "fr-FR": {
           "title": "Une mission chrétienne accompagne les familles durant l’hiver libanais",
-          "summary": "Heart for Lebanon fournit des abris et du matériel pour l’hiver tout en tissant des liens avec les réfugiés et les familles locales par son action chrétienne."
+          "summary": "Heart for Lebanon fournit des abris et du matériel pour l’hiver tout en tissant des liens avec les réfugiés et les familles locales par son action chrétienne.",
+          "body": [
+            "Lorsque les températures baissent, le rétablissement des familles déplacées devient encore plus difficile. Dans son reportage du 28 décembre, Mission Network News explique comment Heart for Lebanon associe abris et fournitures hivernales à des visites à domicile et à un accompagnement chrétien durable.",
+            "La mission décrit elle-même ses programmes d’aide alimentaire, de soutien saisonnier et d’accompagnement spirituel. De son côté, le HCR estime que 280 000 personnes au Liban auront besoin d’une aide supplémentaire cet hiver. Ce chiffre est national, et non celui des bénéficiaires de la mission."
+          ],
+          "editorial": "La foi peut s’exprimer dans la compassion concrète. Prions pour les familles confrontées au froid et cherchons des moyens fiables d’aider les personnes dans le besoin, quelle que soit leur origine."
         },
         "de-DE": {
           "title": "Christliche Mission unterstützt Familien im libanesischen Winter",
-          "summary": "Heart for Lebanon versorgt Familien mit Unterkünften und Winterbedarf und baut durch christliche Hilfe Beziehungen zu Geflüchteten und Einheimischen auf."
+          "summary": "Heart for Lebanon versorgt Familien mit Unterkünften und Winterbedarf und baut durch christliche Hilfe Beziehungen zu Geflüchteten und Einheimischen auf.",
+          "body": [
+            "Sinkende Temperaturen erschweren den Alltag vertriebener Familien zusätzlich. Mission Network News berichtete am 28. Dezember, wie Heart for Lebanon Winterbedarf und Unterkunftshilfe mit Hausbesuchen und kontinuierlicher christlicher Begleitung verbindet.",
+            "Die Mission selbst beschreibt Programme für Nahrungsmittelhilfe, saisonale Unterstützung und geistliche Begleitung. Das UNHCR schätzt unabhängig davon, dass im Libanon 280.000 Menschen zusätzliche Winterhilfe benötigen. Diese landesweite Schätzung beschreibt nicht die Reichweite der Mission."
+          ],
+          "editorial": "Glaube kann durch tatkräftiges Mitgefühl sichtbar werden. Beten wir für Familien in der Kälte und suchen verlässliche Wege, Bedürftigen unabhängig von ihrer Herkunft zu helfen."
         },
         "it-IT": {
           "title": "Missione cristiana sostiene le famiglie durante l’inverno in Libano",
-          "summary": "Heart for Lebanon offre riparo e beni essenziali per l’inverno, costruendo relazioni con profughi e famiglie locali attraverso l’assistenza cristiana."
+          "summary": "Heart for Lebanon offre riparo e beni essenziali per l’inverno, costruendo relazioni con profughi e famiglie locali attraverso l’assistenza cristiana.",
+          "body": [
+            "Quando le temperature scendono, riprendersi diventa ancora più difficile per le famiglie sfollate. Nel servizio del 28 dicembre, Mission Network News descrive come Heart for Lebanon combini beni per l’inverno e aiuti per l’alloggio con visite domiciliari e accompagnamento cristiano continuo.",
+            "La missione descrive programmi di assistenza alimentare, sostegno stagionale e cura spirituale. Separatamente, l’UNHCR ha stimato che 280.000 persone in Libano avrebbero bisogno di aiuti aggiuntivi durante l’inverno. È una stima nazionale, non del numero di beneficiari della missione."
+          ],
+          "editorial": "La fede può manifestarsi nella compassione concreta. Preghiamo per le famiglie esposte al freddo e cerchiamo modi affidabili di assistere chi ha bisogno, indipendentemente dalla provenienza."
         },
         "zh-CN": {
           "title": "基督教事工帮助黎巴嫩家庭度过冬季",
-          "summary": "Heart for Lebanon 提供住所和御寒物资，并通过基督徒的关怀与难民及当地家庭建立联系。"
+          "summary": "Heart for Lebanon 提供住所和御寒物资，并通过基督徒的关怀与难民及当地家庭建立联系。",
+          "body": [
+            "气温下降时，流离失所家庭的生活恢复更加困难。Mission Network News 在12月28日的报道中介绍，Heart for Lebanon 将提供住所、御寒物资与家访、持续的基督教门徒关怀结合起来。",
+            "该事工自身介绍了食物援助、季节性物资和属灵关怀项目。另外，联合国难民署估计，黎巴嫩今冬有28万人需要额外援助。这是全国性估计，并非该事工的服务人数。"
+          ],
+          "editorial": "信仰可以通过实际的怜悯表现出来。愿我们为寒冬中的家庭祷告，也寻找可靠的方式帮助有困难的人，不论他们来自哪里。"
         },
         "ja-JP": {
           "title": "キリスト教団体がレバノンの家庭の越冬を支援",
-          "summary": "Heart for Lebanonは住まいや冬の必需品を提供し、キリスト教の精神に基づく支援を通じて難民や地域の家庭との関係を築いている。"
+          "summary": "Heart for Lebanonは住まいや冬の必需品を提供し、キリスト教の精神に基づく支援を通じて難民や地域の家庭との関係を築いている。",
+          "body": [
+            "気温が下がると、避難生活を送る家庭の再建はさらに難しくなる。Mission Network Newsの12月28日の報道によれば、Heart for Lebanonは住まいや冬の必需品の支援と、家庭訪問や継続的なキリスト教の信仰支援を組み合わせている。",
+            "同団体は食料や季節に応じた物資、精神的な支援を提供するプログラムを紹介している。別途、国連難民高等弁務官事務所（UNHCR）は、この冬レバノンで28万人が追加支援を必要とすると推定した。これは全国の推計であり、同団体の支援人数ではない。"
+          ],
+          "editorial": "信仰は具体的な思いやりによって示すことができる。寒さに直面する家庭のために祈り、背景を問わず困っている人を支える信頼できる方法を探したい。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "Mission Network News",
+          "url": "https://www.mnnonline.org/news/heart-for-lebanon-shares-christs-love-through-relief-and-discipleship/"
+        },
+        {
+          "name": "Heart for Lebanon — ministry programs",
+          "url": "https://heartforlebanon.org/programs/women/"
+        },
+        {
+          "name": "UNHCR — winter needs appeal",
+          "url": "https://www.unhcr.org/news/press-releases/unhcr-winter-appeal-9m-people-urgently-need-winter-aid-resources-dwindle-and"
+        }
+      ]
     },
     {
       "id": "2026-12-27-dallas-christmas-gifts",
@@ -54,37 +108,91 @@
       "locales": {
         "en-US": {
           "title": "Dallas community rallies around church's Christmas outreach",
-          "summary": "Volunteers and donors replenished gifts taken from Dallas International Street Church. Its December 24 giveaway went ahead with extra toys for children."
+          "summary": "Volunteers and donors replenished gifts taken from Dallas International Street Church. Its December 24 giveaway went ahead with extra toys for children.",
+          "body": [
+            "A break-in threatened the Dallas International Street Church's annual Christmas Eve giveaway. The church expected about 1,700 children; local stations and volunteer groups appealed for replacements before the December 24 event.",
+            "North Texas Toys for Tots groups brought new donations, and local reporting confirmed the celebration went forward. FOX 4 interviewed organizers; CBS Texas reported from the giveaway itself. The number of children ultimately served was not independently confirmed."
+          ],
+          "editorial": "Helping a neighbor can turn discouragement into an opportunity for solidarity. What practical act of generosity could your own community organize throughout the year?"
         },
         "pt-BR": {
           "title": "Comunidade de Dallas se mobiliza por ação natalina de igreja",
-          "summary": "Voluntários e doadores repuseram presentes furtados da Dallas International Street Church. A entrega de 24 de dezembro ocorreu com brinquedos extras para as crianças."
+          "summary": "Voluntários e doadores repuseram presentes furtados da Dallas International Street Church. A entrega de 24 de dezembro ocorreu com brinquedos extras para as crianças.",
+          "body": [
+            "Um furto ameaçou a tradicional entrega de presentes da Dallas International Street Church na véspera de Natal. Cerca de 1.700 crianças eram esperadas; emissoras locais e voluntários mobilizaram doações para repor os presentes antes de 24 de dezembro.",
+            "Grupos do Toys for Tots do norte do Texas levaram novas doações, e reportagens locais confirmaram que a celebração aconteceu. A FOX 4 entrevistou organizadores, enquanto a CBS Texas cobriu a própria entrega. O total de crianças efetivamente atendidas não foi confirmado de forma independente."
+          ],
+          "editorial": "Ajudar o próximo pode transformar desânimo em solidariedade. Que ação prática de generosidade sua comunidade poderia organizar durante todo o ano?"
         },
         "es-ES": {
           "title": "La comunidad de Dallas respalda la campaña navideña de una iglesia",
-          "summary": "Voluntarios y donantes repusieron los regalos sustraídos de Dallas International Street Church. El reparto del 24 de diciembre pudo realizarse con juguetes adicionales para los niños."
+          "summary": "Voluntarios y donantes repusieron los regalos sustraídos de Dallas International Street Church. El reparto del 24 de diciembre pudo realizarse con juguetes adicionales para los niños.",
+          "body": [
+            "Un robo puso en riesgo la entrega anual de regalos de Nochebuena de Dallas International Street Church. Se esperaban unos 1.700 niños; medios locales y voluntarios movilizaron donaciones antes del 24 de diciembre.",
+            "Grupos de Toys for Tots del norte de Texas aportaron nuevos regalos y los medios locales confirmaron que se celebró el reparto. FOX 4 entrevistó a los organizadores y CBS Texas informó desde el evento. No se confirmó de manera independiente el total de niños atendidos."
+          ],
+          "editorial": "Ayudar al prójimo puede transformar el desánimo en solidaridad. ¿Qué acto concreto de generosidad podría organizar tu comunidad durante todo el año?"
         },
         "fr-FR": {
           "title": "À Dallas, la communauté se mobilise pour le Noël d’une église",
-          "summary": "Des bénévoles et des donateurs ont remplacé les cadeaux volés à la Dallas International Street Church. La distribution du 24 décembre a pu se tenir avec des jouets supplémentaires pour les enfants."
+          "summary": "Des bénévoles et des donateurs ont remplacé les cadeaux volés à la Dallas International Street Church. La distribution du 24 décembre a pu se tenir avec des jouets supplémentaires pour les enfants.",
+          "body": [
+            "Un cambriolage a menacé la distribution annuelle de cadeaux de Noël de la Dallas International Street Church. Environ 1 700 enfants étaient attendus ; médias locaux et bénévoles ont lancé un appel aux dons avant le 24 décembre.",
+            "Des groupes Toys for Tots du nord du Texas ont apporté de nouveaux cadeaux et les médias locaux ont confirmé la tenue de la fête. FOX 4 a interrogé les organisateurs et CBS Texas a couvert la distribution. Le nombre final d’enfants aidés n’a pas été confirmé de manière indépendante."
+          ],
+          "editorial": "Aider son prochain peut transformer le découragement en solidarité. Quel geste concret de générosité votre communauté pourrait-elle organiser tout au long de l’année ?"
         },
         "de-DE": {
           "title": "Dallas unterstützt Weihnachtsaktion einer Gemeinde",
-          "summary": "Freiwillige und Spender ersetzten gestohlene Geschenke der Dallas International Street Church. Die Ausgabe am 24. Dezember fand mit zusätzlichen Spielsachen für Kinder statt."
+          "summary": "Freiwillige und Spender ersetzten gestohlene Geschenke der Dallas International Street Church. Die Ausgabe am 24. Dezember fand mit zusätzlichen Spielsachen für Kinder statt.",
+          "body": [
+            "Ein Einbruch gefährdete die jährliche Weihnachtsgeschenke-Aktion der Dallas International Street Church. Rund 1.700 Kinder wurden erwartet; lokale Medien und Freiwillige sammelten vor dem 24. Dezember Ersatzspenden.",
+            "Toys-for-Tots-Gruppen aus Nordtexas brachten neue Geschenke, und lokale Berichte bestätigten die Durchführung der Feier. FOX 4 interviewte die Organisatoren, CBS Texas berichtete von der Verteilung. Die endgültige Zahl der betreuten Kinder wurde nicht unabhängig bestätigt."
+          ],
+          "editorial": "Nächstenhilfe kann aus Entmutigung Solidarität entstehen lassen. Welche konkrete Aktion der Großzügigkeit könnte eure Gemeinde das ganze Jahr über organisieren?"
         },
         "it-IT": {
           "title": "Dallas si mobilita per l’iniziativa natalizia di una chiesa",
-          "summary": "Volontari e donatori hanno sostituito i regali rubati alla Dallas International Street Church. La distribuzione del 24 dicembre si è svolta con giocattoli aggiuntivi per i bambini."
+          "summary": "Volontari e donatori hanno sostituito i regali rubati alla Dallas International Street Church. La distribuzione del 24 dicembre si è svolta con giocattoli aggiuntivi per i bambini.",
+          "body": [
+            "Un furto ha rischiato di compromettere la distribuzione annuale di regali della Dallas International Street Church alla vigilia di Natale. Erano attesi circa 1.700 bambini; media locali e volontari hanno raccolto donazioni prima del 24 dicembre.",
+            "Gruppi di Toys for Tots del Texas settentrionale hanno portato nuovi regali e i media locali hanno confermato lo svolgimento della festa. FOX 4 ha intervistato gli organizzatori e CBS Texas ha seguito la distribuzione. Il numero finale dei bambini raggiunti non è stato confermato indipendentemente."
+          ],
+          "editorial": "Aiutare il prossimo può trasformare lo scoraggiamento in solidarietà. Quale gesto concreto di generosità potrebbe organizzare la tua comunità durante tutto l’anno?"
         },
         "zh-CN": {
           "title": "达拉斯社区携手支持教会圣诞公益活动",
-          "summary": "志愿者和捐赠者补充了达拉斯国际街头教会被盗的礼物。12月24日的发放活动如期举行，孩子们还获得了更多玩具。"
+          "summary": "志愿者和捐赠者补充了达拉斯国际街头教会被盗的礼物。12月24日的发放活动如期举行，孩子们还获得了更多玩具。",
+          "body": [
+            "一起盗窃事件威胁到达拉斯国际街头教会一年一度的平安夜礼物发放活动。预计约有1700名儿童参加，当地媒体与志愿者在12月24日前动员捐赠，以补充被盗物品。",
+            "北得克萨斯州的 Toys for Tots 团队送来了新的礼物，当地媒体证实活动如期举行。FOX 4 采访了组织者，CBS Texas 则报道了发放现场。最终受助儿童人数未经独立确认。"
+          ],
+          "editorial": "关爱邻舍能使挫折成为团结互助的机会。你的社区能否在一年中持续组织一次具体的慷慨行动？"
         },
         "ja-JP": {
           "title": "ダラスの地域社会が教会のクリスマス支援に協力",
-          "summary": "ボランティアや寄付者がDallas International Street Churchから盗まれた贈り物を補った。12月24日の配布は予定通り行われ、子どもたちには追加のおもちゃも用意された。"
+          "summary": "ボランティアや寄付者がDallas International Street Churchから盗まれた贈り物を補った。12月24日の配布は予定通り行われ、子どもたちには追加のおもちゃも用意された。",
+          "body": [
+            "窃盗事件によって、Dallas International Street Churchの恒例のクリスマスイブの贈り物配布が危ぶまれた。約1,700人の子どもの参加が見込まれ、地元メディアやボランティアが12月24日までに代わりの寄付を呼びかけた。",
+            "北テキサスのToys for Totsの団体が新たな贈り物を届け、地元報道は行事が実施されたことを確認した。FOX 4は主催者に取材し、CBS Texasは配布の様子を報じた。実際に支援を受けた子どもの総数は独立して確認されていない。"
+          ],
+          "editorial": "隣人を支える行動は、落胆を連帯の機会に変えることができる。あなたの地域では一年を通じてどんな具体的な助け合いを企画できるだろうか。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "The Christian Post",
+          "url": "https://www.christianpost.com/news/donors-more-than-replace-toys-stolen-from-texas-church.html"
+        },
+        {
+          "name": "FOX 4 Dallas–Fort Worth",
+          "url": "https://www.fox4news.com/news/christmas-miracle-christmas-gifts-stolen-from-south-dallas-church-replaced"
+        },
+        {
+          "name": "CBS Texas",
+          "url": "https://www.cbsnews.com/texas/news/community-donates-toys-stolen-dallas-church-12-24-26/"
+        }
+      ]
     },
     {
       "id": "2026-12-26-spain-ferede-review",
@@ -96,37 +204,91 @@
       "locales": {
         "en-US": {
           "title": "Spanish evangelical federation reviews a year of church growth",
-          "summary": "FEREDE highlighted the work of Protestant congregations in education, healthcare and social services in its 2026 review, while calling for stronger protections for religious freedom."
+          "summary": "FEREDE highlighted the work of Protestant congregations in education, healthcare and social services in its 2026 review, while calling for stronger protections for religious freedom.",
+          "body": [
+            "Spain's evangelical federation closed 2026 by highlighting Protestant congregations' social contribution. In a December 26 report, FEREDE executive secretary Carolina Bueno described work in schools, hospitals and prisons, while identifying remaining obstacles to equal treatment of religious communities.",
+            "FEREDE's own accounts document a May commemoration of 70 years since its predecessor, the Evangelical Defense Commission, was founded and 40 years of the federation itself. It also reported a November meeting with officials in Castilla-La Mancha. These records provide context for its year-end appeal, not an independent measure of church growth."
+          ],
+          "editorial": "Religious freedom is most meaningful when it protects everyone's conscience. Christians can advocate for fair treatment through respectful dialogue and service, without reducing faith to partisan identity."
         },
         "pt-BR": {
           "title": "Federação evangélica espanhola destaca crescimento e serviço social",
-          "summary": "No balanço de 2026, a FEREDE ressaltou a atuação de igrejas protestantes na educação, saúde e assistência social, além de pedir garantias mais fortes à liberdade religiosa."
+          "summary": "No balanço de 2026, a FEREDE ressaltou a atuação de igrejas protestantes na educação, saúde e assistência social, além de pedir garantias mais fortes à liberdade religiosa.",
+          "body": [
+            "A federação evangélica espanhola encerrou 2026 ressaltando a contribuição social das igrejas protestantes. Em reportagem de 26 de dezembro, Carolina Bueno, secretária executiva da FEREDE, descreveu atividades em escolas, hospitais e presídios, apontando também obstáculos ao tratamento igualitário das comunidades religiosas.",
+            "Registros da própria FEREDE documentam a comemoração, em maio, dos 70 anos de sua antecessora, a Comissão de Defesa Evangélica, e dos 40 anos da federação. Também registram uma reunião em novembro com autoridades de Castilla-La Mancha. São elementos de contexto para o balanço, não uma medição independente do crescimento das igrejas."
+          ],
+          "editorial": "A liberdade religiosa é mais significativa quando protege a consciência de todos. Cristãos podem defender um tratamento justo com diálogo respeitoso e serviço, sem reduzir a fé à identidade partidária."
         },
         "es-ES": {
           "title": "La federación evangélica española destaca crecimiento y servicio social",
-          "summary": "En su balance de 2026, FEREDE resaltó la labor de las congregaciones protestantes en educación, sanidad y asistencia social, y solicitó mayores garantías para la libertad religiosa."
+          "summary": "En su balance de 2026, FEREDE resaltó la labor de las congregaciones protestantes en educación, sanidad y asistencia social, y solicitó mayores garantías para la libertad religiosa.",
+          "body": [
+            "La federación evangélica española cerró 2026 destacando la contribución social de las iglesias protestantes. En una noticia del 26 de diciembre, su secretaria ejecutiva, Carolina Bueno, describió el trabajo en escuelas, hospitales y prisiones, y señaló obstáculos pendientes para la igualdad de las comunidades religiosas.",
+            "Los registros de FEREDE documentan la conmemoración en mayo de los 70 años de su antecesora, la Comisión de Defensa Evangélica, y los 40 años de la propia federación. También registran una reunión en noviembre con autoridades de Castilla-La Mancha. Son elementos de contexto del balance, no una medición independiente del crecimiento de las iglesias."
+          ],
+          "editorial": "La libertad religiosa tiene verdadero valor cuando protege la conciencia de todos. Los cristianos pueden defender un trato justo con diálogo respetuoso y servicio, sin reducir la fe a una identidad partidista."
         },
         "fr-FR": {
           "title": "La fédération évangélique espagnole dresse son bilan annuel",
-          "summary": "Dans son bilan de 2026, la FEREDE a souligné l’action des communautés protestantes dans l’éducation, la santé et l’aide sociale, tout en demandant de meilleures garanties pour la liberté religieuse."
+          "summary": "Dans son bilan de 2026, la FEREDE a souligné l’action des communautés protestantes dans l’éducation, la santé et l’aide sociale, tout en demandant de meilleures garanties pour la liberté religieuse.",
+          "body": [
+            "La fédération évangélique espagnole a achevé 2026 en soulignant la contribution sociale des Églises protestantes. Dans un article du 26 décembre, sa secrétaire exécutive, Carolina Bueno, a évoqué les actions menées dans les écoles, hôpitaux et prisons, ainsi que les obstacles à l’égalité entre communautés religieuses.",
+            "Les propres publications de la FEREDE documentent la commémoration en mai des 70 ans de son prédécesseur, la Commission de défense évangélique, et des 40 ans de la fédération. Elles mentionnent aussi une réunion en novembre avec des responsables de Castille-La Manche. Cela éclaire le bilan, sans constituer une mesure indépendante de la croissance des Églises."
+          ],
+          "editorial": "La liberté religieuse prend tout son sens lorsqu’elle protège la conscience de chacun. Les chrétiens peuvent défendre l’équité par le dialogue respectueux et le service, sans réduire la foi à une identité partisane."
         },
         "de-DE": {
           "title": "Spaniens evangelikaler Verband zieht Jahresbilanz",
-          "summary": "Im Jahresrückblick 2026 hob FEREDE das Engagement protestantischer Gemeinden in Bildung, Gesundheit und Sozialarbeit hervor und forderte einen stärkeren Schutz der Religionsfreiheit."
+          "summary": "Im Jahresrückblick 2026 hob FEREDE das Engagement protestantischer Gemeinden in Bildung, Gesundheit und Sozialarbeit hervor und forderte einen stärkeren Schutz der Religionsfreiheit.",
+          "body": [
+            "Spaniens evangelikaler Verband beendete 2026 mit einem Verweis auf den gesellschaftlichen Beitrag protestantischer Gemeinden. In einem Bericht vom 26. Dezember schilderte Geschäftsführerin Carolina Bueno die Arbeit in Schulen, Krankenhäusern und Gefängnissen sowie verbleibende Hürden für die Gleichbehandlung religiöser Gemeinschaften.",
+            "FEREDE dokumentiert selbst die Feier im Mai zum 70-jährigen Bestehen seiner Vorgängerorganisation, der Evangelischen Verteidigungskommission, und zum 40-jährigen Bestehen des Verbandes. Ein Novembertreffen mit Behörden in Kastilien-La Mancha wurde ebenfalls veröffentlicht. Das sind Hintergrundinformationen zur Jahresbilanz, keine unabhängige Messung des Gemeindewachstums."
+          ],
+          "editorial": "Religionsfreiheit ist besonders wertvoll, wenn sie das Gewissen aller schützt. Christen können sich durch respektvollen Dialog und Dienst für faire Behandlung einsetzen, ohne Glauben auf Parteizugehörigkeit zu reduzieren."
         },
         "it-IT": {
           "title": "La federazione evangelica spagnola fa il bilancio del 2026",
-          "summary": "La FEREDE ha evidenziato le attività delle comunità protestanti nell’istruzione, nella sanità e nell’assistenza sociale, chiedendo maggiori garanzie per la libertà religiosa."
+          "summary": "La FEREDE ha evidenziato le attività delle comunità protestanti nell’istruzione, nella sanità e nell’assistenza sociale, chiedendo maggiori garanzie per la libertà religiosa.",
+          "body": [
+            "La federazione evangelica spagnola ha chiuso il 2026 sottolineando il contributo sociale delle comunità protestanti. In un articolo del 26 dicembre, la segretaria esecutiva Carolina Bueno ha illustrato le attività in scuole, ospedali e carceri, indicando anche gli ostacoli ancora presenti alla parità di trattamento delle confessioni.",
+            "I documenti della stessa FEREDE testimoniano la commemorazione di maggio dei 70 anni del suo organismo predecessore, la Commissione di difesa evangelica, e dei 40 anni della federazione. Registrano anche un incontro di novembre con le autorità di Castiglia-La Mancia. Questi fatti contestualizzano il bilancio senza costituire una misura indipendente della crescita delle chiese."
+          ],
+          "editorial": "La libertà religiosa ha valore quando tutela la coscienza di tutti. I cristiani possono promuovere l’equità attraverso il dialogo rispettoso e il servizio, senza ridurre la fede all’appartenenza politica."
         },
         "zh-CN": {
           "title": "西班牙福音派联合会总结教会增长与社会服务",
-          "summary": "FEREDE在2026年回顾中强调新教教会在教育、医疗和社会服务领域的贡献，并呼吁加强宗教自由保障。"
+          "summary": "FEREDE在2026年回顾中强调新教教会在教育、医疗和社会服务领域的贡献，并呼吁加强宗教自由保障。",
+          "body": [
+            "西班牙福音派联合会在2026年末强调新教教会对社会的贡献。12月26日的报道中，FEREDE执行秘书 Carolina Bueno 介绍了教会在学校、医院和监狱开展的工作，同时指出宗教团体平等待遇仍面临障碍。",
+            "FEREDE 自身发布的记录显示，5月举办了其前身福音派权益保护委员会成立70周年及联合会成立40周年纪念活动，11月又与卡斯蒂利亚-拉曼恰地方官员会面。这些资料有助于理解年终回顾，但并非对教会增长的独立统计。"
+          ],
+          "editorial": "宗教自由只有在保护每个人的良心时才更具意义。基督徒可以借着尊重的对话与服务倡导公平，而不是把信仰简化为政党身份。"
         },
         "ja-JP": {
           "title": "スペインの福音派連合が2026年の活動を振り返る",
-          "summary": "FEREDEは教育、医療、福祉におけるプロテスタント教会の働きを強調し、信教の自由のさらなる保障を求めた。"
+          "summary": "FEREDEは教育、医療、福祉におけるプロテスタント教会の働きを強調し、信教の自由のさらなる保障を求めた。",
+          "body": [
+            "スペインの福音派連合は2026年を締めくくるにあたり、プロテスタント教会の社会的な貢献を強調した。12月26日の報道でFEREDEの事務局長Carolina Buenoは、学校、病院、刑務所での働きや宗教団体の平等な扱いを妨げる課題について述べた。",
+            "FEREDE自身の記録では、5月に前身の福音派擁護委員会の設立70周年と連合の40周年が記念され、11月にはカスティーリャ・ラ・マンチャ州当局者との会合があった。これらは年末の総括を理解する背景であり、教会の成長を独立して測定したものではない。"
+          ],
+          "editorial": "信教の自由は、すべての人の良心を守るときに意義を持つ。キリスト者は信仰を党派的な立場に縮小せず、敬意ある対話と奉仕を通して公正な扱いを求めることができる。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "Diario Cristiano Internacional",
+          "url": "https://es.christiandaily.com/news/ferede-destaco-el-crecimiento-de-las-iglesias-evangelicas-en-espana-y-reclamo-mayor-libertad-religiosa"
+        },
+        {
+          "name": "FEREDE — parliamentary anniversary event",
+          "url": "https://ferede.es/celebramos-el-acto-conmemorativo-de-nuestro-70-aniversario-en-el-congreso-de-los-diputados/"
+        },
+        {
+          "name": "FEREDE — meeting with Castilla-La Mancha officials",
+          "url": "https://ferede.es/nos-reunimos-con-la-junta-de-castilla-la-mancha/"
+        }
+      ]
     },
     {
       "id": "2026-12-24-nairobi-street-worship",
@@ -138,37 +300,91 @@
       "locales": {
         "en-US": {
           "title": "Nairobi street worship ministry faces temporary disruption",
-          "summary": "Pulpit Kwa Street, a public gospel music and preaching initiative, had its activities at the National Archives suspended over holiday security concerns. Local reporting confirmed the organizers were seeking a way forward."
+          "summary": "Pulpit Kwa Street, a public gospel music and preaching initiative, had its activities at the National Archives suspended over holiday security concerns. Local reporting confirmed the organizers were seeking a way forward.",
+          "body": [
+            "Pulpit Kwa Street began in Nairobi in September 2026. An earlier Associated Press profile portrayed DJ Moz's street gatherings as a way for young Kenyans to explore Christian faith through gospel music, dancing and fellowship outside conventional church settings.",
+            "Daily Nation reported on December 24 that police had ordered a temporary suspension of the group's events at the National Archives, citing holiday security concerns. Citizen Digital separately reported that organizers were in discussions with police. A date for resuming the gatherings was not confirmed."
+          ],
+          "editorial": "For a Christian hip-hop community, this story raises an important question: how can music take the gospel beyond church walls while respecting public safety and working constructively with local authorities?"
         },
         "pt-BR": {
           "title": "Evangelismo de rua em Nairóbi enfrenta interrupção temporária",
-          "summary": "O Pulpit Kwa Street, projeto de música gospel e pregação em espaço público, teve atividades suspensas nos Arquivos Nacionais por questões de segurança nas festas. Reportagens locais confirmaram que os organizadores buscavam uma solução."
+          "summary": "O Pulpit Kwa Street, projeto de música gospel e pregação em espaço público, teve atividades suspensas nos Arquivos Nacionais por questões de segurança nas festas. Reportagens locais confirmaram que os organizadores buscavam uma solução.",
+          "body": [
+            "O Pulpit Kwa Street começou em Nairóbi em setembro de 2026. Uma reportagem anterior da Associated Press mostrou como os encontros de DJ Moz aproximavam jovens quenianos da fé cristã por meio da música gospel, dança e comunhão fora do ambiente tradicional das igrejas.",
+            "Em 24 de dezembro, o Daily Nation informou que a polícia determinou a suspensão temporária dos eventos do grupo nos Arquivos Nacionais, citando segurança no período festivo. Separadamente, o Citizen Digital relatou conversas dos organizadores com a polícia. Não havia data confirmada para a retomada."
+          ],
+          "editorial": "Para uma comunidade de hip-hop cristão, fica a pergunta: como levar o evangelho para além das paredes da igreja pela música, respeitando a segurança pública e dialogando com as autoridades locais?"
         },
         "es-ES": {
           "title": "La evangelización callejera de Nairobi sufre una pausa temporal",
-          "summary": "Pulpit Kwa Street, una iniciativa pública de música góspel y predicación, vio suspendidas sus actividades en los Archivos Nacionales por motivos de seguridad durante las fiestas. La prensa local confirmó que los organizadores buscaban una solución."
+          "summary": "Pulpit Kwa Street, una iniciativa pública de música góspel y predicación, vio suspendidas sus actividades en los Archivos Nacionales por motivos de seguridad durante las fiestas. La prensa local confirmó que los organizadores buscaban una solución.",
+          "body": [
+            "Pulpit Kwa Street comenzó en Nairobi en septiembre de 2026. Un reportaje anterior de Associated Press describió los encuentros de DJ Moz como una forma de acercar a jóvenes kenianos a la fe cristiana mediante música góspel, baile y convivencia fuera del entorno eclesial tradicional.",
+            "El 24 de diciembre, Daily Nation informó de que la policía había ordenado suspender temporalmente los eventos del grupo en los Archivos Nacionales por motivos de seguridad durante las fiestas. Citizen Digital informó por separado sobre conversaciones entre organizadores y policía. No se confirmó una fecha de reanudación."
+          ],
+          "editorial": "Para una comunidad de hip-hop cristiano queda una pregunta: ¿cómo llevar el evangelio más allá de las paredes de la iglesia mediante la música, respetando la seguridad pública y dialogando con las autoridades locales?"
         },
         "fr-FR": {
           "title": "Une mission de rue à Nairobi doit suspendre ses rencontres",
-          "summary": "Pulpit Kwa Street, une initiative publique de musique gospel et de prédication, a vu ses activités aux Archives nationales suspendues pour des raisons de sécurité pendant les fêtes. La presse locale indique que les organisateurs cherchent une solution."
+          "summary": "Pulpit Kwa Street, une initiative publique de musique gospel et de prédication, a vu ses activités aux Archives nationales suspendues pour des raisons de sécurité pendant les fêtes. La presse locale indique que les organisateurs cherchent une solution.",
+          "body": [
+            "Pulpit Kwa Street a débuté à Nairobi en septembre 2026. Un reportage antérieur de l’Associated Press présentait les rencontres de DJ Moz comme une manière pour les jeunes Kényans de découvrir la foi chrétienne par le gospel, la danse et la communion hors du cadre habituel des Églises.",
+            "Le 24 décembre, Daily Nation a rapporté que la police avait ordonné la suspension temporaire des événements du groupe aux Archives nationales, invoquant la sécurité pendant les fêtes. Citizen Digital a fait état séparément de discussions avec les organisateurs. Aucune date de reprise n’était confirmée."
+          ],
+          "editorial": "Pour une communauté de hip-hop chrétien, une question se pose : comment partager l’Évangile par la musique au-delà des Églises, tout en respectant la sécurité publique et en dialoguant avec les autorités locales ?"
         },
         "de-DE": {
           "title": "Straßenmission in Nairobi muss vorübergehend pausieren",
-          "summary": "Die öffentlichen Gospel- und Predigtveranstaltungen von Pulpit Kwa Street am Nationalarchiv wurden wegen Sicherheitsbedenken über die Feiertage ausgesetzt. Laut lokalen Medien suchten die Veranstalter nach einer Lösung."
+          "summary": "Die öffentlichen Gospel- und Predigtveranstaltungen von Pulpit Kwa Street am Nationalarchiv wurden wegen Sicherheitsbedenken über die Feiertage ausgesetzt. Laut lokalen Medien suchten die Veranstalter nach einer Lösung.",
+          "body": [
+            "Pulpit Kwa Street wurde im September 2026 in Nairobi ins Leben gerufen. Ein früherer Bericht der Associated Press beschrieb die Veranstaltungen von DJ Moz als Möglichkeit für junge Kenianer, christlichen Glauben durch Gospelmusik, Tanz und Gemeinschaft außerhalb traditioneller Kirchenräume zu entdecken.",
+            "Am 24. Dezember berichtete Daily Nation, die Polizei habe die Veranstaltungen am Nationalarchiv aus Sicherheitsgründen während der Feiertage vorübergehend ausgesetzt. Citizen Digital berichtete unabhängig über Gespräche zwischen Veranstaltern und Polizei. Ein Termin für die Wiederaufnahme war nicht bestätigt."
+          ],
+          "editorial": "Für eine christliche Hip-Hop-Gemeinschaft stellt sich die Frage: Wie kann Musik das Evangelium über Kirchenmauern hinaus vermitteln und zugleich öffentliche Sicherheit und konstruktiven Austausch mit Behörden achten?"
         },
         "it-IT": {
           "title": "L’evangelizzazione di strada a Nairobi affronta una pausa",
-          "summary": "Pulpit Kwa Street, un’iniziativa pubblica di musica gospel e predicazione, ha visto sospese le attività presso gli Archivi nazionali per motivi di sicurezza durante le feste. La stampa locale ha riferito che gli organizzatori cercavano una soluzione."
+          "summary": "Pulpit Kwa Street, un’iniziativa pubblica di musica gospel e predicazione, ha visto sospese le attività presso gli Archivi nazionali per motivi di sicurezza durante le feste. La stampa locale ha riferito che gli organizzatori cercavano una soluzione.",
+          "body": [
+            "Pulpit Kwa Street è nato a Nairobi nel settembre del 2026. Un precedente servizio di Associated Press ha descritto gli incontri di DJ Moz come un modo per avvicinare i giovani keniani alla fede cristiana attraverso musica gospel, danza e condivisione fuori dai tradizionali ambienti ecclesiastici.",
+            "Il 24 dicembre Daily Nation ha riportato che la polizia aveva disposto la sospensione temporanea degli eventi presso gli Archivi nazionali, citando esigenze di sicurezza durante le feste. Citizen Digital ha riferito separatamente di colloqui tra organizzatori e polizia. Non era stata confermata una data di ripresa."
+          ],
+          "editorial": "Per una comunità hip-hop cristiana, la domanda è importante: come portare il Vangelo oltre le mura della chiesa attraverso la musica, rispettando la sicurezza pubblica e dialogando con le autorità?"
         },
         "zh-CN": {
           "title": "内罗毕街头福音事工暂时中断",
-          "summary": "因节日期间安全方面的顾虑，Pulpit Kwa Street 在国家档案馆外举办的公开福音音乐和讲道活动被暂停。当地媒体证实组织者正在寻求解决方案。"
+          "summary": "因节日期间安全方面的顾虑，Pulpit Kwa Street 在国家档案馆外举办的公开福音音乐和讲道活动被暂停。当地媒体证实组织者正在寻求解决方案。",
+          "body": [
+            "Pulpit Kwa Street 于2026年9月在内罗毕创办。美联社此前的报道介绍，DJ Moz 组织的街头聚会让肯尼亚年轻人在传统教堂场所之外，通过福音音乐、舞蹈和团契探索基督教信仰。",
+            "Daily Nation 于12月24日报道，警方以节日期间的安全顾虑为由，下令暂停该团体在国家档案馆的活动。Citizen Digital 另行报道了组织者与警方的沟通。当时尚无确认的恢复日期。"
+          ],
+          "editorial": "对于基督教嘻哈社群，这提出了一个值得思考的问题：如何通过音乐将福音带出教堂，同时尊重公共安全，与地方机构开展建设性沟通？"
         },
         "ja-JP": {
           "title": "ナイロビの街頭伝道活動が一時中断",
-          "summary": "年末の安全上の懸念から、国立公文書館前で行われるPulpit Kwa Streetのゴスペル音楽と説教の活動が停止された。地元メディアは主催者が解決策を模索していると報じた。"
+          "summary": "年末の安全上の懸念から、国立公文書館前で行われるPulpit Kwa Streetのゴスペル音楽と説教の活動が停止された。地元メディアは主催者が解決策を模索していると報じた。",
+          "body": [
+            "Pulpit Kwa Streetは2026年9月にナイロビで始まった。AP通信の以前の報道では、DJ Mozの街頭集会は若者が教会の伝統的な空間の外で、ゴスペル音楽やダンス、交流を通してキリスト教信仰を知る機会だと紹介された。",
+            "Daily Nationは12月24日、年末の安全上の懸念によって警察が国立公文書館での活動の一時停止を命じたと報じた。Citizen Digitalは別途、主催者と警察が協議を続けていると伝えた。再開日は確認されていない。"
+          ],
+          "editorial": "キリスト教ヒップホップのコミュニティにとって大切な問いだ。公共の安全を尊重し、地域の当局と建設的な対話をしながら、音楽を通して教会の外へ福音を届けるにはどうしたらよいだろうか。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "Daily Nation / The Citizen",
+          "url": "https://www.thecitizen.co.tz/kenya/life-and-style/why-police-suspended-nairobi-s-pulpit-kwa-street--11259344"
+        },
+        {
+          "name": "Citizen Digital — organizers discuss suspension",
+          "url": "https://citizen.digital/article/pulpit-kwa-street-postpones-wednesday-worship-as-talks-with-police-continue-n396056"
+        },
+        {
+          "name": "Associated Press — earlier street outreach profile",
+          "url": "https://apnews.com/article/1bec8d5e2784397fef4ece3fb9975bed"
+        }
+      ]
     },
     {
       "id": "2026-12-23-manaus-gospel-new-year",
@@ -180,37 +396,91 @@
       "locales": {
         "en-US": {
           "title": "Manaus announces gospel concert before the New Year",
-          "summary": "The city has scheduled a gospel celebration on December 30 at Ponta Negra, featuring Brazilian Christian singers Gabriela Rocha and Davi Sacer."
+          "summary": "The city has scheduled a gospel celebration on December 30 at Ponta Negra, featuring Brazilian Christian singers Gabriela Rocha and Davi Sacer.",
+          "body": [
+            "Manaus is preparing a night of Christian music at Ponta Negra on December 30 as part of its festivities welcoming 2027. The municipal announcement of December 23 lists Gabriela Rocha and Davi Sacer, with the program starting at 5 p.m. local time.",
+            "Local outlet D24AM confirmed the schedule on December 28. The city’s municipal law 3.238/2023 places the annual gospel celebration on December 30 in its official calendar. At the time of publication, this year's performances were still scheduled, not yet completed."
+          ],
+          "editorial": "A celebration of faith can be more than a show. Gospel artists and listeners have a chance to express gratitude for the year and enter the next with a renewed commitment to serving others."
         },
         "pt-BR": {
           "title": "Manaus anuncia noite gospel para celebrar a chegada de 2027",
-          "summary": "A prefeitura programou o Réveillon Gospel na praia da Ponta Negra, em 30 de dezembro, com apresentações dos cantores cristãos Gabriela Rocha e Davi Sacer."
+          "summary": "A prefeitura programou o Réveillon Gospel na praia da Ponta Negra, em 30 de dezembro, com apresentações dos cantores cristãos Gabriela Rocha e Davi Sacer.",
+          "body": [
+            "Manaus prepara uma noite de música cristã na Ponta Negra em 30 de dezembro, como parte das celebrações da chegada de 2027. O anúncio municipal de 23 de dezembro inclui Gabriela Rocha e Davi Sacer, com início da programação às 17h, no horário local.",
+            "O portal D24AM confirmou a programação em 28 de dezembro. A Lei Municipal 3.238/2023 estabelece a celebração gospel anual em 30 de dezembro, no calendário oficial da cidade. Até esta publicação, as apresentações deste ano estavam programadas, não realizadas."
+          ],
+          "editorial": "Uma celebração de fé pode ser muito mais que um show. Artistas e ouvintes da música gospel podem agradecer pelo ano e entrar no próximo com o compromisso renovado de servir ao próximo."
         },
         "es-ES": {
           "title": "Manaos anuncia concierto góspel para recibir el Año Nuevo",
-          "summary": "El ayuntamiento programó una celebración góspel el 30 de diciembre en Ponta Negra, con los cantantes cristianos brasileños Gabriela Rocha y Davi Sacer."
+          "summary": "El ayuntamiento programó una celebración góspel el 30 de diciembre en Ponta Negra, con los cantantes cristianos brasileños Gabriela Rocha y Davi Sacer.",
+          "body": [
+            "Manaos prepara una velada de música cristiana el 30 de diciembre en Ponta Negra, dentro de las celebraciones por la llegada de 2027. El anuncio municipal del 23 de diciembre incluye a Gabriela Rocha y Davi Sacer, con inicio a las 17:00, hora local.",
+            "El medio local D24AM confirmó el programa el 28 de diciembre. La ley municipal 3.238/2023 incorpora la celebración góspel anual del 30 de diciembre al calendario oficial. Al publicar esta noticia, las actuaciones de este año estaban previstas y aún no se habían realizado."
+          ],
+          "editorial": "Una celebración de fe puede ser más que un espectáculo. Artistas y oyentes de música góspel pueden agradecer por el año vivido y comenzar el siguiente con un compromiso renovado de servir a los demás."
         },
         "fr-FR": {
           "title": "Manaus annonce un concert gospel avant le Nouvel An",
-          "summary": "La municipalité prévoit une soirée gospel à Ponta Negra le 30 décembre, avec les chanteurs chrétiens brésiliens Gabriela Rocha et Davi Sacer."
+          "summary": "La municipalité prévoit une soirée gospel à Ponta Negra le 30 décembre, avec les chanteurs chrétiens brésiliens Gabriela Rocha et Davi Sacer.",
+          "body": [
+            "Manaus prépare une soirée de musique chrétienne à Ponta Negra le 30 décembre, dans le cadre des festivités accueillant 2027. L’annonce municipale du 23 décembre prévoit Gabriela Rocha et Davi Sacer avec un début du programme à 17 heures, heure locale.",
+            "Le média local D24AM a confirmé le programme le 28 décembre. La loi municipale 3.238/2023 inscrit la célébration gospel annuelle du 30 décembre au calendrier officiel. À la publication de cet article, les concerts de cette année étaient encore à venir."
+          ],
+          "editorial": "Une célébration de la foi peut être bien plus qu’un spectacle. Artistes et auditeurs de gospel peuvent remercier pour l’année écoulée et aborder la suivante avec une volonté renouvelée de servir les autres."
         },
         "de-DE": {
           "title": "Manaus kündigt Gospelkonzert zum Jahreswechsel an",
-          "summary": "Die Stadt plant für den 30. Dezember in Ponta Negra einen Gospelabend mit den brasilianischen christlichen Sängern Gabriela Rocha und Davi Sacer."
+          "summary": "Die Stadt plant für den 30. Dezember in Ponta Negra einen Gospelabend mit den brasilianischen christlichen Sängern Gabriela Rocha und Davi Sacer.",
+          "body": [
+            "Manaus bereitet am 30. Dezember in Ponta Negra einen Abend christlicher Musik zur Begrüßung des Jahres 2027 vor. Die städtische Ankündigung vom 23. Dezember nennt Gabriela Rocha und Davi Sacer als Künstler; das Programm soll um 17 Uhr Ortszeit beginnen.",
+            "Das lokale Medium D24AM bestätigte den Zeitplan am 28. Dezember. Das Stadtgesetz 3.238/2023 verankert die jährliche Gospelveranstaltung am 30. Dezember im offiziellen Kalender. Zu diesem Veröffentlichungszeitpunkt standen die diesjährigen Auftritte noch bevor."
+          ],
+          "editorial": "Eine Glaubensfeier kann mehr als eine Show sein. Gospelkünstler und Publikum können für das vergangene Jahr danken und mit erneuerter Bereitschaft zum Nächstendienst ins neue Jahr gehen."
         },
         "it-IT": {
           "title": "Manaus annuncia una serata gospel per il nuovo anno",
-          "summary": "Il comune ha programmato una celebrazione gospel il 30 dicembre a Ponta Negra, con i cantanti cristiani brasiliani Gabriela Rocha e Davi Sacer."
+          "summary": "Il comune ha programmato una celebrazione gospel il 30 dicembre a Ponta Negra, con i cantanti cristiani brasiliani Gabriela Rocha e Davi Sacer.",
+          "body": [
+            "Manaus prepara una serata di musica cristiana il 30 dicembre a Ponta Negra, nell’ambito delle celebrazioni per l’inizio del 2027. L’annuncio comunale del 23 dicembre indica Gabriela Rocha e Davi Sacer, con apertura del programma alle 17:00, ora locale.",
+            "Il portale locale D24AM ha confermato il calendario il 28 dicembre. La legge comunale 3.238/2023 inserisce la celebrazione gospel del 30 dicembre nel calendario ufficiale annuale. Al momento della pubblicazione, i concerti di quest’anno erano ancora in programma."
+          ],
+          "editorial": "Una celebrazione della fede può essere molto più di uno spettacolo. Artisti e ascoltatori gospel possono ringraziare per l’anno trascorso e iniziare il successivo con un rinnovato impegno nel servizio al prossimo."
         },
         "zh-CN": {
           "title": "马瑙斯公布迎新年福音音乐会安排",
-          "summary": "市政府计划于12月30日在蓬塔内格拉举行福音音乐庆典，巴西基督教歌手 Gabriela Rocha 和 Davi Sacer 将参加演出。"
+          "summary": "市政府计划于12月30日在蓬塔内格拉举行福音音乐庆典，巴西基督教歌手 Gabriela Rocha 和 Davi Sacer 将参加演出。",
+          "body": [
+            "马瑙斯市正在筹备12月30日蓬塔内格拉的基督教音乐之夜，作为迎接2027年的庆祝活动之一。市政府12月23日的公告列出了歌手 Gabriela Rocha 和 Davi Sacer，节目预计当地时间17时开始。",
+            "当地媒体 D24AM 于12月28日确认了安排。市政法令3.238/2023将每年12月30日的福音庆祝活动列入官方日历。截至本文发布，今年的演出仍为计划中的活动，尚未举行。"
+          ],
+          "editorial": "信仰庆典可以远不只是一次演出。福音音乐人和听众都可以为过去一年感恩，并以更坚定的服务他人的心迎接新年。"
         },
         "ja-JP": {
           "title": "マナウスが新年を迎えるゴスペル公演を発表",
-          "summary": "市は12月30日にポンタ・ネグラでゴスペルの催しを開催する予定で、ブラジルのキリスト教音楽歌手Gabriela RochaとDavi Sacerが出演する。"
+          "summary": "市は12月30日にポンタ・ネグラでゴスペルの催しを開催する予定で、ブラジルのキリスト教音楽歌手Gabriela RochaとDavi Sacerが出演する。",
+          "body": [
+            "マナウス市は2027年を迎える祝賀行事の一環として、12月30日にポンタ・ネグラでキリスト教音楽の催しを準備している。12月23日の市の発表によると、Gabriela RochaとDavi Sacerが出演し、現地時間17時に始まる予定だ。",
+            "地元メディアD24AMは12月28日に日程を確認した。市条例3.238/2023では、毎年12月30日のゴスペル行事が公式行事暦に含まれている。記事掲載時点で今年の公演は開催予定であり、まだ実施されていない。"
+          ],
+          "editorial": "信仰の祝祭は単なるショー以上のものになり得る。ゴスペルのアーティストと聴衆が一年を感謝して振り返り、隣人への奉仕の決意を新たにする機会となることを願う。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "Prefeitura de Manaus",
+          "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/"
+        },
+        {
+          "name": "D24AM — updated program",
+          "url": "https://d24am.com/plus/eventos/simaria-raca-negra-e-gospel-veja-a-programacao-do-reveillon-em-manaus/"
+        },
+        {
+          "name": "Manaus Municipal Council — law 3.238/2023",
+          "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2023/7210/lei_n_3238_de_21_dez_2023.pdf"
+        }
+      ]
     },
     {
       "id": "2026-12-23-venezuela-christmas-toys",
@@ -222,37 +492,95 @@
       "locales": {
         "en-US": {
           "title": "Christian aid workers bring Christmas gifts to Venezuelan children",
-          "summary": "World Vision staff volunteered to give 172 toys on December 10 at a temporary school in La Guaira, where families were recovering from June’s earthquakes."
+          "summary": "World Vision staff volunteered to give 172 toys on December 10 at a temporary school in La Guaira, where families were recovering from June’s earthquakes.",
+          "body": [
+            "Months after powerful earthquakes struck Venezuela on June 24, World Vision staff organized a personal volunteer effort at a temporary school in La Guaira. The December 10 distribution brought 172 toys to children whose families were still rebuilding their lives. The Christian Post interviewed a ministry representative, and Christian Daily International republished its report on December 23.",
+            "World Vision's official relief reports describe a broader recovery effort involving food, hygiene supplies, child-friendly spaces and emotional support. These programs are distinct from the staff-funded Christmas gift drive; the humanitarian need continues beyond the holiday."
+          ],
+          "editorial": "A gift may offer a moment of joy, but recovery requires sustained compassion. Let's remember affected children and their caregivers in prayer and support responsible, long-term efforts to restore stability."
         },
         "pt-BR": {
           "title": "Voluntários cristãos levam presentes de Natal a crianças venezuelanas",
-          "summary": "Funcionários da World Vision se mobilizaram voluntariamente para entregar 172 brinquedos em 10 de dezembro, em uma escola provisória de La Guaira, onde famílias se recuperavam dos terremotos de junho."
+          "summary": "Funcionários da World Vision se mobilizaram voluntariamente para entregar 172 brinquedos em 10 de dezembro, em uma escola provisória de La Guaira, onde famílias se recuperavam dos terremotos de junho.",
+          "body": [
+            "Meses após fortes terremotos atingirem a Venezuela em 24 de junho, funcionários da World Vision organizaram uma ação voluntária em uma escola provisória de La Guaira. A entrega de 10 de dezembro levou 172 brinquedos a crianças de famílias que ainda reconstruíam suas vidas. O The Christian Post entrevistou uma representante da missão, e o Christian Daily International republicou a reportagem em 23 de dezembro.",
+            "Relatórios oficiais da World Vision descrevem um trabalho de recuperação mais amplo, com alimentos, produtos de higiene, espaços seguros para crianças e apoio emocional. Esses programas são distintos da entrega de presentes financiada pelos funcionários; a necessidade humanitária permanece além do Natal."
+          ],
+          "editorial": "Um presente pode oferecer um momento de alegria; a reconstrução, porém, exige compaixão contínua. Lembremos em oração das crianças e de quem cuida delas, valorizando iniciativas responsáveis de apoio a longo prazo."
         },
         "es-ES": {
           "title": "Trabajadores cristianos entregan regalos navideños a niños venezolanos",
-          "summary": "Empleados de World Vision se ofrecieron como voluntarios y entregaron 172 juguetes el 10 de diciembre en una escuela provisional de La Guaira, donde las familias se recuperaban de los terremotos de junio."
+          "summary": "Empleados de World Vision se ofrecieron como voluntarios y entregaron 172 juguetes el 10 de diciembre en una escuela provisional de La Guaira, donde las familias se recuperaban de los terremotos de junio.",
+          "body": [
+            "Meses después de que fuertes terremotos golpearan Venezuela el 24 de junio, trabajadores de World Vision organizaron una actividad voluntaria en una escuela provisional de La Guaira. El 10 de diciembre entregaron 172 juguetes a niños de familias que todavía reconstruían sus vidas. The Christian Post entrevistó a una representante del ministerio, y Christian Daily International republicó el reportaje el 23 de diciembre.",
+            "Los informes oficiales de World Vision describen una respuesta más amplia con alimentos, artículos de higiene, espacios seguros para niños y apoyo emocional. Estos programas son distintos de la entrega navideña financiada por los propios empleados; las necesidades humanitarias continúan después de las fiestas."
+          ],
+          "editorial": "Un regalo puede brindar un momento de alegría, pero la recuperación requiere compasión sostenida. Recordemos en oración a los niños y a quienes los cuidan, y apoyemos iniciativas responsables a largo plazo."
         },
         "fr-FR": {
           "title": "Des humanitaires chrétiens offrent des cadeaux de Noël à des enfants vénézuéliens",
-          "summary": "Des employés de World Vision ont bénévolement distribué 172 jouets le 10 décembre dans une école provisoire de La Guaira, où des familles se remettaient des séismes de juin."
+          "summary": "Des employés de World Vision ont bénévolement distribué 172 jouets le 10 décembre dans une école provisoire de La Guaira, où des familles se remettaient des séismes de juin.",
+          "body": [
+            "Des mois après les séismes qui ont frappé le Venezuela le 24 juin, des employés de World Vision ont organisé une action bénévole dans une école provisoire de La Guaira. Le 10 décembre, ils ont distribué 172 jouets à des enfants dont les familles reconstruisaient encore leur vie. The Christian Post a interrogé une responsable et Christian Daily International a republié le reportage le 23 décembre.",
+            "Les rapports officiels de World Vision décrivent une réponse plus large : nourriture, produits d’hygiène, espaces protecteurs pour les enfants et soutien émotionnel. Ces programmes sont distincts de la collecte de Noël financée par les employés ; les besoins humanitaires persistent après les fêtes."
+          ],
+          "editorial": "Un cadeau peut apporter un moment de joie, mais le rétablissement requiert une compassion durable. Gardons les enfants et leurs proches dans nos prières, et soutenons des initiatives responsables à long terme."
         },
         "de-DE": {
           "title": "Christliche Helfer beschenken venezolanische Kinder zu Weihnachten",
-          "summary": "Mitarbeitende von World Vision verteilten am 10. Dezember freiwillig 172 Spielsachen an einer provisorischen Schule in La Guaira, wo Familien die Folgen der Erdbeben im Juni bewältigten."
+          "summary": "Mitarbeitende von World Vision verteilten am 10. Dezember freiwillig 172 Spielsachen an einer provisorischen Schule in La Guaira, wo Familien die Folgen der Erdbeben im Juni bewältigten.",
+          "body": [
+            "Monate nach den schweren Erdbeben vom 24. Juni in Venezuela organisierten Mitarbeitende von World Vision eine freiwillige Aktion an einer provisorischen Schule in La Guaira. Am 10. Dezember verteilten sie 172 Spielsachen an Kinder, deren Familien ihr Leben noch neu aufbauten. The Christian Post interviewte eine Vertreterin; Christian Daily International veröffentlichte den Bericht am 23. Dezember erneut.",
+            "Offizielle World-Vision-Berichte beschreiben eine umfassendere Unterstützung mit Lebensmitteln, Hygieneartikeln, geschützten Räumen für Kinder und emotionaler Begleitung. Diese Programme sind von der privat finanzierten Weihnachtsgeschenke-Aktion der Mitarbeitenden zu unterscheiden; der humanitäre Bedarf reicht über die Feiertage hinaus."
+          ],
+          "editorial": "Ein Geschenk kann einen Moment Freude schenken, doch Wiederaufbau erfordert anhaltendes Mitgefühl. Denken wir im Gebet an Kinder und ihre Bezugspersonen und unterstützen verantwortungsvolle langfristige Hilfe."
         },
         "it-IT": {
           "title": "Volontari cristiani portano regali natalizi ai bambini venezuelani",
-          "summary": "Dipendenti di World Vision hanno distribuito volontariamente 172 giocattoli il 10 dicembre in una scuola temporanea a La Guaira, dove le famiglie si stavano riprendendo dai terremoti di giugno."
+          "summary": "Dipendenti di World Vision hanno distribuito volontariamente 172 giocattoli il 10 dicembre in una scuola temporanea a La Guaira, dove le famiglie si stavano riprendendo dai terremoti di giugno.",
+          "body": [
+            "Mesi dopo i forti terremoti del 24 giugno in Venezuela, dipendenti di World Vision hanno organizzato un’iniziativa volontaria in una scuola provvisoria di La Guaira. Il 10 dicembre hanno distribuito 172 giocattoli ai bambini di famiglie ancora impegnate a ricostruire la propria vita. The Christian Post ha intervistato una rappresentante dell’organizzazione e Christian Daily International ha ripubblicato il servizio il 23 dicembre.",
+            "I rapporti ufficiali di World Vision descrivono un intervento più ampio, con alimenti, prodotti per l’igiene, spazi sicuri per i bambini e sostegno emotivo. Questi programmi sono distinti dalla distribuzione natalizia finanziata dai dipendenti; le necessità umanitarie continuano oltre le feste."
+          ],
+          "editorial": "Un regalo può donare un momento di gioia, ma la ripresa richiede compassione duratura. Ricordiamo nella preghiera i bambini e chi si prende cura di loro, sostenendo iniziative responsabili a lungo termine."
         },
         "zh-CN": {
           "title": "基督教援助人员为委内瑞拉儿童送上圣诞礼物",
-          "summary": "世界宣明会工作人员于12月10日在拉瓜伊拉的一所临时学校自愿捐赠了172件玩具，帮助正在从6月地震中恢复的家庭。"
+          "summary": "世界宣明会工作人员于12月10日在拉瓜伊拉的一所临时学校自愿捐赠了172件玩具，帮助正在从6月地震中恢复的家庭。",
+          "body": [
+            "6月24日委内瑞拉发生强烈地震数月后，世界宣明会工作人员在拉瓜伊拉的一所临时学校自行组织了志愿活动。12月10日，他们向仍在重建生活的家庭的儿童送出172件玩具。The Christian Post 采访了该机构代表，Christian Daily International 于12月23日转载报道。",
+            "世界宣明会正式报告介绍了更广泛的恢复工作，包括粮食、卫生用品、儿童安全活动空间与心理支持。这些项目与员工自行出资的圣诞礼物活动不同；节日过后，人道援助需求依然存在。"
+          ],
+          "editorial": "一份礼物可以带来片刻快乐，但灾后恢复需要持久的关怀。让我们为儿童及照料他们的人祷告，并支持负责任、着眼长远的重建行动。"
         },
         "ja-JP": {
           "title": "キリスト教支援団体の職員がベネズエラの子どもたちに贈り物",
-          "summary": "ワールド・ビジョンの職員が12月10日、6月の地震からの復興が続くラ・グアイラの仮設学校で、ボランティアとして172個のおもちゃを配った。"
+          "summary": "ワールド・ビジョンの職員が12月10日、6月の地震からの復興が続くラ・グアイラの仮設学校で、ボランティアとして172個のおもちゃを配った。",
+          "body": [
+            "6月24日にベネズエラを襲った大きな地震から数カ月後、ワールド・ビジョンの職員はラ・グアイラの仮設学校でボランティア活動を企画した。12月10日、生活を再建中の家庭の子どもたちに172個のおもちゃを届けた。The Christian Postが団体関係者に取材し、Christian Daily Internationalが12月23日に記事を転載した。",
+            "ワールド・ビジョンの公式報告では、食料、衛生用品、子どものための安全な空間、心理的なケアなど、さらに幅広い支援が紹介されている。これらは職員が個人で資金を出し合ったクリスマスの贈り物活動とは別のものだ。祝祭が終わっても人道支援の必要は続く。"
+          ],
+          "editorial": "贈り物はひとときの喜びを与えるが、復興には持続する思いやりが必要だ。子どもたちとその養育者のために祈り、責任ある長期的な支援に目を向けたい。"
         }
-      }
+      },
+      "sources": [
+        {
+          "name": "Christian Daily International (via The Christian Post)",
+          "url": "https://www.christiandaily.com/news/world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-earthquakes"
+        },
+        {
+          "name": "The Christian Post — original interview",
+          "url": "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html"
+        },
+        {
+          "name": "World Vision — ongoing Venezuela earthquake response",
+          "url": "https://www.wvi.org/emergencies/Venezuela-crisis/venezuela-earthquake-response"
+        },
+        {
+          "name": "World Vision — local response and psychosocial care",
+          "url": "https://www.wvi.org/newsroom/venezuela-crisis/more-520-families-supported-assistance-continues-children-affected"
+        }
+      ]
     }
   ]
 }
