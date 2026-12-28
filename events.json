@@ -1,0 +1,723 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-28T22:25:36.547Z",
+  "events": [
+    {
+      "id": "alabama-gospel-lisbon-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "PT",
+      "city": "Lisboa",
+      "venue": "Coliseu de Lisboa",
+      "start_date": "2027-01-08",
+      "start_time": "20:30",
+      "end_date": "2027-01-08",
+      "end_time": null,
+      "timezone": "Europe/Lisbon",
+      "category": "concert",
+      "source": {
+        "name": "BOL",
+        "url": "https://www.bol.pt/Comprar/Bilhetes/184420-alabama_gospel_choir-coliseu_de_lisboa/"
+      },
+      "artists": [
+        "Alabama Gospel Choir"
+      ],
+      "price_text": "EUR 34–46",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Alabama Gospel Choir",
+          "summary": "A 20-member choir performs gospel classics in Lisbon."
+        },
+        "pt-BR": {
+          "title": "Alabama Gospel Choir",
+          "summary": "Coro de 20 integrantes apresenta clássicos gospel em Lisboa."
+        },
+        "es-ES": {
+          "title": "Alabama Gospel Choir",
+          "summary": "Un coro de 20 integrantes interpreta clásicos góspel en Lisboa."
+        },
+        "fr-FR": {
+          "title": "Alabama Gospel Choir",
+          "summary": "Un chœur de 20 membres interprète des classiques du gospel à Lisbonne."
+        },
+        "de-DE": {
+          "title": "Alabama Gospel Choir",
+          "summary": "Ein 20-köpfiger Chor singt Gospelklassiker in Lissabon."
+        },
+        "it-IT": {
+          "title": "Alabama Gospel Choir",
+          "summary": "Un coro di 20 membri esegue classici gospel a Lisbona."
+        },
+        "zh-CN": {
+          "title": "Alabama Gospel Choir",
+          "summary": "20人合唱团在里斯本演唱经典福音歌曲。"
+        },
+        "ja-JP": {
+          "title": "Alabama Gospel Choir",
+          "summary": "20人の合唱団がリスボンでゴスペルの名曲を披露。"
+        }
+      }
+    },
+    {
+      "id": "winter-jam-tampa-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "US",
+      "city": "Tampa",
+      "venue": "Yuengling Center",
+      "start_date": "2027-01-16",
+      "start_time": "18:00",
+      "end_date": "2027-01-16",
+      "end_time": null,
+      "timezone": "America/New_York",
+      "category": "concert",
+      "source": {
+        "name": "Yuengling Center",
+        "url": "https://www.yuenglingcenter.com/release-winter-jam-2027-coming-to-yuengling-center-on-january-16/"
+      },
+      "artists": [
+        "Crowder",
+        "Anne Wilson",
+        "Andy Mineo",
+        "Strings & Heart",
+        "Terrian",
+        "RED",
+        "Newsong"
+      ],
+      "price_text": "USD 15 donation at door",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Winter Jam 2027",
+          "summary": "Christian music tour featuring rap, worship and rock artists; donation at the door."
+        },
+        "pt-BR": {
+          "title": "Winter Jam 2027",
+          "summary": "Turnê de música cristã com rap, louvor e rock; doação na entrada."
+        },
+        "es-ES": {
+          "title": "Winter Jam 2027",
+          "summary": "Gira de música cristiana con rap, adoración y rock; donación en la entrada."
+        },
+        "fr-FR": {
+          "title": "Winter Jam 2027",
+          "summary": "Tournée chrétienne réunissant rap, louange et rock ; don à l’entrée."
+        },
+        "de-DE": {
+          "title": "Winter Jam 2027",
+          "summary": "Christliche Musiktour mit Rap, Lobpreis und Rock; Spende am Eingang."
+        },
+        "it-IT": {
+          "title": "Winter Jam 2027",
+          "summary": "Tour di musica cristiana con rap, worship e rock; offerta all’ingresso."
+        },
+        "zh-CN": {
+          "title": "Winter Jam 2027",
+          "summary": "基督教音乐巡演，涵盖说唱、敬拜和摇滚；入场捐款。"
+        },
+        "ja-JP": {
+          "title": "Winter Jam 2027",
+          "summary": "ラップ、賛美、ロックのクリスチャン音楽ツアー。入場時に寄付。"
+        }
+      }
+    },
+    {
+      "id": "taya-singapore-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "SG",
+      "city": "Singapore",
+      "venue": "Capitol Theatre",
+      "start_date": "2027-01-22",
+      "start_time": "20:00",
+      "end_date": "2027-01-22",
+      "end_time": null,
+      "timezone": "Asia/Singapore",
+      "category": "worship",
+      "source": {
+        "name": "UnUsUaL",
+        "url": "https://www.unusual.com.sg/event/taya-a-night-of-worship"
+      },
+      "artists": [
+        "TAYA"
+      ],
+      "price_text": "SGD 98–128 plus SGD 6 booking fee",
+      "ticket_url": "https://ticketmaster.sg/activity/detail/27sg_tayaworship",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA brings her solo worship tour to Singapore."
+        },
+        "pt-BR": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA leva sua turnê solo de louvor a Singapura."
+        },
+        "es-ES": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA lleva su gira de adoración en solitario a Singapur."
+        },
+        "fr-FR": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA présente sa tournée de louange en solo à Singapour."
+        },
+        "de-DE": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA bringt ihre Solo-Lobpreistour nach Singapur."
+        },
+        "it-IT": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA porta il suo tour di worship solista a Singapore."
+        },
+        "zh-CN": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYA 将个人敬拜巡演带到新加坡。"
+        },
+        "ja-JP": {
+          "title": "TAYA: A Night of Worship",
+          "summary": "TAYAがソロの賛美ツアーでシンガポールへ。"
+        }
+      }
+    },
+    {
+      "id": "passion-praise-hayes-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "GB",
+      "city": "Hayes",
+      "venue": "Beck Theatre",
+      "start_date": "2027-01-23",
+      "start_time": null,
+      "end_date": "2027-01-23",
+      "end_time": null,
+      "timezone": "Europe/London",
+      "category": "worship",
+      "source": {
+        "name": "JMS Films World",
+        "url": "https://jmsfilmsworld.com/the-passion-to-praise-worship-2027/"
+      },
+      "artists": [
+        "Joseph Raj Allam",
+        "Siddhant Sharma",
+        "Mark Tribhuvan",
+        "Monika Hans",
+        "Sadaf Samuel"
+      ],
+      "ticket_url": "https://www.parkwoodtheatres.co.uk/beck-theatre/whats-on/passion-of-praise--worship-live-concert",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "A live Christian praise and worship concert in Hayes."
+        },
+        "pt-BR": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "Concerto cristão de louvor e adoração ao vivo em Hayes."
+        },
+        "es-ES": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "Concierto cristiano de alabanza y adoración en Hayes."
+        },
+        "fr-FR": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "Concert chrétien de louange et d’adoration à Hayes."
+        },
+        "de-DE": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "Christliches Lobpreis- und Anbetungskonzert in Hayes."
+        },
+        "it-IT": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "Concerto cristiano di lode e adorazione a Hayes."
+        },
+        "zh-CN": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "在海斯举办的基督教现场赞美敬拜音乐会。"
+        },
+        "ja-JP": {
+          "title": "The Passion to Praise & Worship",
+          "summary": "ヘイズで開催されるキリスト教の賛美・礼拝ライブ。"
+        }
+      }
+    },
+    {
+      "id": "zastron-gospel-fest-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "ZA",
+      "city": "Zastron",
+      "venue": "Zastron Town Hall",
+      "start_date": "2027-02-27",
+      "start_time": "13:00",
+      "end_date": "2027-02-27",
+      "end_time": "20:00",
+      "timezone": "Africa/Johannesburg",
+      "category": "festival",
+      "source": {
+        "name": "Computicket",
+        "url": "https://computicket-boxoffice.com/e/zastron-annual-gospel-fest-XZ2svj"
+      },
+      "artists": [
+        "Butho Vuthela",
+        "Veliswa Skeyi",
+        "Ziyanda Dasheka",
+        "Sneezy Wezy"
+      ],
+      "price_text": "From ZAR 50",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Annual gospel festival featuring South African artists."
+        },
+        "pt-BR": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Festival anual gospel com artistas sul-africanos."
+        },
+        "es-ES": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Festival anual góspel con artistas sudafricanos."
+        },
+        "fr-FR": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Festival annuel de gospel avec des artistes sud-africains."
+        },
+        "de-DE": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Jährliches Gospelfestival mit südafrikanischen Künstlern."
+        },
+        "it-IT": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "Festival gospel annuale con artisti sudafricani."
+        },
+        "zh-CN": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "南非艺术家参加的年度福音音乐节。"
+        },
+        "ja-JP": {
+          "title": "Zastron Annual Gospel Fest",
+          "summary": "南アフリカのアーティストが出演する年次ゴスペル祭。"
+        }
+      }
+    },
+    {
+      "id": "som-do-ceu-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "BR",
+      "city": "Nova Lima, MG",
+      "venue": "Acampamento MPC",
+      "start_date": "2027-03-22",
+      "start_time": "14:00",
+      "end_date": "2027-03-28",
+      "end_time": "11:00",
+      "timezone": "America/Sao_Paulo",
+      "category": "festival",
+      "source": {
+        "name": "MPC Brasil – inscrição",
+        "url": "https://www.e-inscricao.com/event/mpc-brasil/som-do-ceu-2027"
+      },
+      "price_text": "BRL 70–700 (registration packages)",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "A Christian music gathering celebrating Gerson Borges’s work."
+        },
+        "pt-BR": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Encontro de música cristã em homenagem à obra de Gerson Borges."
+        },
+        "es-ES": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Encuentro de música cristiana en homenaje a la obra de Gerson Borges."
+        },
+        "fr-FR": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Rencontre musicale chrétienne en hommage à l’œuvre de Gerson Borges."
+        },
+        "de-DE": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Christliches Musiktreffen zu Ehren des Werks von Gerson Borges."
+        },
+        "it-IT": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Incontro di musica cristiana dedicato all’opera di Gerson Borges."
+        },
+        "zh-CN": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "纪念 Gerson Borges 作品的基督教音乐聚会。"
+        },
+        "ja-JP": {
+          "title": "Som do Céu 2027: Uma homenagem a Gerson Borges",
+          "summary": "Gerson Borgesの作品を称えるクリスチャン音楽の集い。"
+        }
+      }
+    },
+    {
+      "id": "himaya-worship-festival-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "PH",
+      "city": "Pasay, Metro Manila",
+      "venue": "SM Mall of Asia Arena",
+      "start_date": "2027-04-04",
+      "start_time": "18:00",
+      "end_date": "2027-04-04",
+      "end_time": null,
+      "timezone": "Asia/Manila",
+      "category": "festival",
+      "source": {
+        "name": "Ticketmaster Philippines",
+        "url": "https://ticketmaster.ph/activity/detail/27ph_himaya?lang=en-PH"
+      },
+      "artists": [
+        "TJ Monterde",
+        "KZ Tandingan",
+        "Yeng Constantino",
+        "Belle Mariano",
+        "Erik Santos",
+        "Kyla",
+        "UDD feat. Bea Lorenzo",
+        "Earl Agustin",
+        "Angela Ken"
+      ],
+      "price_text": "PHP 1,800–6,200 excluding online fees",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Himaya: Worship Festival",
+          "summary": "A worship festival with Filipino performers at the Mall of Asia Arena."
+        },
+        "pt-BR": {
+          "title": "Himaya: Worship Festival",
+          "summary": "Festival de adoração com artistas filipinos na Mall of Asia Arena."
+        },
+        "es-ES": {
+          "title": "Himaya: Worship Festival",
+          "summary": "Festival de adoración con artistas filipinos en el Mall of Asia Arena."
+        },
+        "fr-FR": {
+          "title": "Himaya: Worship Festival",
+          "summary": "Festival de louange avec des artistes philippins au Mall of Asia Arena."
+        },
+        "de-DE": {
+          "title": "Himaya: Worship Festival",
+          "summary": "Lobpreisfestival mit philippinischen Künstlern in der Mall of Asia Arena."
+        },
+        "it-IT": {
+          "title": "Himaya: Worship Festival",
+          "summary": "Festival di worship con artisti filippini alla Mall of Asia Arena."
+        },
+        "zh-CN": {
+          "title": "Himaya: Worship Festival",
+          "summary": "菲律宾艺术家在 Mall of Asia Arena 举行敬拜音乐节。"
+        },
+        "ja-JP": {
+          "title": "Himaya: Worship Festival",
+          "summary": "フィリピンの出演者によるMall of Asia Arenaでの賛美フェス。"
+        }
+      }
+    },
+    {
+      "id": "jesus-reigns-summit-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "PH",
+      "city": "Cebu City",
+      "venue": "New Cebu Coliseum",
+      "start_date": "2027-03-16",
+      "start_time": null,
+      "end_date": "2027-03-17",
+      "end_time": null,
+      "timezone": "Asia/Manila",
+      "category": "conference",
+      "source": {
+        "name": "Jesus Reigns",
+        "url": "https://www.jesusreigns.ph/summit/"
+      },
+      "price_text": "PHP 400",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Two days of prayer and worship in Cebu City."
+        },
+        "pt-BR": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Dois dias de oração e adoração em Cebu City."
+        },
+        "es-ES": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Dos días de oración y adoración en Cebu."
+        },
+        "fr-FR": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Deux jours de prière et de louange à Cebu."
+        },
+        "de-DE": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Zwei Tage Gebet und Lobpreis in Cebu."
+        },
+        "it-IT": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Due giorni di preghiera e adorazione a Cebu."
+        },
+        "zh-CN": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "在宿务市举行两天祷告与敬拜活动。"
+        },
+        "ja-JP": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "セブ市で行われる2日間の祈りと礼拝。"
+        }
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "meu-salvador-2026",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "BR",
+      "artists": [
+        "Eli Soares",
+        "Késia Soares"
+      ],
+      "release_date": "2026-12-18",
+      "kind": "single",
+      "label": "Universal Music Ltda",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/meu-salvador-single/6845728972"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Meu Salvador",
+          "summary": "A new Christian single by Eli and Késia Soares."
+        },
+        "pt-BR": {
+          "title": "Meu Salvador",
+          "summary": "Novo single cristão de Eli e Késia Soares."
+        },
+        "es-ES": {
+          "title": "Meu Salvador",
+          "summary": "Nuevo sencillo cristiano de Eli y Késia Soares."
+        },
+        "fr-FR": {
+          "title": "Meu Salvador",
+          "summary": "Nouveau single chrétien d’Eli et Késia Soares."
+        },
+        "de-DE": {
+          "title": "Meu Salvador",
+          "summary": "Neue christliche Single von Eli und Késia Soares."
+        },
+        "it-IT": {
+          "title": "Meu Salvador",
+          "summary": "Nuovo singolo cristiano di Eli e Késia Soares."
+        },
+        "zh-CN": {
+          "title": "Meu Salvador",
+          "summary": "Eli 与 Késia Soares 的新基督教单曲。"
+        },
+        "ja-JP": {
+          "title": "Meu Salvador",
+          "summary": "EliとKésia Soaresの新クリスチャンシングル。"
+        }
+      }
+    },
+    {
+      "id": "his-favorite-christmas-mix-2026",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "US",
+      "artists": [
+        "Koryn Hawthorne"
+      ],
+      "release_date": "2026-12-18",
+      "kind": "single",
+      "label": "Motown Gospel / Capitol CMG",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/his-favorite-christmas-mix-single/6844742344"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Christmas version of Koryn Hawthorne’s single."
+        },
+        "pt-BR": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Versão natalina do single de Koryn Hawthorne."
+        },
+        "es-ES": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Versión navideña del sencillo de Koryn Hawthorne."
+        },
+        "fr-FR": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Version de Noël du single de Koryn Hawthorne."
+        },
+        "de-DE": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Weihnachtsversion der Single von Koryn Hawthorne."
+        },
+        "it-IT": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Versione natalizia del singolo di Koryn Hawthorne."
+        },
+        "zh-CN": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Koryn Hawthorne 单曲的圣诞版本。"
+        },
+        "ja-JP": {
+          "title": "His Favorite (Christmas Mix)",
+          "summary": "Koryn Hawthorneのシングルのクリスマス版。"
+        }
+      }
+    },
+    {
+      "id": "liberee-2026",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": null,
+      "artists": [
+        "Deborah Lukalu"
+      ],
+      "release_date": "2026-12-18",
+      "kind": "EP",
+      "label": "Maajabu Gospel",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/lib%C3%A9r%C3%A9e-ep/6847388423"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Libérée",
+          "summary": "Six-track Christian EP by Deborah Lukalu."
+        },
+        "pt-BR": {
+          "title": "Libérée",
+          "summary": "EP cristão de seis faixas de Deborah Lukalu."
+        },
+        "es-ES": {
+          "title": "Libérée",
+          "summary": "EP cristiano de seis temas de Deborah Lukalu."
+        },
+        "fr-FR": {
+          "title": "Libérée",
+          "summary": "EP chrétien de six titres de Deborah Lukalu."
+        },
+        "de-DE": {
+          "title": "Libérée",
+          "summary": "Christliche EP mit sechs Titeln von Deborah Lukalu."
+        },
+        "it-IT": {
+          "title": "Libérée",
+          "summary": "EP cristiano di sei brani di Deborah Lukalu."
+        },
+        "zh-CN": {
+          "title": "Libérée",
+          "summary": "Deborah Lukalu 的六首歌曲基督教 EP。"
+        },
+        "ja-JP": {
+          "title": "Libérée",
+          "summary": "Deborah Lukaluの全6曲のクリスチャンEP。"
+        }
+      }
+    },
+    {
+      "id": "malandza-mbilu-2026",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "ZA",
+      "artists": [
+        "J JOHN"
+      ],
+      "release_date": "2026-12-08",
+      "kind": "album",
+      "label": "Sony Music Entertainment Africa / Mahlori Baloyi",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/malandza-mbilu/6834493066"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Malandza Mbilu",
+          "summary": "A 17-track album by J JOHN."
+        },
+        "pt-BR": {
+          "title": "Malandza Mbilu",
+          "summary": "Álbum de 17 faixas de J JOHN."
+        },
+        "es-ES": {
+          "title": "Malandza Mbilu",
+          "summary": "Álbum de 17 temas de J JOHN."
+        },
+        "fr-FR": {
+          "title": "Malandza Mbilu",
+          "summary": "Album de 17 titres de J JOHN."
+        },
+        "de-DE": {
+          "title": "Malandza Mbilu",
+          "summary": "Album mit 17 Titeln von J JOHN."
+        },
+        "it-IT": {
+          "title": "Malandza Mbilu",
+          "summary": "Album di 17 brani di J JOHN."
+        },
+        "zh-CN": {
+          "title": "Malandza Mbilu",
+          "summary": "J JOHN 的17首歌曲专辑。"
+        },
+        "ja-JP": {
+          "title": "Malandza Mbilu",
+          "summary": "J JOHNの全17曲のアルバム。"
+        }
+      }
+    },
+    {
+      "id": "kenya-arise-shine-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "KE",
+      "artists": [
+        "The SOG Crew",
+        "MC Davey"
+      ],
+      "release_date": "2027-02-03",
+      "kind": "single",
+      "source": {
+        "name": "Artist official website",
+        "url": "https://thesogcrew.com/2026/12/kenya-arise-and-shine-the-sog-crew-mc-davey/"
+      },
+      "status": "announced",
+      "locales": {
+        "en-US": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Announced collaboration between The SOG Crew and MC Davey."
+        },
+        "pt-BR": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Colaboração anunciada entre The SOG Crew e MC Davey."
+        },
+        "es-ES": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Colaboración anunciada entre The SOG Crew y MC Davey."
+        },
+        "fr-FR": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Collaboration annoncée entre The SOG Crew et MC Davey."
+        },
+        "de-DE": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Angekündigte Zusammenarbeit von The SOG Crew und MC Davey."
+        },
+        "it-IT": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Collaborazione annunciata tra The SOG Crew e MC Davey."
+        },
+        "zh-CN": {
+          "title": "Kenya Arise & Shine",
+          "summary": "The SOG Crew 与 MC Davey 已宣布合作。"
+        },
+        "ja-JP": {
+          "title": "Kenya Arise & Shine",
+          "summary": "The SOG CrewとMC Daveyのコラボが発表。"
+        }
+      }
+    }
+  ]
+}
