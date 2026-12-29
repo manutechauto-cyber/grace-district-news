@@ -1,7 +1,271 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T17:25:37.327Z",
+  "updated_at": "2026-12-29T21:20:55.921Z",
   "articles": [
+    {
+      "id": "2026-12-29-ps-gaza-christmas-aid",
+      "published_at": "2026-12-29",
+      "country": "PS",
+      "category": "humanitarian",
+      "source": "Petra – Jordan News Agency",
+      "url": "https://www.petra.gov.jo/ar/index.php/en/news/jordan-launches-relief-initiative-for-gazan-christian-families-jhco%C2%A0",
+      "sources": [
+        {
+          "name": "Petra – Jordan News Agency",
+          "url": "https://www.petra.gov.jo/ar/index.php/en/news/jordan-launches-relief-initiative-for-gazan-christian-families-jhco%C2%A0"
+        },
+        {
+          "name": "Berita Harian",
+          "url": "https://www.beritaharian.sg/singapura/humanity-matters-badan-amal-jordan-sebar-keceriaan-sempena-krismas-di-gaza"
+        },
+        {
+          "name": "Singapore Ministry of Culture, Community and Youth",
+          "url": "https://www.mccy.gov.sg/about-us/news-and-resources/sg-for-humanity-commits-more-than-s-200-000-to-provide-winter-relief-supplies-for-gaza-in-its-first-joint-humanitarian-initiative/"
+        },
+        {
+          "name": "Latin Patriarchate of Jerusalem",
+          "url": "https://www.lpj.org/en/news/in-gaza-cardinal-pizzaballa-bears-witness-to-the-light-of-christmas"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Jordanian and Singaporean partners deliver Christmas food aid to Christians in Gaza",
+          "summary": "A relief project involving the Holy Family Church supplied basic foods to Gaza’s Christian community. Organisers reported broad coverage on December 29, though the total has not been independently established.",
+          "body": [
+            "Jordanian relief organisations and Singapore-based Humanity Matters collaborated to provide basic food to Christian households in Gaza during the Christmas and New Year period. The Jordan News Agency, Petra, reported the project on December 29, citing the Jordan Hashemite Charity Organization, known as JHCO. The local distribution was carried out through its partner, the Jordanian Relief Campaign.",
+            "Two days earlier, Singapore's Malay-language newspaper Berita Harian described a joint effort with the Holy Family Church. A video released by Humanity Matters showed staff and volunteers preparing packages containing flour and cooking oil before their transfer to the church. This supports the account of a food aid initiative, but does not establish its overall reach.",
+            "In its statement, JHCO said the operation had covered every Christian family in the territory. Neither that statement nor Berita Harian provided a household count or documentation permitting an independent assessment of complete coverage. The organisation described the targeted Christmas assistance as part of its wider humanitarian work for people of different religious backgrounds.",
+            "The Catholic Holy Family parish has also been a point of community care during the crisis. In a separate account of a pastoral visit from December 17 to 20, the Latin Patriarchate of Jerusalem described local worship, visits to displaced Palestinian families and living conditions made more difficult by rain. That account provides context for the parish's role, not a further confirmation of the number of food parcels delivered.",
+            "Humanity Matters had previously provided winter shelter to displaced households in southern Gaza, according to Berita Harian. It also participates in SG for Humanity alongside three other Singaporean aid organisations. On December 15, Singapore's Ministry of Culture, Community and Youth announced that the network had committed more than S$200,000 to winter assistance, including blankets and water containers.",
+            "The separate Singapore relief shipment is planned for handover to the Egyptian Red Crescent in January 2027, according to the reports. It should not be counted as part of the completed Christmas food project. These efforts address some immediate needs, while the long-term food, water, shelter and healthcare requirements described by aid organisations remain unresolved."
+          ],
+          "editorial": "Practical care is an expression of neighbourly love, especially when families are experiencing insecurity. Cooperation among people and organisations of different traditions can support vulnerable neighbours without requiring them to share a particular belief. We encourage prayer for peace, sustained humanitarian access and accountable assistance for all civilians, without using suffering as a political instrument."
+        },
+        "pt-BR": {
+          "title": "Jordânia e Singapura levam alimentos de Natal a famílias cristãs de Gaza",
+          "summary": "Uma iniciativa humanitária com participação da Igreja da Sagrada Família forneceu alimentos básicos à comunidade cristã de Gaza. A organização responsável divulgou a abrangência do atendimento em 29 de dezembro, ainda sem uma contagem independente.",
+          "body": [
+            "Organizações humanitárias da Jordânia e a entidade singapuriana Humanity Matters trabalharam juntas para entregar alimentos básicos a famílias cristãs em Gaza durante o período de Natal e Ano Novo. A agência de notícias jordaniana Petra publicou a informação em 29 de dezembro, com base em comunicado da Organização Beneficente Hachemita da Jordânia (JHCO). A execução local coube à sua parceira, a Campanha Jordaniana de Socorro.",
+            "Dois dias antes, o jornal singapuriano Berita Harian, publicado em língua malaia, descreveu a atuação conjunta com a Igreja da Sagrada Família. Um vídeo divulgado pela Humanity Matters mostrou funcionários e voluntários preparando kits com farinha e óleo de cozinha para encaminhamento à igreja. Esse registro corrobora a existência da ação alimentar, mas não permite medir sua abrangência total.",
+            "A JHCO afirmou no comunicado que a distribuição alcançou todas as famílias cristãs do território. Nem a nota da organização nem a reportagem do Berita Harian informaram o número de domicílios atendidos ou apresentaram documentação que permita verificar de forma independente essa cobertura integral. A entidade situou a iniciativa natalina dentro de sua atuação humanitária mais ampla, destinada a pessoas de diferentes crenças.",
+            "A paróquia católica da Sagrada Família também tem sido um ponto de apoio comunitário durante a crise. Em relato separado sobre visita pastoral de 17 a 20 de dezembro, o Patriarcado Latino de Jerusalém registrou momentos de oração, visitas a famílias palestinas deslocadas e condições de moradia agravadas pelas chuvas. Esse contexto ajuda a compreender a importância da paróquia, mas não comprova o número de cestas distribuídas.",
+            "Segundo o Berita Harian, a Humanity Matters já havia fornecido abrigos de inverno a famílias deslocadas no sul de Gaza. A entidade integra ainda a rede SG for Humanity com outras três organizações singapurianas. Em 15 de dezembro, o Ministério da Cultura, Comunidade e Juventude de Singapura anunciou compromisso superior a 200 mil dólares singapurianos para assistência de inverno, incluindo cobertores e recipientes de água.",
+            "Essa remessa de ajuda de inverno está prevista para ser entregue ao Crescente Vermelho Egípcio em janeiro de 2027, conforme as reportagens. É uma ação distinta da distribuição alimentar de Natal e não deve ser apresentada como já concluída. As iniciativas atendem necessidades imediatas, enquanto as demandas prolongadas de alimentação, água, abrigo e saúde permanecem em aberto."
+          ],
+          "editorial": "O cuidado concreto é uma expressão do amor ao próximo, especialmente para quem vive em situação de insegurança. A cooperação entre pessoas e instituições de tradições diferentes pode amparar famílias vulneráveis sem exigir delas uma crença em particular. Que a oração pela paz se traduza em assistência responsável, acesso humanitário contínuo e respeito à dignidade de todos os civis, sem instrumentalizar seu sofrimento."
+        },
+        "es-ES": {
+          "title": "Jordania y Singapur llevan alimentos navideños a familias cristianas de Gaza",
+          "summary": "La iniciativa contó con la colaboración de la iglesia de la Sagrada Familia. La entidad organizadora informó de su alcance el 29 de diciembre, sin una cifra verificada de forma independiente.",
+          "body": [
+            "Organizaciones de ayuda jordanas y Humanity Matters, de Singapur, distribuyeron alimentos básicos a hogares cristianos de Gaza durante las fiestas de Navidad y Año Nuevo. La agencia jordana Petra publicó la información el 29 de diciembre, citando a la Organización Benéfica Hachemita de Jordania (JHCO), cuya entidad colaboradora local ejecutó el proyecto.",
+            "Dos días antes, el diario singapurense Berita Harian había descrito la colaboración con la iglesia de la Sagrada Familia. Un vídeo de Humanity Matters mostraba a empleados y voluntarios preparando paquetes con harina y aceite de cocina para enviarlos a la parroquia. El material respalda la existencia de la iniciativa, no su alcance total.",
+            "JHCO aseguró que todas las familias cristianas del territorio fueron atendidas. Las fuentes consultadas no ofrecen un recuento de hogares ni documentación que permita verificar esa cobertura completa de manera independiente. La organización presenta la acción navideña como parte de su asistencia a personas de distintas creencias.",
+            "En un relato independiente de la distribución, el Patriarcado Latino de Jerusalén documentó una visita pastoral del 17 al 20 de diciembre, con actividades de oración y encuentros con familias palestinas desplazadas. Las lluvias habían agravado sus condiciones de alojamiento. Esto contextualiza el papel comunitario de la parroquia, pero no acredita el número de paquetes.",
+            "Berita Harian también informó de una entrega anterior de refugios para el invierno en el sur de Gaza. Humanity Matters participa, además, en la red SG for Humanity. El ministerio singapurense responsable de Cultura, Comunidad y Juventud anunció el 15 de diciembre un compromiso de más de 200.000 dólares singapurenses para ayuda invernal, incluidos mantas y recipientes de agua.",
+            "Está previsto entregar ese envío distinto a la Media Luna Roja Egipcia en enero de 2027. No debe confundirse con la entrega de alimentos de Navidad ni presentarse como ya realizado. Las necesidades prolongadas de alimentación, agua, alojamiento y atención sanitaria siguen abiertas."
+          ],
+          "editorial": "El amor al prójimo se manifiesta en el cuidado concreto. La colaboración entre comunidades distintas puede ayudar a familias vulnerables sin exigirles una creencia determinada. Animamos a orar por la paz y apoyar una asistencia humanitaria responsable para todos los civiles."
+        },
+        "fr-FR": {
+          "title": "Jordanie et Singapour apportent une aide alimentaire de Noël aux chrétiens de Gaza",
+          "summary": "L’opération, organisée avec le concours de l’église de la Sainte-Famille, a été confirmée le 29 décembre par l'organisme jordanien responsable ; son ampleur totale n'a pas été vérifiée indépendamment.",
+          "body": [
+            "Des organismes humanitaires jordaniens ont collaboré avec Humanity Matters, basé à Singapour, pour remettre des denrées de base aux familles chrétiennes de Gaza à l'occasion de Noël et du Nouvel An. Le 29 décembre, l'agence Petra a relayé un communiqué de l'Organisation caritative hachémite de Jordanie (JHCO), dont le partenaire local a assuré la distribution.",
+            "Deux jours auparavant, le journal singapourien Berita Harian avait décrit la coopération avec l'église de la Sainte-Famille. Une vidéo publiée par Humanity Matters montrait des salariés et bénévoles préparant des colis de farine et d'huile de cuisson destinés à cette paroisse. Le document atteste l'initiative, sans en établir la portée totale.",
+            "Selon JHCO, toutes les familles chrétiennes du territoire ont été atteintes. Ni son communiqué ni l'article de Berita Harian ne donnent un décompte des ménages ou des données permettant de vérifier cette couverture globale de façon indépendante. L'organisme rappelle que l'opération s'inscrit dans une aide plus large aux populations de différentes convictions.",
+            "Le Patriarcat latin de Jérusalem a relaté séparément une visite pastorale effectuée du 17 au 20 décembre. Il décrit des temps de prière et des rencontres avec des familles palestiniennes déplacées dont les conditions de logement ont été aggravées par les pluies. Ce témoignage éclaire le rôle communautaire de la paroisse sans confirmer le nombre de colis.",
+            "Berita Harian évoque aussi une précédente distribution d'abris d'hiver dans le sud de Gaza. Humanity Matters participe également au réseau SG for Humanity. Le ministère singapourien de la Culture, de la Communauté et de la Jeunesse a annoncé le 15 décembre plus de 200 000 dollars singapouriens pour une aide hivernale comprenant couvertures et récipients d'eau.",
+            "La remise de ce chargement distinct au Croissant-Rouge égyptien est prévue pour janvier 2027. Cette aide future n'est pas la distribution alimentaire de Noël déjà réalisée. Les besoins durables en nourriture, en eau, en logement et en soins restent à satisfaire."
+          ],
+          "editorial": "L'amour du prochain prend forme dans des gestes concrets. La coopération entre traditions différentes peut soutenir les plus vulnérables sans condition de croyance. Prions pour la paix et pour une assistance responsable, accessible à tous les civils."
+        },
+        "de-DE": {
+          "title": "Jordanische und singapurische Hilfsorganisationen unterstützen Christen in Gaza zu Weihnachten",
+          "summary": "In Zusammenarbeit mit der Heilige-Familie-Kirche wurden Grundnahrungsmittel ausgegeben. Die Hilfsorganisation berichtete am 29. Dezember darüber; die Gesamtzahl der Empfänger ist nicht unabhängig belegt.",
+          "body": [
+            "Jordanische Hilfsorganisationen und die in Singapur ansässige Humanity Matters haben christliche Haushalte in Gaza zu Weihnachten und Neujahr mit Grundnahrungsmitteln unterstützt. Die jordanische Nachrichtenagentur Petra berichtete am 29. Dezember unter Berufung auf die Jordan Hashemite Charity Organization (JHCO), deren örtlicher Partner die Verteilung durchführte.",
+            "Zwei Tage zuvor berichtete die singapurische Zeitung Berita Harian über die Zusammenarbeit mit der Heilige-Familie-Kirche. Ein Video von Humanity Matters zeigte Mitarbeitende und Freiwillige beim Packen von Mehl und Speiseöl für die Gemeinde. Das Material bestätigt das Hilfsprojekt, nicht dessen gesamte Reichweite.",
+            "JHCO erklärte, sämtliche christlichen Familien des Gebiets seien erreicht worden. Weder die Erklärung noch der Bericht von Berita Harian nennen eine Haushaltszahl oder bieten eine unabhängige Bestätigung dieser vollständigen Abdeckung. Die Organisation ordnet die Weihnachtshilfe in ihre breitere Unterstützung von Menschen unterschiedlicher Überzeugungen ein.",
+            "Das Lateinische Patriarchat von Jerusalem berichtete unabhängig davon über einen Pastoralbesuch vom 17. bis 20. Dezember. Dabei fanden Gebete und Besuche bei vertriebenen palästinensischen Familien statt, deren Unterkünfte durch Regen zusätzlich beeinträchtigt wurden. Der Bericht verdeutlicht die Rolle der Gemeinde, bestätigt aber keine Paketanzahl.",
+            "Laut Berita Harian stellte Humanity Matters bereits zuvor Winterunterkünfte im Süden Gazas bereit. Die Organisation gehört außerdem dem Netzwerk SG for Humanity an. Singapurs Ministerium für Kultur, Gemeinschaft und Jugend meldete am 15. Dezember eine Zusage von über 200.000 Singapur-Dollar für Winterhilfe mit Decken und Wasserbehältern.",
+            "Die Übergabe dieser getrennten Hilfslieferung an den Ägyptischen Roten Halbmond ist für Januar 2027 geplant. Sie darf nicht mit der bereits erfolgten Lebensmittelverteilung zu Weihnachten verwechselt werden. Der langfristige Bedarf an Nahrung, Trinkwasser, Unterkünften und medizinischer Versorgung bleibt bestehen."
+          ],
+          "editorial": "Nächstenliebe wird in konkreter Fürsorge sichtbar. Menschen verschiedener Glaubenstraditionen können gemeinsam helfen, ohne Unterstützung von einer bestimmten Überzeugung abhängig zu machen. Wir beten für Frieden sowie eine verantwortungsvolle humanitäre Hilfe für alle Zivilpersonen."
+        },
+        "it-IT": {
+          "title": "Giordania e Singapore portano aiuti alimentari natalizi ai cristiani di Gaza",
+          "summary": "Il progetto ha coinvolto la chiesa della Sacra Famiglia. La notizia è stata diffusa il 29 dicembre, senza una verifica indipendente del numero complessivo dei beneficiari.",
+          "body": [
+            "Organizzazioni umanitarie giordane e Humanity Matters, con sede a Singapore, hanno collaborato alla distribuzione di alimenti di base alle famiglie cristiane di Gaza durante le festività di Natale e Capodanno. Il 29 dicembre l'agenzia Petra ha riferito l'iniziativa citando la Jordan Hashemite Charity Organization (JHCO), il cui partner locale ha curato la distribuzione.",
+            "Due giorni prima il quotidiano singaporiano Berita Harian aveva raccontato la collaborazione con la chiesa della Sacra Famiglia. Un video pubblicato da Humanity Matters mostrava personale e volontari preparare pacchi di farina e olio da cucina per la parrocchia. Il materiale documenta l'iniziativa, ma non ne stabilisce la portata complessiva.",
+            "JHCO ha dichiarato che l'operazione ha raggiunto tutte le famiglie cristiane del territorio. Né il comunicato né l'articolo di Berita Harian forniscono un numero di nuclei familiari o documentazione sufficiente a verificarne la copertura totale. L'ente inserisce l'intervento natalizio nella sua assistenza più ampia a persone di diverse convinzioni religiose.",
+            "Il Patriarcato latino di Gerusalemme ha documentato separatamente una visita pastorale dal 17 al 20 dicembre, con momenti di preghiera e incontri con famiglie palestinesi sfollate, le cui condizioni abitative erano aggravate dalle piogge. Il racconto spiega il ruolo comunitario della parrocchia, ma non conferma il numero dei pacchi alimentari.",
+            "Berita Harian ha inoltre riferito di una distribuzione precedente di ripari invernali nel sud di Gaza. Humanity Matters fa parte anche della rete SG for Humanity. Il 15 dicembre il ministero singaporiano della Cultura, Comunità e Gioventù ha annunciato un impegno superiore a 200.000 dollari di Singapore per aiuti invernali, tra cui coperte e contenitori per l'acqua.",
+            "È prevista per gennaio 2027 la consegna di questa distinta spedizione alla Mezzaluna Rossa egiziana. Non va confusa con la distribuzione natalizia già avvenuta. Restano aperte le necessità a lungo termine di alimentazione, acqua, alloggio e assistenza sanitaria."
+          ],
+          "editorial": "L'amore per il prossimo si manifesta nella cura concreta. La collaborazione fra tradizioni diverse può sostenere le persone vulnerabili senza imporre una particolare fede. Incoraggiamo la preghiera per la pace e un'assistenza responsabile a tutti i civili."
+        },
+        "zh-CN": {
+          "title": "约旦与新加坡合作，为加沙基督徒家庭提供圣诞食品援助",
+          "summary": "当地圣家教堂参与基本食品分发。约旦慈善机构于12月29日发布消息，但援助总人数尚无独立核实。",
+          "body": [
+            "在圣诞节和新年期间，约旦救援组织与新加坡 Humanity Matters 合作，为加沙基督徒家庭提供基本食品。约旦通讯社 Petra 于12月29日援引约旦哈希姆慈善组织（JHCO）的声明报道此事，其当地合作伙伴负责具体分发。",
+            "两天前，新加坡马来语报纸 Berita Harian 已报道与圣家教堂的合作。Humanity Matters 发布的视频显示，工作人员和志愿者准备面粉、食用油等物品，并送往堂区。这些材料支持食品援助确已开展，但不能确认整体覆盖范围。",
+            "JHCO 表示，行动已覆盖加沙境内所有基督徒家庭。不过，相关声明及报纸报道没有公布家庭数量，也未提供足以独立核实全面覆盖的数据。该组织将此次圣诞活动纳入面向不同宗教信仰民众的整体救援工作。",
+            "耶路撒冷拉丁礼宗主教区另行报道了12月17日至20日的牧灵访问，其中包括祷告和看望流离失所的巴勒斯坦家庭。这些家庭的居住环境受到降雨进一步影响。该报道有助于了解教堂的社区作用，但未证实食品包裹数量。",
+            "Berita Harian 还报道 Humanity Matters 此前曾在加沙南部提供冬季临时住所。该组织也参与 SG for Humanity 援助网络。新加坡文化、社区及青年部于12月15日宣布投入逾20万新加坡元提供冬季用品，包括毯子和储水容器。",
+            "这批独立的冬季援助物资计划于2027年1月移交埃及红新月会，不能作为已经完成的圣诞食品分发计算。民众对食物、饮水、住所和医疗的长期需求仍有待解决。"
+          ],
+          "editorial": "爱邻舍体现在具体的照顾中。不同信仰背景的人和组织可以携手援助弱势家庭，而无需要求受助者接受特定信仰。愿我们为和平祷告，并支持面向所有平民的负责任人道援助。"
+        },
+        "ja-JP": {
+          "title": "ヨルダンとシンガポールの団体、ガザのキリスト者家庭へクリスマスの食料支援",
+          "summary": "聖家族教会と協力して食料品の配布が行われた。12月29日に支援団体が成果を発表したが、全体の対象世帯数は独立した確認が得られていない。",
+          "body": [
+            "クリスマスと新年に合わせ、ヨルダンの援助団体とシンガポールに拠点を置く Humanity Matters がガザのキリスト者家庭に基本的な食料を届けた。ヨルダン通信社 Petra は12月29日、Jordan Hashemite Charity Organization（JHCO）の声明を伝え、現地の協力団体が配布を実施したと報じた。",
+            "その2日前、シンガポールのマレー語紙 Berita Harian は聖家族教会との協力を報道した。Humanity Matters が公開した映像には、職員やボランティアが小麦粉や食用油などを梱包し、教会に届ける準備をする様子が映っていた。支援活動の存在は裏付けられるが、全体規模を示すものではない。",
+            "JHCO はガザのすべてのキリスト者家庭に支援が届いたと説明している。ただし、声明と新聞記事のいずれも世帯数や完全な網羅性を独立して検証できる資料を示していない。団体は今回のクリスマス支援を、さまざまな信仰を持つ住民への幅広い救援活動の一環と位置付けている。",
+            "エルサレムのラテン総大司教区は別の報告で、12月17日から20日の司牧訪問について伝えた。地域での祈りや、降雨で生活環境がさらに悪化した避難家庭との交流について紹介している。教会が地域で果たす役割を理解する資料だが、食料配布数を確認するものではない。",
+            "Berita Harian によると Humanity Matters は以前にもガザ南部で冬季用の避難施設を提供した。同団体は SG for Humanity にも参加しており、シンガポール文化・地域社会・青年省は12月15日、毛布や水容器を含む冬季支援に20万シンガポールドル超の資金を拠出すると発表した。",
+            "この別の援助物資は2027年1月にエジプト赤新月社に引き渡される予定で、既に実施されたクリスマス食料配布とは区別すべきだ。食料、水、住居、医療などの長期的な必要はなお残っている。"
+          ],
+          "editorial": "隣人愛は具体的な気遣いや奉仕に表れる。異なる信仰の人々が協力し、特定の信仰を条件とせずに困難な家庭を支えることができる。平和のために祈り、すべての民間人に責任ある人道支援が届くことを願う。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-us-darrell-mansfield",
+      "published_at": "2026-12-28",
+      "country": "US",
+      "category": "music",
+      "source": "The Christian Post",
+      "url": "https://www.christianpost.com/news/christian-rock-musician-darrell-mansfield-dies-on-christmas-day.html",
+      "sources": [
+        {
+          "name": "The Christian Post",
+          "url": "https://www.christianpost.com/news/christian-rock-musician-darrell-mansfield-dies-on-christmas-day.html"
+        },
+        {
+          "name": "CHVN Radio",
+          "url": "https://www.chvnradio.com/articles/christian-rock-pioneer-darrell-mansfield-dies-on-christmas-day"
+        },
+        {
+          "name": "Heaven’s Metal Magazine",
+          "url": "https://heavensmetalmagazine.com/index.php/2026/12/28/remembering-darrell-mansfield-christian-rock-pioneer/"
+        },
+        {
+          "name": "Charisma Magazine",
+          "url": "https://mycharisma.com/news/christian-rock-pioneer-and-jesus-movement-evangelist-darrell-mansfield-dies-at-76/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Remembering Darrell Mansfield, who gave Christian music a blues-rock voice",
+          "summary": "The American singer and harmonica player died on December 25. His decades of music stretched from the Jesus movement to the development of Christian heavy metal.",
+          "body": [
+            "Christian musicians are remembering Darrell Mansfield, whose death on Christmas Day was announced through his official website and reported by CHVN Radio on December 26. The announcement said he died in his sleep. Published accounts disagree on whether he was 75 or 76; no cause of death was disclosed in the reports reviewed.",
+            "Mansfield began his recording career in the era when young American believers were seeking forms of worship and evangelism that spoke to their generation. The Jesus movement of the late 1960s and early 1970s gave musicians room to carry their testimony into rock, folk and blues rather than limiting their work to the conventions of established church music.",
+            "His first group, Jubal, took shape in 1974 and later became Gentle Faith. The band's debut album appeared in 1976. Mansfield established his own band the following year, eventually building an international touring career and a substantial discography that crossed gospel blues, country rock and heavier sounds.",
+            "The harmonica was central to his musical identity. CHVN reports that his playing earned recognition from the Hohner Harmonica Hall of Fame in 1980 and the Blues Hall of Fame in 2009. He also worked with mainstream performers. That history offers a glimpse of the cultural exchange between artists with different audiences and backgrounds.",
+            "His influence extended behind the recording desk. Heaven's Metal notes that Mansfield produced the self-titled 1986 debut of Christian metal band Bloodgood. His support for younger musicians helped create another avenue for faith-based music, beyond the styles most listeners associated with worship at the time.",
+            "Mansfield also spoke publicly about depression, exhaustion and the importance of professional mental health care alongside spiritual support. Those public conversations remain relevant as churches and creative communities consider how to care for artists and ministers under pressure. The available tributes focus on his work and ministry, rather than providing additional details about his death."
+          ],
+          "editorial": "Christian hip-hop shares a lesson with this history: a testimony need not fit one musical tradition to speak faithfully. Mansfield's legacy also invites us to support the next generation and to care for the people behind the songs. Prayer, compassion and qualified professional care need not compete."
+        },
+        "pt-BR": {
+          "title": "Darrell Mansfield deixa um legado que aproximou o blues e o rock da música cristã",
+          "summary": "O cantor e gaitista americano faleceu no dia de Natal. Sua trajetória atravessou o movimento Jesus Music e chegou à produção de bandas de metal cristão.",
+          "body": [
+            "A comunidade da música cristã começou a homenagear Darrell Mansfield após a notícia de sua morte, ocorrida em 25 de dezembro. O comunicado no site oficial do músico, repercutido pela rádio CHVN no dia 26, informou que ele faleceu enquanto dormia. As reportagens divergem entre 75 e 76 anos de idade e não divulgaram a causa da morte.",
+            "Mansfield começou a gravar em uma época em que jovens cristãos dos Estados Unidos procuravam uma maneira de expressar sua fé com a linguagem musical de sua geração. O movimento Jesus Music, associado ao despertar religioso do fim dos anos 1960 e início dos anos 1970, aproximou a mensagem do Evangelho de estilos como folk, rock e blues, sem depender exclusivamente da música tradicional das igrejas.",
+            "Seu primeiro grupo, Jubal, surgiu em 1974 e posteriormente adotou o nome Gentle Faith. O álbum de estreia saiu em 1976. No ano seguinte, o artista formou sua própria banda e construiu uma carreira internacional, com dezenas de gravações que passeavam do country rock ao gospel blues e ao rock mais pesado.",
+            "A gaita se tornou uma marca de sua identidade artística. Segundo a CHVN, o músico recebeu reconhecimento do Hall da Fama da Hohner em 1980 e do Blues Hall of Fame em 2009. Colaborou igualmente com artistas do circuito musical não religioso, uma trajetória que ilustra o intercâmbio entre músicos de públicos e estilos diferentes.",
+            "O trabalho de Mansfield não se restringia ao palco. A revista Heaven's Metal registra que ele produziu o disco de estreia da banda cristã Bloodgood, lançado em 1986. Esse incentivo a uma geração mais jovem ajudou a abrir novos caminhos para músicos que comunicavam a fé por meio de sonoridades pouco associadas ao louvor convencional.",
+            "Outro aspecto importante de sua história foi a disposição de falar publicamente sobre depressão, esgotamento e a importância do acompanhamento profissional de saúde mental além do cuidado espiritual. Sua experiência integra uma reflexão necessária sobre o cuidado com artistas e líderes religiosos expostos a grandes pressões. As homenagens disponíveis celebram sua trajetória e não esclarecem outros detalhes da morte."
+          ],
+          "editorial": "Para o Gospel Hip-Hop, essa história traz uma lição: não existe um único gênero capaz de comunicar a fé. O legado de Mansfield também lembra que apoiar os próximos artistas e cuidar das pessoas por trás da música faz parte da caminhada cristã. Oração, acolhimento e assistência profissional não precisam competir."
+        },
+        "es-ES": {
+          "title": "Darrell Mansfield deja un legado que unió el blues y el rock con la música cristiana",
+          "summary": "El cantante y armonicista estadounidense falleció el día de Navidad. Su trayectoria abarcó desde Jesus Music hasta la producción de metal cristiano.",
+          "body": [
+            "El mundo de la música cristiana recuerda a Darrell Mansfield tras anunciarse su fallecimiento el 25 de diciembre. Su sitio oficial comunicó que murió mientras dormía, según informó la radio CHVN el día 26. Las noticias difieren sobre si tenía 75 o 76 años; las informaciones consultadas no precisan la causa de la muerte.",
+            "Mansfield comenzó a grabar cuando muchos jóvenes creyentes estadounidenses buscaban expresar su fe en el lenguaje musical de su generación. El movimiento Jesus Music, vinculado al despertar religioso de finales de los años sesenta y principios de los setenta, llevó el testimonio cristiano al folk, el rock y el blues, más allá de las convenciones musicales de las iglesias.",
+            "Su primer grupo, Jubal, nació en 1974 y luego pasó a llamarse Gentle Faith. Publicó su álbum debut en 1976. Un año después creó su propia banda e inició una trayectoria internacional con decenas de grabaciones que transitaron por el country rock, el blues góspel y el rock más contundente.",
+            "La armónica definió buena parte de su identidad artística. Según CHVN, recibió el reconocimiento del salón de la fama de Hohner en 1980 y del Blues Hall of Fame en 2009. También trabajó con músicos ajenos al circuito religioso, reflejando el intercambio entre intérpretes de distintos estilos y públicos.",
+            "Su aportación se extendió a la producción discográfica. La revista Heaven's Metal recuerda que produjo el debut homónimo de la banda cristiana Bloodgood, publicado en 1986. Su apoyo a artistas jóvenes abrió otra vía para comunicar la fe mediante sonidos poco asociados entonces con la adoración convencional.",
+            "Mansfield habló públicamente de la depresión, el agotamiento y la necesidad de atención profesional en salud mental junto al apoyo espiritual. Sus palabras conservan relevancia para las iglesias y comunidades creativas que buscan cuidar a sus músicos y ministros sometidos a presión. Los homenajes consultados se centran en su trayectoria y ministerio, sin aclarar otras circunstancias de su muerte."
+          ],
+          "editorial": "El hip-hop cristiano comparte una enseñanza con este legado: el testimonio no está limitado a un género musical. Apoyar a quienes crean y cuidar a las personas que hay detrás de las canciones también forma parte de nuestro caminar. La oración, la compasión y la atención profesional pueden complementarse."
+        },
+        "fr-FR": {
+          "title": "Darrell Mansfield, une voix du blues et du rock au service de la musique chrétienne",
+          "summary": "Le chanteur et harmoniciste américain est décédé le jour de Noël. Son parcours relie le mouvement Jesus Music à la production de metal chrétien.",
+          "body": [
+            "Les artistes de la scène chrétienne rendent hommage à Darrell Mansfield, décédé le 25 décembre. Selon le communiqué officiel relayé par CHVN Radio le lendemain, le musicien est mort dans son sommeil. Les articles divergent quant à son âge, 75 ou 76 ans, et ne précisent pas la cause du décès.",
+            "Mansfield a commencé à enregistrer lorsque de jeunes croyants américains cherchaient une expression de leur foi dans le langage musical de leur génération. Associé au réveil spirituel de la fin des années 1960 et du début des années 1970, le mouvement Jesus Music a fait dialoguer le témoignage chrétien avec le folk, le rock et le blues, au-delà des traditions musicales ecclésiales.",
+            "Son premier groupe, Jubal, créé en 1974, a ensuite pris le nom de Gentle Faith. Un premier album est paru en 1976. L'année suivante, Mansfield a fondé son propre groupe, avant de multiplier les tournées internationales et les enregistrements, du country rock au blues gospel et au rock plus lourd.",
+            "L'harmonica occupait une place essentielle dans son identité musicale. CHVN rappelle qu'il a été reconnu par le Hohner Harmonica Hall of Fame en 1980 et le Blues Hall of Fame en 2009. Ses collaborations avec des artistes de la scène généraliste témoignent aussi des échanges entre musiciens aux publics différents.",
+            "Son engagement dépassait la scène. Heaven's Metal souligne qu'il a produit le premier album éponyme de Bloodgood, groupe de metal chrétien, en 1986. En soutenant cette jeune génération, il a contribué à élargir les possibilités artistiques pour les musiciens désirant exprimer leur foi par des sonorités inhabituelles dans les églises.",
+            "Mansfield a également évoqué publiquement la dépression, l'épuisement et l'importance des soins professionnels de santé mentale en complément de l'accompagnement spirituel. Son témoignage invite encore les communautés chrétiennes et artistiques à prendre soin des personnes soumises à de fortes pressions. Les hommages consultés portent sur sa musique et son ministère, sans préciser davantage les circonstances du décès."
+          ],
+          "editorial": "Pour le hip-hop chrétien, ce parcours rappelle qu'aucun genre musical ne détient le monopole du témoignage. Encourager la relève et prendre soin des personnes derrière les chansons fait aussi partie de notre cheminement. Prière, compassion et accompagnement professionnel peuvent aller de pair."
+        },
+        "de-DE": {
+          "title": "Darrell Mansfield: Eine Stimme des Blues und Rock für die christliche Musik",
+          "summary": "Der amerikanische Sänger und Mundharmonikaspieler starb am ersten Weihnachtstag. Sein Lebenswerk verbindet Jesus Music und die Entstehung christlichen Metals.",
+          "body": [
+            "Die christliche Musikszene nimmt Abschied von Darrell Mansfield, dessen Tod am 25. Dezember auf seiner offiziellen Website bekannt gegeben wurde. Wie CHVN Radio am folgenden Tag berichtete, starb er im Schlaf. Die Berichte nennen unterschiedliche Altersangaben von 75 oder 76 Jahren; eine Todesursache wurde dort nicht genannt.",
+            "Mansfields Karriere begann, als junge amerikanische Gläubige musikalische Ausdrucksformen für ihren Glauben suchten, die ihrer Generation entsprachen. Die Jesus-Music-Bewegung im Zusammenhang mit der religiösen Erneuerung der späten 1960er und frühen 1970er Jahre brachte christliches Zeugnis mit Folk, Rock und Blues zusammen, über die herkömmliche Kirchenmusik hinaus.",
+            "Seine erste Band Jubal entstand 1974 und nannte sich später Gentle Faith. Ihr Debütalbum erschien 1976. Im Jahr darauf gründete Mansfield eine eigene Band. Internationale Auftritte und zahlreiche Aufnahmen führten ihn vom Countryrock über Gospelblues bis zu härteren Rockklängen.",
+            "Die Mundharmonika prägte sein musikalisches Profil. CHVN zufolge wurde sein Spiel 1980 von der Hohner Harmonica Hall of Fame und 2009 von der Blues Hall of Fame gewürdigt. Auch die Zusammenarbeit mit Künstlern außerhalb der christlichen Musikszene zeigt, wie Musiker unterschiedlicher Stilrichtungen und Publika voneinander profitieren können.",
+            "Sein Einfluss reichte bis ins Tonstudio. Heaven's Metal erinnert daran, dass Mansfield 1986 das gleichnamige Debütalbum der christlichen Metalband Bloodgood produzierte. Seine Unterstützung junger Musiker trug dazu bei, neue Ausdruckswege für den Glauben jenseits der damals üblichen Lobpreismusik zu eröffnen.",
+            "Mansfield sprach öffentlich über Depressionen, Erschöpfung und die Bedeutung professioneller psychischer Gesundheitsversorgung neben geistlicher Begleitung. Das bleibt für Kirchen und Kreativgemeinschaften relevant, die Menschen unter hohem Druck unterstützen möchten. Die vorliegenden Nachrufe konzentrieren sich auf sein Werk und seinen Dienst, ohne weitere Umstände seines Todes zu klären."
+          ],
+          "editorial": "Auch der christliche Hip-Hop kann aus dieser Geschichte lernen: Glaubenszeugnis ist nicht auf eine Musikrichtung begrenzt. Nachwuchsförderung und Fürsorge für die Menschen hinter den Liedern gehören zum christlichen Weg. Gebet, Mitgefühl und fachliche Hilfe können sich ergänzen."
+        },
+        "it-IT": {
+          "title": "Darrell Mansfield, la voce che ha avvicinato blues e rock alla musica cristiana",
+          "summary": "Il cantante e armonicista americano è morto il giorno di Natale. La sua carriera ha attraversato il movimento Jesus Music e lo sviluppo del metal cristiano.",
+          "body": [
+            "Il panorama della musica cristiana rende omaggio a Darrell Mansfield, scomparso il 25 dicembre secondo un annuncio sul suo sito ufficiale. CHVN Radio ha riferito la notizia il giorno seguente, precisando che l'artista è morto nel sonno. Le fonti riportano età diverse, 75 o 76 anni, senza indicare la causa del decesso.",
+            "Mansfield iniziò a incidere in un periodo in cui i giovani credenti americani cercavano di esprimere la fede attraverso il linguaggio musicale della propria generazione. Il movimento Jesus Music, legato al risveglio spirituale tra la fine degli anni Sessanta e l'inizio dei Settanta, portò la testimonianza cristiana nel folk, nel rock e nel blues, oltre i confini della musica ecclesiastica tradizionale.",
+            "Il suo primo gruppo, Jubal, nacque nel 1974 e divenne poi Gentle Faith. L'album d'esordio uscì nel 1976. L'anno seguente Mansfield fondò la sua band, avviando una lunga carriera internazionale con decine di registrazioni tra country rock, gospel blues e rock più duro.",
+            "L'armonica fu determinante nella sua identità musicale. Secondo CHVN, ricevette riconoscimenti dalla Hohner Harmonica Hall of Fame nel 1980 e dalla Blues Hall of Fame nel 2009. Collaborò anche con artisti del circuito non religioso, mostrando la possibilità di scambi creativi tra musicisti con pubblici differenti.",
+            "Il suo contributo si estese al lavoro in studio. Heaven's Metal ricorda che nel 1986 Mansfield produsse il debutto omonimo del gruppo metal cristiano Bloodgood. Il sostegno dato a giovani artisti contribuì ad ampliare le possibilità espressive di chi desiderava comunicare la fede con sonorità lontane dalla musica di culto convenzionale.",
+            "Mansfield parlò pubblicamente della depressione, dell'esaurimento e dell'importanza dell'assistenza professionale per la salute mentale insieme al sostegno spirituale. Queste riflessioni restano rilevanti per le chiese e le comunità artistiche che cercano di prendersi cura di musicisti e ministri sotto pressione. I tributi consultati ricordano la sua opera e il suo ministero, senza precisare ulteriori circostanze della morte."
+          ],
+          "editorial": "Il gospel hip-hop condivide una lezione con questa storia: la testimonianza di fede non appartiene a un solo genere musicale. Sostenere chi verrà dopo di noi e prenderci cura delle persone dietro le canzoni fa parte del cammino cristiano. Preghiera, compassione e assistenza professionale possono andare insieme."
+        },
+        "zh-CN": {
+          "title": "纪念达雷尔·曼斯菲尔德：让布鲁斯与摇滚走进基督教音乐",
+          "summary": "这位美国歌手兼口琴演奏家于圣诞节去世。他的音乐生涯从 Jesus Music 运动延伸至基督教重金属音乐制作。",
+          "body": [
+            "基督教音乐界正在悼念达雷尔·曼斯菲尔德。其官方网站宣布，他于12月25日在睡梦中去世；加拿大电台CHVN于次日转述了这一消息。媒体报道他的年龄为75岁或76岁，尚不一致；公开报道没有说明死因。",
+            "曼斯菲尔德开始录音的时代，许多美国年轻信徒正在寻找属于自己一代的信仰表达方式。与20世纪60年代末至70年代初宗教复兴联系密切的 Jesus Music 运动，让信徒能够借助民谣、摇滚和布鲁斯传扬信仰，而不局限于传统教会音乐。",
+            "1974年，他组建了Jubal乐队，后来更名为Gentle Faith，并于1976年发行首张专辑。次年他成立自己的乐队，逐渐开展国际巡演，录制了数十张作品，曲风涵盖乡村摇滚、福音布鲁斯及较为厚重的摇滚音乐。",
+            "口琴是他音乐身份的重要组成部分。CHVN报道称，他在1980年获得霍纳口琴名人堂的认可，并于2009年获布鲁斯名人堂表彰。他也曾与非宗教音乐领域的艺人合作，体现了不同音乐风格及听众群体之间的艺术交流。",
+            "他的贡献并不限于舞台。音乐杂志Heaven's Metal指出，曼斯菲尔德于1986年制作了基督教金属乐队Bloodgood的同名首张专辑。他对年轻音乐人的支持，为希望通过不同于传统敬拜的声音表达信仰的创作者带来新的空间。",
+            "曼斯菲尔德还公开谈论抑郁、疲惫，以及在属灵支持之外接受专业心理健康服务的重要性。这些经历提醒教会和文化团体重视承受压力的音乐人与事奉人员。现有悼念报道主要回顾他的作品和事奉，并没有进一步披露其死亡情况。"
+          ],
+          "editorial": "基督教嘻哈音乐也能从这段历史中得到启发：信仰见证不属于某一种曲风。扶持新一代创作者、关怀歌曲背后的真实的人，同样是信仰实践的一部分。祷告、关爱与专业帮助可以同行。"
+        },
+        "ja-JP": {
+          "title": "ダレル・マンスフィールドをしのぶ：ブルースとロックをキリスト教音楽につないだ声",
+          "summary": "米国の歌手・ハーモニカ奏者がクリスマスの日に死去。Jesus Musicからクリスチャン・メタルの制作まで、その歩みを振り返る。",
+          "body": [
+            "キリスト教音楽界では、12月25日に亡くなったダレル・マンスフィールドへの追悼が広がっている。本人の公式サイトによる発表を翌26日にCHVNラジオが報じ、睡眠中に亡くなったことを伝えた。報道には75歳と76歳の両方の記述があり、死因は明らかにされていない。",
+            "マンスフィールドが録音活動を始めた当時、米国の若い信徒たちは自分たちの世代の音楽で信仰を表現する道を模索していた。1960年代末から1970年代初めの信仰復興と結びついたJesus Music運動は、従来の教会音楽にとどまらず、フォーク、ロック、ブルースを通じた証しを広げた。",
+            "1974年に結成した最初のバンドJubalは、後にGentle Faithと改名し、1976年にデビューアルバムを発表。翌年に自らのバンドを結成し、カントリー・ロックやゴスペル・ブルース、より重厚なロックなど幅広い音楽で国際的な活動を続けた。",
+            "その音楽を特徴づける楽器がハーモニカだった。CHVNによれば、1980年にはホーナーのハーモニカ殿堂、2009年にはブルースの殿堂から評価を受けた。キリスト教音楽以外の分野のアーティストとも共演し、異なるジャンルや聴衆を結ぶ交流を生み出した。",
+            "活動はステージだけに限られなかった。Heaven's Metal誌は、彼が1986年にクリスチャン・メタルバンドBloodgoodのセルフタイトルのデビュー作をプロデュースしたことを振り返っている。若い音楽家への支援は、当時の一般的な礼拝音楽とは異なる音で信仰を伝える道を広げた。",
+            "マンスフィールドはうつ病や疲弊、そして信仰に基づく支えとともに専門家による心理的ケアを受ける大切さについても公に語った。大きな重圧を抱える音楽家や教会奉仕者をどう支えるかという課題に、その経験は今も示唆を与える。追悼記事は音楽と奉仕の歩みに焦点を当て、死去の詳しい事情には触れていない。"
+          ],
+          "editorial": "クリスチャン・ヒップホップにも通じる教訓がある。信仰の証しは一つの音楽ジャンルに限定されない。次世代の表現者を応援し、歌の背後にいる人々を大切にすることも信仰の歩みである。祈り、思いやり、専門的な支援は両立できる。"
+        }
+      }
+    },
     {
       "id": "2026-12-28-us-hulvey-provident",
       "published_at": "2026-12-28",
