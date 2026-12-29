@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:18:41.838Z",
+  "updated_at": "2026-12-29T21:21:06.283Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -1304,6 +1304,55 @@
         "ja-JP": {
           "title": "Libérée",
           "summary": "Deborah Lukaluの全6曲のクリスチャンEP。"
+        }
+      }
+    },
+    {
+      "id": "dadai-borboleta-2026",
+      "checked_at": "2026-12-29T21:21:06.283Z",
+      "country": "BR",
+      "artists": [
+        "Dadai"
+      ],
+      "release_date": "2026-12-18",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music",
+        "url": "https://music.amazon.com/albums/B0HVR1WCBW"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Borboleta",
+          "summary": "Dadai's single grew from a family moment with his daughter; Brazilian press highlighted their collaboration on December 29."
+        },
+        "pt-BR": {
+          "title": "Borboleta",
+          "summary": "Single de Dadai nasceu de um momento em família com a filha; colaboração destacada pela imprensa brasileira em 29 de dezembro."
+        },
+        "es-ES": {
+          "title": "Borboleta",
+          "summary": "El sencillo de Dadai nació de un momento familiar con su hija; la prensa brasileña destacó la colaboración el 29 de diciembre."
+        },
+        "fr-FR": {
+          "title": "Borboleta",
+          "summary": "Le single de Dadai est né d'un moment en famille avec sa fille ; la presse brésilienne a souligné leur collaboration le 29 décembre."
+        },
+        "de-DE": {
+          "title": "Borboleta",
+          "summary": "Dadais Single entstand aus einem Familienmoment mit seiner Tochter; die brasilianische Presse berichtete am 29. Dezember über die Zusammenarbeit."
+        },
+        "it-IT": {
+          "title": "Borboleta",
+          "summary": "Il singolo di Dadai nasce da un momento in famiglia con sua figlia; la stampa brasiliana ha raccontato la collaborazione il 29 dicembre."
+        },
+        "zh-CN": {
+          "title": "Borboleta",
+          "summary": "Dadai 的单曲源于他与女儿相处的家庭时光；巴西媒体于12月29日报道了这次合作。"
+        },
+        "ja-JP": {
+          "title": "Borboleta",
+          "summary": "Dadaiが娘と過ごした家族の時間から生まれたシングル。ブラジルのメディアが12月29日に親子の共演を紹介した。"
         }
       }
     },
