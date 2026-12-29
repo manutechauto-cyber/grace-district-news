@@ -1,7 +1,143 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:20:55.921Z",
+  "updated_at": "2026-12-29T21:23:41.645Z",
   "articles": [
+    {
+      "id": "2026-12-29-mz-church-displaced-families",
+      "published_at": "2026-12-29",
+      "country": "MZ",
+      "category": "humanitarian",
+      "source": "ACI Africa",
+      "url": "https://www.aciafrica.org/news/26251/comboni-missionaries-shelter-over-600-displaced-people-amid-deadly-attacks-on-christians-in-mozambique",
+      "sources": [
+        {
+          "name": "ACI Africa",
+          "url": "https://www.aciafrica.org/news/26251/comboni-missionaries-shelter-over-600-displaced-people-amid-deadly-attacks-on-christians-in-mozambique"
+        },
+        {
+          "name": "Comboni Missionaries",
+          "url": "https://www.comboni.org/en/contenuti/118097"
+        },
+        {
+          "name": "Vatican News (Portuguese)",
+          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-arcebispo-nampula-denuncia-perseguicoes-cristaos.html"
+        },
+        {
+          "name": "Norwegian Refugee Council",
+          "url": "https://www.nrc.no/news/2026/Northern-Mozambique-people-flee-escalating-violence"
+        },
+        {
+          "name": "UN Office for the Coordination of Humanitarian Affairs",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-new-displacement-cabo-delgado-flash-update-no-2-30-november-2026"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Missionaries in Mozambique provide shelter for displaced families",
+          "summary": "Church communities in northern Mozambique are helping people uprooted by insecurity. Comboni Missionaries reported providing refuge for more than 600 displaced people in Nampula province.",
+          "body": [
+            "In northern Mozambique, Christian communities are helping families who have been forced to leave their homes. On December 29, ACI Africa reported that more than 600 displaced people had found shelter through the Comboni Missionaries in Nampula province. The missionary congregation's own published account confirms its involvement in providing temporary refuge.",
+            "People arriving from neighbouring areas of Niassa are among those receiving assistance. The available reports describe a community response that has made existing church and educational facilities available for temporary accommodation. The reported figure of more than 600 is specific to this missionary effort, rather than an independently audited count for all displaced families in the province.",
+            "Church leaders have expressed concern for the safety and dignity of affected residents and appealed to public authorities to protect civilians. In a separate interview published by Vatican News, Archbishop Inácio Saúre of Nampula described plans to visit displaced communities alongside diocesan Caritas and help coordinate assistance. He also emphasised that the people seeking refuge come from different religious backgrounds.",
+            "The difficulties extend beyond the immediate need for a place to sleep. The Norwegian Refugee Council reports that displaced residents across northern Mozambique face shortages of food, safe drinking water, sanitation, shelter, healthcare and protection services. The organisation has called for increased humanitarian support and described the strain on its own relief response.",
+            "The United Nations Office for the Coordination of Humanitarian Affairs independently identifies displacement in Niassa and Nampula as part of a broader regional emergency. Its reporting describes the challenge of expanding aid when available resources are already limited. The missionary shelter is a local response to that broader crisis, not a measure of the full humanitarian response.",
+            "The reports do not establish how long the families will need temporary accommodation, whether additional shelter capacity will be available, or when conditions will permit safe and voluntary return. Continued humanitarian support, together with civilian protection and attention to the needs of host communities, remains important while those questions are unresolved."
+          ],
+          "editorial": "Welcoming people uprooted from their homes is a concrete expression of compassion and neighbourly love. The dignity of every resident should be upheld regardless of religious identity. We encourage prayer for peace, support for accountable humanitarian care and a commitment to protecting civilians, without turning grief into hatred or inviting retaliation."
+        },
+        "pt-BR": {
+          "title": "Missionários em Moçambique acolhem famílias deslocadas no norte do país",
+          "summary": "Comunidades cristãs estão ajudando pessoas que deixaram suas casas devido à insegurança. Os Missionários Combonianos informaram ter acolhido mais de 600 deslocados na província de Nampula.",
+          "body": [
+            "Comunidades cristãs do norte de Moçambique estão prestando assistência a famílias obrigadas a deixar suas casas. Em 29 de dezembro, a ACI Africa informou que mais de 600 pessoas deslocadas encontraram abrigo com o apoio dos Missionários Combonianos na província de Nampula. Uma publicação da própria congregação missionária confirma sua participação no acolhimento temporário.",
+            "Entre os atendidos estão moradores provenientes de áreas da vizinha província do Niassa. As fontes descrevem uma resposta comunitária que aproveita instalações eclesiásticas e educacionais existentes para oferecer acomodação provisória. O número divulgado, superior a 600 pessoas, refere-se à iniciativa missionária e não equivale a uma contagem independente de todas as famílias deslocadas da província.",
+            "Líderes eclesiásticos manifestaram preocupação com a segurança e a dignidade dos moradores afetados e pediram às autoridades públicas que protejam os civis. Em entrevista separada publicada pelo Vatican News, o arcebispo de Nampula, Inácio Saúre, informou que pretendia visitar comunidades deslocadas com a Cáritas diocesana e ajudar na organização da assistência. Também destacou que as pessoas acolhidas pertencem a diferentes tradições religiosas.",
+            "As dificuldades vão além da necessidade imediata de um lugar para dormir. O Conselho Norueguês para Refugiados relata que pessoas deslocadas no norte moçambicano enfrentam carência de alimentos, água potável, saneamento, abrigo, atendimento de saúde e serviços de proteção. A organização pediu ampliação do apoio humanitário e descreveu limitações que enfrenta na prestação de socorro.",
+            "O Escritório das Nações Unidas para a Coordenação de Assuntos Humanitários identifica de forma independente os deslocamentos em Niassa e Nampula como parte de uma emergência regional mais ampla. Seus relatórios apontam o desafio de expandir a assistência diante de recursos já limitados. O acolhimento missionário constitui uma resposta local a essa crise, não uma medida de toda a atuação humanitária.",
+            "As fontes não esclarecem por quanto tempo as famílias precisarão de acomodação temporária, se haverá capacidade adicional de acolhimento ou quando as condições permitirão o retorno seguro e voluntário. Enquanto essas questões permanecem abertas, o apoio humanitário contínuo, a proteção civil e a atenção às necessidades das comunidades anfitriãs são fundamentais."
+          ],
+          "editorial": "Acolher quem foi obrigado a abandonar sua casa é uma expressão concreta de compaixão e amor ao próximo. A dignidade de cada pessoa deve ser respeitada independentemente de sua crença. Incentivamos a oração pela paz, a ajuda humanitária responsável e o compromisso com a proteção de todos os civis, sem transformar a dor em ódio ou estimular retaliações."
+        },
+        "es-ES": {
+          "title": "Misioneros en Mozambique ofrecen refugio a familias desplazadas en el norte",
+          "summary": "Los misioneros combonianos informaron de que más de 600 personas desplazadas han encontrado acogida en la provincia de Nampula.",
+          "body": [
+            "Comunidades cristianas del norte de Mozambique están ayudando a familias obligadas a abandonar sus hogares. ACI Africa informó el 29 de diciembre de que más de 600 personas desplazadas recibieron refugio con el apoyo de los misioneros combonianos en Nampula. Una publicación de la congregación confirma su participación.",
+            "Entre las personas acogidas figuran residentes procedentes de la vecina provincia de Niassa. La respuesta comunitaria aprovecha instalaciones religiosas y educativas existentes para ofrecer alojamiento temporal. La cifra publicada corresponde a este proyecto misionero y no constituye un recuento independiente de todo el desplazamiento provincial.",
+            "Dirigentes eclesiásticos han expresado preocupación por la seguridad y dignidad de los habitantes y han pedido a las autoridades que protejan a la población civil. En una entrevista con Vatican News, el arzobispo de Nampula, Inácio Saúre, explicó sus planes de visitar las comunidades desplazadas con Cáritas diocesana y señaló que proceden de distintas tradiciones religiosas.",
+            "El Consejo Noruego para los Refugiados advierte de necesidades de alimentación, agua potable, saneamiento, alojamiento, servicios sanitarios y protección en el norte de Mozambique. La entidad pide aumentar el apoyo humanitario y describe las dificultades que afrontan las iniciativas de asistencia.",
+            "La Oficina de Coordinación de Asuntos Humanitarios de las Naciones Unidas identifica el desplazamiento en Niassa y Nampula como parte de una emergencia regional más amplia. Sus informes señalan que los recursos disponibles ya son limitados. La acogida misionera es una respuesta local y no refleja la magnitud de toda la operación humanitaria.",
+            "No está establecido cuánto tiempo necesitarán alojamiento las familias, si habrá más capacidad de acogida ni cuándo podrán regresar en condiciones seguras y voluntarias. La asistencia continuada, la protección de la población civil y la atención a las comunidades receptoras siguen siendo esenciales."
+          ],
+          "editorial": "Acoger a quienes han perdido su hogar es una expresión concreta de amor al prójimo. La dignidad de todas las personas merece respeto, con independencia de sus creencias. Animamos a orar por la paz y apoyar una ayuda responsable, sin convertir el dolor en odio."
+        },
+        "fr-FR": {
+          "title": "Au Mozambique, des missionnaires accueillent des familles déplacées dans le nord",
+          "summary": "Les missionnaires comboniens indiquent que plus de 600 personnes déplacées ont trouvé un refuge dans la province de Nampula.",
+          "body": [
+            "Des communautés chrétiennes du nord du Mozambique viennent en aide à des familles contraintes de quitter leur foyer. ACI Africa a rapporté le 29 décembre que les missionnaires comboniens soutenaient l'accueil de plus de 600 personnes déplacées dans la province de Nampula. La congrégation confirme son implication dans une publication.",
+            "Des habitants venus de la province voisine du Niassa figurent parmi les personnes accueillies. Des installations religieuses et éducatives existantes sont mobilisées pour l'hébergement temporaire. Le chiffre annoncé concerne ce projet missionnaire, sans constituer un recensement indépendant de toutes les familles déplacées dans la province.",
+            "Des responsables d'Église ont exprimé leur inquiétude pour la sécurité et la dignité des habitants et demandé aux autorités de protéger les civils. Dans un entretien avec Vatican News, l'archevêque Inácio Saúre de Nampula a évoqué une visite prévue auprès des familles avec la Caritas diocésaine et précisé que les personnes accueillies appartiennent à diverses traditions religieuses.",
+            "Le Conseil norvégien pour les réfugiés relève des besoins en nourriture, eau potable, assainissement, hébergement, soins médicaux et protection dans le nord du pays. L'organisation appelle à renforcer l'aide humanitaire et décrit les difficultés de la réponse d'urgence.",
+            "Le Bureau des Nations Unies pour la coordination des affaires humanitaires situe les déplacements au Niassa et à Nampula dans le cadre d'une crise régionale plus large. Ses rapports font état de ressources déjà limitées. L'accueil missionnaire constitue une contribution locale et non une mesure de l'ensemble de l'aide.",
+            "La durée nécessaire de l'hébergement, la disponibilité de places supplémentaires et les conditions d'un retour volontaire et sûr restent inconnues. Une assistance durable, la protection des civils et une attention aux communautés d'accueil demeurent indispensables."
+          ],
+          "editorial": "Accueillir ceux qui ont dû quitter leur foyer est une expression concrète de compassion. La dignité de tous mérite d'être protégée, quelles que soient leurs convictions. Prions pour la paix et soutenons une aide responsable, sans transformer la souffrance en haine."
+        },
+        "de-DE": {
+          "title": "Missionare in Mosambik bieten vertriebenen Familien im Norden Zuflucht",
+          "summary": "Nach Angaben der Comboni-Missionare haben mehr als 600 Vertriebene in der Provinz Nampula Unterkunft gefunden.",
+          "body": [
+            "Christliche Gemeinden im Norden Mosambiks unterstützen Familien, die ihre Häuser verlassen mussten. ACI Africa berichtete am 29. Dezember, dass mehr als 600 Vertriebene mit Unterstützung der Comboni-Missionare in Nampula Zuflucht gefunden hätten. Die Missionsgemeinschaft bestätigte ihre Beteiligung in einer eigenen Veröffentlichung.",
+            "Unter den aufgenommenen Menschen sind Bewohner der benachbarten Provinz Niassa. Bestehende kirchliche und schulische Einrichtungen dienen vorübergehend als Unterkünfte. Die genannte Zahl beschreibt dieses Missionsprojekt und ist keine unabhängig überprüfte Gesamtzählung aller Vertriebenen in der Provinz.",
+            "Kirchenvertreter äußerten Sorge um Sicherheit und Würde der Bevölkerung und forderten die Behörden zum Schutz der Zivilbevölkerung auf. In einem Gespräch mit Vatican News berichtete Erzbischof Inácio Saúre von Nampula über geplante Besuche mit der Diözesancaritas. Er erklärte auch, dass die aufgenommenen Familien unterschiedlichen religiösen Traditionen angehören.",
+            "Der Norwegische Flüchtlingsrat beschreibt weiterhin Engpässe bei Lebensmitteln, Trinkwasser, Sanitärversorgung, Unterkünften, Gesundheitsdiensten und Schutzmaßnahmen im Norden Mosambiks. Die Organisation fordert mehr humanitäre Unterstützung und schildert die Belastungen der bestehenden Hilfsmaßnahmen.",
+            "Auch das UN-Büro für die Koordinierung humanitärer Angelegenheiten ordnet die Vertreibungen in Niassa und Nampula einer größeren regionalen Krise zu. Es verweist auf bereits begrenzte Hilfsmittel. Die Unterkünfte der Missionare sind ein lokaler Beitrag und kein Maß für die gesamte humanitäre Hilfe.",
+            "Die Dauer der vorübergehenden Unterbringung, mögliche zusätzliche Kapazitäten und die Bedingungen einer sicheren freiwilligen Rückkehr bleiben ungeklärt. Fortgesetzte Hilfe, der Schutz von Zivilpersonen und die Berücksichtigung der Bedürfnisse aufnehmender Gemeinden sind weiterhin wichtig."
+          ],
+          "editorial": "Wer seine Heimat verlassen musste, verdient konkrete Hilfe und Respekt. Die Würde jedes Menschen gilt unabhängig von seiner religiösen Überzeugung. Wir ermutigen zum Gebet für Frieden und zu verantwortungsvoller humanitärer Unterstützung, ohne Leiden in Hass zu verwandeln."
+        },
+        "it-IT": {
+          "title": "Missionari in Mozambico accolgono famiglie sfollate nel nord del Paese",
+          "summary": "I missionari comboniani hanno riferito di aver offerto rifugio a oltre 600 persone sfollate nella provincia di Nampula.",
+          "body": [
+            "Comunità cristiane del nord del Mozambico stanno aiutando famiglie costrette a lasciare le proprie abitazioni. Il 29 dicembre ACI Africa ha riferito che oltre 600 persone hanno trovato rifugio con il sostegno dei missionari comboniani a Nampula. La congregazione ha confermato il proprio coinvolgimento in una pubblicazione.",
+            "Tra le persone accolte figurano abitanti della vicina provincia di Niassa. La risposta comunitaria utilizza strutture religiose ed educative preesistenti per l'alloggio temporaneo. Il dato riportato riguarda questo progetto missionario e non rappresenta un censimento indipendente di tutti gli sfollati della provincia.",
+            "Responsabili ecclesiastici hanno espresso preoccupazione per la sicurezza e la dignità della popolazione, chiedendo alle autorità di proteggere i civili. In un'intervista a Vatican News, l'arcivescovo di Nampula Inácio Saúre ha riferito di una visita prevista insieme alla Caritas diocesana e ha sottolineato che le famiglie accolte appartengono a diverse tradizioni religiose.",
+            "Il Consiglio norvegese per i rifugiati segnala carenze di cibo, acqua potabile, servizi igienici, alloggi, assistenza sanitaria e protezione nel nord del Paese. L'organizzazione chiede un incremento degli aiuti e descrive le difficoltà della risposta umanitaria.",
+            "L'Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari inserisce gli sfollamenti a Niassa e Nampula in un'emergenza regionale più ampia. I suoi rapporti segnalano risorse già limitate. Il rifugio missionario è un contributo locale e non rappresenta la totalità degli aiuti.",
+            "Non sono stabiliti la durata dell'alloggio temporaneo, l'eventuale disponibilità di ulteriori posti né le condizioni per un ritorno sicuro e volontario. Restano fondamentali l'assistenza continuativa, la protezione dei civili e l'attenzione alle comunità ospitanti."
+          ],
+          "editorial": "Accogliere chi è stato costretto a lasciare casa è un'espressione concreta di compassione. La dignità di ogni persona va rispettata indipendentemente dalla sua fede. Incoraggiamo la preghiera per la pace e un'assistenza responsabile, senza trasformare il dolore in odio."
+        },
+        "zh-CN": {
+          "title": "莫桑比克传教团体为北部流离失所家庭提供庇护",
+          "summary": "孔博尼传教会报告，在楠普拉省为600多名流离失所者提供了临时庇护。",
+          "body": [
+            "莫桑比克北部的基督教社区正帮助被迫离开家园的家庭。ACI Africa 于12月29日报道，600多名流离失所者在楠普拉省获得孔博尼传教会的庇护。该传教团体自己的报告也证实参与了临时安置。",
+            "得到帮助的人当中，包括来自邻近尼亚萨省的居民。当地社区利用已有的宗教和教育设施提供临时住所。“600多人”的数字仅指这项传教会援助，并非对全省流离失所人口的独立统计。",
+            "教会负责人对居民的安全和尊严表示关切，并呼吁有关部门保护平民。在 Vatican News 的另一篇采访中，楠普拉总主教 Inácio Saúre 介绍了与教区明爱机构共同探访流离失所者的计划，并指出受助家庭具有不同宗教背景。",
+            "挪威难民委员会指出，莫桑比克北部仍然面临食物、安全饮水、卫生、住所、医疗及保护服务不足的问题。该组织呼吁扩大人道援助，同时说明现有救援工作承受的压力。",
+            "联合国人道主义事务协调厅独立指出，尼亚萨和楠普拉的流离失所问题是更广泛地区紧急情况的一部分，现有的人道资源已经十分有限。传教会的庇护是其中一项地方应对措施，并不能代表全部援助工作。",
+            "目前尚无法确定家庭需要临时住所多久、能否获得更多安置空间，或何时具备安全自愿返家的条件。持续的人道援助、保护平民，以及关注接收地区社区的需求，仍然十分重要。"
+          ],
+          "editorial": "为被迫离开家园的人提供住所，是爱邻舍和怜悯的具体实践。每个人的尊严都应受到保护，不应依据信仰区别对待。愿我们为和平祷告、支持负责任的援助，而不让苦难转化为仇恨。"
+        },
+        "ja-JP": {
+          "title": "モザンビーク北部で宣教団体が避難家族に居場所を提供",
+          "summary": "コンボニ宣教会の報告によると、ナンプラ州で600人を超える避難者が一時的な庇護を受けている。",
+          "body": [
+            "モザンビーク北部のキリスト教会が、自宅を離れることを余儀なくされた家族を支援している。ACI Africa は12月29日、コンボニ宣教会の支援によりナンプラ州で600人を超える避難者が居場所を得たと報じた。宣教会自身の発表でも活動が確認されている。",
+            "受け入れられた人の中には、隣接するニアサ州から来た住民もいる。既存の宗教施設や教育施設が一時的な宿泊に活用されている。600人超という数字はこの宣教会の取り組みに関する報告であり、州全体の避難者数を独立して確認したものではない。",
+            "教会指導者らは住民の安全と尊厳に懸念を表明し、当局に民間人の保護を求めている。Vatican News の別のインタビューでナンプラの Inácio Saúre 大司教は、教区カリタスと共に避難者のもとを訪れる計画を述べ、受け入れられた家族の信仰背景が多様であることにも触れた。",
+            "ノルウェー難民評議会は、モザンビーク北部で食料、安全な飲み水、衛生設備、住居、医療および保護サービスが必要とされていると報告した。同団体は人道支援の拡大を求め、既存の支援活動にも負担がかかっていると説明している。",
+            "国連人道問題調整事務所も、ニアサ州とナンプラ州での避難は地域全体の緊急事態の一部だと指摘している。援助資源はすでに限られている。宣教会による宿泊支援は、地域全体の人道活動の規模を示すものではなく、その一部を担う地元の対応だ。",
+            "家族が一時的な宿泊を必要とする期間、追加の受け入れ能力、自発的かつ安全な帰還が可能となる条件は明らかではない。継続的な人道支援、民間人の保護、受け入れ地域のニーズへの配慮が引き続き重要である。"
+          ],
+          "editorial": "家を離れざるを得なかった人を迎えることは、隣人愛と慈しみの具体的な行いである。信仰を問わず、すべての人の尊厳が守られるべきだ。苦しみを憎しみに変えることなく、平和のために祈り、責任ある人道支援を応援したい。"
+        }
+      }
+    },
     {
       "id": "2026-12-29-ps-gaza-christmas-aid",
       "published_at": "2026-12-29",
