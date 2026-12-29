@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T11:23:34.884Z",
+  "updated_at": "2026-12-29T21:18:41.838Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -122,6 +122,68 @@
       }
     },
     {
+      "id": "anot-2027-harare-day-1",
+      "checked_at": "2026-12-29T21:18:20.365Z",
+      "country": "ZW",
+      "city": "Harare",
+      "venue": "Harare International Conference Centre (HICC)",
+      "start_date": "2027-01-01",
+      "start_time": "18:00",
+      "end_date": "2027-01-01",
+      "end_time": null,
+      "timezone": "Africa/Harare",
+      "category": "concert",
+      "source": {
+        "name": "TicketBox Zimbabwe",
+        "url": "https://www.ticketbox.co.zw/events/anot-2027-day-1"
+      },
+      "artists": [
+        "Janet Manyowa",
+        "Todd Dulaney",
+        "Pastor G",
+        "Hlengiwe Mhlaba",
+        "Joyfull Praise Choir",
+        "Mathias Mhere",
+        "Sharon Cherayi"
+      ],
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "ANOT 2027: Day 1",
+          "summary": "Janet Manyowa welcomes special guests including Todd Dulaney for the first evening of the gospel gathering in Harare."
+        },
+        "pt-BR": {
+          "title": "ANOT 2027: Dia 1",
+          "summary": "Janet Manyowa recebe convidados especiais, entre eles Todd Dulaney, na primeira noite do encontro gospel em Harare."
+        },
+        "es-ES": {
+          "title": "ANOT 2027: Día 1",
+          "summary": "Janet Manyowa recibe a invitados especiales, entre ellos Todd Dulaney, en la primera noche del encuentro góspel en Harare."
+        },
+        "fr-FR": {
+          "title": "ANOT 2027 : Jour 1",
+          "summary": "Janet Manyowa accueille des invités, dont Todd Dulaney, pour la première soirée gospel à Harare."
+        },
+        "de-DE": {
+          "title": "ANOT 2027: Tag 1",
+          "summary": "Janet Manyowa begrüßt zum ersten Gospelabend in Harare Gäste wie Todd Dulaney."
+        },
+        "it-IT": {
+          "title": "ANOT 2027: Giorno 1",
+          "summary": "Janet Manyowa accoglie ospiti speciali, tra cui Todd Dulaney, nella prima serata gospel ad Harare."
+        },
+        "zh-CN": {
+          "title": "ANOT 2027：第1天",
+          "summary": "Janet Manyowa 在哈拉雷的首场福音音乐聚会上迎接 Todd Dulaney 等特别嘉宾。"
+        },
+        "ja-JP": {
+          "title": "ANOT 2027：1日目",
+          "summary": "Janet Manyowaがハラレでのゴスペルイベント初日にTodd Dulaneyら特別ゲストを迎える。"
+        }
+      },
+      "price_text": null
+    },
+    {
       "id": "wofbec-lagos-2027",
       "country": "NG",
       "city": "Lagos",
@@ -174,6 +236,124 @@
           "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
         }
       }
+    },
+    {
+      "id": "anot-2027-harare-day-2",
+      "checked_at": "2026-12-29T21:18:20.365Z",
+      "country": "ZW",
+      "city": "Harare",
+      "venue": "Harare International Conference Centre (HICC)",
+      "start_date": "2027-01-02",
+      "start_time": "18:00",
+      "end_date": "2027-01-02",
+      "end_time": null,
+      "timezone": "Africa/Harare",
+      "category": "concert",
+      "source": {
+        "name": "TicketBox Zimbabwe",
+        "url": "https://www.ticketbox.co.zw/events/anot-2027-day-2"
+      },
+      "artists": [
+        "Janet Manyowa",
+        "Ntokozo Mbambo",
+        "Takesure Zamar",
+        "Mercy Chinwo",
+        "Sabastian Magacha",
+        "Nyasha Mutonhori",
+        "Dumi Mkokstad"
+      ],
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "ANOT 2027: Day 2",
+          "summary": "Janet Manyowa returns for a second evening of gospel music with guests including Ntokozo Mbambo and Mercy Chinwo."
+        },
+        "pt-BR": {
+          "title": "ANOT 2027: Dia 2",
+          "summary": "Janet Manyowa retorna para a segunda noite de música gospel com convidados como Ntokozo Mbambo e Mercy Chinwo."
+        },
+        "es-ES": {
+          "title": "ANOT 2027: Día 2",
+          "summary": "Janet Manyowa regresa para una segunda noche de música góspel con invitados como Ntokozo Mbambo y Mercy Chinwo."
+        },
+        "fr-FR": {
+          "title": "ANOT 2027 : Jour 2",
+          "summary": "Janet Manyowa revient pour une deuxième soirée gospel avec notamment Ntokozo Mbambo et Mercy Chinwo."
+        },
+        "de-DE": {
+          "title": "ANOT 2027: Tag 2",
+          "summary": "Janet Manyowa kehrt mit Gästen wie Ntokozo Mbambo und Mercy Chinwo zum zweiten Gospelabend zurück."
+        },
+        "it-IT": {
+          "title": "ANOT 2027: Giorno 2",
+          "summary": "Janet Manyowa torna per la seconda serata gospel con ospiti come Ntokozo Mbambo e Mercy Chinwo."
+        },
+        "zh-CN": {
+          "title": "ANOT 2027：第2天",
+          "summary": "Janet Manyowa 带来第二晚福音音乐演出，嘉宾包括 Ntokozo Mbambo 和 Mercy Chinwo。"
+        },
+        "ja-JP": {
+          "title": "ANOT 2027：2日目",
+          "summary": "Janet ManyowaがNtokozo MbamboやMercy Chinwoらを迎え、2日目のゴスペル公演を行う。"
+        }
+      },
+      "price_text": null
+    },
+    {
+      "id": "dante-pride-come-as-you-are-2027",
+      "checked_at": "2026-12-29T21:18:20.365Z",
+      "country": "US",
+      "city": "Stone Mountain, GA",
+      "venue": "Change Church (Dekalb)",
+      "start_date": "2027-01-08",
+      "start_time": "19:30",
+      "end_date": "2027-01-08",
+      "end_time": "21:30",
+      "timezone": "America/New_York",
+      "category": "concert",
+      "source": {
+        "name": "Dante Pride – Eventbrite",
+        "url": "https://www.eventbrite.com/e/dante-pride-friends-come-as-you-are-concert-tickets-2006099986061"
+      },
+      "artists": [
+        "Dante' Pride"
+      ],
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "Gospel rapper Dante’ Pride brings his live concert with friends to the Atlanta area."
+        },
+        "pt-BR": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "O rapper gospel Dante’ Pride leva seu show ao vivo com amigos para a região de Atlanta."
+        },
+        "es-ES": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "El rapero góspel Dante’ Pride lleva su concierto en vivo con amigos al área de Atlanta."
+        },
+        "fr-FR": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "Le rappeur gospel Dante’ Pride présente son concert avec ses amis dans la région d’Atlanta."
+        },
+        "de-DE": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "Gospel-Rapper Dante’ Pride bringt sein Livekonzert mit Freunden in die Region Atlanta."
+        },
+        "it-IT": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "Il rapper gospel Dante’ Pride porta il suo concerto con amici nell’area di Atlanta."
+        },
+        "zh-CN": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "福音说唱歌手 Dante’ Pride 携好友在亚特兰大地区举办现场演唱会。"
+        },
+        "ja-JP": {
+          "title": "Dante’ Pride & Friends: Come As You Are",
+          "summary": "ゴスペルラッパーDante’ Prideが仲間とともにアトランタ近郊でライブを開催。"
+        }
+      },
+      "price_text": null
     },
     {
       "id": "alabama-gospel-lisbon-2027",
@@ -290,6 +470,68 @@
         "ja-JP": {
           "title": "Winter Jam 2027",
           "summary": "ラップ、賛美、ロックのクリスチャン音楽ツアー。入場時に寄付。"
+        }
+      }
+    },
+    {
+      "id": "winter-jam-duluth-2027",
+      "checked_at": "2026-12-29T21:18:20.365Z",
+      "country": "US",
+      "city": "Duluth, GA",
+      "venue": "Gas South Arena",
+      "start_date": "2027-01-17",
+      "start_time": "17:00",
+      "end_date": "2027-01-17",
+      "end_time": null,
+      "timezone": "America/New_York",
+      "category": "concert",
+      "source": {
+        "name": "Gas South District",
+        "url": "https://www.gassouthdistrict.com/events/detail/winter-jam-2027"
+      },
+      "artists": [
+        "Crowder",
+        "Anne Wilson",
+        "Andy Mineo ft. Magic & Bird",
+        "Strings & Heart",
+        "Terrian",
+        "Red",
+        "NewSong"
+      ],
+      "price_text": "USD 15 donation at door",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Christian music tour with rap, worship and rock artists; no advance ticket required."
+        },
+        "pt-BR": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Turnê de música cristã com rap, louvor e rock; não exige ingresso antecipado."
+        },
+        "es-ES": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Gira de música cristiana con rap, adoración y rock; no se requiere entrada anticipada."
+        },
+        "fr-FR": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Tournée chrétienne réunissant rap, louange et rock, sans billet préalable."
+        },
+        "de-DE": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Christliche Musiktour mit Rap, Lobpreis und Rock; keine Vorverkaufskarte nötig."
+        },
+        "it-IT": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "Tour di musica cristiana con rap, worship e rock, senza prevendita obbligatoria."
+        },
+        "zh-CN": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "基督教音乐巡演，涵盖说唱、敬拜和摇滚，无需提前购票。"
+        },
+        "ja-JP": {
+          "title": "Winter Jam 2027 – Duluth",
+          "summary": "ラップ、賛美、ロックのクリスチャン音楽ツアー。前売券は不要。"
         }
       }
     },
