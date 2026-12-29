@@ -1,7 +1,180 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:25:36.547Z",
+  "updated_at": "2026-12-29T11:23:34.884Z",
   "events": [
+    {
+      "id": "passion-arlington-2026",
+      "country": "US",
+      "city": "Arlington, TX",
+      "venue": "Globe Life Field",
+      "start_date": "2026-12-29",
+      "start_time": "19:00",
+      "end_date": "2026-12-31",
+      "end_time": null,
+      "timezone": "America/Chicago",
+      "category": "conference",
+      "source": {
+        "name": "Passion Conferences",
+        "url": "https://www.passion2027.com/globe-life-field"
+      },
+      "artists": [
+        "Passion Music",
+        "Crowder",
+        "Christine Caine",
+        "Brooke Ligertwood",
+        "Cody Carnes",
+        "Kari Jobe Carnes"
+      ],
+      "price_text": "USD 199",
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "The first of two youth conferences, with worship and teaching in Texas."
+        },
+        "pt-BR": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "Primeira das duas conferências de jovens, com louvor e ensino no Texas."
+        },
+        "es-ES": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "Primera de dos conferencias juveniles, con adoración y enseñanza en Texas."
+        },
+        "fr-FR": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "Première des deux conférences de jeunes, avec louange et enseignement au Texas."
+        },
+        "de-DE": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "Erste von zwei Jugendkonferenzen mit Lobpreis und Lehre in Texas."
+        },
+        "it-IT": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "Prima delle due conferenze giovanili, con adorazione e insegnamento in Texas."
+        },
+        "zh-CN": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "两场青年大会的首场，在得州举行敬拜和教导。"
+        },
+        "ja-JP": {
+          "title": "Passion 2027 — Arlington",
+          "summary": "テキサスで賛美と教えを行う二つの青年大会の第一弾。"
+        }
+      }
+    },
+    {
+      "id": "batalla-de-la-fe-2027",
+      "country": "DO",
+      "city": "Santo Domingo",
+      "venue": "Estadio Olímpico Félix Sánchez",
+      "start_date": "2027-01-01",
+      "start_time": "16:00",
+      "end_date": "2027-01-01",
+      "end_time": null,
+      "timezone": "America/Santo_Domingo",
+      "category": "worship",
+      "source": {
+        "name": "La Batalla de la Fe",
+        "url": "https://labatalladelafe.org/"
+      },
+      "artists": [
+        "Tercer Cielo",
+        "Raisa Díaz",
+        "Matty Martínez"
+      ],
+      "price_text": "Free / Gratis (ticket required)",
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63rd national evangelical gathering; free admission with a ticket."
+        },
+        "pt-BR": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63ª concentração evangélica nacional; entrada gratuita com ingresso."
+        },
+        "es-ES": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63.ª concentración evangélica nacional; entrada gratuita con boleta."
+        },
+        "fr-FR": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63e rassemblement évangélique national ; entrée gratuite sur billet."
+        },
+        "de-DE": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63. nationales evangelikales Treffen; freier Eintritt mit Ticket."
+        },
+        "it-IT": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "63º raduno evangelico nazionale; ingresso gratuito con biglietto."
+        },
+        "zh-CN": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "第63届全国福音派聚会，凭票免费入场。"
+        },
+        "ja-JP": {
+          "title": "La Batalla de la Fe 2027",
+          "summary": "第63回全国福音派集会。入場無料、チケット必要。"
+        }
+      }
+    },
+    {
+      "id": "wofbec-lagos-2027",
+      "country": "NG",
+      "city": "Lagos",
+      "venue": "The Covenant Place, Iganmu",
+      "start_date": "2027-01-02",
+      "start_time": null,
+      "end_date": "2027-01-10",
+      "end_time": null,
+      "timezone": "Africa/Lagos",
+      "category": "conference",
+      "source": {
+        "name": "WOFBEC",
+        "url": "https://wofbec.org/index.html"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nine days of Bible teaching, worship and prayer."
+        },
+        "pt-BR": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nove dias de ensino bíblico, louvor e oração."
+        },
+        "es-ES": {
+          "title": "WOFBEC 2027",
+          "summary": "Convención cristiana de nueve días con enseñanza bíblica, adoración y oración."
+        },
+        "fr-FR": {
+          "title": "WOFBEC 2027",
+          "summary": "Convention chrétienne de neuf jours d’enseignement biblique, de louange et de prière."
+        },
+        "de-DE": {
+          "title": "WOFBEC 2027",
+          "summary": "Neuntägige christliche Konferenz mit Bibellehre, Lobpreis und Gebet."
+        },
+        "it-IT": {
+          "title": "WOFBEC 2027",
+          "summary": "Nove giorni di insegnamento biblico, adorazione e preghiera."
+        },
+        "zh-CN": {
+          "title": "WOFBEC 2027",
+          "summary": "为期九天的基督教大会，包括圣经教导、敬拜与祷告。"
+        },
+        "ja-JP": {
+          "title": "WOFBEC 2027",
+          "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
+        }
+      }
+    },
     {
       "id": "alabama-gospel-lisbon-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
@@ -117,6 +290,62 @@
         "ja-JP": {
           "title": "Winter Jam 2027",
           "summary": "ラップ、賛美、ロックのクリスチャン音楽ツアー。入場時に寄付。"
+        }
+      }
+    },
+    {
+      "id": "inhabit-singapore-2027",
+      "country": "SG",
+      "city": "Singapore",
+      "venue": "Bethesda Cathedral",
+      "start_date": "2027-01-21",
+      "start_time": "19:30",
+      "end_date": "2027-01-23",
+      "end_time": "17:00",
+      "timezone": "Asia/Singapore",
+      "category": "conference",
+      "source": {
+        "name": "Every Nation Singapore",
+        "url": "https://everynation.org.sg/inhabitsg-2027/"
+      },
+      "artists": [
+        "Neli Atiga"
+      ],
+      "price_text": "SGD 100 full conference; SGD 65 international delegate",
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Three-day worship and practical ministry training hosted by Every Nation Singapore."
+        },
+        "pt-BR": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Três dias de louvor e formação ministerial prática com Every Nation Singapore."
+        },
+        "es-ES": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Tres días de adoración y formación ministerial con Every Nation Singapore."
+        },
+        "fr-FR": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Trois jours de louange et de formation au ministère avec Every Nation Singapore."
+        },
+        "de-DE": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Drei Tage Lobpreis und praktische Gemeindeschulung bei Every Nation Singapore."
+        },
+        "it-IT": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Tre giorni di adorazione e formazione ministeriale con Every Nation Singapore."
+        },
+        "zh-CN": {
+          "title": "inHabit Singapore 2027",
+          "summary": "由 Every Nation Singapore 主办的三天敬拜与事工培训大会。"
+        },
+        "ja-JP": {
+          "title": "inHabit Singapore 2027",
+          "summary": "Every Nation Singapore主催の3日間の賛美と実践的な奉仕研修。"
         }
       }
     },
@@ -238,6 +467,122 @@
       }
     },
     {
+      "id": "arise-philippines-2027",
+      "country": "PH",
+      "city": "Calauan, Laguna",
+      "venue": "Word of Life Camp & Conference Center",
+      "start_date": "2027-01-24",
+      "start_time": null,
+      "end_date": "2027-01-26",
+      "end_time": null,
+      "timezone": "Asia/Manila",
+      "category": "conference",
+      "source": {
+        "name": "Arise Philippines",
+        "url": "https://ph.ariseasia.org/"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Arise Philippines 2027",
+          "summary": "Missions conference connecting young Christians and ministry leaders."
+        },
+        "pt-BR": {
+          "title": "Arise Philippines 2027",
+          "summary": "Conferência de missões que aproxima jovens cristãos e líderes ministeriais."
+        },
+        "es-ES": {
+          "title": "Arise Philippines 2027",
+          "summary": "Conferencia misionera que reúne a jóvenes cristianos y líderes."
+        },
+        "fr-FR": {
+          "title": "Arise Philippines 2027",
+          "summary": "Conférence missionnaire réunissant jeunes chrétiens et responsables."
+        },
+        "de-DE": {
+          "title": "Arise Philippines 2027",
+          "summary": "Missionskonferenz für junge Christen und Gemeindeleiter."
+        },
+        "it-IT": {
+          "title": "Arise Philippines 2027",
+          "summary": "Conferenza missionaria per giovani cristiani e responsabili."
+        },
+        "zh-CN": {
+          "title": "Arise Philippines 2027",
+          "summary": "连接基督教青年人与事工领袖的宣教大会。"
+        },
+        "ja-JP": {
+          "title": "Arise Philippines 2027",
+          "summary": "若いキリスト者と奉仕指導者を結ぶ宣教大会。"
+        }
+      }
+    },
+    {
+      "id": "passion-atlanta-2027",
+      "country": "US",
+      "city": "Atlanta, GA",
+      "venue": "Mercedes-Benz Stadium",
+      "start_date": "2027-02-05",
+      "start_time": "18:00",
+      "end_date": "2027-02-06",
+      "end_time": null,
+      "timezone": "America/New_York",
+      "category": "conference",
+      "source": {
+        "name": "Passion Conferences",
+        "url": "https://www.passion2027.com/mercedes-benz-stadium"
+      },
+      "artists": [
+        "Passion Music",
+        "KB",
+        "John Piper",
+        "Priscilla Shirer",
+        "Brooke Ligertwood",
+        "Cody Carnes",
+        "Kari Jobe Carnes"
+      ],
+      "price_text": "USD 199",
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Young adult Christian gathering featuring Passion Music and Christian rapper KB."
+        },
+        "pt-BR": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Encontro cristão para jovens com Passion Music e o rapper cristão KB."
+        },
+        "es-ES": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Encuentro juvenil cristiano con Passion Music y el rapero KB."
+        },
+        "fr-FR": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Rencontre chrétienne de jeunes avec Passion Music et le rappeur KB."
+        },
+        "de-DE": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Christliche Jugendkonferenz mit Passion Music und Rapper KB."
+        },
+        "it-IT": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Incontro cristiano per giovani con Passion Music e il rapper KB."
+        },
+        "zh-CN": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "基督教青年大会，Passion Music 与福音说唱歌手 KB 参加。"
+        },
+        "ja-JP": {
+          "title": "Passion 2027 — Atlanta",
+          "summary": "Passion MusicとクリスチャンラッパーKBが参加する青年集会。"
+        }
+      }
+    },
+    {
       "id": "zastron-gospel-fest-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
       "country": "ZA",
@@ -293,6 +638,59 @@
         "ja-JP": {
           "title": "Zastron Annual Gospel Fest",
           "summary": "南アフリカのアーティストが出演する年次ゴスペル祭。"
+        }
+      }
+    },
+    {
+      "id": "jesus-reigns-summit-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "PH",
+      "city": "Cebu City",
+      "venue": "New Cebu Coliseum",
+      "start_date": "2027-03-16",
+      "start_time": null,
+      "end_date": "2027-03-17",
+      "end_time": null,
+      "timezone": "Asia/Manila",
+      "category": "conference",
+      "source": {
+        "name": "Jesus Reigns",
+        "url": "https://www.jesusreigns.ph/summit/"
+      },
+      "price_text": "PHP 400",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Two days of prayer and worship in Cebu City."
+        },
+        "pt-BR": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Dois dias de oração e adoração em Cebu City."
+        },
+        "es-ES": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Dos días de oración y adoración en Cebu."
+        },
+        "fr-FR": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Deux jours de prière et de louange à Cebu."
+        },
+        "de-DE": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Zwei Tage Gebet und Lobpreis in Cebu."
+        },
+        "it-IT": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "Due giorni di preghiera e adorazione a Cebu."
+        },
+        "zh-CN": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "在宿务市举行两天祷告与敬拜活动。"
+        },
+        "ja-JP": {
+          "title": "National Worship Celebration Summit 2027",
+          "summary": "セブ市で行われる2日間の祈りと礼拝。"
         }
       }
     },
@@ -412,62 +810,110 @@
           "summary": "フィリピンの出演者によるMall of Asia Arenaでの賛美フェス。"
         }
       }
-    },
-    {
-      "id": "jesus-reigns-summit-2027",
-      "checked_at": "2026-12-28T22:25:36.547Z",
-      "country": "PH",
-      "city": "Cebu City",
-      "venue": "New Cebu Coliseum",
-      "start_date": "2027-03-16",
-      "start_time": null,
-      "end_date": "2027-03-17",
-      "end_time": null,
-      "timezone": "Asia/Manila",
-      "category": "conference",
-      "source": {
-        "name": "Jesus Reigns",
-        "url": "https://www.jesusreigns.ph/summit/"
-      },
-      "price_text": "PHP 400",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Two days of prayer and worship in Cebu City."
-        },
-        "pt-BR": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Dois dias de oração e adoração em Cebu City."
-        },
-        "es-ES": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Dos días de oración y adoración en Cebu."
-        },
-        "fr-FR": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Deux jours de prière et de louange à Cebu."
-        },
-        "de-DE": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Zwei Tage Gebet und Lobpreis in Cebu."
-        },
-        "it-IT": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "Due giorni di preghiera e adorazione a Cebu."
-        },
-        "zh-CN": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "在宿务市举行两天祷告与敬拜活动。"
-        },
-        "ja-JP": {
-          "title": "National Worship Celebration Summit 2027",
-          "summary": "セブ市で行われる2日間の祈りと礼拝。"
-        }
-      }
     }
   ],
   "releases": [
+    {
+      "id": "kenya-arise-shine-2027",
+      "checked_at": "2026-12-28T22:25:36.547Z",
+      "country": "KE",
+      "artists": [
+        "The SOG Crew",
+        "MC Davey"
+      ],
+      "release_date": "2027-02-03",
+      "kind": "single",
+      "source": {
+        "name": "Artist official website",
+        "url": "https://thesogcrew.com/2026/12/kenya-arise-and-shine-the-sog-crew-mc-davey/"
+      },
+      "status": "announced",
+      "locales": {
+        "en-US": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Announced collaboration between The SOG Crew and MC Davey."
+        },
+        "pt-BR": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Colaboração anunciada entre The SOG Crew e MC Davey."
+        },
+        "es-ES": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Colaboración anunciada entre The SOG Crew y MC Davey."
+        },
+        "fr-FR": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Collaboration annoncée entre The SOG Crew et MC Davey."
+        },
+        "de-DE": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Angekündigte Zusammenarbeit von The SOG Crew und MC Davey."
+        },
+        "it-IT": {
+          "title": "Kenya Arise & Shine",
+          "summary": "Collaborazione annunciata tra The SOG Crew e MC Davey."
+        },
+        "zh-CN": {
+          "title": "Kenya Arise & Shine",
+          "summary": "The SOG Crew 与 MC Davey 已宣布合作。"
+        },
+        "ja-JP": {
+          "title": "Kenya Arise & Shine",
+          "summary": "The SOG CrewとMC Daveyのコラボが発表。"
+        }
+      }
+    },
+    {
+      "id": "strip-me-down-unashamed-2026",
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "country": "US",
+      "artists": [
+        "Jason Boggs",
+        "KENDRELL"
+      ],
+      "release_date": "2026-12-30",
+      "kind": "single",
+      "label": "Independent",
+      "source": {
+        "name": "DistroKid HyperFollow",
+        "url": "https://distrokid.com/hyperfollow/jasonboggsxkendrell/strip-me-down/"
+      },
+      "status": "announced",
+      "locales": {
+        "en-US": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Independent Christian hip-hop single, announced for December 30."
+        },
+        "pt-BR": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Single independente de hip-hop cristão, anunciado para 30 de dezembro."
+        },
+        "es-ES": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Sencillo independiente de hip-hop cristiano, anunciado para el 30 de diciembre."
+        },
+        "fr-FR": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Single indépendant de hip-hop chrétien annoncé pour le 30 décembre."
+        },
+        "de-DE": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Unabhängige christliche Hip-Hop-Single, angekündigt für den 30. Dezember."
+        },
+        "it-IT": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "Singolo indipendente di hip-hop cristiano annunciato per il 30 dicembre."
+        },
+        "zh-CN": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "独立基督教嘻哈单曲，计划12月30日发行。"
+        },
+        "ja-JP": {
+          "title": "Strip Me Down (Unashamed)",
+          "summary": "12月30日に発売予定の独立系クリスチャンヒップホップシングル。"
+        }
+      }
+    },
     {
       "id": "meu-salvador-2026",
       "checked_at": "2026-12-28T22:25:36.547Z",
@@ -666,56 +1112,6 @@
         "ja-JP": {
           "title": "Malandza Mbilu",
           "summary": "J JOHNの全17曲のアルバム。"
-        }
-      }
-    },
-    {
-      "id": "kenya-arise-shine-2027",
-      "checked_at": "2026-12-28T22:25:36.547Z",
-      "country": "KE",
-      "artists": [
-        "The SOG Crew",
-        "MC Davey"
-      ],
-      "release_date": "2027-02-03",
-      "kind": "single",
-      "source": {
-        "name": "Artist official website",
-        "url": "https://thesogcrew.com/2026/12/kenya-arise-and-shine-the-sog-crew-mc-davey/"
-      },
-      "status": "announced",
-      "locales": {
-        "en-US": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Announced collaboration between The SOG Crew and MC Davey."
-        },
-        "pt-BR": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Colaboração anunciada entre The SOG Crew e MC Davey."
-        },
-        "es-ES": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Colaboración anunciada entre The SOG Crew y MC Davey."
-        },
-        "fr-FR": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Collaboration annoncée entre The SOG Crew et MC Davey."
-        },
-        "de-DE": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Angekündigte Zusammenarbeit von The SOG Crew und MC Davey."
-        },
-        "it-IT": {
-          "title": "Kenya Arise & Shine",
-          "summary": "Collaborazione annunciata tra The SOG Crew e MC Davey."
-        },
-        "zh-CN": {
-          "title": "Kenya Arise & Shine",
-          "summary": "The SOG Crew 与 MC Davey 已宣布合作。"
-        },
-        "ja-JP": {
-          "title": "Kenya Arise & Shine",
-          "summary": "The SOG CrewとMC Daveyのコラボが発表。"
         }
       }
     }
