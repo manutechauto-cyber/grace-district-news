@@ -1,7 +1,379 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:27:45.503Z",
+  "updated_at": "2026-12-29T11:24:01.449Z",
   "articles": [
+    {
+      "id": "2026-12-29-passion-two-stadiums",
+      "published_at": "2026-12-29",
+      "country": "US",
+      "category": "church",
+      "source": "Passion Conferences / Globe Life Field",
+      "url": "https://www.passion2027.com/",
+      "sources": [
+        {
+          "name": "Passion 2027 — official program",
+          "url": "https://www.passion2027.com/"
+        },
+        {
+          "name": "Globe Life Field — event",
+          "url": "https://globelifefield.com/event/passion-2027-20261231/"
+        },
+        {
+          "name": "Passion — Arlington",
+          "url": "https://www.passion2027.com/globe-life-field"
+        },
+        {
+          "name": "Passion — Atlanta",
+          "url": "https://www.passion2027.com/mercedes-benz-stadium"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Passion 2027 begins in Texas, with Atlanta gathering to follow",
+          "summary": "The youth-focused Christian conference is scheduled for December 29–31 in Arlington and February 5–6 in Atlanta.",
+          "body": [
+            "The annual Passion gathering is expanding to two stadiums for the first time. The opening program at Globe Life Field in Arlington, Texas, begins today, December 29, and runs through December 31; the second gathering is planned for February 5–6 at Mercedes-Benz Stadium in Atlanta, Georgia.",
+            "The conference began in 1997 with a focus on university-age Christians. Its organizers say the new arrangement makes space for more young people. The program is intended primarily for ages 18–25, including high-school seniors and the adult ministry leaders accompanying them.",
+            "Louie and Shelley Giglio and Passion Music will lead both events. The Texas program lists Crowder, Christine Caine, Cody and Kari Jobe Carnes and Brooke Ligertwood, among others. Atlanta's lineup includes Christian hip-hop artist KB, John Piper and Priscilla Shirer.",
+            "The two venues have different schedules, but the organizers say each gathering will offer six sessions. Registration is listed at $199 on the respective official pages, where visitors can check availability and accessibility information.",
+            "The stadium confirms the Arlington dates. At the time of this report, actual attendance and the outcomes of the gathering cannot be measured; Atlanta remains a future event. Participants should consult the organizer for changes."
+          ],
+          "editorial": "A stadium full of young people can be encouraging, but lasting discipleship also depends on communities that welcome questions, cultivate accountability and accompany young Christians after the event. We are particularly glad to see hip-hop represented alongside other styles of worship."
+        },
+        "pt-BR": {
+          "title": "Passion 2027 começa no Texas e terá encontro em Atlanta",
+          "summary": "A conferência cristã para jovens acontece de 29 a 31 de dezembro em Arlington e de 5 a 6 de fevereiro em Atlanta.",
+          "body": [
+            "Pela primeira vez, o encontro anual Passion terá programação em dois estádios. A etapa de abertura no Globe Life Field, em Arlington, Texas, está marcada para começar hoje, dia 29, e terminar em 31 de dezembro. A segunda edição será no Mercedes-Benz Stadium, em Atlanta, Geórgia, nos dias 5 e 6 de fevereiro de 2027.",
+            "Criado em 1997, o movimento dedica especial atenção à geração universitária. A organização afirma que o formato em dois locais permitirá receber mais jovens. O público principal tem de 18 a 25 anos; concluintes do ensino médio e líderes que acompanham grupos também podem participar.",
+            "Louie e Shelley Giglio e a Passion Music conduzirão os dois encontros. A agenda do Texas reúne nomes como Crowder, Christine Caine, Cody e Kari Jobe Carnes e Brooke Ligertwood. Entre os convidados de Atlanta estão o rapper cristão KB, John Piper e Priscilla Shirer.",
+            "Embora as agendas sejam diferentes, os organizadores informam que cada edição terá seis sessões. A inscrição aparece por US$ 199 nas páginas oficiais, que também apresentam informações sobre acessibilidade e disponibilidade.",
+            "O estádio confirmou as datas de Arlington. A presença efetiva de público e os resultados do encontro ainda não podem ser avaliados; a etapa de Atlanta permanece futura. Quem planeja participar deve verificar eventuais mudanças diretamente com a organização."
+          ],
+          "editorial": "Um estádio cheio de jovens pode inspirar, mas o discipulado duradouro depende de comunidades que acolhem perguntas, cultivam responsabilidade e acompanham a nova geração depois do encontro. Celebramos especialmente a presença do hip-hop ao lado de outras expressões de louvor."
+        },
+        "es-ES": {
+          "title": "Passion 2027 comienza en Texas y continúa en Atlanta",
+          "summary": "La conferencia juvenil cristiana está prevista del 29 al 31 de diciembre en Arlington y del 5 al 6 de febrero en Atlanta.",
+          "body": [
+            "Por primera vez, Passion organizará su encuentro anual en dos estadios. La primera etapa comienza el 29 de diciembre en Globe Life Field, Arlington, y concluye el 31. La segunda tendrá lugar el 5 y 6 de febrero de 2027 en Mercedes-Benz Stadium, Atlanta.",
+            "Desde 1997, el movimiento se centra en jóvenes universitarios. Los organizadores pretenden acoger a más participantes con este formato. Está destinado principalmente a personas de 18 a 25 años, estudiantes del último curso de secundaria y líderes acompañantes.",
+            "Louie y Shelley Giglio y Passion Music dirigirán ambas citas. El programa de Texas incluye a Crowder, Christine Caine y Brooke Ligertwood. En Atlanta figuran el rapero cristiano KB, John Piper y Priscilla Shirer.",
+            "Los horarios difieren, pero cada encuentro contará con seis sesiones, según la organización. El precio anunciado es de 199 dólares; la disponibilidad y la accesibilidad se consultan en las páginas oficiales.",
+            "El estadio confirma las fechas de Arlington. Aún no hay cifras finales de participación ni resultados de la reunión; Atlanta sigue siendo una cita futura. Conviene comprobar cualquier cambio."
+          ],
+          "editorial": "La fe madura también en comunidades que acompañan a los jóvenes después de los grandes encuentros. Celebramos la presencia del hip-hop entre diversas expresiones de adoración."
+        },
+        "fr-FR": {
+          "title": "Passion 2027 débute au Texas avant une étape à Atlanta",
+          "summary": "La conférence chrétienne pour les jeunes se tient du 29 au 31 décembre à Arlington, puis les 5 et 6 février à Atlanta.",
+          "body": [
+            "Pour la première fois, Passion répartit sa rencontre annuelle entre deux stades. Le programme d’Arlington débute le 29 décembre au Globe Life Field et se termine le 31. Le Mercedes-Benz Stadium d’Atlanta accueillera la deuxième étape les 5 et 6 février 2027.",
+            "Depuis 1997, le mouvement s’adresse particulièrement aux jeunes adultes. Il entend accueillir davantage de participants. La conférence vise surtout les 18–25 ans, les lycéens en terminale et les responsables qui les accompagnent.",
+            "Louie et Shelley Giglio et Passion Music conduiront les deux rencontres. Crowder, Christine Caine et Brooke Ligertwood figurent au Texas ; Atlanta accueillera notamment le rappeur chrétien KB, John Piper et Priscilla Shirer.",
+            "Les horaires diffèrent, mais six sessions sont annoncées dans chaque ville. Le tarif affiché est de 199 dollars ; les sites officiels précisent l’accessibilité et la disponibilité.",
+            "Le stade confirme les dates texanes. La fréquentation finale et les résultats ne sont pas encore connus, et Atlanta reste à venir. Vérifiez les changements auprès de l’organisation."
+          ],
+          "editorial": "L’enthousiasme d’un stade peut encourager la foi ; l’accompagnement durable dans les communautés demeure essentiel. La place du hip-hop dans cette diversité de louange nous réjouit."
+        },
+        "de-DE": {
+          "title": "Passion 2027 startet in Texas, Atlanta folgt",
+          "summary": "Die christliche Jugendkonferenz ist vom 29.–31. Dezember in Arlington und vom 5.–6. Februar in Atlanta geplant.",
+          "body": [
+            "Erstmals findet das jährliche Passion-Treffen in zwei Stadien statt. Die erste Veranstaltung beginnt am 29. Dezember im Globe Life Field in Arlington und endet am 31. Dezember. Am 5. und 6. Februar 2027 folgt das Mercedes-Benz Stadium in Atlanta.",
+            "Seit 1997 richtet sich die Bewegung besonders an junge Erwachsene. Das neue Format soll mehr Teilnehmenden Platz bieten. Im Mittelpunkt stehen 18- bis 25-Jährige, Schulabsolventen und begleitende Gemeindeleiter.",
+            "Louie und Shelley Giglio sowie Passion Music leiten beide Treffen. In Texas sind Crowder, Christine Caine und Brooke Ligertwood angekündigt; in Atlanta unter anderem der christliche Rapper KB, John Piper und Priscilla Shirer.",
+            "Die Zeitpläne unterscheiden sich; laut Veranstalter gibt es jeweils sechs Programmsitzungen. Die Anmeldung wird für 199 US-Dollar angeboten. Verfügbarkeit und Barrierefreiheit stehen auf den offiziellen Seiten.",
+            "Das Stadion bestätigt die Termine in Arlington. Endgültige Teilnehmerzahlen und Ergebnisse liegen noch nicht vor. Atlanta bleibt eine zukünftige Veranstaltung; Änderungen sind beim Veranstalter zu prüfen."
+          ],
+          "editorial": "Große Treffen können junge Menschen im Glauben ermutigen. Nachhaltige Begleitung geschieht auch im örtlichen Gemeindeleben. Die Vielfalt der Musik, einschließlich christlichen Hip-Hops, ist erfreulich."
+        },
+        "it-IT": {
+          "title": "Passion 2027 parte dal Texas e prosegue ad Atlanta",
+          "summary": "La conferenza cristiana giovanile è prevista dal 29 al 31 dicembre ad Arlington e il 5 e 6 febbraio ad Atlanta.",
+          "body": [
+            "Per la prima volta Passion organizza l’incontro annuale in due stadi. La prima tappa comincia il 29 dicembre al Globe Life Field di Arlington e termina il 31. La seconda si terrà il 5 e 6 febbraio 2027 al Mercedes-Benz Stadium di Atlanta.",
+            "Dal 1997 il movimento si rivolge soprattutto ai giovani adulti. Il nuovo formato mira ad accogliere più persone. L’iniziativa è pensata per i 18–25enni, gli studenti dell’ultimo anno delle superiori e i responsabili che li accompagnano.",
+            "Louie e Shelley Giglio e Passion Music guideranno entrambi gli incontri. In Texas sono annunciati Crowder, Christine Caine e Brooke Ligertwood; ad Atlanta anche il rapper cristiano KB, John Piper e Priscilla Shirer.",
+            "I programmi differiscono, ma ciascuna tappa prevede sei sessioni. L’iscrizione indicata costa 199 dollari; disponibilità e accessibilità vanno controllate sui siti ufficiali.",
+            "Lo stadio conferma le date di Arlington. Non sono ancora noti i dati finali di partecipazione e gli esiti; Atlanta resta un evento futuro. Verificare eventuali modifiche."
+          ],
+          "editorial": "Un grande raduno può incoraggiare la fede dei giovani; l’accompagnamento nelle comunità resta fondamentale. Accogliamo con favore la presenza dell’hip-hop tra diverse espressioni di adorazione."
+        },
+        "zh-CN": {
+          "title": "Passion 2027 在得州开幕，随后移师亚特兰大",
+          "summary": "面向基督徒青年人的大会将于12月29日至31日在阿灵顿举行，2027年2月5日至6日在亚特兰大举行。",
+          "body": [
+            "这届年度 Passion 大会首次在两座体育场举行。得克萨斯州阿灵顿的 Globe Life Field 活动于12月29日开始、31日结束；佐治亚州亚特兰大的 Mercedes-Benz Stadium 将于次年2月5日至6日举办第二场。",
+            "该运动自1997年起关注青年信徒。主办方表示，两地举办旨在让更多年轻人参加，主要对象是18至25岁青年、高中毕业年级学生及带队牧者。",
+            "Louie 和 Shelley Giglio 以及 Passion Music 将主持两场活动。得州嘉宾包括 Crowder、Christine Caine 和 Brooke Ligertwood；亚特兰大安排了基督教说唱歌手 KB、John Piper 及 Priscilla Shirer 等。",
+            "两地日程不同，但主办方公布每场均设六个环节。官方网页显示报名费为199美元，并提供名额及无障碍设施信息。",
+            "场馆已确认阿灵顿活动日期；最终人数及活动成效目前未知，亚特兰大仍属未来安排。参加者应向主办方核实最新变化。"
+          ],
+          "editorial": "大型聚会能够鼓励年轻信徒；持续的门徒训练仍需要当地教会陪伴。我们欣喜看到福音说唱融入多元敬拜。"
+        },
+        "ja-JP": {
+          "title": "Passion 2027がテキサスで開幕、次はアトランタへ",
+          "summary": "若者向けキリスト教大会が12月29〜31日にアーリントン、2月5〜6日にアトランタで開かれる予定。",
+          "body": [
+            "Passionの年次大会が初めて二つのスタジアムで開催される。テキサス州アーリントンのGlobe Life Fieldで12月29日から31日まで、次いで2027年2月5日から6日までアトランタのMercedes-Benz Stadiumで行われる。",
+            "1997年に始まった運動は若い世代に重点を置く。主催者は参加の機会を広げる狙いを説明している。対象は主に18〜25歳、高校最終学年の生徒、引率する教会指導者だ。",
+            "LouieとShelley Giglio、Passion Musicが両会場を導く。テキサスにはCrowder、Christine Caine、Brooke Ligertwood、アトランタにはクリスチャンラッパーKB、John Piper、Priscilla Shirerらが予定されている。",
+            "日程は会場ごとに異なるが、いずれも6セッションが予定される。公式ページの参加費は199ドル。空席やアクセシビリティ情報は公式サイトで確認できる。",
+            "会場はアーリントンの日程を確認している。参加者の最終人数や成果はまだ不明で、アトランタは今後の開催予定である。変更は主催者に確認したい。"
+          ],
+          "editorial": "大規模な集会は若者の信仰を励ますが、その後も地域の共同体で支えることが欠かせない。ヒップホップが多様な賛美の一つとして参加することを歓迎したい。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-dominican-batalla-fe",
+      "published_at": "2026-12-28",
+      "country": "DO",
+      "category": "church",
+      "source": "La Batalla de la Fe / De Último Minuto",
+      "url": "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-2027/",
+      "sources": [
+        {
+          "name": "Organização — La Batalla de la Fe",
+          "url": "https://labatalladelafe.org/"
+        },
+        {
+          "name": "De Último Minuto",
+          "url": "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-2027/"
+        },
+        {
+          "name": "TuBoleta — entradas",
+          "url": "https://eventos.tuboleta.com.do/eventperformances.asp?evt=1149"
+        },
+        {
+          "name": "El Día",
+          "url": "https://eldia.com.do/la-batalla-de-la-fe-espera-50-mil-personas-y-mas-de-2-7-millones-de-conexiones-digitales/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Dominican evangelicals prepare New Year's Day gathering",
+          "summary": "The 63rd La Batalla de la Fe is planned for January 1 in Santo Domingo, with music, prayer and free admission.",
+          "body": [
+            "The organizers of La Batalla de la Fe confirmed on December 28 that the national evangelical meeting will take place on January 1, 2027, at Estadio Olímpico Félix Sánchez in Santo Domingo. The program is scheduled to begin at 4 p.m. local time; doors open at 2:30 p.m., according to the official site.",
+            "The gathering traces its tradition to 1963. This year's theme, El Despertar de la Fe, conveys a call to spiritual renewal. The ministry presents the meeting as an opportunity for families and congregations to begin the year in prayer and reflection.",
+            "The organizers announced musicians Tercer Cielo, Raisa Díaz and Matty Martínez. The program combines congregational worship, preaching and prayer for the country. Coverage by De Último Minuto and El Día confirms the preparations.",
+            "Admission is free, but participants should obtain a digital or physical ticket. The official event page lists accessible areas, first aid and a live broadcast. Organizers' estimates of attendance are projections, not verified counts.",
+            "The program has not yet taken place, so the attendance and digital reach remain uncertain. Readers can consult the organizers for any changes before traveling or watching the broadcast."
+          ],
+          "editorial": "Faith expressed publicly need not be measured by the size of a crowd. Beginning a year in prayer can be meaningful when it is followed by integrity, mercy and practical care for neighbors."
+        },
+        "pt-BR": {
+          "title": "Evangélicos dominicanos preparam encontro de Ano Novo",
+          "summary": "A 63ª edição da Batalla de la Fe está marcada para 1º de janeiro em Santo Domingo, com louvor, oração e entrada gratuita.",
+          "body": [
+            "O ministério La Batalla de la Fe confirmou em 28 de dezembro a realização da concentração evangélica nacional em 1º de janeiro de 2027, no Estádio Olímpico Félix Sánchez, em Santo Domingo. A programação está prevista para as 16h, horário local; a abertura dos portões ocorrerá às 14h30, informa a organização.",
+            "A tradição remonta a 1963. Neste ano, o lema El Despertar de la Fe propõe renovação espiritual. Os responsáveis apresentam a reunião como oportunidade para famílias e congregações iniciarem o calendário em oração e reflexão.",
+            "Entre os artistas anunciados estão Tercer Cielo, Raisa Díaz e Matty Martínez. O programa combina louvor coletivo, pregação e oração pela República Dominicana. Os veículos De Último Minuto e El Día confirmaram os preparativos anunciados em coletiva.",
+            "A entrada é gratuita, mas exige ingresso digital ou físico. O site do evento informa áreas acessíveis, primeiros socorros e uma transmissão ao vivo. As estimativas de público divulgadas pelos organizadores são projeções, não contagens efetivas.",
+            "O encontro ainda não aconteceu, portanto permanecem incertos os números reais de participantes e o alcance digital. Antes de viajar ou acompanhar a transmissão, é importante conferir alterações no canal oficial."
+          ],
+          "editorial": "A fé expressa publicamente não precisa ser medida pelo tamanho de uma multidão. Começar o ano em oração ganha sentido quando esse compromisso se reflete em integridade, misericórdia e cuidado concreto com o próximo."
+        },
+        "es-ES": {
+          "title": "Evangélicos dominicanos preparan su encuentro de Año Nuevo",
+          "summary": "La edición 63 de La Batalla de la Fe se celebrará el 1 de enero en Santo Domingo, con entrada gratuita.",
+          "body": [
+            "El ministerio confirmó el 28 de diciembre la concentración del 1 de enero de 2027 en el Estadio Olímpico Félix Sánchez. El programa está previsto a las 16:00 hora local y las puertas abrirán a las 14:30.",
+            "La tradición se remonta a 1963. Esta edición, bajo el lema El Despertar de la Fe, propone que familias y congregaciones comiencen el año en oración y reflexión.",
+            "Tercer Cielo, Raisa Díaz y Matty Martínez figuran entre los artistas anunciados. La agenda combina música, predicación y oración por el país. De Último Minuto y El Día informaron sobre los preparativos.",
+            "La entrada es gratuita, con boleta física o digital. El sitio oficial informa de áreas accesibles, primeros auxilios y transmisión en vivo. Las estimaciones de asistencia son proyecciones.",
+            "Como el encuentro aún no se ha celebrado, no hay cifras definitivas de asistencia ni alcance digital. Consulte los canales oficiales antes del viaje."
+          ],
+          "editorial": "La oración al comenzar el año cobra sentido cuando inspira integridad, misericordia y servicio al prójimo, más allá del número de asistentes."
+        },
+        "fr-FR": {
+          "title": "Les évangéliques dominicains préparent leur rassemblement du Nouvel An",
+          "summary": "La 63e édition de La Batalla de la Fe est prévue le 1er janvier à Saint-Domingue, avec entrée gratuite.",
+          "body": [
+            "Le ministère a confirmé le 28 décembre la rencontre du 1er janvier 2027 au stade olympique Félix Sánchez. Le programme doit commencer à 16 h, les portes s’ouvrir à 14 h 30.",
+            "La tradition remonte à 1963. Le thème El Despertar de la Fe invite au renouveau spirituel ; familles et Églises sont conviées à commencer l’année dans la prière.",
+            "Tercer Cielo, Raisa Díaz et Matty Martínez sont annoncés. Louange, prédication et prière pour le pays rythmeront la rencontre. De Último Minuto et El Día ont rapporté ces préparatifs.",
+            "L’entrée est gratuite mais nécessite un billet papier ou numérique. Le site officiel précise les aménagements accessibles, les premiers secours et la diffusion en direct. Les estimations de fréquentation restent des prévisions.",
+            "La manifestation n’a pas encore eu lieu : l’affluence réelle et l’audience en ligne sont inconnues. Vérifiez les modifications auprès des organisateurs."
+          ],
+          "editorial": "Commencer l’année dans la prière prend tout son sens lorsqu’elle se traduit par intégrité, compassion et service concret du prochain."
+        },
+        "de-DE": {
+          "title": "Dominikanische Evangelikale bereiten Neujahrstreffen vor",
+          "summary": "Die 63. La Batalla de la Fe ist am 1. Januar in Santo Domingo geplant; der Eintritt ist frei.",
+          "body": [
+            "Das Ministerium bestätigte am 28. Dezember das Treffen am 1. Januar 2027 im Stadion Félix Sánchez. Das Programm soll um 16 Uhr Ortszeit beginnen, Einlass ist ab 14.30 Uhr.",
+            "Die Tradition geht auf 1963 zurück. Das Motto El Despertar de la Fe lädt zur geistlichen Erneuerung ein. Familien und Gemeinden sollen das Jahr mit Gebet beginnen.",
+            "Tercer Cielo, Raisa Díaz und Matty Martínez sind angekündigt. Auf dem Programm stehen Lobpreis, Predigt und Gebet für das Land. De Último Minuto und El Día berichteten über die Vorbereitungen.",
+            "Der Eintritt ist frei, ein digitales oder gedrucktes Ticket wird benötigt. Die offizielle Seite nennt barrierefreie Bereiche, Erste Hilfe und einen Livestream. Erwartete Besucherzahlen sind Prognosen.",
+            "Das Treffen steht noch bevor; tatsächliche Besucherzahlen und Online-Reichweite sind daher unbekannt. Aktuelle Änderungen sind beim Veranstalter zu prüfen."
+          ],
+          "editorial": "Ein Jahresbeginn im Gebet gewinnt an Bedeutung, wenn sich daraus Integrität, Barmherzigkeit und konkrete Nächstenliebe entwickeln."
+        },
+        "it-IT": {
+          "title": "Gli evangelici dominicani preparano il raduno di Capodanno",
+          "summary": "La 63ª Batalla de la Fe è prevista il 1º gennaio a Santo Domingo con ingresso gratuito.",
+          "body": [
+            "Il ministero ha confermato il 28 dicembre l’incontro del 1º gennaio 2027 allo stadio olimpico Félix Sánchez. Il programma inizierà alle 16 locali; apertura alle 14:30.",
+            "La tradizione risale al 1963. Il tema El Despertar de la Fe invita al rinnovamento spirituale: famiglie e comunità sono chiamate a iniziare l’anno in preghiera.",
+            "Sono annunciati Tercer Cielo, Raisa Díaz e Matty Martínez. Il programma comprende musica, predicazione e preghiera per il Paese. De Último Minuto ed El Día hanno riportato i preparativi.",
+            "L’ingresso è gratuito, con biglietto cartaceo o digitale. Il sito ufficiale indica aree accessibili, primo soccorso e diretta streaming. Le stime del pubblico sono previsioni.",
+            "L’evento non si è ancora svolto; affluenza effettiva e pubblico online non sono noti. Controllare eventuali aggiornamenti presso gli organizzatori."
+          ],
+          "editorial": "Iniziare l’anno nella preghiera acquista valore quando ispira integrità, misericordia e servizio concreto al prossimo."
+        },
+        "zh-CN": {
+          "title": "多米尼加福音派筹备新年聚会",
+          "summary": "第63届 La Batalla de la Fe 将于1月1日在圣多明各举行，免费入场。",
+          "body": [
+            "该事工12月28日确认，2027年1月1日全国福音派聚会将在 Félix Sánchez 奥林匹克体育场举行。当地时间下午4点开始，2点30分开门。",
+            "这一传统始于1963年。本届主题 El Despertar de la Fe 呼吁属灵更新，邀请家庭和教会以祷告、反思开启新年。",
+            "公布的音乐嘉宾包括 Tercer Cielo、Raisa Díaz 和 Matty Martínez。日程包括敬拜、讲道与为国家祷告。De Último Minuto 与 El Día 均报道了筹备情况。",
+            "活动免费，但需实体或电子门票。官网介绍无障碍区域、急救及直播安排。预计人数只是预测，不能当作实际统计。",
+            "活动尚未举办，实际到场及线上观看人数未知。出行或收看前请核对官方更新。"
+          ],
+          "editorial": "新年祷告的意义并非取决于人群规模，而在于之后能否以正直、怜悯和行动关怀邻舍。"
+        },
+        "ja-JP": {
+          "title": "ドミニカ共和国の福音派が新年集会を準備",
+          "summary": "第63回La Batalla de la Feは1月1日、サントドミンゴで無料開催予定。",
+          "body": [
+            "主催団体は12月28日、2027年1月1日にFélix Sánchezオリンピック競技場で全国集会を開くと発表した。開始は現地時間16時、開門は14時30分の予定。",
+            "1963年にさかのぼる伝統で、今回のテーマはEl Despertar de la Fe。家庭や教会が祈りと省察をもって新年を迎えるよう呼びかける。",
+            "Tercer Cielo、Raisa Díaz、Matty Martínezが出演予定。賛美、説教、国のための祈りが組まれ、De Último MinutoとEl Díaが準備を報じた。",
+            "入場無料だが紙または電子チケットが必要。公式サイトはバリアフリー区域、救護、ライブ配信を案内する。予想参加人数は実測ではない。",
+            "まだ開催前のため実際の参加者数やオンライン視聴規模は不明である。最新情報を公式サイトで確認したい。"
+          ],
+          "editorial": "年の初めの祈りは、誠実さ、憐れみ、隣人への具体的な奉仕へとつながる時に意味を深める。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-amanhecer-balneario",
+      "published_at": "2026-12-28",
+      "country": "BR",
+      "category": "community",
+      "source": "NSC Total / Prefeitura de Balneário Camboriú",
+      "url": "https://www.nsctotal.com.br/cotidiano/mais-de-100-mil-pessoas-se-reunem-de-madrugada-em-praia-de-balneario-camboriu-para-celebrar-a-fe-ao-nascer-do-sol",
+      "sources": [
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/cotidiano/mais-de-100-mil-pessoas-se-reunem-de-madrugada-em-praia-de-balneario-camboriu-para-celebrar-a-fe-ao-nascer-do-sol"
+        },
+        {
+          "name": "Prefeitura — balanço do encontro",
+          "url": "https://www.bc.sc.gov.br/noticia/45395"
+        },
+        {
+          "name": "Prefeitura — calendário municipal",
+          "url": "https://www.bc.sc.gov.br/noticia/45164"
+        },
+        {
+          "name": "CLICSC",
+          "url": "https://clicsc.com.br/balneario-camboriu-amanhecer-praia-central-milhares-fieis-domingo/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Brazilian Christians gather at sunrise on Balneário Camboriú beach",
+          "summary": "The fifth Amanhecer gathering brought thousands to the seaside for prayer, music and reflection on December 27.",
+          "body": [
+            "On the final Sunday of 2026, the shores of Praia Central in Balneário Camboriú, Santa Catarina, became a gathering place for Christian worship. The free Amanhecer event organized by Epiphany Movement attracted visitors from multiple cities, according to regional reporting and the municipal government.",
+            "Evangelist Deive Leonardo and gospel singer Jottapê were among the announced participants. Rather than assembling in a conventional church auditorium, the community made the beachfront its meeting space, with singing and prayer around sunrise.",
+            "NSC Total reported attendance above 100,000; the municipality describes thousands of participants. We have not found an independently audited count, so the estimate should not be treated as a precise total.",
+            "The coastal city prepared a traffic operation, municipal safety personnel and cleanup teams. The city reported that roads had reopened by 8 a.m.; local coverage noted that the beach was made available to residents and tourists after the meeting.",
+            "Earlier in December, municipal law 5,383/2026 established Amanhecer as a recurring event on the city's official calendar, with editions around Good Friday and late December. The exact next date and program should be verified with the organizers."
+          ],
+          "editorial": "Public worship can build bridges between congregations, families and cities. For GD, a large community event is also a chance to practice respect for shared public spaces and to carry the spirit of service into ordinary life."
+        },
+        "pt-BR": {
+          "title": "Amanhecer reúne cristãos na Praia Central de Balneário Camboriú",
+          "summary": "A quinta edição do encontro, em 27 de dezembro, levou milhares de pessoas ao litoral catarinense para oração, louvor e reflexão.",
+          "body": [
+            "No último domingo de 2026, a Praia Central de Balneário Camboriú, em Santa Catarina, tornou-se um ponto de encontro para cristãos. Organizado pelo Epiphany Movement, o Amanhecer foi gratuito e recebeu visitantes de várias cidades, segundo a prefeitura e veículos regionais de imprensa.",
+            "O evangelista Deive Leonardo e o cantor Jottapê estiveram entre os participantes anunciados. Em vez de um auditório de igreja convencional, a comunidade ocupou o espaço à beira-mar, com momentos de louvor e oração durante o nascer do sol.",
+            "O NSC Total noticiou público superior a 100 mil pessoas; a prefeitura relata milhares de participantes. Não encontramos uma contagem independente auditada, por isso a estimativa não deve ser apresentada como total exato.",
+            "A cidade organizou uma operação de trânsito, segurança municipal e limpeza. Segundo a prefeitura, as vias foram liberadas até as 8h; a imprensa local relatou a preparação da praia para devolver o espaço à população e aos turistas após o encontro.",
+            "No início de dezembro, a Lei municipal 5.383/2026 incluiu o Amanhecer no calendário oficial de eventos, com edições previstas na Sexta-feira da Paixão e no período final de dezembro. Programa e datas específicas da próxima edição devem ser confirmados com os organizadores."
+          ],
+          "editorial": "O louvor público pode criar vínculos entre igrejas, famílias e cidades. Para o GD, encontros assim também convidam a respeitar os espaços coletivos e levar a disposição de servir para além do dia do evento."
+        },
+        "es-ES": {
+          "title": "Cristianos brasileños se reúnen al amanecer en Balneário Camboriú",
+          "summary": "La quinta edición de Amanhecer reunió a miles en la playa el 27 de diciembre.",
+          "body": [
+            "El último domingo de 2026, la Praia Central de Balneário Camboriú acogió una celebración cristiana gratuita organizada por Epiphany Movement. El municipio y medios regionales confirmaron la llegada de visitantes de varias ciudades.",
+            "Entre los invitados estuvieron Deive Leonardo y el cantante Jottapê. La playa fue el espacio de encuentro para la música, la oración y la reflexión al amanecer.",
+            "NSC Total informó de más de 100.000 asistentes; el municipio habla de miles. No se ha localizado un recuento independiente auditado, por lo que esas cifras son estimaciones.",
+            "La ciudad desplegó personal de tráfico, seguridad y limpieza. El ayuntamiento informó que las vías quedaron abiertas a las ocho de la mañana y se devolvió la playa al uso público.",
+            "La ley municipal 5.383/2026 incorporó el encuentro al calendario oficial, con ediciones en torno al Viernes Santo y a finales de diciembre. Las próximas fechas concretas deberán confirmarse."
+          ],
+          "editorial": "La adoración pública puede unir comunidades; también invita a cuidar los espacios compartidos y servir al prójimo durante todo el año."
+        },
+        "fr-FR": {
+          "title": "Des chrétiens brésiliens se rassemblent au lever du soleil à Balneário Camboriú",
+          "summary": "La cinquième édition d’Amanhecer a réuni des milliers de personnes sur la plage le 27 décembre.",
+          "body": [
+            "Le dernier dimanche de 2026, la Praia Central de Balneário Camboriú a accueilli une célébration gratuite organisée par Epiphany Movement. La municipalité et la presse régionale confirment la venue de participants de plusieurs villes.",
+            "L’évangéliste Deive Leonardo et le chanteur Jottapê figuraient parmi les invités. Le bord de mer a servi de lieu de rencontre pour la louange et la prière au lever du soleil.",
+            "NSC Total évoque plus de 100 000 personnes ; la municipalité parle de milliers. Aucun comptage indépendant audité n’a été trouvé, ces chiffres restent donc des estimations.",
+            "La ville a mobilisé des équipes de circulation, de sécurité et de nettoyage. La municipalité indique que les voies étaient rouvertes à 8 h, puis la plage remise à disposition du public.",
+            "La loi municipale 5.383/2026 a inscrit Amanhecer au calendrier officiel, autour du Vendredi saint et de la fin décembre. Les dates précises suivantes restent à confirmer."
+          ],
+          "editorial": "La louange publique peut rapprocher des communautés. Elle invite aussi au respect des espaces communs et au service du prochain tout au long de l’année."
+        },
+        "de-DE": {
+          "title": "Brasilianische Christen versammeln sich bei Sonnenaufgang am Strand",
+          "summary": "Die fünfte Amanhecer-Veranstaltung brachte am 27. Dezember Tausende nach Balneário Camboriú.",
+          "body": [
+            "Am letzten Sonntag 2026 wurde die Praia Central in Balneário Camboriú zum Ort einer kostenlosen christlichen Zusammenkunft des Epiphany Movement. Stadt und regionale Medien berichten von Besuchern aus mehreren Städten.",
+            "Evangelist Deive Leonardo und Sänger Jottapê waren angekündigt. Der Strand diente als Treffpunkt für Lobpreis, Gebet und Besinnung zum Sonnenaufgang.",
+            "NSC Total berichtete von mehr als 100.000 Teilnehmenden; die Stadt sprach von Tausenden. Eine unabhängig geprüfte Zählung liegt nicht vor, daher sind dies Schätzungen.",
+            "Verkehrs-, Sicherheits- und Reinigungskräfte wurden eingesetzt. Laut Stadt waren die Straßen bis acht Uhr morgens wieder geöffnet und der Strand stand der Öffentlichkeit zur Verfügung.",
+            "Mit dem Stadtgesetz 5.383/2026 wurde Amanhecer in den offiziellen Kalender aufgenommen, mit Veranstaltungen um Karfreitag und Ende Dezember. Genaue nächste Termine sind noch zu bestätigen."
+          ],
+          "editorial": "Öffentlicher Lobpreis kann Gemeinden und Familien verbinden. Respekt vor gemeinsamen Räumen und Nächstenliebe im Alltag sind ebenso wichtig."
+        },
+        "it-IT": {
+          "title": "Cristiani brasiliani si riuniscono all’alba sulla spiaggia",
+          "summary": "La quinta edizione di Amanhecer ha portato migliaia di persone a Balneário Camboriú il 27 dicembre.",
+          "body": [
+            "L’ultima domenica del 2026, la Praia Central di Balneário Camboriú ha ospitato una celebrazione gratuita organizzata da Epiphany Movement, confermata dal comune e dalla stampa locale.",
+            "Tra gli ospiti annunciati figuravano l’evangelista Deive Leonardo e il cantante Jottapê. La spiaggia ha accolto momenti di musica, preghiera e riflessione al sorgere del sole.",
+            "NSC Total ha riportato oltre 100.000 presenze; il comune parla di migliaia. Non è stato reperito un conteggio indipendente verificato, quindi si tratta di stime.",
+            "La città ha predisposto servizi per il traffico, la sicurezza e la pulizia. Il comune ha riferito che le vie sono state riaperte entro le otto del mattino e la spiaggia restituita all’uso pubblico.",
+            "La legge comunale 5.383/2026 ha inserito Amanhecer nel calendario ufficiale, intorno al Venerdì santo e a fine dicembre. Le prossime date esatte vanno confermate."
+          ],
+          "editorial": "L’adorazione pubblica può unire comunità e famiglie, ma richiama anche al rispetto degli spazi comuni e al servizio quotidiano del prossimo."
+        },
+        "zh-CN": {
+          "title": "巴西基督徒在巴尔内阿里乌坎博里乌海滩迎接日出",
+          "summary": "12月27日，第五届 Amanhecer 聚会吸引数千人来到海边敬拜。",
+          "body": [
+            "2026年最后一个星期日，圣卡塔琳娜州巴尔内阿里乌坎博里乌中央海滩举行了 Epiphany Movement 免费组织的基督教活动。市政府及当地媒体确认多地信徒到场。",
+            "公布的嘉宾包括传道人 Deive Leonardo 与歌手 Jottapê。海滩成为日出时敬拜、祷告和反思的聚会场所。",
+            "NSC Total 报道人数超过10万，市政府则称数千人参加。没有找到经独立审计的实际统计，因此不应把估计视为精确人数。",
+            "当地安排交通、安全与清洁人员。市政府称道路上午8点前恢复通行，海滩随后重新向居民与游客开放。",
+            "市政法律5.383/2026已将 Amanhecer 纳入官方活动日历，每年在受难日及12月底安排活动，下一届确切日期仍需确认。"
+          ],
+          "editorial": "公共敬拜能够连接不同教会和家庭，也提醒我们尊重共享空间，并把服务邻舍的态度带入日常生活。"
+        },
+        "ja-JP": {
+          "title": "ブラジルのキリスト者が海岸で日の出とともに礼拝",
+          "summary": "12月27日、Amanhecerの第5回集会に数千人がバルネアリオ・カンボリウーに集まった。",
+          "body": [
+            "2026年最後の日曜日、サンタカタリーナ州のPraia CentralでEpiphany Movement主催の無料キリスト教集会が開かれた。市と地元メディアは各地から参加者が訪れたことを報じた。",
+            "伝道者Deive Leonardoと歌手Jottapêらが参加予定者として発表されていた。海辺で日の出を迎えながら、賛美や祈りが行われた。",
+            "NSC Totalは10万人超、市は数千人の参加を伝えている。独立した監査済みの集計は確認できず、推定値と考えるべきだ。",
+            "市は交通、安全、清掃の体制を整えた。市によると道路は午前8時までに開放され、海岸は再び市民や観光客が利用できるようになった。",
+            "市条例5.383/2026によりAmanhecerは公式行事に加わり、聖金曜日と12月末に開催予定となった。次回の正確な日程は要確認である。"
+          ],
+          "editorial": "公共の場での礼拝は教会や家族をつなぎ得る。共有空間への配慮と日常の隣人への奉仕も大切にしたい。"
+        }
+      }
+    },
     {
       "id": "2026-12-28-lebanon-winter-support",
       "published_at": "2026-12-28",
@@ -133,6 +505,122 @@
           "url": "https://ialebanon.unhcr.org/winter.html"
         }
       ]
+    },
+    {
+      "id": "2026-12-27-boggs-kendrell-hip-hop",
+      "published_at": "2026-12-27",
+      "country": "US",
+      "category": "music",
+      "source": "Jesus Freak Hideout / DistroKid HyperFollow",
+      "url": "https://www.jesusfreakhideout.com/news/2026/12/27.JasonBoggsXKENDRELLReleaseCleanChristianHipHopSingleStripMeDownUnashamedOnDecember302026.asp",
+      "sources": [
+        {
+          "name": "Jesus Freak Hideout — artist announcement",
+          "url": "https://www.jesusfreakhideout.com/news/2026/12/27.JasonBoggsXKENDRELLReleaseCleanChristianHipHopSingleStripMeDownUnashamedOnDecember302026.asp"
+        },
+        {
+          "name": "DistroKid HyperFollow — official presave",
+          "url": "https://distrokid.com/hyperfollow/jasonboggsxkendrell/strip-me-down/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Jason Boggs and KENDRELL announce new Christian hip-hop single",
+          "summary": "The brothers plan to release Strip Me Down (Unashamed) on December 30; the track is currently available for presave.",
+          "body": [
+            "Independent Christian hip-hop artists Jason Boggs and KENDRELL announced a collaboration titled Strip Me Down (Unashamed). In a December 27 announcement provided by the artists to Jesus Freak Hideout, they give December 30, 2026, as the planned release date.",
+            "The brothers work under Jesus Muzik Productions and Why Not Jesus Music Group respectively. Their announcement describes an assertive rap arrangement with a strong rhythmic foundation and a concept inspired by the Gospel accounts of Jesus' temptation in the wilderness.",
+            "The biblical theme centers on remaining faithful under pressure and refusing compromises. The artists frame the song as a personal testimony rather than a claim about another person's faith. We have not heard the complete released recording and are not evaluating its performance or lyrics.",
+            "The official HyperFollow page operated through DistroKid lists the track as forthcoming with a Spotify presave. It currently uses the shorter title Strip Me Down. This corroborates the existence of the planned release, but does not independently confirm availability everywhere or the final metadata.",
+            "The announcement names December 30, so we are marking the song as announced, not released. Streaming links and final credits should be checked once distribution is complete."
+          ],
+          "editorial": "Christian rap can make room for honest testimony without treating past mistakes as spectacle. We welcome original work that combines thoughtful biblical reflection with the creative vocabulary of hip-hop."
+        },
+        "pt-BR": {
+          "title": "Jason Boggs e KENDRELL anunciam novo single de rap cristão",
+          "summary": "Os irmãos planejam lançar Strip Me Down (Unashamed) em 30 de dezembro; o pré-save está disponível.",
+          "body": [
+            "Os artistas independentes de hip-hop cristão Jason Boggs e KENDRELL anunciaram a colaboração Strip Me Down (Unashamed). Em comunicado encaminhado ao Jesus Freak Hideout e publicado em 27 de dezembro, os músicos indicaram 30 de dezembro de 2026 como data prevista para o lançamento.",
+            "Os irmãos atuam, respectivamente, pela Jesus Muzik Productions e Why Not Jesus Music Group. Segundo a apresentação dos artistas, a proposta reúne uma base rítmica intensa e uma interpretação de rap inspirada nos relatos dos Evangelhos sobre a tentação de Jesus no deserto.",
+            "A temática bíblica gira em torno da fidelidade sob pressão e da recusa de compromissos que contrariem a fé. Os músicos apresentam a obra como testemunho pessoal. Ainda não avaliamos a gravação completa publicada nem suas letras, portanto não fazemos uma crítica musical definitiva.",
+            "A página oficial de pré-save no HyperFollow, da DistroKid, indica que a música ainda está por chegar e usa o título abreviado Strip Me Down. Isso confirma a preparação do lançamento, mas não comprova disponibilidade em todas as plataformas nem os metadados finais.",
+            "Como a data anunciada é 30 de dezembro, registramos a faixa como programada, e não lançada. Links definitivos e créditos deverão ser conferidos quando a distribuição for concluída."
+          ],
+          "editorial": "O rap cristão pode abrir espaço a testemunhos honestos sem transformar erros do passado em espetáculo. Celebramos trabalhos originais que unem reflexão bíblica cuidadosa à linguagem criativa do hip-hop."
+        },
+        "es-ES": {
+          "title": "Jason Boggs y KENDRELL anuncian nuevo sencillo de rap cristiano",
+          "summary": "Los hermanos prevén publicar Strip Me Down (Unashamed) el 30 de diciembre; ya existe un pre-save.",
+          "body": [
+            "Los artistas independientes Jason Boggs y KENDRELL anunciaron su colaboración Strip Me Down (Unashamed). En un comunicado divulgado por Jesus Freak Hideout el 27 de diciembre fijaron el estreno para el 30 de diciembre de 2026.",
+            "Los hermanos trabajan con Jesus Muzik Productions y Why Not Jesus Music Group. Describen una propuesta de rap de ritmo intenso inspirada en los relatos evangélicos de la tentación de Jesús en el desierto.",
+            "El tema gira en torno a la fidelidad ante las presiones y al rechazo de compromisos contrarios a la fe. Los artistas lo presentan como testimonio personal; aún no hemos evaluado la grabación completa ni sus letras.",
+            "La página de HyperFollow de DistroKid anuncia la canción como próxima y permite guardarla anticipadamente en Spotify. Utiliza el título abreviado Strip Me Down; aún no confirma los metadatos definitivos ni la disponibilidad general.",
+            "Por ello, registramos el lanzamiento como anunciado, no publicado. Será necesario comprobar enlaces y créditos una vez completada la distribución."
+          ],
+          "editorial": "El rap cristiano puede ofrecer testimonios honestos sin convertir los errores del pasado en espectáculo. Valoramos la creatividad original unida a una reflexión bíblica cuidadosa."
+        },
+        "fr-FR": {
+          "title": "Jason Boggs et KENDRELL annoncent un nouveau single de rap chrétien",
+          "summary": "Les deux frères prévoient Strip Me Down (Unashamed) pour le 30 décembre ; le pré-enregistrement est disponible.",
+          "body": [
+            "Les artistes indépendants Jason Boggs et KENDRELL annoncent leur collaboration Strip Me Down (Unashamed). Leur communiqué, publié le 27 décembre par Jesus Freak Hideout, fixe la sortie au 30 décembre 2026.",
+            "Ils travaillent respectivement avec Jesus Muzik Productions et Why Not Jesus Music Group. Ils décrivent un rap énergique inspiré des récits évangéliques de la tentation de Jésus au désert.",
+            "Le thème biblique porte sur la fidélité dans l’épreuve et le refus du compromis. Les artistes le présentent comme un témoignage personnel ; l’enregistrement complet et ses paroles n’ont pas encore été évalués.",
+            "La page HyperFollow de DistroKid annonce une parution prochaine et permet le pré-enregistrement Spotify. Elle emploie le titre raccourci Strip Me Down, sans confirmer la disponibilité générale ni les métadonnées finales.",
+            "La sortie reste donc annoncée, non publiée. Les liens et crédits seront à vérifier après distribution."
+          ],
+          "editorial": "Le rap chrétien laisse place au témoignage honnête sans transformer les erreurs passées en spectacle. Nous saluons la créativité originale et la réflexion biblique attentives."
+        },
+        "de-DE": {
+          "title": "Jason Boggs und KENDRELL kündigen christliche Rap-Single an",
+          "summary": "Strip Me Down (Unashamed) soll am 30. Dezember erscheinen; ein Presave ist verfügbar.",
+          "body": [
+            "Die unabhängigen Künstler Jason Boggs und KENDRELL kündigten ihre Zusammenarbeit Strip Me Down (Unashamed) an. Ihre am 27. Dezember bei Jesus Freak Hideout veröffentlichte Mitteilung nennt den 30. Dezember 2026 als Veröffentlichungstermin.",
+            "Die Brüder arbeiten bei Jesus Muzik Productions beziehungsweise Why Not Jesus Music Group. Sie beschreiben energiegeladenen Rap, inspiriert von den Evangelien über Jesu Versuchung in der Wüste.",
+            "Das Thema ist Treue unter Druck und die Ablehnung von Kompromissen gegen den Glauben. Die Künstler verstehen den Song als persönliches Zeugnis; die vollständige Aufnahme und ihre Texte wurden noch nicht beurteilt.",
+            "Die DistroKid-HyperFollow-Seite meldet den Titel als bevorstehend und bietet einen Spotify-Presave. Der verkürzte Titel Strip Me Down bestätigt das Projekt, aber nicht die endgültigen Angaben oder Verfügbarkeit.",
+            "Die Single ist deshalb als angekündigt, nicht veröffentlicht eingetragen. Links und Credits sind nach der Veröffentlichung zu prüfen."
+          ],
+          "editorial": "Christlicher Rap kann ehrliche Zeugnisse vermitteln, ohne vergangene Fehler zur Schau zu stellen. Originalität und sorgfältige biblische Reflexion sind wertvoll."
+        },
+        "it-IT": {
+          "title": "Jason Boggs e KENDRELL annunciano un nuovo singolo rap cristiano",
+          "summary": "Strip Me Down (Unashamed) è previsto per il 30 dicembre; è disponibile il pre-save.",
+          "body": [
+            "Gli artisti indipendenti Jason Boggs e KENDRELL hanno annunciato Strip Me Down (Unashamed). Il comunicato pubblicato il 27 dicembre su Jesus Freak Hideout indica il 30 dicembre 2026 per l’uscita.",
+            "I fratelli operano rispettivamente con Jesus Muzik Productions e Why Not Jesus Music Group. Descrivono un rap energico ispirato agli episodi evangelici della tentazione di Gesù nel deserto.",
+            "Il tema biblico riguarda la fedeltà nella prova e il rifiuto dei compromessi contro la fede. Gli artisti lo presentano come testimonianza personale; non abbiamo ancora valutato la registrazione completa né il testo.",
+            "La pagina HyperFollow di DistroKid presenta il brano come in arrivo e consente il pre-save su Spotify. Usa il titolo abbreviato Strip Me Down senza confermare disponibilità generale o metadati finali.",
+            "Il singolo è quindi annunciato, non ancora pubblicato. Link e crediti andranno verificati dopo la distribuzione."
+          ],
+          "editorial": "Il rap cristiano può dare spazio a testimonianze sincere senza spettacolarizzare gli errori del passato. Apprezziamo originalità e riflessione biblica attenta."
+        },
+        "zh-CN": {
+          "title": "Jason Boggs 与 KENDRELL 公布基督教说唱新单曲",
+          "summary": "兄弟二人计划于12月30日发行 Strip Me Down (Unashamed)，目前可以预存。",
+          "body": [
+            "独立福音说唱音乐人 Jason Boggs 与 KENDRELL 公布合作单曲 Strip Me Down (Unashamed)。Jesus Freak Hideout 12月27日刊载的艺人公告将发行日期定在2026年12月30日。",
+            "两兄弟分别通过 Jesus Muzik Productions 与 Why Not Jesus Music Group 从事音乐创作。他们介绍，这首歌的说唱节奏强劲，灵感来自福音书中耶稣在旷野受试探的记载。",
+            "主题围绕压力下仍忠于信仰、拒绝违背信念的妥协。艺人将其定位为个人见证；完整录音及歌词目前尚未评鉴。",
+            "DistroKid 的 HyperFollow 页面将作品标为即将推出，并提供 Spotify 预存。页面使用简短歌名 Strip Me Down，无法据此确认所有平台已上架或最终版本信息。",
+            "因此歌曲目前状态为已宣布、未发行。待发行后应核实正式链接与创作名单。"
+          ],
+          "editorial": "基督教说唱可以诚实呈现生命见证，而非将过去的错误变成噱头。我们珍视原创音乐与审慎的圣经反思。"
+        },
+        "ja-JP": {
+          "title": "Jason BoggsとKENDRELLがクリスチャンラップの新曲を発表",
+          "summary": "Strip Me Down (Unashamed)は12月30日発売予定で、事前保存が可能。",
+          "body": [
+            "独立系クリスチャンヒップホップのJason BoggsとKENDRELLは共同曲Strip Me Down (Unashamed)を発表した。12月27日にJesus Freak Hideoutに掲載されたアーティストの告知では、2026年12月30日を配信予定日としている。",
+            "兄弟はそれぞれJesus Muzik ProductionsとWhy Not Jesus Music Groupで活動する。彼らによれば、力強いラップの楽曲で、荒野で誘惑を受けたイエスについての福音書の記述に着想を得た。",
+            "主題は圧力の中での信仰の誠実さと、信念に反する妥協を拒むことだ。個人的な証しとして紹介されているが、完成音源や歌詞の評価はまだ行っていない。",
+            "DistroKidのHyperFollowではStrip Me Downの短い曲名で近日配信となっており、Spotifyの事前保存がある。全配信先や最終メタデータを確認できたわけではない。",
+            "発売前のため発表済みとして記録する。実際の配信後にリンクやクレジットを確認する必要がある。"
+          ],
+          "editorial": "クリスチャンラップは過去の失敗を見世物にせず、誠実な証しを表現できる。オリジナルな創作と丁寧な聖書の省察を大切にしたい。"
+        }
+      }
     },
     {
       "id": "2026-12-27-dallas-christmas-gifts",
