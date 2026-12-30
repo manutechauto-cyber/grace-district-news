@@ -1,7 +1,127 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:23:41.645Z",
+  "updated_at": "2026-12-30T02:26:14.231Z",
   "articles": [
+    {
+      "id": "2026-12-29-us-jesus-tent-revival",
+      "published_at": "2026-12-29",
+      "country": "US",
+      "category": "missions",
+      "source": "Jesus Tent Revival (press release)",
+      "url": "https://www.digitaljournal.com/pr/news/24-7-press-release/left-medical-practice-preach-tent-1348365617.html",
+      "sources": [
+        {
+          "name": "Jesus Tent Revival (press release, 29 December)",
+          "url": "https://www.digitaljournal.com/pr/news/24-7-press-release/left-medical-practice-preach-tent-1348365617.html"
+        },
+        {
+          "name": "CBN News (earlier reporting)",
+          "url": "https://cbn.com/news/us/hundreds-born-again-and-baptized-city-after-city-jesus-tent-revival-sweeps-nation"
+        },
+        {
+          "name": "Jesus Tent Revival (official website)",
+          "url": "https://jesustentrevival.com/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Baptisms under a tent: US ministry reports growth and plans a broader 2027 outreach",
+          "summary": "Jesus Tent Revival reports over 5,000 baptisms in 2026. Earlier independent reporting confirms the outreach’s history, while the year-end figures come from the ministry itself.",
+          "body": [
+            "A travelling Christian ministry in the United States is preparing to expand its outreach following what it describes as its strongest year yet. In a December 29 press release, Jesus Tent Revival said it had recorded more than 5,000 baptisms in 2026 across 24 U.S. states and two Canadian provinces.",
+            "The movement has roots in a tent meeting in Kokomo, Indiana, associated with pastor Bobby Carter. Braden Andersen, a former primary-care provider, subsequently took the outreach on the road. Earlier field reporting by CBN News described his transition away from medical practice in 2022 and interviewed a local church leader who had hosted the ministry. That reporting establishes the outreach’s history, not an independent audit of its current totals.",
+            "Open-air gatherings are central to the ministry’s approach. Its official site explains that a typical revival combines preaching, live worship, prayer and opportunities for baptism without an admission charge. Dates, venues and practical arrangements vary by host church. A tent can provide an approachable setting for someone who has never attended a formal service.",
+            "The organisation’s press release also reports more than 10,000 baptisms since 2020 and says five teams are preparing to serve different regions. These aggregate numbers have not been independently audited by Grace District. The public website’s rolling count is not identical to the annual figure, so we are treating the latter as the ministry’s own year-end statement.",
+            "Organisers plan more than 100 revival and baptism gatherings in 2027; their official calendar already lists January 22–24 in Belleview, Florida. Plans and dates may change. The next question is how local congregations sustain pastoral care after a large gathering. CBN’s earlier report suggests the movement depends on ties with churches, while the year-end announcement describes plans for ongoing follow-up locally."
+          ],
+          "editorial": "A baptism is not a scoreboard. Matthew 28:19–20 joins baptism with teaching and discipleship. We welcome stories of people choosing to follow Christ, while recognising that long-term spiritual care matters more than any headline number."
+        },
+        "pt-BR": {
+          "title": "Batismos sob uma tenda: ministério dos EUA relata crescimento e prepara expansão em 2027",
+          "summary": "O Jesus Tent Revival declara mais de 5 mil batismos em 2026. Reportagem independente anterior confirma a trajetória do ministério, mas o balanço anual é de autoria da própria organização.",
+          "body": [
+            "Um ministério cristão itinerante nos Estados Unidos pretende ampliar sua atuação após o que descreve como seu ano de maior alcance. Em comunicado divulgado em 29 de dezembro, o Jesus Tent Revival informou ter registrado mais de 5 mil batismos em 2026, em 24 estados norte-americanos e duas províncias canadenses.",
+            "O movimento tem raízes em um encontro sob uma tenda em Kokomo, Indiana, associado ao pastor Bobby Carter. Posteriormente, Braden Andersen, antigo profissional da atenção médica primária, levou o trabalho a outras comunidades. Em reportagem anterior, a CBN News relatou sua saída da medicina em 2022 e entrevistou um líder de igreja local que recebeu o ministério. Essa cobertura ajuda a confirmar a trajetória do projeto, mas não constitui auditoria dos números atuais.",
+            "A proposta de realizar encontros ao ar livre diferencia essa iniciativa. O site do ministério apresenta uma programação típica com pregação, louvor, oração e oportunidades de batismo, sem cobrança de ingresso. A organização depende de igrejas anfitriãs e os detalhes variam conforme o local. Uma tenda pode ser uma porta de entrada acessível a quem nunca participou de um culto formal.",
+            "Segundo o comunicado, o total acumulado desde 2020 ultrapassa 10 mil batismos. A organização também afirma ter estruturado cinco equipes. O GD não verificou esses totais de forma independente; o contador exibido no site usa um período diferente do balanço anual. Por isso, apresentamos os números como informações fornecidas pelo próprio ministério, sem transformá-los em uma medição geral da fé nos Estados Unidos.",
+            "Para 2027, os organizadores planejam mais de cem encontros de avivamento e batismo. O calendário oficial já aponta uma programação de 22 a 24 de janeiro em Belleview, na Flórida. Datas podem sofrer alterações. Além da realização desses eventos, permanece a questão de como as igrejas locais poderão acompanhar as pessoas a longo prazo. Tanto as parcerias descritas pela CBN quanto a proposta de acompanhamento do comunicado indicam a importância dessa continuidade."
+          ],
+          "editorial": "Batismo não é placar. Mateus 28:19–20 reúne batismo, ensino e discipulado. Celebramos a decisão de seguir a Cristo sem esquecer que o cuidado espiritual após o encontro é mais importante do que qualquer número de manchete."
+        },
+        "es-ES": {
+          "title": "Bautismos bajo una carpa: ministerio estadounidense anuncia crecimiento y prepara 2027",
+          "summary": "Jesus Tent Revival informa de más de 5.000 bautismos en 2026. La trayectoria está documentada por reportajes anteriores; las cifras anuales proceden del propio ministerio.",
+          "body": [
+            "Un ministerio cristiano itinerante de Estados Unidos se prepara para ampliar su labor. El comunicado del 29 de diciembre afirma que Jesus Tent Revival registró más de 5.000 bautismos en 2026, en 24 estados estadounidenses y dos provincias canadienses.",
+            "El movimiento se remonta a una reunión bajo una carpa en Kokomo, Indiana, vinculada al pastor Bobby Carter. Braden Andersen, antiguo profesional de atención primaria, llevó después la iniciativa a otras comunidades. Un reportaje anterior de CBN News describió su salida de la medicina en 2022 y entrevistó a un dirigente de una iglesia anfitriona. No es una auditoría de las cifras actuales.",
+            "El sitio oficial describe reuniones abiertas con predicación, música de alabanza, oración y oportunidades de bautismo, sin cobrar entrada. La modalidad al aire libre ofrece una puerta de entrada a quienes no suelen asistir a un culto. Las iglesias anfitrionas determinan los detalles prácticos.",
+            "El comunicado indica también más de 10.000 bautismos desde 2020 y cinco equipos dedicados a la expansión. Grace District no ha podido auditar las cifras; el contador de la web oficial corresponde a un periodo distinto. Por tanto, se presentan expresamente como datos del ministerio.",
+            "La organización prevé más de cien reuniones de avivamiento y bautismo en 2027. Su agenda ya incluye Belleview, Florida, del 22 al 24 de enero. Las fechas pueden cambiar. La continuidad del acompañamiento pastoral por parte de las iglesias locales será tan importante como la asistencia inicial."
+          ],
+          "editorial": "El bautismo no es un marcador competitivo. Mateo 28:19–20 une el bautismo y la enseñanza. Celebramos las decisiones de seguir a Cristo sin olvidar la importancia de acompañar a cada persona."
+        },
+        "fr-FR": {
+          "title": "Des baptêmes sous une tente : un ministère américain présente son bilan et prépare 2027",
+          "summary": "Jesus Tent Revival annonce plus de 5 000 baptêmes en 2026. Son parcours a fait l’objet de reportages antérieurs ; les chiffres annuels restent ceux de l’organisation.",
+          "body": [
+            "Un ministère chrétien itinérant américain prévoit d’étendre son action. Dans un communiqué du 29 décembre, Jesus Tent Revival indique avoir enregistré plus de 5 000 baptêmes en 2026, dans 24 États américains et deux provinces canadiennes.",
+            "Le mouvement remonte à une rencontre sous une tente à Kokomo, dans l’Indiana, associée au pasteur Bobby Carter. Braden Andersen, ancien professionnel de soins primaires, a ensuite développé cette action itinérante. CBN News avait décrit son départ du secteur médical en 2022 et interrogé un responsable d’église ayant accueilli le ministère. Ce reportage ne constitue pas un audit des chiffres actuels.",
+            "Le site officiel présente des rassemblements ouverts, avec prédication, louange, prière et possibilité de baptême, sans droit d’entrée. Ce cadre en plein air peut faciliter une première rencontre avec une communauté chrétienne. Les modalités dépendent de l’église d’accueil.",
+            "Le communiqué fait également état de plus de 10 000 baptêmes depuis 2020 et de cinq équipes. Grace District n’a pas vérifié indépendamment ces totaux. Le compteur du site officiel couvre une période différente du bilan annuel ; nous attribuons donc ces chiffres au ministère.",
+            "Plus de cent rencontres de réveil et de baptême sont envisagées en 2027. Le calendrier officiel prévoit notamment Belleview, en Floride, du 22 au 24 janvier. Les dates peuvent évoluer. L’accompagnement durable par les églises locales reste un enjeu essentiel au-delà des rassemblements."
+          ],
+          "editorial": "Le baptême n’est pas un tableau de scores. Matthieu 28:19–20 unit baptême et enseignement. Réjouissons-nous des décisions de suivre le Christ tout en valorisant l’accompagnement spirituel de chaque personne."
+        },
+        "de-DE": {
+          "title": "Taufen unter dem Zelt: US-Missionswerk meldet Wachstum und plant 2027",
+          "summary": "Jesus Tent Revival meldet mehr als 5.000 Taufen im Jahr 2026. Frühere Berichte dokumentieren die Geschichte des Werks; die Jahreszahlen stammen vom Veranstalter.",
+          "body": [
+            "Ein reisendes christliches Missionswerk in den USA will seine Arbeit ausweiten. In einer Mitteilung vom 29. Dezember gab Jesus Tent Revival an, im Jahr 2026 mehr als 5.000 Taufen in 24 US-Bundesstaaten und zwei kanadischen Provinzen verzeichnet zu haben.",
+            "Die Wurzeln liegen in einer Zeltveranstaltung in Kokomo, Indiana, mit Pastor Bobby Carter. Braden Andersen, früher in der medizinischen Grundversorgung tätig, brachte die Initiative in weitere Gemeinden. CBN News berichtete bereits über seinen Berufswechsel im Jahr 2022 und befragte einen örtlichen Kirchenleiter. Eine unabhängige Prüfung der Jahreszahlen war das nicht.",
+            "Laut der offiziellen Website verbinden die offenen Treffen Predigt, Lobpreis, Gebet und Taufmöglichkeiten ohne Eintrittsgebühr. Ein Zelt kann Menschen einen niedrigschwelligen Erstkontakt ermöglichen. Die gastgebenden Gemeinden gestalten die örtliche Organisation.",
+            "Die Pressemitteilung nennt außerdem mehr als 10.000 Taufen seit 2020 und fünf Teams. Grace District hat diese Gesamtzahlen nicht unabhängig überprüft. Der Zähler auf der Website verwendet einen anderen Zeitraum; daher bleiben die Jahreszahlen ausdrücklich Angaben des Missionswerks.",
+            "Für 2027 sind mehr als hundert Erweckungs- und Taufveranstaltungen geplant. Der offizielle Kalender nennt bereits Belleview in Florida am 22. bis 24. Januar. Termine können sich ändern. Entscheidend bleibt auch die langfristige seelsorgerische Begleitung durch die örtlichen Gemeinden."
+          ],
+          "editorial": "Taufe ist kein Wettbewerb. Matthäus 28,19–20 verbindet Taufe und Lehre. Wir freuen uns über Menschen, die Christus nachfolgen möchten, und betonen die Bedeutung persönlicher Begleitung."
+        },
+        "it-IT": {
+          "title": "Battesimi sotto una tenda: il ministero statunitense annuncia crescita e prepara il 2027",
+          "summary": "Jesus Tent Revival riferisce oltre 5.000 battesimi nel 2026. Reportage precedenti documentano il percorso del ministero; i dati annuali sono dichiarati dall'organizzazione.",
+          "body": [
+            "Un ministero cristiano itinerante degli Stati Uniti intende ampliare la propria attività. Nel comunicato del 29 dicembre, Jesus Tent Revival ha dichiarato di aver registrato più di 5.000 battesimi nel 2026, in 24 stati americani e due province canadesi.",
+            "Il movimento ha radici in un incontro sotto una tenda a Kokomo, Indiana, legato al pastore Bobby Carter. Braden Andersen, già operatore delle cure primarie, ha poi portato l'iniziativa in altre comunità. CBN News aveva raccontato il suo abbandono della professione medica nel 2022 e intervistato un responsabile di una chiesa ospitante. Quel reportage non verifica i numeri attuali.",
+            "Il sito ufficiale descrive incontri aperti con predicazione, musica di lode, preghiera e possibilità di battesimo, senza biglietto d'ingresso. Una tenda può rendere più accessibile il contatto con una comunità cristiana. I dettagli organizzativi variano in base alla chiesa ospitante.",
+            "Il comunicato riferisce inoltre oltre 10.000 battesimi dal 2020 e cinque gruppi di lavoro. Grace District non ha verificato autonomamente questi totali. Il contatore del sito ufficiale riguarda un periodo diverso; le cifre annuali rimangono quindi dichiarazioni del ministero.",
+            "Per il 2027 sono previsti oltre cento incontri di risveglio e battesimo. Il calendario ufficiale include Belleview, in Florida, dal 22 al 24 gennaio. I programmi possono cambiare. Rimane centrale la continuità dell'accompagnamento pastorale delle comunità locali dopo gli eventi."
+          ],
+          "editorial": "Il battesimo non è una gara. Matteo 28:19–20 unisce battesimo e insegnamento. Accogliamo con gioia chi sceglie di seguire Cristo, ricordando l'importanza dell'accompagnamento personale."
+        },
+        "zh-CN": {
+          "title": "帐篷中的洗礼：美国巡回事工公布年度进展并筹备2027年活动",
+          "summary": "Jesus Tent Revival 称2026年施洗人数超过5000人。早期独立报道记录了该事工的发展历程，年度数字则来自事工本身。",
+          "body": [
+            "美国基督教巡回事工 Jesus Tent Revival 正计划扩大活动范围。该组织在12月29日的新闻稿中称，2026年在美国24个州及加拿大两个省记录了超过5000次洗礼。",
+            "该事工源于印第安纳州科科莫一场与牧师 Bobby Carter 有关的帐篷聚会。曾从事初级医疗服务的 Braden Andersen 随后带领事工走向其他社区。CBN News 此前报道了他于2022年离开医疗行业的经历，并采访了接待该事工的教会负责人。这并非对最新数字的独立审计。",
+            "官方网站介绍，聚会通常包括讲道、现场敬拜、祷告和洗礼机会，不收取入场费。户外帐篷或能让不熟悉教会礼拜的人更容易接触基督教社区。具体安排由当地接待教会决定。",
+            "新闻稿还称自2020年以来累计洗礼超过10000次，并组建了五支团队。Grace District 未能独立核实这些总数。官网计数与年度报告覆盖的时间段不同，因此上述数字明确归属于该事工的自报数据。",
+            "该组织计划2027年举行超过一百场奋兴及洗礼活动。官网日程已列出佛罗里达州贝尔维尤1月22日至24日的聚会，安排可能调整。活动之后如何由当地教会提供长期牧养，同样值得关注。"
+          ],
+          "editorial": "洗礼不是竞赛中的计分。马太福音28:19–20将洗礼与教导相连。我们为愿意跟随基督的人喜乐，也重视每个人之后持续获得的属灵关怀。"
+        },
+        "ja-JP": {
+          "title": "テントでの洗礼：米国の巡回事業が年間の成果を発表し2027年へ",
+          "summary": "Jesus Tent Revivalは2026年に5,000人以上の洗礼があったと発表。活動の歩みは過去の報道で確認できるが、年間の数字は団体自身の発表によるものだ。",
+          "body": [
+            "米国のキリスト教巡回宣教団体Jesus Tent Revivalは活動を拡大する予定だ。12月29日の発表によれば、2026年には米国24州とカナダ2州で5,000人を超える洗礼が行われたという。",
+            "活動はインディアナ州ココモでBobby Carter牧師が関わったテント集会に根ざしている。以前はプライマリケアに携わったBraden Andersenが、その後各地への活動を進めた。CBN Newsの過去の報道は2022年の転職や受け入れ先教会の責任者の話を伝えているが、今回の数字を監査したものではない。",
+            "公式サイトでは説教、賛美、祈り、洗礼の機会を組み合わせた無料の集会を紹介している。屋外のテントは、教会の礼拝に慣れていない人にも参加しやすい場となり得る。具体的な運営は地元教会によって異なる。",
+            "発表は2020年以降の洗礼が累計1万件を超え、五つのチームを組織したとも述べている。Grace Districtはこの総数を独自に検証していない。公式サイトの集計期間も年間報告と異なるため、数字は団体側の発表として明記する。",
+            "2027年には百回を超えるリバイバルと洗礼の集会を計画している。公式日程には1月22〜24日のフロリダ州ベルビューでの集会が掲載されているが、予定は変更される可能性がある。集会後の地元教会による継続的な牧会も重要だ。"
+          ],
+          "editorial": "洗礼は競争の得点ではない。マタイ28章19〜20節は洗礼と教えを結びつけている。キリストに従う人々を喜びとともに迎え、その後の一人ひとりへの支援も大切にしたい。"
+        }
+      }
+    },
     {
       "id": "2026-12-29-mz-church-displaced-families",
       "published_at": "2026-12-29",
