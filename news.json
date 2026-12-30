@@ -1,7 +1,259 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:27:05.030Z",
+  "updated_at": "2026-12-30T17:24:04.629Z",
   "articles": [
+    {
+      "id": "2026-12-30-ar-iglesia-en-las-calles",
+      "published_at": "2026-12-30",
+      "country": "AR",
+      "category": "church",
+      "source": "Evangélico Digital",
+      "url": "https://www.evangelicodigital.com/latinoamerica/45266/iglesias-evangelicas-llenan-de-oracion-calles-argentinas-de-ochocientas-800-ciudades",
+      "sources": [
+        {
+          "name": "Evangélico Digital",
+          "url": "https://www.evangelicodigital.com/latinoamerica/45266/iglesias-evangelicas-llenan-de-oracion-calles-argentinas-de-ochocientas-800-ciudades"
+        },
+        {
+          "name": "Iglesia de Arroyito",
+          "url": "https://www.iglesiadearroyito.org/event/iglesia-en-las-calles-12/register"
+        },
+        {
+          "name": "ACIERA campaign registration",
+          "url": "https://aciera-293be.web.app/"
+        },
+        {
+          "name": "Ahora Chaco, December 19",
+          "url": "https://ahorachaco.com/iglesia-en-las-calles-una-movilizacion-historica-reunio-11-117-mesas-de-oracion-en-todo-el-pais/"
+        },
+        {
+          "name": "CBN News",
+          "url": "https://www1.cbn.com/mundocristiano/latinoamerica/2026/december/aciera-convoca-a-las-iglesias-de-todo-el-pais-al-dia-nacional-de-evangelizacion"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Argentine evangelical churches take prayer into public spaces",
+          "summary": "The December 19 Iglesia en las Calles campaign brought together congregations across Argentina. Organizers report participation in more than 800 communities.",
+          "body": [
+            "Church volunteers in Argentina offered prayer and conversation in public spaces during the December 19, 2026, national evangelism campaign. The fourth edition of Iglesia en las Calles was coordinated by the Christian Alliance of Evangelical Churches of the Argentine Republic (ACIERA).",
+            "A participating church in Rosario, Iglesia de Arroyito, published instructions for the event. Congregations could select their own meeting places and register prayer tables through the campaign website. The initiative was preceded by fifteen days of prayer, from December 4 to 18.",
+            "The local outlet Ahora Chaco reported 11,117 registered tables on December 19. A subsequent ACIERA balance, published by Evangélico Digital on December 29, put the number at 11,233 tables in 806 cities and towns. These figures refer to different reporting stages and originate with the organizers; they are not independent attendance audits.",
+            "The later report described more than 100,000 volunteers and participation throughout Argentina’s provinces and capital. It also reported participation abroad. The outreach involved offering prayers for personal concerns, listening to neighbors, and sharing Christian teaching; CBN had described the same approach before the event.",
+            "The December 19 mobilization and the later December 29 report are separate developments. The participation figures describe the campaign's reported reach rather than lasting changes in belief or community wellbeing, which were not assessed by the sources reviewed."
+          ],
+          "editorial": "The Gospel is best shared with love and freedom, never pressure. We welcome churches making time to listen and pray alongside their neighbors. The enduring measure of outreach is not just its scale but whether people are treated with dignity and receive care beyond a single event."
+        },
+        "pt-BR": {
+          "title": "Igrejas evangélicas da Argentina levam oração aos espaços públicos",
+          "summary": "A campanha Iglesia en las Calles ocorreu em 19 de dezembro. Organizadores relatam participação em mais de 800 localidades.",
+          "body": [
+            "Voluntários de igrejas argentinas ofereceram oração e conversa em espaços públicos durante a mobilização nacional de evangelização de 19 de dezembro de 2026. A quarta edição de Iglesia en las Calles foi coordenada pela Aliança Cristã de Igrejas Evangélicas da República Argentina (ACIERA).",
+            "Uma igreja participante de Rosário, a Iglesia de Arroyito, publicou orientações para a jornada. As congregações podiam escolher os próprios locais de encontro e registrar mesas de oração no site da campanha. A iniciativa foi precedida por quinze dias de oração, de 4 a 18 de dezembro.",
+            "O veículo local Ahora Chaco informou 11.117 mesas registradas no dia 19. Um balanço posterior da ACIERA, publicado pelo Evangélico Digital em 29 de dezembro, indicou 11.233 mesas em 806 cidades e localidades. Os números referem-se a etapas diferentes da divulgação e têm origem na organização; não são auditorias independentes de presença.",
+            "O balanço posterior relatou mais de 100 mil voluntários, participação nas províncias argentinas e na capital, e adesão no exterior. A ação consistiu em oferecer oração por necessidades pessoais, ouvir os moradores e compartilhar ensinamentos cristãos, formato que a CBN já havia descrito antes do evento.",
+            "A mobilização de 19 de dezembro e a reportagem posterior de 29 de dezembro são acontecimentos distintos. Os números indicam o alcance informado da campanha, não mudanças duradouras de crença ou bem-estar comunitário, que não foram avaliadas pelas fontes consultadas."
+          ],
+          "editorial": "O Evangelho deve ser compartilhado com amor e liberdade, nunca sob pressão. Valorizamos igrejas que dedicam tempo a ouvir e orar com seus vizinhos. O resultado mais importante vai além dos números: é tratar cada pessoa com dignidade e cuidar dela também depois do evento."
+        },
+        "es-ES": {
+          "title": "Las iglesias evangélicas argentinas llevan la oración a los espacios públicos",
+          "summary": "La campaña Iglesia en las Calles se celebró el 19 de diciembre. Los organizadores informan de participación en más de 800 localidades.",
+          "body": [
+            "Voluntarios de iglesias argentinas ofrecieron oración y conversación en espacios públicos durante la jornada nacional de evangelización del 19 de diciembre de 2026. La Alianza Cristiana de Iglesias Evangélicas de la República Argentina (ACIERA) coordinó la cuarta edición de Iglesia en las Calles.",
+            "Una iglesia participante de Rosario, la Iglesia de Arroyito, publicó orientaciones para la jornada. Cada congregación podía determinar sus puntos de encuentro y registrar mesas de oración en la web de la campaña. La iniciativa estuvo precedida por quince días de oración, del 4 al 18 de diciembre.",
+            "El medio local Ahora Chaco informó de 11.117 mesas registradas el día 19. Un balance posterior de ACIERA publicado por Evangélico Digital el 29 de diciembre situó la cifra en 11.233 mesas en 806 ciudades y localidades. Son cifras de distintas etapas de información procedentes de la organización, no auditorías independientes de asistencia.",
+            "El balance posterior mencionó más de 100.000 voluntarios, participación en las provincias argentinas y la capital, y adhesiones desde el extranjero. La jornada ofrecía oración por necesidades personales, escucha a los vecinos y enseñanza cristiana, un planteamiento que CBN ya había descrito antes del evento.",
+            "La movilización del día 19 y la información posterior del día 29 son hechos distintos. Las cifras indican el alcance comunicado de la campaña, no cambios duraderos de creencias o bienestar comunitario, que no fueron evaluados por las fuentes consultadas."
+          ],
+          "editorial": "El Evangelio se comparte con amor y libertad, nunca bajo presión. Valoramos a las iglesias que dedican tiempo a escuchar y orar con sus vecinos. Lo más importante supera las cifras: reconocer la dignidad de cada persona y ofrecer atención más allá de un solo día."
+        },
+        "fr-FR": {
+          "title": "En Argentine, les Églises évangéliques proposent la prière dans les espaces publics",
+          "summary": "La mobilisation Iglesia en las Calles s’est tenue le 19 décembre. Les organisateurs signalent une participation dans plus de 800 localités.",
+          "body": [
+            "Des bénévoles d’Églises argentines ont proposé des temps de prière et de conversation dans les espaces publics lors de la journée nationale d’évangélisation du 19 décembre 2026. L’Alliance chrétienne des Églises évangéliques de la République argentine (ACIERA) a coordonné la quatrième édition d’Iglesia en las Calles.",
+            "Une Église participante de Rosario, l’Iglesia de Arroyito, a publié des consignes pour cette journée. Les assemblées pouvaient choisir leurs lieux de rencontre et inscrire leurs tables de prière sur le site de la campagne. Quinze jours de prière, du 4 au 18 décembre, ont précédé l’initiative.",
+            "Le média local Ahora Chaco a annoncé 11 117 tables inscrites le 19 décembre. Un bilan ultérieur d’ACIERA publié par Evangélico Digital le 29 décembre a indiqué 11 233 tables dans 806 villes et localités. Ces chiffres correspondent à différentes étapes du bilan et proviennent des organisateurs; ils ne constituent pas un audit indépendant de fréquentation.",
+            "Le bilan ultérieur fait état de plus de 100 000 bénévoles, d’une participation dans les provinces et la capitale argentines ainsi qu’à l’étranger. L’activité consistait à prier pour les préoccupations personnelles, écouter les habitants et partager l’enseignement chrétien, comme CBN l’avait expliqué avant la journée.",
+            "La mobilisation du 19 décembre et l’article du 29 décembre sont deux événements distincts. Les chiffres décrivent la portée déclarée de la campagne, et non des changements durables de convictions ou de bien-être collectif, que les sources consultées n’évaluent pas."
+          ],
+          "editorial": "L’Évangile se partage avec amour et liberté, jamais sous pression. Nous saluons les Églises qui consacrent du temps à écouter et à prier avec leurs voisins. Au-delà des chiffres, l’essentiel est le respect de la dignité de chacun et l’attention qui se poursuit après la journée."
+        },
+        "de-DE": {
+          "title": "Argentiniens evangelikale Gemeinden bieten Gebet im öffentlichen Raum an",
+          "summary": "Die Kampagne Iglesia en las Calles fand am 19. Dezember statt. Veranstalter melden Beteiligung in mehr als 800 Orten.",
+          "body": [
+            "Freiwillige argentinischer Gemeinden boten bei der landesweiten Evangelisationsaktion am 19. Dezember 2026 Gebet und Gespräche im öffentlichen Raum an. Der evangelikale Kirchenverband ACIERA koordinierte die vierte Ausgabe von Iglesia en las Calles.",
+            "Die beteiligte Iglesia de Arroyito in Rosario veröffentlichte Hinweise zur Aktion. Gemeinden konnten ihre Treffpunkte selbst auswählen und Gebetstische über die Kampagnenwebsite anmelden. Der Aktion gingen fünfzehn Tage des Gebets vom 4. bis zum 18. Dezember voraus.",
+            "Das lokale Medium Ahora Chaco meldete am 19. Dezember 11.117 registrierte Tische. Eine spätere ACIERA-Bilanz, die Evangélico Digital am 29. Dezember veröffentlichte, nannte 11.233 Tische in 806 Städten und Ortschaften. Die Zahlen stammen aus unterschiedlichen Berichtsphasen von den Organisatoren; eine unabhängige Prüfung der Teilnehmerzahlen sind sie nicht.",
+            "Die spätere Bilanz berichtete von mehr als 100.000 Freiwilligen, Beteiligung in Argentiniens Provinzen und Hauptstadt sowie im Ausland. Ziel waren Gebete für persönliche Anliegen, das Zuhören und die Vermittlung christlicher Lehre. CBN hatte diesen Ansatz bereits zuvor beschrieben.",
+            "Die Aktion am 19. Dezember und der spätere Bericht vom 29. Dezember sind getrennte Ereignisse. Die Zahlen zeigen die gemeldete Reichweite der Kampagne, nicht dauerhafte Veränderungen des Glaubens oder des gesellschaftlichen Wohlergehens, die in den ausgewerteten Quellen nicht geprüft wurden."
+          ],
+          "editorial": "Das Evangelium soll mit Liebe und Freiheit, niemals unter Druck vermittelt werden. Wir begrüßen Gemeinden, die ihren Nachbarn zuhören und mit ihnen beten. Entscheidend sind über Zahlen hinaus die Würde jedes Menschen und Fürsorge, die nach dem Aktionstag weitergeht."
+        },
+        "it-IT": {
+          "title": "In Argentina le chiese evangeliche portano la preghiera negli spazi pubblici",
+          "summary": "La campagna Iglesia en las Calles si è svolta il 19 dicembre. Gli organizzatori riferiscono una partecipazione in oltre 800 località.",
+          "body": [
+            "Volontari delle chiese argentine hanno offerto preghiera e dialogo negli spazi pubblici durante la giornata nazionale di evangelizzazione del 19 dicembre 2026. L’Alleanza cristiana delle chiese evangeliche della Repubblica argentina (ACIERA) ha coordinato la quarta edizione di Iglesia en las Calles.",
+            "Una chiesa partecipante di Rosario, la Iglesia de Arroyito, ha pubblicato indicazioni per la giornata. Le comunità potevano scegliere i propri luoghi d’incontro e registrare i tavoli di preghiera sul sito della campagna. L’iniziativa è stata preceduta da quindici giorni di preghiera, dal 4 al 18 dicembre.",
+            "La testata locale Ahora Chaco ha riportato 11.117 tavoli registrati il 19 dicembre. Un bilancio successivo di ACIERA, pubblicato da Evangélico Digital il 29 dicembre, ha indicato 11.233 tavoli in 806 città e località. I dati provengono dagli organizzatori e riguardano diverse fasi della rilevazione; non costituiscono verifiche indipendenti della partecipazione.",
+            "Il bilancio successivo riferisce di oltre 100.000 volontari, della partecipazione nelle province e nella capitale argentina e di adesioni dall’estero. L’iniziativa proponeva preghiera per esigenze personali, ascolto dei vicini e condivisione dell’insegnamento cristiano, secondo un approccio già descritto da CBN prima dell’evento.",
+            "La mobilitazione del 19 dicembre e il resoconto del 29 sono distinti. Le cifre descrivono la portata dichiarata della campagna, non cambiamenti duraturi di fede o benessere comunitario, che non sono stati valutati dalle fonti consultate."
+          ],
+          "editorial": "Il Vangelo va condiviso con amore e libertà, mai sotto pressione. Apprezziamo le chiese che trovano il tempo di ascoltare e pregare con i vicini. Oltre ai numeri, contano la dignità di ogni persona e l’attenzione che prosegue dopo l’evento."
+        },
+        "zh-CN": {
+          "title": "阿根廷福音派教会在公共场所开展祷告活动",
+          "summary": "Iglesia en las Calles活动于12月19日举行。主办方报告称，参与地点超过800个。",
+          "body": [
+            "2026年12月19日，阿根廷教会志愿者在全国性福音外展活动中走进公共场所，为居民提供祷告和交谈的机会。阿根廷福音派教会基督教联盟（ACIERA）协调了第四届Iglesia en las Calles活动。",
+            "参与活动的罗萨里奥Arroyito教会发布了活动指引。各教会可以自行选择见面地点，并通过活动网站登记祷告桌。活动之前，12月4日至18日安排了为期十五天的祷告。",
+            "当地媒体Ahora Chaco于12月19日报道登记祷告桌共11117处。12月29日Evangélico Digital发布的ACIERA后续统计则显示，在806个城市和地方共有11233处祷告桌。两组数据来自主办方的不同阶段报告，并非独立的参与人数核查。",
+            "后续报告称，志愿者超过10万人，阿根廷各省、首都及海外也有人参与。活动内容包括聆听居民、为个人需要祷告及分享基督教信仰；CBN在活动前也介绍了这一形式。",
+            "12月19日的活动与12月29日的报道是不同事件。上述统计反映的是主办方报告的活动覆盖范围，而非长期信仰转变或社区福祉变化；所查资料没有对此进行评估。"
+          ],
+          "editorial": "分享福音应当基于爱和自由，而非压力。我们肯定愿意倾听邻舍、与他们一同祷告的教会。比活动规模更重要的是尊重每个人的尊严，并在活动之后继续提供关怀。"
+        },
+        "ja-JP": {
+          "title": "アルゼンチンの福音派教会、公共の場で祈りの活動",
+          "summary": "12月19日にIglesia en las Callesを実施。主催者によると800を超える地域で参加があった。",
+          "body": [
+            "アルゼンチンの教会ボランティアは2026年12月19日の全国的な伝道活動で、公共の場に出向いて住民との対話や祈りの機会を設けた。アルゼンチン共和国福音派教会キリスト教同盟（ACIERA）が、第4回Iglesia en las Callesを取りまとめた。",
+            "参加教会であるロサリオのIglesia de Arroyitoは、当日の活動案内を発表した。各教会は自ら会場を選び、キャンペーンサイトに祈りのテーブルを登録できた。開催に先立ち、12月4日から18日まで15日間の祈りが設けられた。",
+            "地元メディアAhora Chacoは19日に登録されたテーブルが11,117か所と報じた。Evangélico Digitalが29日に掲載したACIERAの後続集計では、806の都市・地域で11,233か所となった。いずれも主催者の異なる段階の報告に基づく数字で、参加状況の独立監査ではない。",
+            "後続集計によると、ボランティアは10万人を超え、国内の各州や首都に加え海外からの参加もあった。住民の話を聴き、個々の悩みのために祈り、キリスト教の教えを伝える活動であり、CBNも開催前に同様の方針を紹介していた。",
+            "12月19日の活動と29日の報道は別の出来事である。数字は報告された活動規模を示すもので、信仰や地域の生活の質に長期的な変化が生じたかは、確認した資料では評価されていない。"
+          ],
+          "editorial": "福音は圧力ではなく、愛と自由の中で伝えられるべきだ。隣人に耳を傾け、ともに祈る教会の取り組みを歓迎したい。数字以上に大切なのは一人ひとりの尊厳と、行事の後も続く配慮である。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-30-us-prestonwood-ai-nativity",
+      "published_at": "2026-12-30",
+      "country": "US",
+      "category": "church",
+      "source": "The Christian Post",
+      "url": "https://www.christianpost.com/news/prestonwood-defends-ai-video-at-christmas-eve-service.html",
+      "sources": [
+        {
+          "name": "The Christian Post",
+          "url": "https://www.christianpost.com/news/prestonwood-defends-ai-video-at-christmas-eve-service.html"
+        },
+        {
+          "name": "Chron, December 28",
+          "url": "https://www.chron.com/texas/article/prestonwood-chruch-christmas-eve-22599668.php"
+        },
+        {
+          "name": "Prestonwood Baptist Church, service streaming",
+          "url": "https://prestonwood.org/media/live-streaming/"
+        },
+        {
+          "name": "Church YouTube recording linked by The Christian Post",
+          "url": "https://www.youtube.com/watch?v=b8YtPbguVfc"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Texas church responds to questions over AI imagery in Christmas Eve worship",
+          "summary": "Prestonwood Baptist Church used AI-generated Nativity illustrations on December 24. A pastor defended their use while acknowledging the need for safeguards.",
+          "body": [
+            "Prestonwood Baptist Church in Plano, Texas, showed a video depicting the birth of Jesus during its December 24, 2026, candlelight service. The presentation used artificial intelligence to generate visual imagery, according to local media and a subsequent statement reported by The Christian Post.",
+            "The Christian Post reported that Pastor Jack Graham introduced the approximately three-minute presentation after vocalist Sheila Walsh read from Matthew. The church's own website listed Christmas Eve candlelight services; the published news report also linked to a recording on Prestonwood's YouTube channel.",
+            "On December 28, Texas media reported criticism from social media users about the video's visual style and the use of AI in worship. These reports establish that criticism occurred, but online comments cannot be treated as a representative survey of the church's congregation.",
+            "In an interview published December 30, Jeremiah Johnston, a Prestonwood associate pastor, defended using the technology as an illustrative tool. He told The Christian Post that the biblical text was read as written and that AI was used for the images. He also argued that churches should develop appropriate limits for AI use.",
+            "The episode raises a distinction between presenting Scripture and creating visual interpretations of it. The reports reviewed identify neither the production software nor a detailed policy governing the church's future use of AI. The published response therefore explains the church's position on this presentation, not every possible use of the technology."
+          ],
+          "editorial": "Creative tools can help communicate biblical stories, but the message and the people receiving it should come first. We favor clear disclosure of AI imagery, careful human review for accuracy, and honest discussion when artistic choices distract from Scripture. Neither criticism of a production nor support for technology should replace charity toward one another."
+        },
+        "pt-BR": {
+          "title": "Igreja do Texas responde a questionamentos sobre imagens de IA no culto de Natal",
+          "summary": "A Prestonwood Baptist Church usou ilustrações do nascimento de Jesus geradas por IA em 24 de dezembro. Um pastor defendeu o recurso e a necessidade de limites.",
+          "body": [
+            "A Prestonwood Baptist Church, em Plano, no Texas, exibiu um vídeo sobre o nascimento de Jesus durante o culto à luz de velas de 24 de dezembro de 2026. A produção utilizou inteligência artificial na geração de imagens, segundo a imprensa local e uma declaração posterior publicada pelo The Christian Post.",
+            "O The Christian Post informou que o pastor Jack Graham apresentou o vídeo, de aproximadamente três minutos, após a cantora Sheila Walsh ler uma passagem de Mateus. O site da igreja anunciava cultos de véspera de Natal; a reportagem também incluiu um link para uma gravação no canal da Prestonwood no YouTube.",
+            "Em 28 de dezembro, veículos do Texas repercutiram críticas de usuários das redes sociais ao estilo visual do vídeo e ao uso de IA no culto. As reportagens demonstram que houve críticas, mas comentários na internet não representam necessariamente a opinião de toda a congregação.",
+            "Em entrevista publicada no dia 30, Jeremiah Johnston, pastor associado da Prestonwood, defendeu a tecnologia como recurso ilustrativo. Ele disse ao The Christian Post que o texto bíblico foi lido conforme escrito e que a IA foi usada nas imagens. Também defendeu o estabelecimento de limites adequados para o uso da tecnologia pelas igrejas.",
+            "O episódio ressalta a distinção entre apresentar as Escrituras e criar interpretações visuais do seu conteúdo. As fontes consultadas não identificam o software utilizado nem uma política detalhada para futuros usos da IA na congregação. A resposta publicada esclarece a posição da igreja sobre essa apresentação, não sobre todas as aplicações possíveis."
+          ],
+          "editorial": "Ferramentas criativas podem ajudar a comunicar histórias bíblicas, mas a mensagem e quem a recebe devem vir primeiro. Defendemos transparência sobre imagens geradas por IA, revisão humana cuidadosa e diálogo sincero quando escolhas visuais desviam a atenção das Escrituras. Nem criticar uma produção nem apoiar a tecnologia deve substituir o amor ao próximo."
+        },
+        "es-ES": {
+          "title": "Una iglesia de Texas responde a preguntas sobre imágenes de IA en el culto navideño",
+          "summary": "Prestonwood Baptist Church utilizó imágenes del nacimiento de Jesús generadas por IA el 24 de diciembre. Un pastor defendió el recurso y la necesidad de límites.",
+          "body": [
+            "Prestonwood Baptist Church, en Plano (Texas), mostró un vídeo sobre el nacimiento de Jesús durante su culto a la luz de las velas del 24 de diciembre de 2026. La producción utilizó inteligencia artificial para generar imágenes, según la prensa local y una declaración posterior publicada por The Christian Post.",
+            "The Christian Post informó de que el pastor Jack Graham presentó el vídeo, de unos tres minutos, tras la lectura de un pasaje de Mateo por la cantante Sheila Walsh. La web de la iglesia anunciaba cultos de Nochebuena; la información también enlazaba a una grabación del canal de Prestonwood en YouTube.",
+            "El 28 de diciembre, medios de Texas informaron de críticas de usuarios de redes sociales al estilo visual del vídeo y a la utilización de IA en el culto. Los artículos demuestran que hubo críticas, pero los comentarios en internet no constituyen una encuesta representativa de la congregación.",
+            "En una entrevista publicada el día 30, Jeremiah Johnston, pastor asociado de Prestonwood, defendió el uso de la tecnología como recurso ilustrativo. Dijo a The Christian Post que el texto bíblico se leyó tal como estaba escrito y que la IA se utilizó para las imágenes. También defendió el establecimiento de límites adecuados en las iglesias.",
+            "El episodio pone de relieve la diferencia entre presentar las Escrituras y elaborar interpretaciones visuales. Las fuentes consultadas no identifican el software utilizado ni una política detallada para usos futuros de la IA. La respuesta publicada explica la postura de la iglesia sobre esta presentación, no sobre todas las aplicaciones posibles."
+          ],
+          "editorial": "Las herramientas creativas pueden ayudar a comunicar historias bíblicas, pero el mensaje y las personas que lo reciben deben ser prioritarios. Defendemos la transparencia sobre imágenes de IA, la revisión humana cuidadosa y el diálogo cuando las decisiones visuales distraen de las Escrituras. Ni la crítica ni el apoyo a la tecnología deben sustituir el amor al prójimo."
+        },
+        "fr-FR": {
+          "title": "Une Église du Texas répond aux questions sur les images générées par IA lors du culte de Noël",
+          "summary": "Prestonwood Baptist Church a utilisé des illustrations de la Nativité générées par IA le 24 décembre. Un pasteur défend leur usage tout en soulignant la nécessité de limites.",
+          "body": [
+            "Prestonwood Baptist Church, à Plano au Texas, a diffusé une vidéo consacrée à la naissance de Jésus lors de son culte aux chandelles du 24 décembre 2026. La production a eu recours à l’intelligence artificielle pour créer des images, selon la presse locale et une déclaration ultérieure publiée par The Christian Post.",
+            "The Christian Post rapporte que le pasteur Jack Graham a présenté la vidéo, d’environ trois minutes, après une lecture de Matthieu par la chanteuse Sheila Walsh. Le site de l’Église annonçait des cultes de la veille de Noël; l’article renvoie aussi à un enregistrement sur la chaîne YouTube de Prestonwood.",
+            "Le 28 décembre, des médias texans ont relayé les critiques d’internautes concernant le style des images et l’usage de l’IA pendant le culte. Ces articles attestent l’existence de critiques, mais les commentaires en ligne ne constituent pas un sondage représentatif de l’assemblée.",
+            "Dans un entretien publié le 30 décembre, Jeremiah Johnston, pasteur associé de Prestonwood, a défendu la technologie comme moyen d’illustration. Il a affirmé à The Christian Post que le texte biblique avait été lu tel qu’il était écrit et que l’IA avait servi aux images. Il a également plaidé pour la définition de limites adaptées dans les Églises.",
+            "L’épisode souligne la distinction entre la présentation des Écritures et leur interprétation visuelle. Les sources consultées ne précisent ni le logiciel utilisé ni une politique détaillée pour les futurs usages de l’IA. La réponse publiée expose donc la position de l’Église sur cette présentation, non sur toutes les applications possibles."
+          ],
+          "editorial": "Les outils créatifs peuvent aider à communiquer les récits bibliques, mais le message et ses destinataires doivent rester prioritaires. Nous privilégions la transparence sur les images générées par IA, une révision humaine attentive et un dialogue honnête lorsqu’un choix visuel détourne l’attention des Écritures. L’amour du prochain doit primer sur les désaccords techniques."
+        },
+        "de-DE": {
+          "title": "Gemeinde in Texas reagiert auf Fragen zu KI-Bildern im Weihnachtsgottesdienst",
+          "summary": "Prestonwood Baptist Church nutzte am 24. Dezember KI-generierte Darstellungen der Geburt Jesu. Ein Pastor verteidigte den Einsatz und forderte angemessene Grenzen.",
+          "body": [
+            "Die Prestonwood Baptist Church in Plano, Texas, zeigte im Heiligabendgottesdienst bei Kerzenlicht am 24. Dezember 2026 ein Video über die Geburt Jesu. Für die Bilder wurde laut lokalen Medien und einer späteren Stellungnahme in The Christian Post künstliche Intelligenz eingesetzt.",
+            "The Christian Post berichtete, dass Pastor Jack Graham den etwa dreiminütigen Film nach einer Lesung aus dem Matthäusevangelium durch Sängerin Sheila Walsh vorstellte. Die Gemeindewebsite kündigte Heiligabendgottesdienste an; der Artikel verlinkte außerdem eine Aufzeichnung auf dem YouTube-Kanal der Gemeinde.",
+            "Am 28. Dezember berichteten texanische Medien über Kritik von Social-Media-Nutzern am Bildstil und am KI-Einsatz im Gottesdienst. Diese Berichte belegen, dass es Kritik gab. Kommentare im Internet sind aber keine repräsentative Befragung der Gemeinde.",
+            "In einem am 30. Dezember erschienenen Interview verteidigte der Prestonwood-Pastor Jeremiah Johnston die Technologie als Mittel zur Illustration. Er erklärte gegenüber The Christian Post, der biblische Text sei unverändert gelesen worden und KI für die Bilder verwendet worden. Zudem sprach er sich für angemessene Grenzen des KI-Einsatzes in Kirchen aus.",
+            "Der Vorgang verdeutlicht den Unterschied zwischen der Wiedergabe der Heiligen Schrift und ihrer visuellen Interpretation. Die ausgewerteten Quellen nennen weder die verwendete Software noch eine detaillierte Richtlinie für künftige KI-Anwendungen. Die Stellungnahme erklärt daher die Haltung der Gemeinde zu dieser Präsentation, nicht zu allen denkbaren Anwendungen."
+          ],
+          "editorial": "Kreative Werkzeuge können helfen, biblische Geschichten zu vermitteln, doch Botschaft und Menschen sollten im Mittelpunkt stehen. Wir befürworten klare Kennzeichnung von KI-Bildern, sorgfältige menschliche Prüfung und offenen Austausch, wenn Bilder von der Schrift ablenken. Technische Meinungsverschiedenheiten dürfen Nächstenliebe nicht verdrängen."
+        },
+        "it-IT": {
+          "title": "Una chiesa del Texas risponde alle domande sulle immagini generate dall’IA nel culto natalizio",
+          "summary": "Prestonwood Baptist Church ha utilizzato immagini della Natività generate dall’IA il 24 dicembre. Un pastore ha difeso l’impiego del mezzo e la necessità di limiti.",
+          "body": [
+            "La Prestonwood Baptist Church di Plano, in Texas, ha proiettato un video sulla nascita di Gesù durante il culto a lume di candela del 24 dicembre 2026. La produzione ha utilizzato l’intelligenza artificiale per le immagini, secondo la stampa locale e una successiva dichiarazione pubblicata da The Christian Post.",
+            "The Christian Post ha riferito che il pastore Jack Graham ha presentato il video, di circa tre minuti, dopo la lettura di un passo di Matteo da parte della cantante Sheila Walsh. Il sito della chiesa annunciava culti della vigilia di Natale; l’articolo rimandava anche a una registrazione sul canale YouTube di Prestonwood.",
+            "Il 28 dicembre alcuni media texani hanno riportato critiche di utenti dei social network allo stile visivo del filmato e all’impiego dell’IA durante il culto. Questi articoli attestano l’esistenza delle critiche, ma i commenti online non rappresentano un sondaggio della congregazione.",
+            "In un’intervista pubblicata il 30 dicembre, Jeremiah Johnston, pastore associato di Prestonwood, ha difeso l’uso della tecnologia come strumento illustrativo. Ha spiegato a The Christian Post che il testo biblico era stato letto come scritto e che l’IA era stata utilizzata per le immagini. Ha inoltre sostenuto la necessità di limiti adeguati nelle chiese.",
+            "L’episodio evidenzia la differenza tra presentare le Scritture e crearne interpretazioni visive. Le fonti consultate non identificano il software utilizzato né una politica dettagliata per futuri usi dell’IA. La risposta pubblicata chiarisce dunque la posizione della chiesa su questa presentazione, non su tutte le applicazioni possibili."
+          ],
+          "editorial": "Gli strumenti creativi possono aiutare a comunicare le storie bibliche, ma il messaggio e chi lo riceve devono avere la priorità. Auspichiamo trasparenza sulle immagini generate dall’IA, attenta revisione umana e dialogo quando le scelte artistiche distraggono dalle Scritture. Nessuna divergenza tecnica dovrebbe sostituire l’amore per il prossimo."
+        },
+        "zh-CN": {
+          "title": "美国得州教会回应圣诞前夕礼拜使用AI图像的质疑",
+          "summary": "Prestonwood浸信会12月24日使用AI生成的耶稣降生图像。一名牧师为此作出回应，并强调需要适当的使用界限。",
+          "body": [
+            "美国得州普莱诺的Prestonwood浸信会于2026年12月24日烛光礼拜期间播放了一段描绘耶稣降生的视频。据当地媒体及The Christian Post随后刊发的教会人士回应，制作过程使用了人工智能生成图像。",
+            "The Christian Post报道，歌手Sheila Walsh朗读《马太福音》经文后，牧师Jack Graham介绍了这段约三分钟的视频。教会官网列有圣诞前夕烛光礼拜的安排；相关新闻也提供了教会YouTube频道录像的链接。",
+            "12月28日，得州媒体报道了一些社交媒体用户对画面风格以及礼拜中使用AI的批评。这些报道证实批评声确实存在，但网络评论不能被视为对整个会众意见的代表性调查。",
+            "在12月30日刊发的采访中，Prestonwood副牧师Jeremiah Johnston为将技术作为辅助说明工具的做法辩护。他告诉The Christian Post，经文依照原有文字朗读，人工智能用于生成图像。他同时主张教会需要为AI的使用设立适当界限。",
+            "此事凸显了传达圣经经文与创作视觉诠释之间的区别。所查资料未说明具体制作软件，也没有提供该教会未来使用AI的详细政策。因此，公开回应所阐明的是教会对这一次展示的立场，而不是对所有可能应用的评价。"
+          ],
+          "editorial": "创意工具可以帮助传达圣经故事，但信息本身以及接受信息的人应该放在首位。我们支持清楚标明AI生成的图像、由人认真核查内容，并在艺术选择分散人们对经文的注意力时坦诚交流。对技术的支持或批评都不应取代彼此相爱。"
+        },
+        "ja-JP": {
+          "title": "米テキサス州の教会、クリスマス礼拝のAI画像使用に関する疑問に回答",
+          "summary": "Prestonwood Baptist Churchは12月24日にAI生成の降誕場面を上映。牧師は使用を擁護しつつ適切な制限の必要性を訴えた。",
+          "body": [
+            "米テキサス州プレイノのPrestonwood Baptist Churchは2026年12月24日のろうそくをともす礼拝で、イエスの誕生を描いた動画を上映した。地元メディアとThe Christian Postが後日掲載した教会関係者の説明によると、画像の制作には人工知能が使われた。",
+            "The Christian Postによると、歌手のSheila Walshがマタイによる福音書を朗読した後、Jack Graham牧師が約3分の動画を紹介した。教会公式サイトにはクリスマスイブの礼拝予定が掲載されており、同紙の記事は教会のYouTubeチャンネルにある録画にもリンクしている。",
+            "12月28日、テキサス州のメディアは、動画の表現や礼拝でのAI使用に対するSNS利用者の批判を報じた。批判が存在したことは確認できるが、ネット上のコメントは会衆全体の意見を代表する調査ではない。",
+            "12月30日に掲載されたインタビューで、教会の副牧師Jeremiah Johnston氏は、説明を補う手段として技術を使用したことを擁護した。同氏はThe Christian Postに、聖書の言葉はそのまま朗読され、AIは画像に使われたと説明した。また、教会でのAI利用には適切な制限が必要だとの考えを示した。",
+            "この出来事は聖書の言葉を伝えることと、映像によって解釈することの違いを浮き彫りにした。確認した資料には制作ソフトウェアや今後の利用に関する詳細な方針は示されていない。教会の回答は今回の上映に対する見解を説明するもので、あらゆる用途についてのものではない。"
+          ],
+          "editorial": "創作ツールは聖書の物語を伝える助けになり得るが、メッセージと受け取る人々を第一にすべきだ。AI画像の明示、人の目による丁寧な確認、映像が聖書から注意をそらす場合の率直な対話を大切にしたい。技術をめぐる賛否が隣人への愛に取って代わってはならない。"
+        }
+      }
+    },
     {
       "id": "2026-12-30-ir-pastor-davoudi",
       "published_at": "2026-12-30",
@@ -131,6 +383,138 @@
             "現在の所在、弁護士の援助を受けられるかどうか、報じられた拘束の具体的理由が差し迫った問題である。推測ではなく信頼できる証拠に基づく回答が必要だ。検証可能な進展があれば、本記事を更新する。"
           ],
           "editorial": "Grace Districtは、平和的な信仰の実践が犯罪として扱われるべきではないと考える。特定の国民全体や他の宗教への敵意をあおることなく、牧師と正義のために祈りたい。ヘブライ人への手紙13章3節が教えるように、捕らわれている人を覚えることは、人間の尊厳と真実を守ることでもある。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-gb-canterbury-solidarity",
+      "published_at": "2026-12-29",
+      "country": "GB",
+      "category": "religious-freedom",
+      "source": "Archbishop of Canterbury / The Tablet",
+      "url": "https://www.archbishopofcanterbury.org/speeches/sermon-archbishop-canterbury-martyrdom-st-thomas-becket-memorial-service",
+      "sources": [
+        {
+          "name": "Archbishop of Canterbury — official sermon",
+          "url": "https://www.archbishopofcanterbury.org/speeches/sermon-archbishop-canterbury-martyrdom-st-thomas-becket-memorial-service"
+        },
+        {
+          "name": "The Tablet",
+          "url": "https://www.thetablet.co.uk/news/solidarity-with-persecuted-christians-means-overcoming-our-divisions-says-archbishop-mullally/"
+        },
+        {
+          "name": "The Independent",
+          "url": "https://www.the-independent.com/news/uk/home-news/christianity-persecution-archbishop-of-canterbury-b3109775.html"
+        },
+        {
+          "name": "OHCHR — ICCPR, article 18",
+          "url": "https://2covenants.ohchr.org/About-ICCPR.html"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Canterbury archbishop calls churches to stand with persecuted Christians",
+          "summary": "Sarah Mullally used a memorial service in Canterbury on December 29 to call for practical solidarity with persecuted believers and protection of religious freedom for everyone.",
+          "body": [
+            "On December 29, Archbishop of Canterbury Sarah Mullally addressed the annual memorial service for Thomas Becket at Canterbury Cathedral. Her message turned attention from the historic commemoration to living communities whose ability to worship safely is threatened. The archbishop's office published her address, and British news outlets independently reported the appeal.",
+            "She pointed to the difficulties faced by Christians in Mozambique, Nigeria and the Middle East, among other regions. Drawing on her visits to Mozambique, Mullally expressed solidarity with churches there and called for protection and justice. Her assessment of the severity of persecution was presented as part of a sermon, rather than a newly released statistical investigation.",
+            "The service had particular significance because Becket's death in 1170 is part of Canterbury's history. Mullally also recalled a visit to a Roman church memorializing Christians from different traditions who died for their faith. She used those examples to challenge divisions between Christian communities.",
+            "Freedom of religion was central to her appeal. Article 18 of the International Covenant on Civil and Political Rights protects the freedom to hold or adopt a religion or belief and to manifest it individually or together with others. It also protects people against coercion in matters of conscience.",
+            "Mullally urged churches not only to pray but also to hear the experiences of persecuted believers and use their influence responsibly. Her message encompassed people of other convictions as well. This makes the question broader than the defense of any particular denomination.",
+            "The speech does not establish new facts about individual incidents, and it announces no specific relief program. Its immediate significance is a public call for churches to cooperate, advocate for the protection of people at risk, and recognize that religious liberty is a shared right."
+          ],
+          "editorial": "Our faith calls us to remember those who suffer and to respond with compassion and truth (Hebrews 13:3). Let churches pray, support reliable relief work, and speak against persecution without treating whole communities as enemies. Justice and love belong together."
+        },
+        "pt-BR": {
+          "title": "Arcebispa de Canterbury convoca igrejas a apoiar cristãos perseguidos",
+          "summary": "Sarah Mullally pediu solidariedade prática aos fiéis perseguidos e proteção da liberdade religiosa de todos durante uma celebração em Canterbury, em 29 de dezembro.",
+          "body": [
+            "Em 29 de dezembro, a arcebispa de Canterbury, Sarah Mullally, participou da celebração anual em memória de Thomas Becket na Catedral de Canterbury. Sua mensagem voltou a atenção da memória histórica para comunidades que hoje encontram dificuldades para exercer a fé em segurança. O gabinete da arcebispa publicou o discurso, também noticiado por veículos britânicos independentes.",
+            "Ela abordou a situação de cristãos em Moçambique, na Nigéria e no Oriente Médio, entre outras regiões. Com base nas visitas que fez a Moçambique, Mullally manifestou solidariedade às igrejas do país e pediu proteção e justiça. Sua avaliação da gravidade da perseguição integra um sermão, não um novo levantamento estatístico.",
+            "A celebração tem significado especial porque a morte de Becket, em 1170, faz parte da história de Canterbury. Mullally lembrou ainda uma visita a uma igreja em Roma dedicada à memória de cristãos de diferentes tradições que morreram por sua fé. A partir desses exemplos, questionou as divisões entre comunidades cristãs.",
+            "A liberdade religiosa esteve no centro do apelo. O artigo 18 do Pacto Internacional sobre Direitos Civis e Políticos protege a liberdade de ter ou adotar uma religião ou crença e manifestá-la individual ou coletivamente. Ele também protege as pessoas contra a coerção em questões de consciência.",
+            "Mullally incentivou as igrejas não apenas a orar, mas a ouvir os relatos daqueles que sofrem perseguição e a usar sua influência com responsabilidade. Sua mensagem abrangeu também pessoas de outras convicções. A questão, portanto, ultrapassa a defesa de uma denominação específica.",
+            "O discurso não estabelece novos fatos sobre episódios individuais nem anuncia um programa específico de assistência. Sua relevância imediata está no apelo público à cooperação das igrejas, à proteção das pessoas ameaçadas e ao reconhecimento da liberdade religiosa como um direito compartilhado."
+          ],
+          "editorial": "Nossa fé nos chama a lembrar dos que sofrem e agir com compaixão e verdade (Hebreus 13:3). Que as igrejas orem, apoiem iniciativas confiáveis de assistência e denunciem a perseguição sem transformar comunidades inteiras em inimigas. Justiça e amor caminham juntos."
+        },
+        "es-ES": {
+          "title": "La arzobispa de Canterbury llama a apoyar a los cristianos perseguidos",
+          "summary": "Sarah Mullally pidió solidaridad efectiva con los creyentes perseguidos y protección de la libertad religiosa para todos en una celebración el 29 de diciembre.",
+          "body": [
+            "El 29 de diciembre, la arzobispa de Canterbury, Sarah Mullally, intervino en la celebración anual en memoria de Thomas Becket en la catedral de Canterbury. Su mensaje desplazó la atención del recuerdo histórico hacia las comunidades que hoy no pueden practicar su fe con seguridad. Su oficina publicó el discurso, también recogido por medios británicos independientes.",
+            "Mencionó las dificultades de los cristianos en Mozambique, Nigeria y Oriente Medio, entre otras regiones. A partir de sus visitas a Mozambique expresó solidaridad con las iglesias del país y reclamó protección y justicia. Su valoración de la gravedad de la persecución formó parte de un sermón, no de un nuevo estudio estadístico.",
+            "La celebración tiene un significado especial porque la muerte de Becket en 1170 es parte de la historia de Canterbury. Mullally recordó asimismo una visita a una iglesia romana dedicada a cristianos de distintas tradiciones que murieron por su fe. Con esos ejemplos cuestionó las divisiones entre las comunidades cristianas.",
+            "La libertad religiosa fue el centro de su llamamiento. El artículo 18 del Pacto Internacional de Derechos Civiles y Políticos protege la libertad de tener o adoptar una religión o creencia y manifestarla individual o colectivamente. También protege frente a la coacción en cuestiones de conciencia.",
+            "Mullally animó a las iglesias no solo a rezar, sino a escuchar las experiencias de los creyentes perseguidos y ejercer su influencia con responsabilidad. Extendió su mensaje a personas de otras convicciones. Por tanto, el asunto supera la defensa de una denominación concreta.",
+            "El discurso no aporta hechos nuevos sobre incidentes particulares ni anuncia un programa de ayuda específico. Su relevancia inmediata es el llamamiento público a la cooperación entre iglesias, la protección de quienes están en riesgo y el reconocimiento de la libertad religiosa como derecho compartido."
+          ],
+          "editorial": "La fe nos llama a recordar a quienes sufren y actuar con compasión y verdad (Hebreos 13:3). Oremos, apoyemos iniciativas de ayuda fiables y denunciemos la persecución sin convertir a comunidades enteras en enemigas. Justicia y amor van unidos."
+        },
+        "fr-FR": {
+          "title": "L’archevêque de Cantorbéry appelle à soutenir les chrétiens persécutés",
+          "summary": "Sarah Mullally a demandé une solidarité concrète envers les croyants persécutés et la défense de la liberté religieuse de tous lors d’une célébration le 29 décembre.",
+          "body": [
+            "Le 29 décembre, Sarah Mullally, archevêque de Cantorbéry, a pris la parole lors de la cérémonie annuelle en mémoire de Thomas Becket à la cathédrale. Son message a relié la commémoration historique à la situation des communautés qui ne peuvent aujourd’hui pratiquer leur foi en sécurité. Son bureau a publié le discours, également rapporté par des médias britanniques indépendants.",
+            "Elle a évoqué les difficultés des chrétiens au Mozambique, au Nigeria et au Moyen-Orient, notamment. Forte de ses visites au Mozambique, elle a exprimé sa solidarité avec les Églises du pays et demandé justice et protection. Son appréciation de la gravité des persécutions relève d’un sermon, non d’une nouvelle enquête statistique.",
+            "La cérémonie revêt une signification particulière puisque la mort de Becket en 1170 fait partie de l’histoire de Cantorbéry. Mullally a également rappelé sa visite à une église romaine dédiée à la mémoire de chrétiens de diverses traditions morts pour leur foi. Elle s’est appuyée sur ces exemples pour interroger les divisions entre communautés chrétiennes.",
+            "La liberté religieuse est au cœur de son appel. L’article 18 du Pacte international relatif aux droits civils et politiques protège la liberté d’avoir ou d’adopter une religion ou une conviction et de la manifester seul ou en groupe. Il protège aussi contre la contrainte en matière de conscience.",
+            "Mullally a encouragé les Églises à prier, mais aussi à écouter les croyants persécutés et à exercer leur influence de manière responsable. Son message concernait également les personnes ayant d’autres convictions. L’enjeu dépasse donc la défense d’une confession particulière.",
+            "Le discours n’établit pas de nouveaux faits sur des incidents individuels et n’annonce aucun programme d’aide précis. Il constitue avant tout un appel public à la coopération des Églises, à la protection des personnes menacées et à la reconnaissance de la liberté religieuse comme droit commun."
+          ],
+          "editorial": "Notre foi nous invite à nous souvenir de ceux qui souffrent et à agir avec compassion et vérité (Hébreux 13:3). Prions, soutenons les initiatives d’aide fiables et dénonçons les persécutions sans faire de communautés entières des ennemies. Justice et amour vont de pair."
+        },
+        "de-DE": {
+          "title": "Erzbischöfin von Canterbury ruft zur Solidarität mit verfolgten Christen auf",
+          "summary": "Sarah Mullally forderte am 29. Dezember konkrete Unterstützung für verfolgte Gläubige und den Schutz der Religionsfreiheit für alle.",
+          "body": [
+            "Am 29. Dezember sprach die Erzbischöfin von Canterbury, Sarah Mullally, beim jährlichen Gedenkgottesdienst für Thomas Becket in der Kathedrale von Canterbury. Sie lenkte den Blick vom historischen Gedenken auf Gemeinschaften, deren sichere Religionsausübung heute bedroht ist. Ihr Büro veröffentlichte die Ansprache, über die auch unabhängige britische Medien berichteten.",
+            "Sie verwies unter anderem auf die schwierige Lage von Christen in Mosambik, Nigeria und im Nahen Osten. Aufgrund ihrer Besuche in Mosambik bekundete sie ihre Solidarität mit den dortigen Kirchen und forderte Schutz und Gerechtigkeit. Ihre Einschätzung zur Schwere der Verfolgung war Teil einer Predigt, keine neue statistische Untersuchung.",
+            "Der Gottesdienst hat besondere Bedeutung, weil der Tod Beckets im Jahr 1170 zur Geschichte Canterburys gehört. Mullally erinnerte außerdem an ihren Besuch einer römischen Kirche, die Christen verschiedener Traditionen gedenkt, die wegen ihres Glaubens starben. Sie nahm diese Beispiele zum Anlass, Trennungen zwischen christlichen Gemeinschaften zu hinterfragen.",
+            "Religionsfreiheit steht im Zentrum ihres Appells. Artikel 18 des Internationalen Pakts über bürgerliche und politische Rechte schützt die Freiheit, eine Religion oder Überzeugung zu haben oder anzunehmen und sie allein oder gemeinsam auszuüben. Er schützt auch vor Zwang in Gewissensfragen.",
+            "Mullally ermutigte die Kirchen, nicht nur zu beten, sondern verfolgten Gläubigen zuzuhören und ihren Einfluss verantwortungsvoll einzusetzen. Ihre Botschaft galt auch Menschen anderer Überzeugungen. Die Frage reicht somit über den Schutz einer einzelnen Konfession hinaus.",
+            "Die Ansprache liefert keine neuen Erkenntnisse über einzelne Vorfälle und kündigt kein konkretes Hilfsprogramm an. Ihre unmittelbare Bedeutung liegt im öffentlichen Aufruf zur Zusammenarbeit der Kirchen, zum Schutz gefährdeter Menschen und zur Anerkennung der Religionsfreiheit als gemeinsames Recht."
+          ],
+          "editorial": "Unser Glaube ruft uns dazu auf, an Leidende zu denken und mit Mitgefühl und Wahrhaftigkeit zu handeln (Hebräer 13,3). Beten wir, unterstützen wir verlässliche Hilfsarbeit und wenden wir uns gegen Verfolgung, ohne ganze Gemeinschaften zu Feinden zu erklären. Gerechtigkeit und Liebe gehören zusammen."
+        },
+        "it-IT": {
+          "title": "L’arcivescova di Canterbury invita a sostenere i cristiani perseguitati",
+          "summary": "Sarah Mullally ha chiesto solidarietà concreta verso i credenti perseguitati e tutela della libertà religiosa per tutti durante una celebrazione del 29 dicembre.",
+          "body": [
+            "Il 29 dicembre Sarah Mullally, arcivescova di Canterbury, è intervenuta alla celebrazione annuale in memoria di Thomas Becket nella cattedrale di Canterbury. Il suo messaggio ha collegato la commemorazione storica alle comunità che oggi non possono professare la fede in sicurezza. Il suo ufficio ha pubblicato il discorso, ripreso anche da media britannici indipendenti.",
+            "Ha ricordato le difficoltà dei cristiani in Mozambico, Nigeria e Medio Oriente, tra altre regioni. Richiamando le visite in Mozambico, ha espresso solidarietà alle chiese del paese e chiesto protezione e giustizia. La sua valutazione della gravità delle persecuzioni appartiene a un sermone, non a una nuova indagine statistica.",
+            "La celebrazione ha un significato particolare perché la morte di Becket nel 1170 fa parte della storia di Canterbury. Mullally ha ricordato anche una visita a una chiesa romana dedicata a cristiani di tradizioni diverse morti per la loro fede. Ha usato questi esempi per interrogare le divisioni tra le comunità cristiane.",
+            "La libertà religiosa è al centro del suo appello. L’articolo 18 del Patto internazionale sui diritti civili e politici tutela la libertà di avere o adottare una religione o convinzione e manifestarla individualmente o insieme ad altri. Tutela inoltre le persone dalla coercizione in materia di coscienza.",
+            "Mullally ha incoraggiato le chiese a pregare, ma anche ad ascoltare le esperienze dei credenti perseguitati e usare responsabilmente la propria influenza. Il messaggio comprendeva anche le persone di altre convinzioni. La questione va quindi oltre la difesa di una singola confessione.",
+            "Il discorso non stabilisce nuovi fatti sui singoli episodi e non annuncia un programma specifico di assistenza. La sua rilevanza immediata risiede nell’appello pubblico alla cooperazione delle chiese, alla protezione di chi è in pericolo e al riconoscimento della libertà religiosa come diritto condiviso."
+          ],
+          "editorial": "La fede ci chiama a ricordare chi soffre e ad agire con compassione e verità (Ebrei 13:3). Preghiamo, sosteniamo iniziative di assistenza affidabili e denunciamo le persecuzioni senza trasformare intere comunità in nemiche. Giustizia e amore vanno insieme."
+        },
+        "zh-CN": {
+          "title": "坎特伯雷大主教呼吁教会支持受迫害的基督徒",
+          "summary": "12月29日，莎拉·马拉利在纪念仪式上呼吁切实支持受迫害的信徒，并保护所有人的宗教自由。",
+          "body": [
+            "12月29日，坎特伯雷大主教莎拉·马拉利在坎特伯雷大教堂一年一度的托马斯·贝克特纪念礼拜上发表讲话。她将目光从历史纪念转向今天难以安全实践信仰的群体。大主教办公室公布了讲话全文，英国独立媒体也报道了这一呼吁。",
+            "她特别提到莫桑比克、尼日利亚和中东等地区基督徒面临的困境。结合自己曾访问莫桑比克的经历，马拉利向该国教会表达支持，并呼吁保护与公正。她对迫害严重程度的判断来自此次讲道，而非一份新的统计调查。",
+            "这场礼拜具有特殊意义，因为贝克特于1170年去世是坎特伯雷历史的一部分。马拉利还回忆了访问罗马一座纪念不同传统中为信仰而死的基督徒的教堂。她以这些例子反思基督徒群体之间的分裂。",
+            "宗教自由是其呼吁的核心。《公民权利和政治权利国际公约》第18条保护个人持有或选择宗教和信仰，以及独自或与他人共同实践信仰的自由。该条亦保护人们免遭违背良心的强迫。",
+            "马拉利鼓励教会不仅祷告，还要聆听受迫害信徒的经历，并负责任地运用自身影响力。她的信息也涵盖持有其他信念的人。因此，这一问题超越了对某个特定教派的保护。",
+            "此次讲话并未提供个别事件的新事实，也没有宣布具体援助计划。其直接意义在于公开呼吁教会合作、保护受到威胁的人，并承认宗教自由是共同的权利。"
+          ],
+          "editorial": "信仰呼唤我们记念受苦的人，以怜悯和真实付诸行动（希伯来书13:3）。让我们祷告，支持可靠的援助工作，反对迫害，同时不把整个群体视为敌人。公义与慈爱不可分离。"
+        },
+        "ja-JP": {
+          "title": "カンタベリー大主教、迫害されるキリスト者への連帯を呼びかけ",
+          "summary": "サラ・マラリー大主教は12月29日の記念礼拝で、迫害される信者への具体的な支援と、すべての人の信教の自由の擁護を求めた。",
+          "body": [
+            "12月29日、カンタベリー大主教サラ・マラリーは、カンタベリー大聖堂で毎年行われるトマス・ベケットの記念礼拝で説教した。歴史をしのぶだけでなく、現在、安全に信仰を実践できない共同体に目を向けるよう促した。大主教の事務所が説教を公表し、英国の独立した報道機関も伝えた。",
+            "マラリーはモザンビーク、ナイジェリア、中東などのキリスト者が直面する困難に言及した。モザンビーク訪問の経験を踏まえ、現地の教会への連帯を表明し、保護と公正を求めた。迫害の深刻さについての評価は説教の一部であり、新たな統計調査の発表ではない。",
+            "1170年のベケットの死はカンタベリーの歴史の一部であり、この礼拝には特別な意味がある。マラリーは、さまざまな教会の伝統に属し、信仰のために亡くなった人々を記念するローマの教会を訪れたことにも触れた。これらの事例を通じ、キリスト教共同体の分断を見直すよう促した。",
+            "信教の自由は呼びかけの中心にある。市民的及び政治的権利に関する国際規約第18条は、宗教や信念を持ち、選び、個人でも他者と共同でも表明する自由を保護している。良心に関する強制からの保護も含まれる。",
+            "マラリーは、教会が祈るだけでなく、迫害された信者の経験に耳を傾け、影響力を責任をもって用いるよう励ました。その呼びかけは他の信念を持つ人々にも及んでおり、特定の教派の擁護を超えるものである。",
+            "今回の説教は個別の事件に関する新事実を示したものではなく、具体的な支援計画も発表していない。その意義は、教会の協力、危険にさらされる人々の保護、信教の自由を共通の権利として認めることへの公の呼びかけにある。"
+          ],
+          "editorial": "信仰は苦しむ人々を覚え、思いやりと真実をもって行動するよう私たちを招く（ヘブライ人への手紙13章3節）。祈り、信頼できる支援活動を支え、共同体全体を敵とみなすことなく迫害に反対しよう。正義と愛は共にある。"
         }
       }
     },
@@ -683,6 +1067,262 @@
       }
     },
     {
+      "id": "2026-12-29-ve-churches-earthquake-recovery",
+      "published_at": "2026-12-29",
+      "country": "VE",
+      "category": "humanitarian",
+      "source": "Evangelical Focus",
+      "url": "https://evangelicalfocus.com/world/36896/six-months-after-the-earthquakes-in-venezuela-local-churches-are-playing-a-vital-role",
+      "sources": [
+        {
+          "name": "Evangelical Focus",
+          "url": "https://evangelicalfocus.com/world/36896/six-months-after-the-earthquakes-in-venezuela-local-churches-are-playing-a-vital-role"
+        },
+        {
+          "name": "The Irish Catholic",
+          "url": "https://www.irishcatholic.com/christmas-in-the-rubble-comfort-faith-and-hope-six-months-after-devastating-earthquake-in-venezuela/"
+        },
+        {
+          "name": "BBC Mundo via El Deber",
+          "url": "https://eldeber.com.bo/bbc/quiza-celebremos-estamos-vivos-navidad-guaira-zona-devastada-dos-terremotos-venezuela_1798118335"
+        },
+        {
+          "name": "Protestante Digital",
+          "url": "https://protestantedigital.com/espana/72244/alianza-solidaria-informa-sobre-la-emergencia-en-venezuela-y-prepara-un-acompanamiento-a-largo-plazo"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Venezuelan churches support families through the long recovery from earthquakes",
+          "summary": "Six months after the June earthquakes, Christian organisations in La Guaira and neighbouring areas report continuing work to help people recover housing, health and educational stability.",
+          "body": [
+            "For families in northern Venezuela, Christmas came six months after two earthquakes that damaged communities on June 24. An article published by Evangelical Focus on December 29 describes how churches and humanitarian partners are shifting from emergency assistance toward a longer recovery, particularly in La Guaira and Colonia Tovar.",
+            "The crisis has not ended simply because buildings are being repaired. Rosa Camargo, interviewed about the work of Alianza Solidaria and the Doulos Foundation, identifies insecure accommodation and disruptions in schooling, water supply and household incomes as continuing difficulties. BBC Mundo separately described the impact of the earthquakes on Christmas celebrations in La Guaira.",
+            "A local example is Ararat International Ministry, a church in La Guaira. On December 24, The Irish Catholic carried an account of its work, identifying a pharmacy operating within the church to serve earthquake-affected households. The report quotes pastor Alexis Paz Pirela on the need for mutual support during the anniversary of the disaster.",
+            "Alianza Solidaria, associated with the Spanish Evangelical Alliance, and its local partner Doulos are working with 16 congregations in the two areas, according to Camargo. They have trained volunteers to identify vulnerable households, help children safely and distribute supplies responsibly. The organisations also report providing school materials, nutritious food and water purification systems.",
+            "Recovery includes emotional as well as physical needs. Camargo reports that more than 600 adults and 350 children are participating in the organisations' support groups. These are programme figures reported by the relief partners, not independently audited totals for everyone affected by the disaster.",
+            "The next priorities described in the interview include community and household vegetable gardens and continuing nutritional support for displaced children. Long-term housing and restoration of livelihoods remain unresolved needs. The cited reports do not provide a comprehensive timetable for the recovery of every neighbourhood."
+          ],
+          "editorial": "Disaster recovery is often measured in rebuilt walls, yet stability, dignity and the wellbeing of children are equally important. The church can contribute through practical service that reaches vulnerable people regardless of belief, alongside qualified humanitarian partners. Generosity is most useful when it continues after the headlines fade."
+        },
+        "pt-BR": {
+          "title": "Igrejas venezuelanas mantêm assistência às famílias após os terremotos",
+          "summary": "Seis meses depois dos terremotos de junho, organizações cristãs de La Guaira e regiões vizinhas relatam esforços contínuos para recuperar condições de moradia, saúde e educação.",
+          "body": [
+            "Para famílias do norte da Venezuela, o Natal marcou seis meses desde os dois terremotos que atingiram comunidades em 24 de junho. Em reportagem publicada em 29 de dezembro, o Evangelical Focus descreve como igrejas e organizações humanitárias passaram do socorro emergencial para um trabalho de recuperação prolongada, especialmente em La Guaira e Colonia Tovar.",
+            "A crise não terminou com o início da reconstrução dos imóveis. Rosa Camargo, entrevistada sobre a atuação da Alianza Solidaria e da Fundação Doulos, aponta a precariedade das moradias e dificuldades relacionadas à educação, ao abastecimento de água e à renda das famílias. A BBC Mundo também retratou os impactos dos terremotos nas celebrações natalinas em La Guaira.",
+            "Um exemplo local é o Ministério Internacional Ararat, igreja instalada em La Guaira. Em 24 de dezembro, o jornal The Irish Catholic publicou uma reportagem sobre sua atuação, registrando o funcionamento de uma farmácia no interior da igreja para atender famílias afetadas pelos terremotos. O pastor Alexis Paz Pirela destacou a importância do apoio mútuo naquele período.",
+            "A Alianza Solidaria, ligada à Aliança Evangélica Espanhola, e a parceira local Doulos trabalham com 16 congregações nas duas regiões, segundo Camargo. A capacitação inclui identificação de famílias vulneráveis, proteção de crianças e distribuição responsável de recursos. As organizações relatam também o fornecimento de materiais escolares, alimentos nutritivos e sistemas de purificação de água.",
+            "A recuperação envolve necessidades emocionais além das materiais. Camargo informa que mais de 600 adultos e 350 crianças participam dos grupos de apoio mantidos pelas organizações. Esses números são relatados pelas entidades responsáveis pelo programa, não um balanço independente de todas as pessoas afetadas pelo desastre.",
+            "A etapa seguinte, conforme a entrevista, inclui projetos de hortas comunitárias e domésticas e continuidade do apoio nutricional às crianças deslocadas. Moradia permanente e recuperação da renda familiar ainda são questões em aberto. As fontes não apresentam um prazo abrangente para a recuperação de todos os bairros atingidos."
+          ],
+          "editorial": "Depois de uma tragédia, reconstruir paredes é apenas parte do caminho. A dignidade, o sustento e a segurança emocional das famílias também merecem atenção. A igreja pode servir pessoas vulneráveis independentemente de sua crença, em colaboração com equipes qualificadas. A solidariedade faz diferença quando permanece depois que as manchetes desaparecem."
+        },
+        "es-ES": {
+          "title": "Iglesias venezolanas acompañan a las familias en la recuperación tras los terremotos",
+          "summary": "Seis meses después de los seísmos de junio, congregaciones y organizaciones humanitarias siguen prestando apoyo.",
+          "body": [
+            "Los dos terremotos del 24 de junio marcaron la Navidad de las familias del norte venezolano. Evangelical Focus publicó el 29 de diciembre una entrevista sobre la transición de la ayuda de emergencia a una recuperación prolongada.",
+            "Rosa Camargo, de los programas de Alianza Solidaria y la Fundación Doulos, señala que persisten problemas de vivienda, agua, educación e ingresos. BBC Mundo describió por separado el impacto de la tragedia en las celebraciones navideñas de La Guaira.",
+            "The Irish Catholic documentó el 24 de diciembre el trabajo del Ministerio Internacional Ararat, que mantiene una farmacia en la iglesia para atender a familias afectadas. El pastor Alexis Paz Pirela destacó la necesidad de apoyarse mutuamente.",
+            "Según Camargo, Alianza Solidaria y Doulos colaboran con 16 congregaciones de La Guaira y Colonia Tovar. Han formado voluntarios y prestado apoyo alimentario, escolar y de abastecimiento de agua.",
+            "Las entidades también informan de la participación de más de 600 adultos y 350 niños en sus grupos de apoyo emocional. Son cifras aportadas por los responsables de la iniciativa, no un censo independiente de la población afectada.",
+            "La siguiente fase contempla huertos y asistencia nutricional continuada para menores desplazados. La vivienda permanente y la recuperación de ingresos siguen siendo necesidades sin resolver, y las fuentes no ofrecen un calendario de recuperación integral."
+          ],
+          "editorial": "Reconstruir edificios no basta: las familias necesitan estabilidad y dignidad. Servir a quienes sufren, cualquiera que sea su fe, exige solidaridad sostenida y cooperación con profesionales humanitarios."
+        },
+        "fr-FR": {
+          "title": "Au Venezuela, les Églises accompagnent la reconstruction après les séismes",
+          "summary": "Six mois après les séismes de juin, des communautés chrétiennes continuent de soutenir les familles touchées.",
+          "body": [
+            "Les deux tremblements de terre du 24 juin ont marqué les fêtes de Noël dans le nord du Venezuela. Le 29 décembre, Evangelical Focus a consacré un entretien à la transition entre aide d'urgence et reconstruction durable.",
+            "Rosa Camargo décrit les problèmes persistants de logement, d'accès à l'eau et à l'éducation, ainsi que de revenus. BBC Mundo a également consacré un reportage aux difficultés des habitants de La Guaira à Noël.",
+            "Le 24 décembre, The Irish Catholic a présenté l'action du ministère Ararat à La Guaira, qui accueille une pharmacie dans son église. Le pasteur Alexis Paz Pirela a souligné l'importance de l'entraide.",
+            "Selon Camargo, Alianza Solidaria et la Fondation Doulos travaillent avec 16 communautés de La Guaira et de Colonia Tovar. Leurs bénévoles contribuent notamment à l'accès à l'eau potable, à l'alimentation et aux fournitures scolaires.",
+            "Les organisations font état de plus de 600 adultes et 350 enfants participant à leurs groupes de soutien émotionnel. Il s'agit de leurs propres chiffres de programme, et non d'un recensement indépendant.",
+            "La prochaine étape prévoit des jardins potagers et un soutien nutritionnel pour les enfants déplacés. Le logement durable et la reprise des activités économiques restent des enjeux dont le calendrier global demeure inconnu."
+          ],
+          "editorial": "La reconstruction dépasse les bâtiments : elle touche aussi la dignité et la stabilité des familles. Une solidarité durable et attentive à chacun, associée à une aide professionnelle, est essentielle."
+        },
+        "de-DE": {
+          "title": "Venezuelas Kirchen begleiten Familien beim Wiederaufbau nach Erdbeben",
+          "summary": "Sechs Monate nach den Erdbeben im Juni leisten Gemeinden und Hilfsorganisationen weiterhin Unterstützung.",
+          "body": [
+            "Die beiden Erdbeben vom 24. Juni prägten das Weihnachtsfest vieler Familien im Norden Venezuelas. Evangelical Focus beschrieb am 29. Dezember den Übergang von der Nothilfe zur langfristigen Erholung.",
+            "Rosa Camargo nennt weiterhin bestehende Probleme bei Wohnraum, Wasser, Schulbildung und Einkommen. Auch BBC Mundo berichtete unabhängig über die schwierige Weihnachtszeit in La Guaira.",
+            "The Irish Catholic berichtete am 24. Dezember über das Ararat International Ministry in La Guaira, in dessen Kirchengebäude eine Apotheke für betroffene Familien betrieben wird. Pastor Alexis Paz Pirela betonte die gegenseitige Unterstützung.",
+            "Nach Camargos Angaben arbeiten Alianza Solidaria und die Doulos-Stiftung mit 16 Gemeinden in La Guaira und Colonia Tovar zusammen. Ihre Freiwilligen helfen unter anderem bei Wasseraufbereitung, Ernährung und Schulmaterialien.",
+            "Die Einrichtungen melden mehr als 600 Erwachsene und 350 Kinder in ihren psychologischen Unterstützungsgruppen. Dies sind eigene Programmzahlen und keine unabhängige Gesamterhebung aller Betroffenen.",
+            "Für die nächste Phase sind Gemüsegärten und weitere Ernährungshilfen für vertriebene Kinder vorgesehen. Dauerhafter Wohnraum und wiederhergestellte Einkommen bleiben offene Aufgaben ohne einen umfassenden Zeitplan."
+          ],
+          "editorial": "Ein Wiederaufbau betrifft nicht nur Gebäude, sondern auch Würde, Sicherheit und Zukunftsperspektiven. Dauerhafte Hilfe für Menschen unabhängig von ihrem Glauben und die Zusammenarbeit mit Fachkräften verdienen Aufmerksamkeit."
+        },
+        "it-IT": {
+          "title": "Le Chiese venezuelane accompagnano le famiglie nella ripresa dopo i terremoti",
+          "summary": "A sei mesi dai terremoti di giugno, comunità cristiane e organizzazioni umanitarie continuano a offrire assistenza.",
+          "body": [
+            "I due terremoti del 24 giugno hanno segnato il Natale di molte famiglie del Venezuela settentrionale. Il 29 dicembre Evangelical Focus ha pubblicato un'intervista sul passaggio dall'assistenza urgente alla ripresa a lungo termine.",
+            "Rosa Camargo riferisce difficoltà persistenti negli alloggi, nell'accesso all'acqua, nell'istruzione e nei redditi. BBC Mundo ha raccontato separatamente le conseguenze dei terremoti sul Natale a La Guaira.",
+            "The Irish Catholic ha documentato il 24 dicembre l'attività del Ministero Internazionale Ararat a La Guaira, che ospita una farmacia nella propria chiesa. Il pastore Alexis Paz Pirela ha sottolineato l'importanza del sostegno reciproco.",
+            "Secondo Camargo, Alianza Solidaria e la Fondazione Doulos collaborano con 16 congregazioni di La Guaira e Colonia Tovar. Tra gli interventi figurano sostegno alimentare, materiali scolastici, formazione e depurazione dell'acqua.",
+            "Le organizzazioni riferiscono la partecipazione di oltre 600 adulti e 350 bambini ai gruppi di sostegno emotivo. Sono dati dei programmi, non un censimento indipendente di tutte le vittime.",
+            "La fase successiva prevede orti e assistenza nutrizionale continua ai minori sfollati. Gli alloggi permanenti e il ripristino dei redditi restano necessità senza un calendario completo di recupero."
+          ],
+          "editorial": "Ricostruire significa anche restituire sicurezza e dignità alle persone. La solidarietà continua, rivolta a chi è vulnerabile indipendentemente dalla fede e coordinata con operatori qualificati, è fondamentale."
+        },
+        "zh-CN": {
+          "title": "委内瑞拉教会持续帮助地震灾区家庭恢复生活",
+          "summary": "六月地震发生半年后，拉瓜伊拉等地的教会与人道组织仍在提供援助。",
+          "body": [
+            "委内瑞拉北部家庭在六月24日两次地震后的第一个圣诞节面对生活重建。12月29日，Evangelical Focus 刊登访谈，介绍当地从紧急救援走向长期恢复的过程。",
+            "救援人员 Rosa Camargo 指出，住房、饮水、教育和家庭收入仍面临困难。BBC Mundo 也独立报道了拉瓜伊拉居民圣诞节受到的影响。",
+            "12月24日，The Irish Catholic 报道当地 Ararat 教会在教堂内运营药房，为受灾家庭服务。牧师 Alexis Paz Pirela 强调互助的重要性。",
+            "据 Camargo 介绍，Alianza Solidaria 与 Doulos 基金会在拉瓜伊拉及科洛尼亚托瓦尔同16个教会合作，提供饮水净化、营养和学习资源，并开展志愿者培训。",
+            "组织报告已有600多名成年人和350多名儿童参与心理支持小组。这些是项目方面发布的数据，并非对全体受灾者的独立统计。",
+            "下一阶段计划包括菜园和针对流离失所儿童的持续营养支持。长期住房和恢复家庭收入仍有待解决，现有报道没有提供全面的重建时间表。"
+          ],
+          "editorial": "重建不仅是修复房屋，也包括恢复家庭的尊严、安全和生活稳定。教会可与专业救援机构合作，不分信仰地帮助弱势人群，并在新闻热度消退后继续支持。"
+        },
+        "ja-JP": {
+          "title": "ベネズエラの教会、地震後の長期復興を支援",
+          "summary": "6月の地震から半年が過ぎ、ラ・グアイラ周辺のキリスト教会と人道支援団体が活動を継続している。",
+          "body": [
+            "6月24日の二度の地震は、ベネズエラ北部の住民のクリスマスにも影響を与えた。Evangelical Focus は12月29日、緊急支援から長期復興へ移行する取り組みを伝えた。",
+            "支援に携わるロサ・カマルゴ氏は、住居、水、教育、家計の収入に関する課題が残ると説明した。BBC Mundo もラ・グアイラの被災者のクリスマスを別途報じた。",
+            "The Irish Catholic は24日、地元の Ararat 教会が被災世帯のために教会内で薬局を運営している事例を紹介した。牧師アレクシス・パス・ピレラ氏は互いに支えることの大切さを語った。",
+            "カマルゴ氏によれば、Alianza Solidaria と Doulos 財団はラ・グアイラとコロニア・トバルの16教会と協力し、飲料水、食料、学用品やボランティア研修などを支援している。",
+            "団体によると心理的支援グループには成人600人以上、子ども350人以上が参加している。これは支援事業者による報告値であり、被災者全体の独立した集計ではない。",
+            "今後は家庭菜園などの整備と避難中の子どもたちへの栄養支援が計画されている。恒久的な住居と収入の回復はなお課題で、地域全体の復興時期は確認できていない。"
+          ],
+          "editorial": "復興とは建物だけでなく、家族の尊厳や生活の安定を取り戻すことでもある。信仰の違いにかかわらず、支援の専門家と協力し、長期的に寄り添う姿勢を大切にしたい。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-passion-two-stadiums",
+      "published_at": "2026-12-29",
+      "country": "US",
+      "category": "church",
+      "source": "Passion Conferences / Globe Life Field",
+      "url": "https://www.passion2027.com/",
+      "sources": [
+        {
+          "name": "Passion 2027 — official program",
+          "url": "https://www.passion2027.com/"
+        },
+        {
+          "name": "Globe Life Field — event",
+          "url": "https://globelifefield.com/event/passion-2027-20261231/"
+        },
+        {
+          "name": "Passion — Arlington",
+          "url": "https://www.passion2027.com/globe-life-field"
+        },
+        {
+          "name": "Passion — Atlanta",
+          "url": "https://www.passion2027.com/mercedes-benz-stadium"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Passion 2027 begins in Texas, with Atlanta gathering to follow",
+          "summary": "The youth-focused Christian conference is scheduled for December 29–31 in Arlington and February 5–6 in Atlanta.",
+          "body": [
+            "The annual Passion gathering is expanding to two stadiums for the first time. The opening program at Globe Life Field in Arlington, Texas, begins today, December 29, and runs through December 31; the second gathering is planned for February 5–6 at Mercedes-Benz Stadium in Atlanta, Georgia.",
+            "The conference began in 1997 with a focus on university-age Christians. Its organizers say the new arrangement makes space for more young people. The program is intended primarily for ages 18–25, including high-school seniors and the adult ministry leaders accompanying them.",
+            "Louie and Shelley Giglio and Passion Music will lead both events. The Texas program lists Crowder, Christine Caine, Cody and Kari Jobe Carnes and Brooke Ligertwood, among others. Atlanta's lineup includes Christian hip-hop artist KB, John Piper and Priscilla Shirer.",
+            "The two venues have different schedules, but the organizers say each gathering will offer six sessions. Registration is listed at $199 on the respective official pages, where visitors can check availability and accessibility information.",
+            "The stadium confirms the Arlington dates. At the time of this report, actual attendance and the outcomes of the gathering cannot be measured; Atlanta remains a future event. Participants should consult the organizer for changes."
+          ],
+          "editorial": "A stadium full of young people can be encouraging, but lasting discipleship also depends on communities that welcome questions, cultivate accountability and accompany young Christians after the event. We are particularly glad to see hip-hop represented alongside other styles of worship."
+        },
+        "pt-BR": {
+          "title": "Passion 2027 começa no Texas e terá encontro em Atlanta",
+          "summary": "A conferência cristã para jovens acontece de 29 a 31 de dezembro em Arlington e de 5 a 6 de fevereiro em Atlanta.",
+          "body": [
+            "Pela primeira vez, o encontro anual Passion terá programação em dois estádios. A etapa de abertura no Globe Life Field, em Arlington, Texas, está marcada para começar hoje, dia 29, e terminar em 31 de dezembro. A segunda edição será no Mercedes-Benz Stadium, em Atlanta, Geórgia, nos dias 5 e 6 de fevereiro de 2027.",
+            "Criado em 1997, o movimento dedica especial atenção à geração universitária. A organização afirma que o formato em dois locais permitirá receber mais jovens. O público principal tem de 18 a 25 anos; concluintes do ensino médio e líderes que acompanham grupos também podem participar.",
+            "Louie e Shelley Giglio e a Passion Music conduzirão os dois encontros. A agenda do Texas reúne nomes como Crowder, Christine Caine, Cody e Kari Jobe Carnes e Brooke Ligertwood. Entre os convidados de Atlanta estão o rapper cristão KB, John Piper e Priscilla Shirer.",
+            "Embora as agendas sejam diferentes, os organizadores informam que cada edição terá seis sessões. A inscrição aparece por US$ 199 nas páginas oficiais, que também apresentam informações sobre acessibilidade e disponibilidade.",
+            "O estádio confirmou as datas de Arlington. A presença efetiva de público e os resultados do encontro ainda não podem ser avaliados; a etapa de Atlanta permanece futura. Quem planeja participar deve verificar eventuais mudanças diretamente com a organização."
+          ],
+          "editorial": "Um estádio cheio de jovens pode inspirar, mas o discipulado duradouro depende de comunidades que acolhem perguntas, cultivam responsabilidade e acompanham a nova geração depois do encontro. Celebramos especialmente a presença do hip-hop ao lado de outras expressões de louvor."
+        },
+        "es-ES": {
+          "title": "Passion 2027 comienza en Texas y continúa en Atlanta",
+          "summary": "La conferencia juvenil cristiana está prevista del 29 al 31 de diciembre en Arlington y del 5 al 6 de febrero en Atlanta.",
+          "body": [
+            "Por primera vez, Passion organizará su encuentro anual en dos estadios. La primera etapa comienza el 29 de diciembre en Globe Life Field, Arlington, y concluye el 31. La segunda tendrá lugar el 5 y 6 de febrero de 2027 en Mercedes-Benz Stadium, Atlanta.",
+            "Desde 1997, el movimiento se centra en jóvenes universitarios. Los organizadores pretenden acoger a más participantes con este formato. Está destinado principalmente a personas de 18 a 25 años, estudiantes del último curso de secundaria y líderes acompañantes.",
+            "Louie y Shelley Giglio y Passion Music dirigirán ambas citas. El programa de Texas incluye a Crowder, Christine Caine y Brooke Ligertwood. En Atlanta figuran el rapero cristiano KB, John Piper y Priscilla Shirer.",
+            "Los horarios difieren, pero cada encuentro contará con seis sesiones, según la organización. El precio anunciado es de 199 dólares; la disponibilidad y la accesibilidad se consultan en las páginas oficiales.",
+            "El estadio confirma las fechas de Arlington. Aún no hay cifras finales de participación ni resultados de la reunión; Atlanta sigue siendo una cita futura. Conviene comprobar cualquier cambio."
+          ],
+          "editorial": "La fe madura también en comunidades que acompañan a los jóvenes después de los grandes encuentros. Celebramos la presencia del hip-hop entre diversas expresiones de adoración."
+        },
+        "fr-FR": {
+          "title": "Passion 2027 débute au Texas avant une étape à Atlanta",
+          "summary": "La conférence chrétienne pour les jeunes se tient du 29 au 31 décembre à Arlington, puis les 5 et 6 février à Atlanta.",
+          "body": [
+            "Pour la première fois, Passion répartit sa rencontre annuelle entre deux stades. Le programme d’Arlington débute le 29 décembre au Globe Life Field et se termine le 31. Le Mercedes-Benz Stadium d’Atlanta accueillera la deuxième étape les 5 et 6 février 2027.",
+            "Depuis 1997, le mouvement s’adresse particulièrement aux jeunes adultes. Il entend accueillir davantage de participants. La conférence vise surtout les 18–25 ans, les lycéens en terminale et les responsables qui les accompagnent.",
+            "Louie et Shelley Giglio et Passion Music conduiront les deux rencontres. Crowder, Christine Caine et Brooke Ligertwood figurent au Texas ; Atlanta accueillera notamment le rappeur chrétien KB, John Piper et Priscilla Shirer.",
+            "Les horaires diffèrent, mais six sessions sont annoncées dans chaque ville. Le tarif affiché est de 199 dollars ; les sites officiels précisent l’accessibilité et la disponibilité.",
+            "Le stade confirme les dates texanes. La fréquentation finale et les résultats ne sont pas encore connus, et Atlanta reste à venir. Vérifiez les changements auprès de l’organisation."
+          ],
+          "editorial": "L’enthousiasme d’un stade peut encourager la foi ; l’accompagnement durable dans les communautés demeure essentiel. La place du hip-hop dans cette diversité de louange nous réjouit."
+        },
+        "de-DE": {
+          "title": "Passion 2027 startet in Texas, Atlanta folgt",
+          "summary": "Die christliche Jugendkonferenz ist vom 29.–31. Dezember in Arlington und vom 5.–6. Februar in Atlanta geplant.",
+          "body": [
+            "Erstmals findet das jährliche Passion-Treffen in zwei Stadien statt. Die erste Veranstaltung beginnt am 29. Dezember im Globe Life Field in Arlington und endet am 31. Dezember. Am 5. und 6. Februar 2027 folgt das Mercedes-Benz Stadium in Atlanta.",
+            "Seit 1997 richtet sich die Bewegung besonders an junge Erwachsene. Das neue Format soll mehr Teilnehmenden Platz bieten. Im Mittelpunkt stehen 18- bis 25-Jährige, Schulabsolventen und begleitende Gemeindeleiter.",
+            "Louie und Shelley Giglio sowie Passion Music leiten beide Treffen. In Texas sind Crowder, Christine Caine und Brooke Ligertwood angekündigt; in Atlanta unter anderem der christliche Rapper KB, John Piper und Priscilla Shirer.",
+            "Die Zeitpläne unterscheiden sich; laut Veranstalter gibt es jeweils sechs Programmsitzungen. Die Anmeldung wird für 199 US-Dollar angeboten. Verfügbarkeit und Barrierefreiheit stehen auf den offiziellen Seiten.",
+            "Das Stadion bestätigt die Termine in Arlington. Endgültige Teilnehmerzahlen und Ergebnisse liegen noch nicht vor. Atlanta bleibt eine zukünftige Veranstaltung; Änderungen sind beim Veranstalter zu prüfen."
+          ],
+          "editorial": "Große Treffen können junge Menschen im Glauben ermutigen. Nachhaltige Begleitung geschieht auch im örtlichen Gemeindeleben. Die Vielfalt der Musik, einschließlich christlichen Hip-Hops, ist erfreulich."
+        },
+        "it-IT": {
+          "title": "Passion 2027 parte dal Texas e prosegue ad Atlanta",
+          "summary": "La conferenza cristiana giovanile è prevista dal 29 al 31 dicembre ad Arlington e il 5 e 6 febbraio ad Atlanta.",
+          "body": [
+            "Per la prima volta Passion organizza l’incontro annuale in due stadi. La prima tappa comincia il 29 dicembre al Globe Life Field di Arlington e termina il 31. La seconda si terrà il 5 e 6 febbraio 2027 al Mercedes-Benz Stadium di Atlanta.",
+            "Dal 1997 il movimento si rivolge soprattutto ai giovani adulti. Il nuovo formato mira ad accogliere più persone. L’iniziativa è pensata per i 18–25enni, gli studenti dell’ultimo anno delle superiori e i responsabili che li accompagnano.",
+            "Louie e Shelley Giglio e Passion Music guideranno entrambi gli incontri. In Texas sono annunciati Crowder, Christine Caine e Brooke Ligertwood; ad Atlanta anche il rapper cristiano KB, John Piper e Priscilla Shirer.",
+            "I programmi differiscono, ma ciascuna tappa prevede sei sessioni. L’iscrizione indicata costa 199 dollari; disponibilità e accessibilità vanno controllate sui siti ufficiali.",
+            "Lo stadio conferma le date di Arlington. Non sono ancora noti i dati finali di partecipazione e gli esiti; Atlanta resta un evento futuro. Verificare eventuali modifiche."
+          ],
+          "editorial": "Un grande raduno può incoraggiare la fede dei giovani; l’accompagnamento nelle comunità resta fondamentale. Accogliamo con favore la presenza dell’hip-hop tra diverse espressioni di adorazione."
+        },
+        "zh-CN": {
+          "title": "Passion 2027 在得州开幕，随后移师亚特兰大",
+          "summary": "面向基督徒青年人的大会将于12月29日至31日在阿灵顿举行，2027年2月5日至6日在亚特兰大举行。",
+          "body": [
+            "这届年度 Passion 大会首次在两座体育场举行。得克萨斯州阿灵顿的 Globe Life Field 活动于12月29日开始、31日结束；佐治亚州亚特兰大的 Mercedes-Benz Stadium 将于次年2月5日至6日举办第二场。",
+            "该运动自1997年起关注青年信徒。主办方表示，两地举办旨在让更多年轻人参加，主要对象是18至25岁青年、高中毕业年级学生及带队牧者。",
+            "Louie 和 Shelley Giglio 以及 Passion Music 将主持两场活动。得州嘉宾包括 Crowder、Christine Caine 和 Brooke Ligertwood；亚特兰大安排了基督教说唱歌手 KB、John Piper 及 Priscilla Shirer 等。",
+            "两地日程不同，但主办方公布每场均设六个环节。官方网页显示报名费为199美元，并提供名额及无障碍设施信息。",
+            "场馆已确认阿灵顿活动日期；最终人数及活动成效目前未知，亚特兰大仍属未来安排。参加者应向主办方核实最新变化。"
+          ],
+          "editorial": "大型聚会能够鼓励年轻信徒；持续的门徒训练仍需要当地教会陪伴。我们欣喜看到福音说唱融入多元敬拜。"
+        },
+        "ja-JP": {
+          "title": "Passion 2027がテキサスで開幕、次はアトランタへ",
+          "summary": "若者向けキリスト教大会が12月29〜31日にアーリントン、2月5〜6日にアトランタで開かれる予定。",
+          "body": [
+            "Passionの年次大会が初めて二つのスタジアムで開催される。テキサス州アーリントンのGlobe Life Fieldで12月29日から31日まで、次いで2027年2月5日から6日までアトランタのMercedes-Benz Stadiumで行われる。",
+            "1997年に始まった運動は若い世代に重点を置く。主催者は参加の機会を広げる狙いを説明している。対象は主に18〜25歳、高校最終学年の生徒、引率する教会指導者だ。",
+            "LouieとShelley Giglio、Passion Musicが両会場を導く。テキサスにはCrowder、Christine Caine、Brooke Ligertwood、アトランタにはクリスチャンラッパーKB、John Piper、Priscilla Shirerらが予定されている。",
+            "日程は会場ごとに異なるが、いずれも6セッションが予定される。公式ページの参加費は199ドル。空席やアクセシビリティ情報は公式サイトで確認できる。",
+            "会場はアーリントンの日程を確認している。参加者の最終人数や成果はまだ不明で、アトランタは今後の開催予定である。変更は主催者に確認したい。"
+          ],
+          "editorial": "大規模な集会は若者の信仰を励ますが、その後も地域の共同体で支えることが欠かせない。ヒップホップが多様な賛美の一つとして参加することを歓迎したい。"
+        }
+      }
+    },
+    {
       "id": "2026-12-28-us-darrell-mansfield",
       "published_at": "2026-12-28",
       "country": "US",
@@ -1067,262 +1707,6 @@
             "集会は継続中で、次回の開催都市が期間中に発表される予定だ。29～31日の祈りの配信も案内されている。参加人数は現時点では推計である。"
           ],
           "editorial": "敬意をもって耳を傾けることと、自分の信仰を手放すことは別である。地元の家庭による受け入れは、交わりが具体的な奉仕によって支えられることを思い出させる。"
-        }
-      }
-    },
-    {
-      "id": "2026-12-29-ve-churches-earthquake-recovery",
-      "published_at": "2026-12-29",
-      "country": "VE",
-      "category": "humanitarian",
-      "source": "Evangelical Focus",
-      "url": "https://evangelicalfocus.com/world/36896/six-months-after-the-earthquakes-in-venezuela-local-churches-are-playing-a-vital-role",
-      "sources": [
-        {
-          "name": "Evangelical Focus",
-          "url": "https://evangelicalfocus.com/world/36896/six-months-after-the-earthquakes-in-venezuela-local-churches-are-playing-a-vital-role"
-        },
-        {
-          "name": "The Irish Catholic",
-          "url": "https://www.irishcatholic.com/christmas-in-the-rubble-comfort-faith-and-hope-six-months-after-devastating-earthquake-in-venezuela/"
-        },
-        {
-          "name": "BBC Mundo via El Deber",
-          "url": "https://eldeber.com.bo/bbc/quiza-celebremos-estamos-vivos-navidad-guaira-zona-devastada-dos-terremotos-venezuela_1798118335"
-        },
-        {
-          "name": "Protestante Digital",
-          "url": "https://protestantedigital.com/espana/72244/alianza-solidaria-informa-sobre-la-emergencia-en-venezuela-y-prepara-un-acompanamiento-a-largo-plazo"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Venezuelan churches support families through the long recovery from earthquakes",
-          "summary": "Six months after the June earthquakes, Christian organisations in La Guaira and neighbouring areas report continuing work to help people recover housing, health and educational stability.",
-          "body": [
-            "For families in northern Venezuela, Christmas came six months after two earthquakes that damaged communities on June 24. An article published by Evangelical Focus on December 29 describes how churches and humanitarian partners are shifting from emergency assistance toward a longer recovery, particularly in La Guaira and Colonia Tovar.",
-            "The crisis has not ended simply because buildings are being repaired. Rosa Camargo, interviewed about the work of Alianza Solidaria and the Doulos Foundation, identifies insecure accommodation and disruptions in schooling, water supply and household incomes as continuing difficulties. BBC Mundo separately described the impact of the earthquakes on Christmas celebrations in La Guaira.",
-            "A local example is Ararat International Ministry, a church in La Guaira. On December 24, The Irish Catholic carried an account of its work, identifying a pharmacy operating within the church to serve earthquake-affected households. The report quotes pastor Alexis Paz Pirela on the need for mutual support during the anniversary of the disaster.",
-            "Alianza Solidaria, associated with the Spanish Evangelical Alliance, and its local partner Doulos are working with 16 congregations in the two areas, according to Camargo. They have trained volunteers to identify vulnerable households, help children safely and distribute supplies responsibly. The organisations also report providing school materials, nutritious food and water purification systems.",
-            "Recovery includes emotional as well as physical needs. Camargo reports that more than 600 adults and 350 children are participating in the organisations' support groups. These are programme figures reported by the relief partners, not independently audited totals for everyone affected by the disaster.",
-            "The next priorities described in the interview include community and household vegetable gardens and continuing nutritional support for displaced children. Long-term housing and restoration of livelihoods remain unresolved needs. The cited reports do not provide a comprehensive timetable for the recovery of every neighbourhood."
-          ],
-          "editorial": "Disaster recovery is often measured in rebuilt walls, yet stability, dignity and the wellbeing of children are equally important. The church can contribute through practical service that reaches vulnerable people regardless of belief, alongside qualified humanitarian partners. Generosity is most useful when it continues after the headlines fade."
-        },
-        "pt-BR": {
-          "title": "Igrejas venezuelanas mantêm assistência às famílias após os terremotos",
-          "summary": "Seis meses depois dos terremotos de junho, organizações cristãs de La Guaira e regiões vizinhas relatam esforços contínuos para recuperar condições de moradia, saúde e educação.",
-          "body": [
-            "Para famílias do norte da Venezuela, o Natal marcou seis meses desde os dois terremotos que atingiram comunidades em 24 de junho. Em reportagem publicada em 29 de dezembro, o Evangelical Focus descreve como igrejas e organizações humanitárias passaram do socorro emergencial para um trabalho de recuperação prolongada, especialmente em La Guaira e Colonia Tovar.",
-            "A crise não terminou com o início da reconstrução dos imóveis. Rosa Camargo, entrevistada sobre a atuação da Alianza Solidaria e da Fundação Doulos, aponta a precariedade das moradias e dificuldades relacionadas à educação, ao abastecimento de água e à renda das famílias. A BBC Mundo também retratou os impactos dos terremotos nas celebrações natalinas em La Guaira.",
-            "Um exemplo local é o Ministério Internacional Ararat, igreja instalada em La Guaira. Em 24 de dezembro, o jornal The Irish Catholic publicou uma reportagem sobre sua atuação, registrando o funcionamento de uma farmácia no interior da igreja para atender famílias afetadas pelos terremotos. O pastor Alexis Paz Pirela destacou a importância do apoio mútuo naquele período.",
-            "A Alianza Solidaria, ligada à Aliança Evangélica Espanhola, e a parceira local Doulos trabalham com 16 congregações nas duas regiões, segundo Camargo. A capacitação inclui identificação de famílias vulneráveis, proteção de crianças e distribuição responsável de recursos. As organizações relatam também o fornecimento de materiais escolares, alimentos nutritivos e sistemas de purificação de água.",
-            "A recuperação envolve necessidades emocionais além das materiais. Camargo informa que mais de 600 adultos e 350 crianças participam dos grupos de apoio mantidos pelas organizações. Esses números são relatados pelas entidades responsáveis pelo programa, não um balanço independente de todas as pessoas afetadas pelo desastre.",
-            "A etapa seguinte, conforme a entrevista, inclui projetos de hortas comunitárias e domésticas e continuidade do apoio nutricional às crianças deslocadas. Moradia permanente e recuperação da renda familiar ainda são questões em aberto. As fontes não apresentam um prazo abrangente para a recuperação de todos os bairros atingidos."
-          ],
-          "editorial": "Depois de uma tragédia, reconstruir paredes é apenas parte do caminho. A dignidade, o sustento e a segurança emocional das famílias também merecem atenção. A igreja pode servir pessoas vulneráveis independentemente de sua crença, em colaboração com equipes qualificadas. A solidariedade faz diferença quando permanece depois que as manchetes desaparecem."
-        },
-        "es-ES": {
-          "title": "Iglesias venezolanas acompañan a las familias en la recuperación tras los terremotos",
-          "summary": "Seis meses después de los seísmos de junio, congregaciones y organizaciones humanitarias siguen prestando apoyo.",
-          "body": [
-            "Los dos terremotos del 24 de junio marcaron la Navidad de las familias del norte venezolano. Evangelical Focus publicó el 29 de diciembre una entrevista sobre la transición de la ayuda de emergencia a una recuperación prolongada.",
-            "Rosa Camargo, de los programas de Alianza Solidaria y la Fundación Doulos, señala que persisten problemas de vivienda, agua, educación e ingresos. BBC Mundo describió por separado el impacto de la tragedia en las celebraciones navideñas de La Guaira.",
-            "The Irish Catholic documentó el 24 de diciembre el trabajo del Ministerio Internacional Ararat, que mantiene una farmacia en la iglesia para atender a familias afectadas. El pastor Alexis Paz Pirela destacó la necesidad de apoyarse mutuamente.",
-            "Según Camargo, Alianza Solidaria y Doulos colaboran con 16 congregaciones de La Guaira y Colonia Tovar. Han formado voluntarios y prestado apoyo alimentario, escolar y de abastecimiento de agua.",
-            "Las entidades también informan de la participación de más de 600 adultos y 350 niños en sus grupos de apoyo emocional. Son cifras aportadas por los responsables de la iniciativa, no un censo independiente de la población afectada.",
-            "La siguiente fase contempla huertos y asistencia nutricional continuada para menores desplazados. La vivienda permanente y la recuperación de ingresos siguen siendo necesidades sin resolver, y las fuentes no ofrecen un calendario de recuperación integral."
-          ],
-          "editorial": "Reconstruir edificios no basta: las familias necesitan estabilidad y dignidad. Servir a quienes sufren, cualquiera que sea su fe, exige solidaridad sostenida y cooperación con profesionales humanitarios."
-        },
-        "fr-FR": {
-          "title": "Au Venezuela, les Églises accompagnent la reconstruction après les séismes",
-          "summary": "Six mois après les séismes de juin, des communautés chrétiennes continuent de soutenir les familles touchées.",
-          "body": [
-            "Les deux tremblements de terre du 24 juin ont marqué les fêtes de Noël dans le nord du Venezuela. Le 29 décembre, Evangelical Focus a consacré un entretien à la transition entre aide d'urgence et reconstruction durable.",
-            "Rosa Camargo décrit les problèmes persistants de logement, d'accès à l'eau et à l'éducation, ainsi que de revenus. BBC Mundo a également consacré un reportage aux difficultés des habitants de La Guaira à Noël.",
-            "Le 24 décembre, The Irish Catholic a présenté l'action du ministère Ararat à La Guaira, qui accueille une pharmacie dans son église. Le pasteur Alexis Paz Pirela a souligné l'importance de l'entraide.",
-            "Selon Camargo, Alianza Solidaria et la Fondation Doulos travaillent avec 16 communautés de La Guaira et de Colonia Tovar. Leurs bénévoles contribuent notamment à l'accès à l'eau potable, à l'alimentation et aux fournitures scolaires.",
-            "Les organisations font état de plus de 600 adultes et 350 enfants participant à leurs groupes de soutien émotionnel. Il s'agit de leurs propres chiffres de programme, et non d'un recensement indépendant.",
-            "La prochaine étape prévoit des jardins potagers et un soutien nutritionnel pour les enfants déplacés. Le logement durable et la reprise des activités économiques restent des enjeux dont le calendrier global demeure inconnu."
-          ],
-          "editorial": "La reconstruction dépasse les bâtiments : elle touche aussi la dignité et la stabilité des familles. Une solidarité durable et attentive à chacun, associée à une aide professionnelle, est essentielle."
-        },
-        "de-DE": {
-          "title": "Venezuelas Kirchen begleiten Familien beim Wiederaufbau nach Erdbeben",
-          "summary": "Sechs Monate nach den Erdbeben im Juni leisten Gemeinden und Hilfsorganisationen weiterhin Unterstützung.",
-          "body": [
-            "Die beiden Erdbeben vom 24. Juni prägten das Weihnachtsfest vieler Familien im Norden Venezuelas. Evangelical Focus beschrieb am 29. Dezember den Übergang von der Nothilfe zur langfristigen Erholung.",
-            "Rosa Camargo nennt weiterhin bestehende Probleme bei Wohnraum, Wasser, Schulbildung und Einkommen. Auch BBC Mundo berichtete unabhängig über die schwierige Weihnachtszeit in La Guaira.",
-            "The Irish Catholic berichtete am 24. Dezember über das Ararat International Ministry in La Guaira, in dessen Kirchengebäude eine Apotheke für betroffene Familien betrieben wird. Pastor Alexis Paz Pirela betonte die gegenseitige Unterstützung.",
-            "Nach Camargos Angaben arbeiten Alianza Solidaria und die Doulos-Stiftung mit 16 Gemeinden in La Guaira und Colonia Tovar zusammen. Ihre Freiwilligen helfen unter anderem bei Wasseraufbereitung, Ernährung und Schulmaterialien.",
-            "Die Einrichtungen melden mehr als 600 Erwachsene und 350 Kinder in ihren psychologischen Unterstützungsgruppen. Dies sind eigene Programmzahlen und keine unabhängige Gesamterhebung aller Betroffenen.",
-            "Für die nächste Phase sind Gemüsegärten und weitere Ernährungshilfen für vertriebene Kinder vorgesehen. Dauerhafter Wohnraum und wiederhergestellte Einkommen bleiben offene Aufgaben ohne einen umfassenden Zeitplan."
-          ],
-          "editorial": "Ein Wiederaufbau betrifft nicht nur Gebäude, sondern auch Würde, Sicherheit und Zukunftsperspektiven. Dauerhafte Hilfe für Menschen unabhängig von ihrem Glauben und die Zusammenarbeit mit Fachkräften verdienen Aufmerksamkeit."
-        },
-        "it-IT": {
-          "title": "Le Chiese venezuelane accompagnano le famiglie nella ripresa dopo i terremoti",
-          "summary": "A sei mesi dai terremoti di giugno, comunità cristiane e organizzazioni umanitarie continuano a offrire assistenza.",
-          "body": [
-            "I due terremoti del 24 giugno hanno segnato il Natale di molte famiglie del Venezuela settentrionale. Il 29 dicembre Evangelical Focus ha pubblicato un'intervista sul passaggio dall'assistenza urgente alla ripresa a lungo termine.",
-            "Rosa Camargo riferisce difficoltà persistenti negli alloggi, nell'accesso all'acqua, nell'istruzione e nei redditi. BBC Mundo ha raccontato separatamente le conseguenze dei terremoti sul Natale a La Guaira.",
-            "The Irish Catholic ha documentato il 24 dicembre l'attività del Ministero Internazionale Ararat a La Guaira, che ospita una farmacia nella propria chiesa. Il pastore Alexis Paz Pirela ha sottolineato l'importanza del sostegno reciproco.",
-            "Secondo Camargo, Alianza Solidaria e la Fondazione Doulos collaborano con 16 congregazioni di La Guaira e Colonia Tovar. Tra gli interventi figurano sostegno alimentare, materiali scolastici, formazione e depurazione dell'acqua.",
-            "Le organizzazioni riferiscono la partecipazione di oltre 600 adulti e 350 bambini ai gruppi di sostegno emotivo. Sono dati dei programmi, non un censimento indipendente di tutte le vittime.",
-            "La fase successiva prevede orti e assistenza nutrizionale continua ai minori sfollati. Gli alloggi permanenti e il ripristino dei redditi restano necessità senza un calendario completo di recupero."
-          ],
-          "editorial": "Ricostruire significa anche restituire sicurezza e dignità alle persone. La solidarietà continua, rivolta a chi è vulnerabile indipendentemente dalla fede e coordinata con operatori qualificati, è fondamentale."
-        },
-        "zh-CN": {
-          "title": "委内瑞拉教会持续帮助地震灾区家庭恢复生活",
-          "summary": "六月地震发生半年后，拉瓜伊拉等地的教会与人道组织仍在提供援助。",
-          "body": [
-            "委内瑞拉北部家庭在六月24日两次地震后的第一个圣诞节面对生活重建。12月29日，Evangelical Focus 刊登访谈，介绍当地从紧急救援走向长期恢复的过程。",
-            "救援人员 Rosa Camargo 指出，住房、饮水、教育和家庭收入仍面临困难。BBC Mundo 也独立报道了拉瓜伊拉居民圣诞节受到的影响。",
-            "12月24日，The Irish Catholic 报道当地 Ararat 教会在教堂内运营药房，为受灾家庭服务。牧师 Alexis Paz Pirela 强调互助的重要性。",
-            "据 Camargo 介绍，Alianza Solidaria 与 Doulos 基金会在拉瓜伊拉及科洛尼亚托瓦尔同16个教会合作，提供饮水净化、营养和学习资源，并开展志愿者培训。",
-            "组织报告已有600多名成年人和350多名儿童参与心理支持小组。这些是项目方面发布的数据，并非对全体受灾者的独立统计。",
-            "下一阶段计划包括菜园和针对流离失所儿童的持续营养支持。长期住房和恢复家庭收入仍有待解决，现有报道没有提供全面的重建时间表。"
-          ],
-          "editorial": "重建不仅是修复房屋，也包括恢复家庭的尊严、安全和生活稳定。教会可与专业救援机构合作，不分信仰地帮助弱势人群，并在新闻热度消退后继续支持。"
-        },
-        "ja-JP": {
-          "title": "ベネズエラの教会、地震後の長期復興を支援",
-          "summary": "6月の地震から半年が過ぎ、ラ・グアイラ周辺のキリスト教会と人道支援団体が活動を継続している。",
-          "body": [
-            "6月24日の二度の地震は、ベネズエラ北部の住民のクリスマスにも影響を与えた。Evangelical Focus は12月29日、緊急支援から長期復興へ移行する取り組みを伝えた。",
-            "支援に携わるロサ・カマルゴ氏は、住居、水、教育、家計の収入に関する課題が残ると説明した。BBC Mundo もラ・グアイラの被災者のクリスマスを別途報じた。",
-            "The Irish Catholic は24日、地元の Ararat 教会が被災世帯のために教会内で薬局を運営している事例を紹介した。牧師アレクシス・パス・ピレラ氏は互いに支えることの大切さを語った。",
-            "カマルゴ氏によれば、Alianza Solidaria と Doulos 財団はラ・グアイラとコロニア・トバルの16教会と協力し、飲料水、食料、学用品やボランティア研修などを支援している。",
-            "団体によると心理的支援グループには成人600人以上、子ども350人以上が参加している。これは支援事業者による報告値であり、被災者全体の独立した集計ではない。",
-            "今後は家庭菜園などの整備と避難中の子どもたちへの栄養支援が計画されている。恒久的な住居と収入の回復はなお課題で、地域全体の復興時期は確認できていない。"
-          ],
-          "editorial": "復興とは建物だけでなく、家族の尊厳や生活の安定を取り戻すことでもある。信仰の違いにかかわらず、支援の専門家と協力し、長期的に寄り添う姿勢を大切にしたい。"
-        }
-      }
-    },
-    {
-      "id": "2026-12-29-passion-two-stadiums",
-      "published_at": "2026-12-29",
-      "country": "US",
-      "category": "church",
-      "source": "Passion Conferences / Globe Life Field",
-      "url": "https://www.passion2027.com/",
-      "sources": [
-        {
-          "name": "Passion 2027 — official program",
-          "url": "https://www.passion2027.com/"
-        },
-        {
-          "name": "Globe Life Field — event",
-          "url": "https://globelifefield.com/event/passion-2027-20261231/"
-        },
-        {
-          "name": "Passion — Arlington",
-          "url": "https://www.passion2027.com/globe-life-field"
-        },
-        {
-          "name": "Passion — Atlanta",
-          "url": "https://www.passion2027.com/mercedes-benz-stadium"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Passion 2027 begins in Texas, with Atlanta gathering to follow",
-          "summary": "The youth-focused Christian conference is scheduled for December 29–31 in Arlington and February 5–6 in Atlanta.",
-          "body": [
-            "The annual Passion gathering is expanding to two stadiums for the first time. The opening program at Globe Life Field in Arlington, Texas, begins today, December 29, and runs through December 31; the second gathering is planned for February 5–6 at Mercedes-Benz Stadium in Atlanta, Georgia.",
-            "The conference began in 1997 with a focus on university-age Christians. Its organizers say the new arrangement makes space for more young people. The program is intended primarily for ages 18–25, including high-school seniors and the adult ministry leaders accompanying them.",
-            "Louie and Shelley Giglio and Passion Music will lead both events. The Texas program lists Crowder, Christine Caine, Cody and Kari Jobe Carnes and Brooke Ligertwood, among others. Atlanta's lineup includes Christian hip-hop artist KB, John Piper and Priscilla Shirer.",
-            "The two venues have different schedules, but the organizers say each gathering will offer six sessions. Registration is listed at $199 on the respective official pages, where visitors can check availability and accessibility information.",
-            "The stadium confirms the Arlington dates. At the time of this report, actual attendance and the outcomes of the gathering cannot be measured; Atlanta remains a future event. Participants should consult the organizer for changes."
-          ],
-          "editorial": "A stadium full of young people can be encouraging, but lasting discipleship also depends on communities that welcome questions, cultivate accountability and accompany young Christians after the event. We are particularly glad to see hip-hop represented alongside other styles of worship."
-        },
-        "pt-BR": {
-          "title": "Passion 2027 começa no Texas e terá encontro em Atlanta",
-          "summary": "A conferência cristã para jovens acontece de 29 a 31 de dezembro em Arlington e de 5 a 6 de fevereiro em Atlanta.",
-          "body": [
-            "Pela primeira vez, o encontro anual Passion terá programação em dois estádios. A etapa de abertura no Globe Life Field, em Arlington, Texas, está marcada para começar hoje, dia 29, e terminar em 31 de dezembro. A segunda edição será no Mercedes-Benz Stadium, em Atlanta, Geórgia, nos dias 5 e 6 de fevereiro de 2027.",
-            "Criado em 1997, o movimento dedica especial atenção à geração universitária. A organização afirma que o formato em dois locais permitirá receber mais jovens. O público principal tem de 18 a 25 anos; concluintes do ensino médio e líderes que acompanham grupos também podem participar.",
-            "Louie e Shelley Giglio e a Passion Music conduzirão os dois encontros. A agenda do Texas reúne nomes como Crowder, Christine Caine, Cody e Kari Jobe Carnes e Brooke Ligertwood. Entre os convidados de Atlanta estão o rapper cristão KB, John Piper e Priscilla Shirer.",
-            "Embora as agendas sejam diferentes, os organizadores informam que cada edição terá seis sessões. A inscrição aparece por US$ 199 nas páginas oficiais, que também apresentam informações sobre acessibilidade e disponibilidade.",
-            "O estádio confirmou as datas de Arlington. A presença efetiva de público e os resultados do encontro ainda não podem ser avaliados; a etapa de Atlanta permanece futura. Quem planeja participar deve verificar eventuais mudanças diretamente com a organização."
-          ],
-          "editorial": "Um estádio cheio de jovens pode inspirar, mas o discipulado duradouro depende de comunidades que acolhem perguntas, cultivam responsabilidade e acompanham a nova geração depois do encontro. Celebramos especialmente a presença do hip-hop ao lado de outras expressões de louvor."
-        },
-        "es-ES": {
-          "title": "Passion 2027 comienza en Texas y continúa en Atlanta",
-          "summary": "La conferencia juvenil cristiana está prevista del 29 al 31 de diciembre en Arlington y del 5 al 6 de febrero en Atlanta.",
-          "body": [
-            "Por primera vez, Passion organizará su encuentro anual en dos estadios. La primera etapa comienza el 29 de diciembre en Globe Life Field, Arlington, y concluye el 31. La segunda tendrá lugar el 5 y 6 de febrero de 2027 en Mercedes-Benz Stadium, Atlanta.",
-            "Desde 1997, el movimiento se centra en jóvenes universitarios. Los organizadores pretenden acoger a más participantes con este formato. Está destinado principalmente a personas de 18 a 25 años, estudiantes del último curso de secundaria y líderes acompañantes.",
-            "Louie y Shelley Giglio y Passion Music dirigirán ambas citas. El programa de Texas incluye a Crowder, Christine Caine y Brooke Ligertwood. En Atlanta figuran el rapero cristiano KB, John Piper y Priscilla Shirer.",
-            "Los horarios difieren, pero cada encuentro contará con seis sesiones, según la organización. El precio anunciado es de 199 dólares; la disponibilidad y la accesibilidad se consultan en las páginas oficiales.",
-            "El estadio confirma las fechas de Arlington. Aún no hay cifras finales de participación ni resultados de la reunión; Atlanta sigue siendo una cita futura. Conviene comprobar cualquier cambio."
-          ],
-          "editorial": "La fe madura también en comunidades que acompañan a los jóvenes después de los grandes encuentros. Celebramos la presencia del hip-hop entre diversas expresiones de adoración."
-        },
-        "fr-FR": {
-          "title": "Passion 2027 débute au Texas avant une étape à Atlanta",
-          "summary": "La conférence chrétienne pour les jeunes se tient du 29 au 31 décembre à Arlington, puis les 5 et 6 février à Atlanta.",
-          "body": [
-            "Pour la première fois, Passion répartit sa rencontre annuelle entre deux stades. Le programme d’Arlington débute le 29 décembre au Globe Life Field et se termine le 31. Le Mercedes-Benz Stadium d’Atlanta accueillera la deuxième étape les 5 et 6 février 2027.",
-            "Depuis 1997, le mouvement s’adresse particulièrement aux jeunes adultes. Il entend accueillir davantage de participants. La conférence vise surtout les 18–25 ans, les lycéens en terminale et les responsables qui les accompagnent.",
-            "Louie et Shelley Giglio et Passion Music conduiront les deux rencontres. Crowder, Christine Caine et Brooke Ligertwood figurent au Texas ; Atlanta accueillera notamment le rappeur chrétien KB, John Piper et Priscilla Shirer.",
-            "Les horaires diffèrent, mais six sessions sont annoncées dans chaque ville. Le tarif affiché est de 199 dollars ; les sites officiels précisent l’accessibilité et la disponibilité.",
-            "Le stade confirme les dates texanes. La fréquentation finale et les résultats ne sont pas encore connus, et Atlanta reste à venir. Vérifiez les changements auprès de l’organisation."
-          ],
-          "editorial": "L’enthousiasme d’un stade peut encourager la foi ; l’accompagnement durable dans les communautés demeure essentiel. La place du hip-hop dans cette diversité de louange nous réjouit."
-        },
-        "de-DE": {
-          "title": "Passion 2027 startet in Texas, Atlanta folgt",
-          "summary": "Die christliche Jugendkonferenz ist vom 29.–31. Dezember in Arlington und vom 5.–6. Februar in Atlanta geplant.",
-          "body": [
-            "Erstmals findet das jährliche Passion-Treffen in zwei Stadien statt. Die erste Veranstaltung beginnt am 29. Dezember im Globe Life Field in Arlington und endet am 31. Dezember. Am 5. und 6. Februar 2027 folgt das Mercedes-Benz Stadium in Atlanta.",
-            "Seit 1997 richtet sich die Bewegung besonders an junge Erwachsene. Das neue Format soll mehr Teilnehmenden Platz bieten. Im Mittelpunkt stehen 18- bis 25-Jährige, Schulabsolventen und begleitende Gemeindeleiter.",
-            "Louie und Shelley Giglio sowie Passion Music leiten beide Treffen. In Texas sind Crowder, Christine Caine und Brooke Ligertwood angekündigt; in Atlanta unter anderem der christliche Rapper KB, John Piper und Priscilla Shirer.",
-            "Die Zeitpläne unterscheiden sich; laut Veranstalter gibt es jeweils sechs Programmsitzungen. Die Anmeldung wird für 199 US-Dollar angeboten. Verfügbarkeit und Barrierefreiheit stehen auf den offiziellen Seiten.",
-            "Das Stadion bestätigt die Termine in Arlington. Endgültige Teilnehmerzahlen und Ergebnisse liegen noch nicht vor. Atlanta bleibt eine zukünftige Veranstaltung; Änderungen sind beim Veranstalter zu prüfen."
-          ],
-          "editorial": "Große Treffen können junge Menschen im Glauben ermutigen. Nachhaltige Begleitung geschieht auch im örtlichen Gemeindeleben. Die Vielfalt der Musik, einschließlich christlichen Hip-Hops, ist erfreulich."
-        },
-        "it-IT": {
-          "title": "Passion 2027 parte dal Texas e prosegue ad Atlanta",
-          "summary": "La conferenza cristiana giovanile è prevista dal 29 al 31 dicembre ad Arlington e il 5 e 6 febbraio ad Atlanta.",
-          "body": [
-            "Per la prima volta Passion organizza l’incontro annuale in due stadi. La prima tappa comincia il 29 dicembre al Globe Life Field di Arlington e termina il 31. La seconda si terrà il 5 e 6 febbraio 2027 al Mercedes-Benz Stadium di Atlanta.",
-            "Dal 1997 il movimento si rivolge soprattutto ai giovani adulti. Il nuovo formato mira ad accogliere più persone. L’iniziativa è pensata per i 18–25enni, gli studenti dell’ultimo anno delle superiori e i responsabili che li accompagnano.",
-            "Louie e Shelley Giglio e Passion Music guideranno entrambi gli incontri. In Texas sono annunciati Crowder, Christine Caine e Brooke Ligertwood; ad Atlanta anche il rapper cristiano KB, John Piper e Priscilla Shirer.",
-            "I programmi differiscono, ma ciascuna tappa prevede sei sessioni. L’iscrizione indicata costa 199 dollari; disponibilità e accessibilità vanno controllate sui siti ufficiali.",
-            "Lo stadio conferma le date di Arlington. Non sono ancora noti i dati finali di partecipazione e gli esiti; Atlanta resta un evento futuro. Verificare eventuali modifiche."
-          ],
-          "editorial": "Un grande raduno può incoraggiare la fede dei giovani; l’accompagnamento nelle comunità resta fondamentale. Accogliamo con favore la presenza dell’hip-hop tra diverse espressioni di adorazione."
-        },
-        "zh-CN": {
-          "title": "Passion 2027 在得州开幕，随后移师亚特兰大",
-          "summary": "面向基督徒青年人的大会将于12月29日至31日在阿灵顿举行，2027年2月5日至6日在亚特兰大举行。",
-          "body": [
-            "这届年度 Passion 大会首次在两座体育场举行。得克萨斯州阿灵顿的 Globe Life Field 活动于12月29日开始、31日结束；佐治亚州亚特兰大的 Mercedes-Benz Stadium 将于次年2月5日至6日举办第二场。",
-            "该运动自1997年起关注青年信徒。主办方表示，两地举办旨在让更多年轻人参加，主要对象是18至25岁青年、高中毕业年级学生及带队牧者。",
-            "Louie 和 Shelley Giglio 以及 Passion Music 将主持两场活动。得州嘉宾包括 Crowder、Christine Caine 和 Brooke Ligertwood；亚特兰大安排了基督教说唱歌手 KB、John Piper 及 Priscilla Shirer 等。",
-            "两地日程不同，但主办方公布每场均设六个环节。官方网页显示报名费为199美元，并提供名额及无障碍设施信息。",
-            "场馆已确认阿灵顿活动日期；最终人数及活动成效目前未知，亚特兰大仍属未来安排。参加者应向主办方核实最新变化。"
-          ],
-          "editorial": "大型聚会能够鼓励年轻信徒；持续的门徒训练仍需要当地教会陪伴。我们欣喜看到福音说唱融入多元敬拜。"
-        },
-        "ja-JP": {
-          "title": "Passion 2027がテキサスで開幕、次はアトランタへ",
-          "summary": "若者向けキリスト教大会が12月29〜31日にアーリントン、2月5〜6日にアトランタで開かれる予定。",
-          "body": [
-            "Passionの年次大会が初めて二つのスタジアムで開催される。テキサス州アーリントンのGlobe Life Fieldで12月29日から31日まで、次いで2027年2月5日から6日までアトランタのMercedes-Benz Stadiumで行われる。",
-            "1997年に始まった運動は若い世代に重点を置く。主催者は参加の機会を広げる狙いを説明している。対象は主に18〜25歳、高校最終学年の生徒、引率する教会指導者だ。",
-            "LouieとShelley Giglio、Passion Musicが両会場を導く。テキサスにはCrowder、Christine Caine、Brooke Ligertwood、アトランタにはクリスチャンラッパーKB、John Piper、Priscilla Shirerらが予定されている。",
-            "日程は会場ごとに異なるが、いずれも6セッションが予定される。公式ページの参加費は199ドル。空席やアクセシビリティ情報は公式サイトで確認できる。",
-            "会場はアーリントンの日程を確認している。参加者の最終人数や成果はまだ不明で、アトランタは今後の開催予定である。変更は主催者に確認したい。"
-          ],
-          "editorial": "大規模な集会は若者の信仰を励ますが、その後も地域の共同体で支えることが欠かせない。ヒップホップが多様な賛美の一つとして参加することを歓迎したい。"
         }
       }
     },
