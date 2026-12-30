@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:21:06.283Z",
+  "updated_at": "2026-12-30T02:25:01.560Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -182,6 +182,65 @@
         }
       },
       "price_text": null
+    },
+    {
+      "id": "primeiro-deus-marica-2027",
+      "country": "BR",
+      "city": "Maricá, RJ",
+      "venue": "Praça Tiradentes, Araçatiba",
+      "start_date": "2027-01-01",
+      "start_time": "18:00",
+      "end_date": "2027-01-01",
+      "end_time": null,
+      "timezone": "America/Sao_Paulo",
+      "category": "concert",
+      "source": {
+        "name": "Prefeitura de Maricá",
+        "url": "https://www.marica.rj.gov.br/noticia/marica-recebe-grandes-atracoes-da-musica-gospel-com-evento-primeiro-deus/"
+      },
+      "artists": [
+        "Gabriela Rocha",
+        "Chega Mais Pra Cristo!",
+        "Maria Pita",
+        "DJ Mothé"
+      ],
+      "price_text": "BRL 0",
+      "checked_at": "2026-12-30T02:25:01.560Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "A free outdoor gospel concert featuring Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita and DJ Mothé, confirmed by Maricá’s city government."
+        },
+        "pt-BR": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "Noite gospel gratuita ao ar livre com Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita e DJ Mothé, confirmada pela Prefeitura de Maricá."
+        },
+        "es-ES": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "Concierto góspel gratuito al aire libre con Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita y DJ Mothé, confirmado por el Ayuntamiento de Maricá."
+        },
+        "fr-FR": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "Concert gospel gratuit en plein air avec Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita et DJ Mothé, confirmé par la municipalité de Maricá."
+        },
+        "de-DE": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "Kostenloses Gospelkonzert im Freien mit Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita und DJ Mothé, bestätigt von der Stadt Maricá."
+        },
+        "it-IT": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "Concerto gospel gratuito all'aperto con Gabriela Rocha, Chega Mais Pra Cristo!, Maria Pita e DJ Mothé, confermato dal Comune di Maricá."
+        },
+        "zh-CN": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "马里卡市政府确认举办免费户外福音音乐会，Gabriela Rocha、Chega Mais Pra Cristo!、Maria Pita 和 DJ Mothé 将登台。"
+        },
+        "ja-JP": {
+          "title": "Primeiro Deus 2027 — Maricá",
+          "summary": "マリカー市が開催を発表した無料の屋外ゴスペルコンサート。Gabriela Rocha、Chega Mais Pra Cristo!、Maria Pita、DJ Mothéが出演予定。"
+        }
+      }
     },
     {
       "id": "wofbec-lagos-2027",
