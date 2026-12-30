@@ -1,7 +1,139 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:20:54.263Z",
+  "updated_at": "2026-12-30T21:20:02.891Z",
   "articles": [
+    {
+      "id": "2026-12-30-py-loreto-flood-relief",
+      "published_at": "2026-12-30",
+      "country": "PY",
+      "category": "humanitarian",
+      "source": "Schoenstatt.org / Dirección de Meteorología e Hidrología",
+      "url": "https://www.schoenstatt.org/es/en-salida/cr/2026/12/navidad-en-loreto-alimentos-puertas-abiertas-y-corazones-generosos/",
+      "sources": [
+        {
+          "name": "Schoenstatt — local report, December 26",
+          "url": "https://www.schoenstatt.org/es/en-salida/cr/2026/12/navidad-en-loreto-alimentos-puertas-abiertas-y-corazones-generosos/"
+        },
+        {
+          "name": "Paraguay DMH — December 28 hydrological bulletin",
+          "url": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_Pronostico_RioParaguay_20261228.pdf#page=4"
+        },
+        {
+          "name": "United Nations Humanitarian Country Team — situation report, December 23",
+          "url": "https://reliefweb.int/report/paraguay/paraguay-inundaciones-por-la-crecida-de-los-rios-parana-y-paraguay-informe-de-situacion-no-9-al-23-de-diciembre-de-2026"
+        },
+        {
+          "name": "La Nación — December 24 emergency response",
+          "url": "https://www.lanacion.com.py/politica/2026/12/24/concepcion-y-alberdi-concentran-la-atencion-del-comando-de-emergencia/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Paraguay flooding: Loreto volunteers offer food and shelter support during Christmas",
+          "summary": "A December 26 local Christian account describes two separate relief efforts near flood-stricken Concepción. Official river forecasts show why recovery remains urgent.",
+          "body": [
+            "Christmas in northern Paraguay arrived during a prolonged flood emergency. As residents of Concepción had to leave inundated homes, neighboring Loreto became a place where local residents could provide food and practical support. A December 26 report by the Catholic Schoenstatt movement documents two distinct initiatives, one a recurring Christmas outreach and the other a response to displacement.",
+            "According to the movement, its Loreto volunteers delivered food parcels to 14 households facing financial hardship. That annual program was already operating before this year's flooding. The reported recipients should not automatically be described as evacuated families, because the account does not establish that all were displaced.",
+            "At School No. 1312, meanwhile, parents and teachers collaborated to prepare a hot meal for people temporarily accommodated there after leaving Concepción. The local account also describes schools and municipal facilities serving as temporary shelters. These community efforts are separate from the food-parcel deliveries.",
+            "The scale of the wider emergency helps explain why such support matters. Paraguay's meteorology and hydrology directorate recorded the river at Concepción at 9.54 metres on December 28, well above the local disaster threshold of 6.87 metres. Its central projection anticipated a gradual decline to 8.88 metres by January 4, 2027, still above that threshold. That prediction is not a guarantee that homes will be safe to reoccupy.",
+            "A humanitarian situation report dated December 23 documented pressure on educational facilities and ongoing assistance from several partners, while La Nación reported on December 24 that health teams were reinforcing care in Concepción, including for displaced residents. These sources establish the wider humanitarian context independently of the volunteer account.",
+            "The local food and shelter-related initiatives offer a concrete example of cooperation during the holiday period. The total number of people fed at the school, the duration of accommodation and the date families can return home have not been confirmed by the sources consulted. Authorities' updated guidance on safe water, access and shelter remains important as river conditions evolve."
+          ],
+          "editorial": "James 2:15–17 reminds Christians that compassion must be put into practice. We value the generosity of church volunteers and neighbors of every background, without confusing a charitable gesture with the long process of recovery. The needs of displaced people should guide a response rooted in dignity, cooperation and reliable information."
+        },
+        "pt-BR": {
+          "title": "Enchentes no Paraguai: voluntários de Loreto oferecem alimentos e apoio a famílias no Natal",
+          "summary": "Relato de uma comunidade cristã, publicado em 26 de dezembro, descreve duas ações distintas perto de Concepción. Boletim hidrológico oficial mostra por que a recuperação continua urgente.",
+          "body": [
+            "O Natal no norte do Paraguai aconteceu em meio a uma prolongada emergência de inundação. Com moradores de Concepción obrigados a deixar casas alagadas, a vizinha Loreto se tornou um ponto de acolhimento e apoio comunitário. Um relato de 26 de dezembro do movimento católico Schoenstatt documenta duas iniciativas distintas: uma ação natalina que já existia e outra voltada ao deslocamento de famílias.",
+            "Segundo o movimento, voluntários de Loreto entregaram alimentos a 14 famílias em situação de necessidade econômica. O trabalho é realizado anualmente e precede as enchentes deste ano. Não é correto afirmar que todos os beneficiários foram desabrigados, pois o relato não estabelece essa condição para cada família.",
+            "Em outra frente, na Escola nº 1312, pais e professores colaboraram para preparar uma refeição quente às pessoas alojadas provisoriamente após saírem de Concepción. O relato local também registra o uso de espaços escolares e municipais como abrigos temporários. Essa ação comunitária não deve ser confundida com a entrega das cestas.",
+            "A dimensão da crise ajuda a entender a importância desse apoio. Em 28 de dezembro, a Direção de Meteorologia e Hidrologia do Paraguai registrou o rio em 9,54 metros na estação de Concepción, acima do limiar local de desastre, de 6,87 metros. A projeção central apontava redução gradual para 8,88 metros até 4 de janeiro de 2027, ainda acima daquele limite. Uma previsão de redução não significa autorização para retornar às casas.",
+            "Um relatório humanitário de 23 de dezembro documentou a pressão sobre a rede de ensino e a atuação de diferentes organizações na resposta. Em 24 de dezembro, o jornal La Nación informou que equipes de saúde reforçavam o atendimento em Concepción, inclusive a moradores deslocados. Essas informações confirmam o contexto da emergência independentemente do relato dos voluntários.",
+            "As iniciativas locais ilustram a importância da cooperação durante as festas. As fontes consultadas não confirmam quantas pessoas foram alimentadas na escola, por quanto tempo permanecerão acolhidas ou quando poderão retornar às residências. Informações atualizadas das autoridades sobre água segura, acesso e abrigos continuam essenciais diante da evolução do rio."
+          ],
+          "editorial": "Tiago 2:15–17 ensina que a compaixão deve se transformar em atitudes. Valorizamos a generosidade de voluntários cristãos e de vizinhos de diferentes origens, sem confundir uma ação pontual com o longo processo de reconstrução. O respeito à dignidade das famílias, a cooperação e a informação responsável precisam orientar a ajuda."
+        },
+        "es-ES": {
+          "title": "Inundaciones en Paraguay: voluntarios de Loreto ofrecen alimentos y apoyo durante la Navidad",
+          "summary": "Un relato cristiano del 26 de diciembre documenta dos iniciativas distintas cerca de Concepción. El boletín hidrológico oficial explica por qué la recuperación sigue siendo urgente.",
+          "body": [
+            "La Navidad en el norte de Paraguay transcurrió durante una emergencia prolongada por inundaciones. Mientras vecinos de Concepción tuvieron que abandonar sus viviendas, la cercana Loreto se convirtió en un punto de acogida y apoyo comunitario. El movimiento católico Schoenstatt publicó el 26 de diciembre un relato de dos iniciativas diferentes: una campaña navideña previa y otra vinculada al desplazamiento.",
+            "Según el movimiento, voluntarios de Loreto entregaron alimentos a 14 hogares con dificultades económicas. La campaña anual existía antes de las inundaciones de este año. No corresponde identificar automáticamente a todos los destinatarios como personas evacuadas, pues el relato no establece esa condición para cada familia.",
+            "En la Escuela n.º 1312, por otra parte, padres y docentes colaboraron para preparar una comida caliente a quienes se alojaban allí temporalmente tras salir de Concepción. El relato también describe centros educativos y municipales utilizados como refugios. Esta ayuda comunitaria es distinta de las entregas de alimentos anteriores.",
+            "El alcance de la emergencia explica el valor de este apoyo. La Dirección de Meteorología e Hidrología registró 9,54 metros en la estación de Concepción el 28 de diciembre, superando el umbral local de desastre de 6,87 metros. Su proyección central anticipaba un descenso a 8,88 metros para el 4 de enero de 2027, todavía por encima del umbral. La previsión no equivale a una autorización para regresar a las viviendas.",
+            "Un informe humanitario del 23 de diciembre documentó la presión sobre los centros educativos y la asistencia de diferentes organizaciones. El 24, La Nación informó del refuerzo de equipos sanitarios en Concepción, también para las personas desplazadas. Ambas fuentes aportan contexto independiente del relato de los voluntarios.",
+            "Las dos iniciativas ilustran la cooperación local durante las fiestas. Las fuentes consultadas no confirman cuántas personas recibieron comida en la escuela, cuánto tiempo permanecerán allí ni cuándo podrán regresar a sus hogares. La información actualizada de las autoridades sobre agua segura, accesos y refugios seguirá siendo esencial."
+          ],
+          "editorial": "Santiago 2:15–17 recuerda a los cristianos que la compasión debe expresarse en hechos. Valoramos la generosidad de voluntarios cristianos y vecinos de diferentes orígenes sin confundir una ayuda puntual con la recuperación prolongada. La dignidad, la cooperación y la información fiable deben orientar la respuesta."
+        },
+        "fr-FR": {
+          "title": "Inondations au Paraguay : des bénévoles de Loreto apportent nourriture et soutien à Noël",
+          "summary": "Un témoignage chrétien publié le 26 décembre décrit deux initiatives distinctes près de Concepción. Le bulletin hydrologique officiel souligne l’urgence persistante du relèvement.",
+          "body": [
+            "Dans le nord du Paraguay, Noël s’est déroulé au milieu d’une crise prolongée liée aux inondations. Alors que des habitants de Concepción devaient quitter leur logement, la localité voisine de Loreto est devenue un lieu d’accueil et d’entraide. Un reportage du mouvement catholique Schoenstatt daté du 26 décembre présente deux initiatives : une action de Noël déjà ancienne et une réponse au déplacement de familles.",
+            "Selon le mouvement, des bénévoles de Loreto ont remis des denrées à 14 foyers en difficulté économique. Cette campagne annuelle existait avant les inondations de cette année. Le témoignage ne permet pas de considérer automatiquement tous les bénéficiaires comme des personnes évacuées.",
+            "À l’école nº 1312, des parents et des enseignants ont préparé ensemble un repas chaud pour des personnes hébergées provisoirement après avoir quitté Concepción. Le reportage local décrit également l’utilisation d’établissements scolaires et de locaux municipaux comme abris. Cette activité est distincte de la distribution des colis.",
+            "L’ampleur de la crise explique l’importance de cette aide. Le 28 décembre, la direction paraguayenne de la météorologie et de l’hydrologie a relevé 9,54 mètres à la station de Concepción, au-dessus du seuil local de catastrophe de 6,87 mètres. La projection centrale prévoyait une baisse à 8,88 mètres au 4 janvier 2027, toujours au-dessus du seuil. Une baisse prévue ne garantit pas le retour dans des logements sûrs.",
+            "Un rapport humanitaire du 23 décembre a exposé la pression sur les établissements scolaires et l’assistance de plusieurs organisations. Le 24 décembre, La Nación a signalé le renforcement de l’aide sanitaire à Concepción, notamment pour les habitants déplacés. Ces éléments établissent le contexte général indépendamment du reportage chrétien.",
+            "Les actions de Loreto témoignent de la coopération locale pendant les fêtes. Les sources consultées n’établissent ni le nombre de personnes nourries à l’école, ni la durée de leur hébergement, ni la date de retour chez elles. Les informations actualisées des autorités sur l’eau potable, les accès et les abris restent indispensables."
+          ],
+          "editorial": "Jacques 2:15–17 rappelle aux chrétiens que la compassion doit se traduire en actes. Nous saluons la générosité des bénévoles chrétiens et des voisins de tous horizons, sans confondre un geste ponctuel avec le long relèvement. La dignité, la coopération et des informations fiables doivent guider l’aide."
+        },
+        "de-DE": {
+          "title": "Hochwasser in Paraguay: Freiwillige in Loreto leisten zu Weihnachten Lebensmittelhilfe",
+          "summary": "Ein christlicher Bericht vom 26. Dezember beschreibt zwei unterschiedliche Hilfsaktionen nahe Concepción. Das amtliche Pegelbulletin zeigt, warum Hilfe weiterhin nötig ist.",
+          "body": [
+            "Im Norden Paraguays fiel Weihnachten in eine anhaltende Hochwasserkrise. Während Menschen in Concepción ihre überfluteten Häuser verlassen mussten, wurde das benachbarte Loreto zu einem Ort der Aufnahme und Nachbarschaftshilfe. Ein Bericht der katholischen Schönstattbewegung vom 26. Dezember beschreibt zwei getrennte Aktionen: eine bestehende Weihnachtshilfe und eine Reaktion auf die Vertreibung durch das Hochwasser.",
+            "Nach Angaben der Bewegung verteilten Freiwillige aus Loreto Lebensmittel an 14 wirtschaftlich bedürftige Haushalte. Diese jährliche Aktion bestand bereits vor dem diesjährigen Hochwasser. Aus dem Bericht geht nicht hervor, dass sämtliche Empfänger evakuiert worden waren.",
+            "In der Schule Nr. 1312 bereiteten Eltern und Lehrkräfte gemeinsam eine warme Mahlzeit für Menschen vor, die nach dem Verlassen Concepcións dort vorübergehend untergebracht waren. Der örtliche Bericht beschreibt auch Schulen und kommunale Einrichtungen als Notunterkünfte. Diese Hilfe ist von den Lebensmittelpaketen zu unterscheiden.",
+            "Das Ausmaß der Notlage verdeutlicht die Bedeutung solcher Unterstützung. Paraguays Wetter- und Hydrologiedienst meldete am 28. Dezember an der Station Concepción 9,54 Meter, weit über der örtlichen Katastrophenschwelle von 6,87 Metern. Die zentrale Prognose sah bis 4. Januar 2027 einen Rückgang auf 8,88 Meter vor, weiterhin oberhalb der Schwelle. Die Prognose bedeutet keine sichere Rückkehr in die Wohnungen.",
+            "Ein humanitärer Lagebericht vom 23. Dezember dokumentierte den Druck auf Bildungseinrichtungen sowie die Hilfe verschiedener Organisationen. La Nación berichtete am 24. Dezember über verstärkte medizinische Unterstützung in Concepción, auch für Menschen in Notunterkünften. Diese Quellen bestätigen den weiteren Krisenkontext unabhängig vom Freiwilligenbericht.",
+            "Die Aktionen in Loreto veranschaulichen örtliche Zusammenarbeit während der Feiertage. Wie viele Menschen an der Schule verpflegt wurden, wie lange die Unterbringung dauert und wann die Familien zurückkehren können, bleibt unbestätigt. Aktuelle Hinweise der Behörden zu sicherem Wasser, Zugang und Unterkünften bleiben wichtig."
+          ],
+          "editorial": "Jakobus 2,15–17 erinnert Christen daran, Mitgefühl in die Tat umzusetzen. Wir würdigen die Großzügigkeit christlicher Freiwilliger und aller Nachbarn, ohne einzelne Hilfsaktionen mit langfristiger Erholung gleichzusetzen. Menschenwürde, Zusammenarbeit und verlässliche Informationen müssen die Hilfe bestimmen."
+        },
+        "it-IT": {
+          "title": "Inondazioni in Paraguay: a Loreto volontari offrono cibo e sostegno a Natale",
+          "summary": "Un resoconto cristiano del 26 dicembre documenta due iniziative distinte vicino a Concepción. Il bollettino idrologico ufficiale mostra perché la ripresa resta urgente.",
+          "body": [
+            "Nel nord del Paraguay il Natale è trascorso durante una lunga emergenza alluvionale. Mentre abitanti di Concepción hanno dovuto lasciare le loro case allagate, la vicina Loreto è divenuta un luogo di accoglienza e sostegno comunitario. Un resoconto del movimento cattolico Schoenstatt del 26 dicembre presenta due iniziative distinte: una campagna natalizia preesistente e un'attività rivolta alle persone sfollate.",
+            "Secondo il movimento, volontari di Loreto hanno consegnato alimenti a 14 famiglie in difficoltà economica. La campagna annuale precede le inondazioni di quest'anno. Il resoconto non permette di identificare automaticamente tutti i beneficiari come persone evacuate.",
+            "Nella scuola n. 1312, genitori e insegnanti hanno collaborato per preparare un pasto caldo alle persone ospitate temporaneamente dopo aver lasciato Concepción. Il resoconto locale descrive inoltre strutture scolastiche e municipali usate come rifugi. Questa attività è distinta dalla distribuzione dei pacchi alimentari.",
+            "La gravità dell'emergenza spiega il valore di tale sostegno. Il 28 dicembre la direzione meteorologica e idrologica del Paraguay ha registrato 9,54 metri alla stazione di Concepción, sopra la soglia locale di disastro di 6,87 metri. La previsione centrale indicava una discesa a 8,88 metri entro il 4 gennaio 2027, ancora sopra la soglia. Questa previsione non garantisce che le abitazioni siano sicure.",
+            "Un rapporto umanitario del 23 dicembre ha documentato la pressione sulle strutture scolastiche e l'assistenza di diverse organizzazioni. Il 24 dicembre La Nación ha riferito del rafforzamento dell'assistenza sanitaria a Concepción, anche per le persone sfollate. Queste fonti confermano il contesto generale indipendentemente dal resoconto dei volontari.",
+            "Le iniziative di Loreto illustrano la cooperazione locale durante le feste. Le fonti consultate non confermano quante persone abbiano ricevuto il pasto nella scuola, la durata dell'accoglienza o quando le famiglie potranno tornare a casa. Restano essenziali le indicazioni aggiornate delle autorità su acqua sicura, accessi e rifugi."
+          ],
+          "editorial": "Giacomo 2:15–17 ricorda ai cristiani che la compassione deve tradursi in azioni. Apprezziamo la generosità dei volontari cristiani e dei vicini di ogni provenienza, senza confondere un aiuto puntuale con il lungo percorso di ripresa. Dignità, collaborazione e informazioni affidabili devono orientare la risposta."
+        },
+        "zh-CN": {
+          "title": "巴拉圭洪灾：洛雷托志愿者在圣诞节提供食物和援助",
+          "summary": "12月26日发布的基督徒团体报道记录了康塞普西翁附近两个独立的公益行动。官方水文公报显示灾后恢复依然紧迫。",
+          "body": [
+            "巴拉圭北部在持续洪灾中迎来圣诞节。康塞普西翁居民不得不离开被淹的家园，邻近的洛雷托成为当地居民提供接待和援助的地点。天主教舍恩施塔特运动在12月26日发布的报道中介绍了两个独立行动：原有的圣诞公益项目，以及针对受灾迁离居民的援助。",
+            "该运动称，洛雷托志愿者向14个经济困难家庭送去了食品。这项年度活动在本年洪灾前就已存在。报道未证实每个受助家庭均被疏散，因此不能将所有受助者自动认定为无家可归的灾民。",
+            "在第1312号学校，家长和教师合作，为离开康塞普西翁后暂时安置在校内的人们准备了热餐。当地报道还指出，学校与市政设施被用作临时避难场所。这项活动与前述食品包发放是不同的行动。",
+            "官方数据说明这种援助的重要性。巴拉圭气象水文部门12月28日在康塞普西翁站测得水位9.54米，超过当地6.87米的灾害阈值。中心预报预计到2027年1月4日降至8.88米，但仍高于灾害阈值。水位可能下降并不意味着居民可以安全返回住宅。",
+            "12月23日的人道主义形势报告记录了教育设施受到的压力及多个组织提供的援助。12月24日，《国家报》报道康塞普西翁卫生工作队伍加强了服务，包括对迁离居民的服务。上述资料独立证实了灾害背景。",
+            "洛雷托的行动展现假日期间社区合作的意义。现有资料并未证实学校供餐人数、临时安置期限，或家庭何时能够回家。随着河流水位变化，有关安全用水、通行和避难所的官方最新信息依然重要。"
+          ],
+          "editorial": "《雅各书》2章15至17节提醒基督徒，应将怜悯付诸行动。我们肯定基督徒志愿者及不同背景邻舍的慷慨，同时不将一次公益行动等同于长期恢复。援助应以受灾家庭的尊严、协作和可靠信息为导向。"
+        },
+        "ja-JP": {
+          "title": "パラグアイ洪水：ロレトのボランティアがクリスマスに食料と支援を提供",
+          "summary": "12月26日のキリスト教団体の報告は、コンセプシオン近郊の異なる二つの支援活動を伝えた。公式の水文情報は復旧の緊急性を示している。",
+          "body": [
+            "パラグアイ北部は長期化する洪水の中でクリスマスを迎えた。コンセプシオンの住民が浸水した自宅を離れる一方、近隣のロレトでは住民が避難者の受け入れや支援に取り組んだ。カトリック系シェーンシュタット運動の12月26日の報告は、従来のクリスマス支援と避難生活に対応した活動という二つの別々の取り組みを紹介している。",
+            "同運動によると、ロレトのボランティアは生活困窮世帯14世帯へ食料を届けた。この毎年の活動は今年の洪水より前から続いている。報告は受益者全員が避難者であることを確認しておらず、そのように一括りにすべきではない。",
+            "一方、第1312学校では、保護者と教員が協力し、コンセプシオンから避難して一時的に校内で生活する人々に温かい食事を用意した。地元の報告は学校や自治体の施設が仮の避難所になっていることも伝えた。この活動は食料袋の配布とは異なる。",
+            "非常事態の規模はこうした支援の重要性を示す。パラグアイの気象・水文当局は12月28日、コンセプシオン観測地点の水位を9.54メートルと記録した。現地の災害基準6.87メートルを超えている。中心予測では2027年1月4日までに8.88メートルに下がるものの、基準を上回る。水位の低下予測は自宅への安全な帰還を保証しない。",
+            "12月23日付の人道状況報告は教育施設への負担や複数団体による支援を記録した。24日、ラ・ナシオン紙はコンセプシオンで、避難住民を含む人々への医療支援が強化されたと報じた。これらはボランティアの報告とは独立した災害の背景を示す。",
+            "ロレトの取り組みは祝日期間の地域協力の一例だ。学校で食事を受けた人数、避難生活の期間、帰宅できる時期について、確認した資料は十分な情報を示していない。水位の変化に応じ、安全な水、通行、避難所に関する当局の最新情報が重要になる。"
+          ],
+          "editorial": "ヤコブの手紙2章15–17節は、憐れみを行動に移すことをクリスチャンに促す。私たちはキリスト教のボランティアと、さまざまな背景を持つ隣人の寛大さを大切にする。一度の支援を長期復旧と同一視することなく、被災者の尊厳、協力、信頼できる情報を重視したい。"
+        }
+      }
+    },
     {
       "id": "2026-12-30-us-liquid-church-christmas-outreach",
       "published_at": "2026-12-30",
