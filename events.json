@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:25:01.560Z",
+  "updated_at": "2026-12-30T11:26:39.178Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -64,6 +64,114 @@
       }
     },
     {
+      "id": "reveillon-gospel-manaus-2026",
+      "country": "BR",
+      "city": "Manaus, AM",
+      "venue": "Complexo turístico da Ponta Negra",
+      "start_date": "2026-12-30",
+      "start_time": "17:00",
+      "end_date": "2026-12-30",
+      "end_time": null,
+      "timezone": "America/Manaus",
+      "category": "concert",
+      "source": {
+        "name": "Prefeitura de Manaus",
+        "url": "https://www.manaus.am.gov.br/noticia/celebracao/programacao-do-reveillon-da-gente-2027/"
+      },
+      "artists": [
+        "Gabriela Rocha",
+        "Davi Sacer"
+      ],
+      "checked_at": "2026-12-30T11:26:39.178Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Réveillon Gospel — Manaus",
+          "summary": "Manaus opens its New Year festivities at Ponta Negra with Gabriela Rocha, Davi Sacer and local musicians. Check the city's access and transport guidance."
+        },
+        "pt-BR": {
+          "title": "Réveillon Gospel — Manaus",
+          "summary": "Manaus abre as celebrações da virada na Ponta Negra com Gabriela Rocha, Davi Sacer e artistas locais. Consulte as orientações municipais de acesso e transporte."
+        },
+        "es-ES": {
+          "title": "Réveillon Gospel — Manaus",
+          "summary": "Manaus abre las celebraciones de fin de año en Ponta Negra con Gabriela Rocha, Davi Sacer y músicos locales. Consulte la información municipal de acceso y transporte."
+        },
+        "fr-FR": {
+          "title": "Réveillon Gospel — Manaus",
+          "summary": "Manaus ouvre les festivités de fin d'année à Ponta Negra avec Gabriela Rocha, Davi Sacer et des artistes locaux. Consultez les informations municipales sur l'accès et les transports."
+        },
+        "de-DE": {
+          "title": "Réveillon Gospel – Manaus",
+          "summary": "Manaus eröffnet die Silvesterfeierlichkeiten in Ponta Negra mit Gabriela Rocha, Davi Sacer und lokalen Künstlern. Bitte beachten Sie die städtischen Hinweise zu Zugang und Verkehr."
+        },
+        "it-IT": {
+          "title": "Réveillon Gospel — Manaus",
+          "summary": "Manaus apre i festeggiamenti di fine anno a Ponta Negra con Gabriela Rocha, Davi Sacer e artisti locali. Consultare le indicazioni comunali su accesso e trasporti."
+        },
+        "zh-CN": {
+          "title": "马瑙斯新年福音音乐会",
+          "summary": "马瑙斯将在蓬塔内格拉开启新年庆祝活动，Gabriela Rocha、Davi Sacer和当地艺人将参加演出。请查看市政府发布的交通和入场指引。"
+        },
+        "ja-JP": {
+          "title": "レヴェイヨン・ゴスペル — マナウス",
+          "summary": "マナウスの年越し行事がポンタ・ネグラで開幕。Gabriela Rocha、Davi Sacer、地元のアーティストが出演予定。市の入場・交通案内を確認してください。"
+        }
+      }
+    },
+    {
+      "id": "new-beginnings-gospel-picnic-midrand-2027",
+      "country": "ZA",
+      "city": "Midrand",
+      "venue": "Vodacom World Events",
+      "start_date": "2027-01-01",
+      "start_time": "10:00",
+      "end_date": "2027-01-01",
+      "end_time": "20:00",
+      "timezone": "Africa/Johannesburg",
+      "category": "concert",
+      "source": {
+        "name": "Quicket",
+        "url": "https://www.quicket.co.za/events/409009-new-beginnings-gospel-picnic-concert/"
+      },
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Family-friendly New Year gathering with gospel praise and worship."
+        },
+        "pt-BR": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Encontro gospel de Ano-Novo para famílias, com louvor e adoração."
+        },
+        "es-ES": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Encuentro góspel de Año Nuevo para familias, con alabanza y adoración."
+        },
+        "fr-FR": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Rencontre gospel familiale du Nouvel An, consacrée à la louange et à l’adoration."
+        },
+        "de-DE": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Familienfreundliche Gospel-Neujahrsveranstaltung mit Lobpreis und Anbetung."
+        },
+        "it-IT": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "Incontro gospel di Capodanno per famiglie, con lode e adorazione."
+        },
+        "zh-CN": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "适合家庭的新年福音聚会，以赞美与敬拜迎接新年。"
+        },
+        "ja-JP": {
+          "title": "New Beginnings Gospel Picnic Concert",
+          "summary": "賛美と礼拝で新年を迎える家族向けゴスペルイベント。"
+        }
+      }
+    },
+    {
       "id": "batalla-de-la-fe-2027",
       "country": "DO",
       "city": "Santo Domingo",
@@ -118,6 +226,59 @@
         "ja-JP": {
           "title": "La Batalla de la Fe 2027",
           "summary": "第63回全国福音派集会。入場無料、チケット必要。"
+        }
+      }
+    },
+    {
+      "id": "genesis-praise-fest-kingston-2027",
+      "country": "JM",
+      "city": "Kingston",
+      "venue": "Ranny Williams Entertainment Centre",
+      "start_date": "2027-01-01",
+      "start_time": "17:00",
+      "end_date": "2027-01-01",
+      "end_time": "23:00",
+      "timezone": "America/Jamaica",
+      "category": "festival",
+      "source": {
+        "name": "Jamaica Youth for Christ / SpurrOpen",
+        "url": "https://spurropen.com/prm.php?eid=19577&vu=event"
+      },
+      "price_text": "JMD 3,500 general; JMD 5,000 pay-per-view; fees may apply",
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ hosts its New Year gospel celebration in Kingston."
+        },
+        "pt-BR": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "A Jamaica Youth for Christ realiza sua celebração gospel de Ano-Novo em Kingston."
+        },
+        "es-ES": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ celebra el Año Nuevo con música góspel en Kingston."
+        },
+        "fr-FR": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ organise sa célébration gospel du Nouvel An à Kingston."
+        },
+        "de-DE": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ veranstaltet seine Gospel-Neujahrsfeier in Kingston."
+        },
+        "it-IT": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ organizza la celebrazione gospel di Capodanno a Kingston."
+        },
+        "zh-CN": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christ 在金斯敦举办新年福音庆祝活动。"
+        },
+        "ja-JP": {
+          "title": "GENESIS Praise Fest 2027",
+          "summary": "Jamaica Youth for Christがキングストンで新年のゴスペルイベントを開催。"
         }
       }
     },
@@ -471,6 +632,66 @@
       }
     },
     {
+      "id": "king-celebration-atlanta-2027",
+      "country": "US",
+      "city": "Atlanta, GA",
+      "venue": "Ebenezer Baptist Church (livestream)",
+      "start_date": "2027-01-09",
+      "start_time": "20:00",
+      "end_date": "2027-01-09",
+      "end_time": null,
+      "timezone": "America/New_York",
+      "category": "concert",
+      "source": {
+        "name": "Atlanta Symphony Orchestra",
+        "url": "https://www.aso.org/watch-listen/king-celebration-concert-2027"
+      },
+      "artists": [
+        "Atlanta Symphony Orchestra",
+        "Ebenezer Baptist Church Choir",
+        "Jonathan Taylor Rush",
+        "Patrice E. Turner",
+        "Timothy Miller",
+        "Tamika Patton"
+      ],
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Gospel and orchestral concert celebrating Dr. Martin Luther King Jr.; watch the livestream on the ASO website. The in-person audience is invited."
+        },
+        "pt-BR": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Concerto gospel e orquestral em homenagem a Martin Luther King Jr.; acompanhe a transmissão no site da ASO. A plateia presencial é convidada."
+        },
+        "es-ES": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Concierto góspel y orquestal en homenaje a Martin Luther King Jr.; transmisión en el sitio de la ASO. Público presencial invitado."
+        },
+        "fr-FR": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Concert gospel et orchestral en hommage à Martin Luther King Jr. ; diffusion sur le site de l’ASO. Public sur place invité."
+        },
+        "de-DE": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Gospel- und Orchesterkonzert zu Ehren von Martin Luther King Jr.; Livestream auf der ASO-Website. Publikum vor Ort nur auf Einladung."
+        },
+        "it-IT": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "Concerto gospel e orchestrale in omaggio a Martin Luther King Jr.; diretta sul sito ASO. Pubblico in sala su invito."
+        },
+        "zh-CN": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "纪念马丁·路德·金的福音与管弦音乐会；可在 ASO 网站观看直播，现场观众受邀参加。"
+        },
+        "ja-JP": {
+          "title": "The King Celebration Concert 2027",
+          "summary": "マーティン・ルーサー・キング・ジュニアを称えるゴスペルとオーケストラの公演。ASOサイトでライブ配信。会場は招待客のみ。"
+        }
+      }
+    },
+    {
       "id": "winter-jam-tampa-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
       "country": "US",
@@ -595,6 +816,60 @@
       }
     },
     {
+      "id": "festival-of-praise-manchester-2027",
+      "country": "GB",
+      "city": "Manchester",
+      "venue": "AO Arena",
+      "start_date": "2027-01-21",
+      "start_time": null,
+      "end_date": "2027-01-21",
+      "end_time": null,
+      "timezone": "Europe/London",
+      "category": "worship",
+      "source": {
+        "name": "Festival of Praise Manchester",
+        "url": "https://www.festivalofpraisemanchester.org/"
+      },
+      "price_text": "Free admission; GBP 2.49 administrative fee per entry ticket",
+      "ticket_url": "https://nyfopman16.eventbrite.co.uk",
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "An annual evening of praise, worship and prayer. Doors open at 17:00; an entry ticket is required."
+        },
+        "pt-BR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encontro anual de louvor, adoração e oração. Portas abrem às 17h; ingresso obrigatório."
+        },
+        "es-ES": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encuentro anual de alabanza, adoración y oración. Puertas a las 17:00; entrada obligatoria."
+        },
+        "fr-FR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Soirée annuelle de louange, d’adoration et de prière. Ouverture à 17 h ; billet obligatoire."
+        },
+        "de-DE": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Jährlicher Abend für Lobpreis, Anbetung und Gebet. Einlass ab 17 Uhr; Eintrittskarte erforderlich."
+        },
+        "it-IT": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Serata annuale di lode, adorazione e preghiera. Porte alle 17; biglietto obbligatorio."
+        },
+        "zh-CN": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "年度赞美、敬拜与祷告活动，17时开门，须持入场券。"
+        },
+        "ja-JP": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "毎年開催される賛美・礼拝・祈りの集い。17時開場、入場券が必要。"
+        }
+      }
+    },
+    {
       "id": "inhabit-singapore-2027",
       "country": "SG",
       "city": "Singapore",
@@ -647,6 +922,64 @@
         "ja-JP": {
           "title": "inHabit Singapore 2027",
           "summary": "Every Nation Singapore主催の3日間の賛美と実践的な奉仕研修。"
+        }
+      }
+    },
+    {
+      "id": "rock-the-universe-orlando-2027",
+      "country": "US",
+      "city": "Orlando, FL",
+      "venue": "Universal Studios Florida",
+      "start_date": "2027-01-22",
+      "start_time": "16:00",
+      "end_date": "2027-01-24",
+      "end_time": "01:00",
+      "timezone": "America/New_York",
+      "category": "festival",
+      "source": {
+        "name": "Universal Orlando",
+        "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe"
+      },
+      "artists": [
+        "Elevation Worship",
+        "Josiah Queen",
+        "Jamie MacDonald"
+      ],
+      "ticket_url": "https://www.universalorlando.com/web/en/us/things-to-do/events/rock-the-universe/tickets/",
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Rock the Universe 2027",
+          "summary": "Two evenings of Christian music, January 22–23; event hours are 4 p.m.–1 a.m. each night."
+        },
+        "pt-BR": {
+          "title": "Rock the Universe 2027",
+          "summary": "Duas noites de música cristã, 22 e 23 de janeiro, das 16h à 1h em cada noite."
+        },
+        "es-ES": {
+          "title": "Rock the Universe 2027",
+          "summary": "Dos noches de música cristiana, 22 y 23 de enero, de 16:00 a 01:00 cada noche."
+        },
+        "fr-FR": {
+          "title": "Rock the Universe 2027",
+          "summary": "Deux soirées de musique chrétienne, les 22 et 23 janvier, de 16 h à 1 h chaque soir."
+        },
+        "de-DE": {
+          "title": "Rock the Universe 2027",
+          "summary": "Zwei Abende christlicher Musik am 22. und 23. Januar, jeweils 16 bis 1 Uhr."
+        },
+        "it-IT": {
+          "title": "Rock the Universe 2027",
+          "summary": "Due serate di musica cristiana, 22 e 23 gennaio, dalle 16 all’una ogni sera."
+        },
+        "zh-CN": {
+          "title": "Rock the Universe 2027",
+          "summary": "1月22日和23日两晚基督教音乐活动，每晚16时至次日1时。"
+        },
+        "ja-JP": {
+          "title": "Rock the Universe 2027",
+          "summary": "1月22日と23日の2夜にわたるクリスチャン音楽祭。各日16時から翌1時まで。"
         }
       }
     },
@@ -1212,6 +1545,209 @@
         "ja-JP": {
           "title": "Strip Me Down (Unashamed)",
           "summary": "12月30日に発売予定の独立系クリスチャンヒップホップシングル。"
+        }
+      }
+    },
+    {
+      "id": "jesus-filho-de-deus-israel-2026",
+      "country": "BR",
+      "artists": [
+        "Get Worship",
+        "Vinicius Cruz",
+        "Paulo Neto",
+        "Get Records"
+      ],
+      "release_date": "2026-12-25",
+      "kind": "single",
+      "label": "Get Records / Get Worship",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/jesus-filho-de-deus-ao-vivo-em-israel-single/6849375261"
+      },
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "A Christian live single, approximately eight minutes."
+        },
+        "pt-BR": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "Single cristão ao vivo, com cerca de oito minutos."
+        },
+        "es-ES": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "Sencillo cristiano en directo de unos ocho minutos."
+        },
+        "fr-FR": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "Single chrétien en public d’environ huit minutes."
+        },
+        "de-DE": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "Christliche Live-Single mit rund acht Minuten Laufzeit."
+        },
+        "it-IT": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "Singolo cristiano dal vivo di circa otto minuti."
+        },
+        "zh-CN": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "约八分钟的基督教现场单曲。"
+        },
+        "ja-JP": {
+          "title": "Jesus Filho de Deus (Ao Vivo em Israel)",
+          "summary": "約8分のクリスチャンライブシングル。"
+        }
+      }
+    },
+    {
+      "id": "te-seguire-casa-de-dios-2026",
+      "country": null,
+      "artists": [
+        "Casa de Dios Música"
+      ],
+      "release_date": "2026-12-25",
+      "kind": "single",
+      "label": "CanZion",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/te-seguir%C3%A9-single/6850870641"
+      },
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Te seguiré",
+          "summary": "A new Christian single from Casa de Dios Música."
+        },
+        "pt-BR": {
+          "title": "Te seguiré",
+          "summary": "Novo single cristão de Casa de Dios Música."
+        },
+        "es-ES": {
+          "title": "Te seguiré",
+          "summary": "Nuevo sencillo cristiano de Casa de Dios Música."
+        },
+        "fr-FR": {
+          "title": "Te seguiré",
+          "summary": "Nouveau single chrétien de Casa de Dios Música."
+        },
+        "de-DE": {
+          "title": "Te seguiré",
+          "summary": "Neue christliche Single von Casa de Dios Música."
+        },
+        "it-IT": {
+          "title": "Te seguiré",
+          "summary": "Nuovo singolo cristiano di Casa de Dios Música."
+        },
+        "zh-CN": {
+          "title": "Te seguiré",
+          "summary": "Casa de Dios Música 的新基督教单曲。"
+        },
+        "ja-JP": {
+          "title": "Te seguiré",
+          "summary": "Casa de Dios Músicaの新クリスチャンシングル。"
+        }
+      }
+    },
+    {
+      "id": "pleroma-zamasina-jantjie-2026",
+      "country": null,
+      "artists": [
+        "Zamasina Jantjie"
+      ],
+      "release_date": "2026-12-25",
+      "kind": "EP",
+      "label": "Ntabamhlophe Records",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/pleroma-ep/6845095684"
+      },
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Pleroma",
+          "summary": "A six-track gospel EP, approximately 19 minutes."
+        },
+        "pt-BR": {
+          "title": "Pleroma",
+          "summary": "EP gospel de seis faixas, com cerca de 19 minutos."
+        },
+        "es-ES": {
+          "title": "Pleroma",
+          "summary": "EP góspel de seis canciones y unos 19 minutos."
+        },
+        "fr-FR": {
+          "title": "Pleroma",
+          "summary": "EP gospel de six titres, d’environ 19 minutes."
+        },
+        "de-DE": {
+          "title": "Pleroma",
+          "summary": "Gospel-EP mit sechs Titeln und rund 19 Minuten."
+        },
+        "it-IT": {
+          "title": "Pleroma",
+          "summary": "EP gospel di sei brani, di circa 19 minuti."
+        },
+        "zh-CN": {
+          "title": "Pleroma",
+          "summary": "六首歌曲、约19分钟的福音音乐 EP。"
+        },
+        "ja-JP": {
+          "title": "Pleroma",
+          "summary": "全6曲、約19分のゴスペルEP。"
+        }
+      }
+    },
+    {
+      "id": "prayer-room-next-chapter-2026",
+      "country": null,
+      "artists": [
+        "Jarell Smalls"
+      ],
+      "release_date": "2026-12-25",
+      "kind": "single",
+      "label": "Get Ready Music Group",
+      "source": {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/album/prayer-room-the-next-chapter-single/6849274802"
+      },
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "A Christian single from Jarell Smalls."
+        },
+        "pt-BR": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Single cristão de Jarell Smalls."
+        },
+        "es-ES": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Sencillo cristiano de Jarell Smalls."
+        },
+        "fr-FR": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Single chrétien de Jarell Smalls."
+        },
+        "de-DE": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Christliche Single von Jarell Smalls."
+        },
+        "it-IT": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Singolo cristiano di Jarell Smalls."
+        },
+        "zh-CN": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Jarell Smalls 的基督教单曲。"
+        },
+        "ja-JP": {
+          "title": "Prayer Room The Next Chapter",
+          "summary": "Jarell Smallsのクリスチャンシングル。"
         }
       }
     },
