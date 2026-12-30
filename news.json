@@ -1,7 +1,275 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T05:59:43.292Z",
+  "updated_at": "2026-12-30T11:27:05.030Z",
   "articles": [
+    {
+      "id": "2026-12-30-ir-pastor-davoudi",
+      "published_at": "2026-12-30",
+      "country": "IR",
+      "category": "religious-freedom",
+      "source": "Hengaw / HRANA",
+      "url": "https://hengaw.org/en/content/news-detention-2026-12-24-18510",
+      "sources": [
+        {
+          "name": "Hengaw Organization for Human Rights (24 December)",
+          "url": "https://hengaw.org/en/content/news-detention-2026-12-24-18510"
+        },
+        {
+          "name": "HRANA, citing Mohabat News (25 December)",
+          "url": "https://en-hrana.org/christian-citizen-radan-davoudi-arrested-in-mashhad/"
+        },
+        {
+          "name": "USCIRF – Iran country brief (October 2026)",
+          "url": "https://www.uscirf.gov/sites/default/files/2026-10/2026%20Iran%20Country%20Brief.pdf"
+        },
+        {
+          "name": "UN Human Rights – International Covenant on Civil and Political Rights, Article 18",
+          "url": "https://2covenants.ohchr.org/About-ICCPR.html"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Iran: detention of Christian pastor raises concern over religious freedom",
+          "summary": "Two human rights organizations reported the detention of Radan Davoudi, a pastor based in Malaysia, during a visit to Iran. The available public reports do not establish his current location or the grounds for detention.",
+          "body": [
+            "Human rights monitors have reported that Iranian security forces detained Christian pastor Radan Davoudi near Mashhad on December 21. The pastor, who serves at Grace Church in Malaysia, had returned to Iran on a personal visit.",
+            "Hengaw published its account on December 24. The following day, Human Rights Activists News Agency (HRANA), citing Mohabat News, also covered the case. Both accounts describe detention followed by transfer to an undisclosed location.",
+            "The reports available for this edition do not identify any formal charges, give the legal basis for the detention or confirm where Davoudi is being held. Grace District has not found a publicly verifiable update establishing his release. That is not proof of any particular alleged offense or treatment in custody.",
+            "The case comes against an already documented backdrop of restrictions. The US Commission on International Religious Freedom's October 2026 country brief describes pressure on Christian communities, restrictions on places of worship and criminal proceedings involving religious converts. Its wider assessment does not establish the motive in Davoudi's individual case.",
+            "Article 18 of the International Covenant on Civil and Political Rights protects freedom of thought, conscience and religion. Its provisions extend to practising one's beliefs individually and in community. The uncertainty surrounding the pastor illustrates why transparency and due process matter as much as the formal recognition of religious rights.",
+            "The immediate questions remain his whereabouts, access to legal assistance and the specific grounds for the reported detention. Answers backed by reliable evidence, rather than speculation, are needed. This report will be updated if verifiable developments emerge."
+          ],
+          "editorial": "Grace District believes peaceful faith should never be treated as a crime. Christians can pray for the pastor and for justice without directing hostility toward an entire people or religion. Remembering those in prison, as Hebrews 13:3 urges, means defending human dignity and insisting on truthful reporting."
+        },
+        "pt-BR": {
+          "title": "Irã: detenção de pastor cristão acende alerta sobre a liberdade de fé",
+          "summary": "Duas organizações de direitos humanos relataram a detenção de Radan Davoudi, pastor radicado na Malásia, durante visita ao Irã. Os relatos públicos disponíveis não esclarecem seu paradeiro atual nem o fundamento da detenção.",
+          "body": [
+            "Organizações de direitos humanos informaram que forças de segurança iranianas detiveram o pastor cristão Radan Davoudi nas proximidades de Mashhad em 21 de dezembro. O religioso atua na Grace Church, na Malásia, e havia regressado ao Irã para uma visita pessoal.",
+            "A organização Hengaw divulgou seu relato em 24 de dezembro. No dia seguinte, a agência HRANA, citando o veículo Mohabat News, publicou informações convergentes sobre o caso. Ambas relatam a detenção e a transferência para um local não divulgado.",
+            "As informações públicas consultadas para esta edição não identificam acusações formais, não esclarecem a base jurídica da detenção nem confirmam onde Davoudi se encontra. O Grace District também não encontrou atualização pública verificável que indique sua libertação. Isso não permite presumir um crime ou quaisquer condições específicas de custódia.",
+            "O episódio ocorre em um cenário de restrições religiosas já documentadas. Em seu relatório sobre o Irã, de outubro de 2026, a Comissão dos Estados Unidos para a Liberdade Religiosa Internacional descreve pressões sobre comunidades cristãs, limitações a locais de culto e processos envolvendo convertidos. Esse contexto não comprova a motivação da detenção neste caso individual.",
+            "O artigo 18 do Pacto Internacional sobre Direitos Civis e Políticos protege a liberdade de pensamento, consciência e religião, incluindo a prática das crenças individualmente e em comunidade. A incerteza em torno do pastor evidencia a importância da transparência e do devido processo, além do reconhecimento formal desses direitos.",
+            "As perguntas mais urgentes dizem respeito ao paradeiro de Davoudi, ao acesso a assistência jurídica e aos motivos concretos da detenção relatada. São necessárias respostas sustentadas por evidências, não por especulação. A matéria será atualizada caso surjam novos fatos verificáveis."
+          ],
+          "editorial": "O Grace District acredita que a fé vivida pacificamente jamais deveria ser tratada como crime. Podemos orar pelo pastor e pela justiça sem alimentar hostilidade contra um povo inteiro ou outra religião. Lembrar dos presos, como ensina Hebreus 13:3, exige defender a dignidade humana e manter o compromisso com a verdade."
+        },
+        "es-ES": {
+          "title": "Irán: la detención de un pastor cristiano suscita preocupación por la libertad religiosa",
+          "summary": "Dos organizaciones de derechos humanos informaron de la detención de Radan Davoudi, pastor residente en Malasia, durante una visita a Irán. Los informes públicos disponibles no aclaran su paradero actual ni los motivos de la detención.",
+          "body": [
+            "Organizaciones de derechos humanos comunicaron que las fuerzas de seguridad iraníes detuvieron al pastor cristiano Radan Davoudi cerca de Mashhad el 21 de diciembre. El pastor desarrolla su labor en Grace Church, en Malasia, y había regresado a Irán para una visita personal.",
+            "Hengaw publicó su informe el 24 de diciembre. Al día siguiente, la agencia HRANA, citando a Mohabat News, también informó del caso. Ambos relatos describen la detención y el traslado a un lugar no divulgado.",
+            "Los informes consultados para esta edición no identifican cargos formales, no precisan la base jurídica de la detención ni confirman dónde se encuentra Davoudi. Grace District no ha encontrado una actualización pública verificable que establezca su liberación. Ello no demuestra una supuesta infracción ni unas condiciones concretas de reclusión.",
+            "El episodio se produce en un contexto documentado de restricciones religiosas. El informe de octubre de 2026 de la Comisión de Estados Unidos para la Libertad Religiosa Internacional describe presiones sobre comunidades cristianas, limitaciones de lugares de culto y procedimientos penales relativos a conversos. Este contexto no demuestra el motivo en el caso individual.",
+            "El artículo 18 del Pacto Internacional de Derechos Civiles y Políticos protege la libertad de pensamiento, conciencia y religión, incluido el ejercicio de las creencias en solitario y en comunidad. La incertidumbre sobre el pastor subraya la importancia de la transparencia y del debido proceso.",
+            "Las cuestiones inmediatas son su paradero, el acceso a asistencia jurídica y los fundamentos concretos de la detención comunicada. Se necesitan respuestas basadas en pruebas fiables, no en especulaciones. Actualizaremos la información si aparecen hechos verificables."
+          ],
+          "editorial": "Grace District considera que la fe practicada pacíficamente nunca debe tratarse como delito. Podemos orar por el pastor y por la justicia sin fomentar hostilidad contra un pueblo entero ni otra religión. Recordar a los presos, como enseña Hebreos 13:3, supone defender la dignidad humana y la verdad."
+        },
+        "fr-FR": {
+          "title": "Iran : la détention d'un pasteur chrétien suscite des inquiétudes pour la liberté religieuse",
+          "summary": "Deux organisations de défense des droits humains ont signalé la détention de Radan Davoudi, pasteur installé en Malaisie, lors d'une visite en Iran. Les informations publiques disponibles ne précisent ni son lieu de détention actuel ni les motifs de son arrestation.",
+          "body": [
+            "Des organisations de défense des droits humains ont signalé que les forces de sécurité iraniennes avaient arrêté le pasteur chrétien Radan Davoudi près de Mashhad le 21 décembre. Il exerce son ministère à Grace Church, en Malaisie, et était revenu en Iran pour une visite personnelle.",
+            "Hengaw a publié son compte rendu le 24 décembre. Le lendemain, l'agence HRANA, citant Mohabat News, a également évoqué l'affaire. Les deux récits décrivent une arrestation suivie d'un transfert vers un lieu non divulgué.",
+            "Les informations consultées pour cette édition ne précisent aucune accusation officielle, aucun fondement juridique de la détention ni le lieu où se trouve Davoudi. Grace District n'a pas trouvé d'information publique vérifiable établissant sa libération. Cela ne prouve ni une infraction ni des conditions particulières de détention.",
+            "L'événement s'inscrit dans un contexte de restrictions religieuses documentées. Dans sa note d'octobre 2026 sur l'Iran, la Commission américaine pour la liberté religieuse internationale décrit des pressions sur les communautés chrétiennes, des restrictions concernant les lieux de culte et des poursuites visant des convertis. Ce contexte ne démontre pas le motif de cette arrestation particulière.",
+            "L'article 18 du Pacte international relatif aux droits civils et politiques protège la liberté de pensée, de conscience et de religion, y compris la pratique individuelle et collective des croyances. L'incertitude entourant le pasteur souligne l'importance de la transparence et des garanties judiciaires.",
+            "Les questions immédiates portent sur son lieu de détention, son accès à une assistance juridique et les motifs précis de l'arrestation signalée. Des réponses fondées sur des preuves fiables, et non sur des spéculations, sont nécessaires. Nous actualiserons cet article si des éléments vérifiables apparaissent."
+          ],
+          "editorial": "Grace District estime que la pratique pacifique de la foi ne doit jamais être criminalisée. Nous pouvons prier pour le pasteur et pour la justice sans attiser l'hostilité envers un peuple ou une religion. Se souvenir des prisonniers, comme nous y invite Hébreux 13:3, c'est défendre la dignité humaine et rester fidèle à la vérité."
+        },
+        "de-DE": {
+          "title": "Iran: Festnahme eines christlichen Pastors weckt Sorge um Religionsfreiheit",
+          "summary": "Zwei Menschenrechtsorganisationen berichteten über die Festnahme des in Malaysia lebenden Pastors Radan Davoudi bei einem Besuch im Iran. Sein aktueller Aufenthaltsort und der Grund der Festnahme gehen aus den verfügbaren öffentlichen Berichten nicht hervor.",
+          "body": [
+            "Menschenrechtsorganisationen zufolge nahmen iranische Sicherheitskräfte den christlichen Pastor Radan Davoudi am 21. Dezember in der Nähe von Maschhad fest. Er dient in der Grace Church in Malaysia und war zu einem privaten Besuch in den Iran zurückgekehrt.",
+            "Hengaw veröffentlichte seinen Bericht am 24. Dezember. Am folgenden Tag berichtete auch die Nachrichtenagentur HRANA unter Berufung auf Mohabat News über den Fall. Beide schildern die Festnahme und die Verlegung an einen nicht bekannt gegebenen Ort.",
+            "Die für diese Ausgabe eingesehenen Berichte nennen keine formelle Anklage, erläutern keine Rechtsgrundlage der Festnahme und bestätigen nicht, wo sich Davoudi aufhält. Grace District fand keine öffentlich überprüfbare Meldung über seine Freilassung. Daraus lässt sich weder ein bestimmter Tatvorwurf noch eine bestimmte Behandlung in Haft ableiten.",
+            "Der Fall steht vor dem Hintergrund dokumentierter Einschränkungen der Religionsfreiheit. Die US-Kommission für internationale Religionsfreiheit beschreibt in ihrem Iran-Bericht vom Oktober 2026 Druck auf christliche Gemeinschaften, Beschränkungen von Gottesdienststätten und Strafverfahren gegen Konvertiten. Diese Einschätzung belegt jedoch nicht das Motiv im Einzelfall.",
+            "Artikel 18 des Internationalen Pakts über bürgerliche und politische Rechte schützt die Gedanken-, Gewissens- und Religionsfreiheit einschließlich der individuellen und gemeinschaftlichen Ausübung des Glaubens. Die Ungewissheit um den Pastor macht deutlich, warum Transparenz und rechtsstaatliche Verfahren wichtig sind.",
+            "Vordringlich bleiben Fragen nach seinem Aufenthaltsort, dem Zugang zu Rechtsbeistand und den konkreten Gründen der gemeldeten Festnahme. Gefragt sind belegbare Antworten, nicht Spekulationen. Bei überprüfbaren neuen Entwicklungen wird dieser Bericht aktualisiert."
+          ],
+          "editorial": "Grace District vertritt die Überzeugung, dass friedlich gelebter Glaube niemals als Verbrechen behandelt werden darf. Wir können für den Pastor und für Gerechtigkeit beten, ohne Feindseligkeit gegen ein ganzes Volk oder eine andere Religion zu fördern. An Gefangene zu denken, wie Hebräer 13,3 mahnt, bedeutet, Menschenwürde und Wahrheit zu verteidigen."
+        },
+        "it-IT": {
+          "title": "Iran: la detenzione di un pastore cristiano suscita preoccupazione per la libertà religiosa",
+          "summary": "Due organizzazioni per i diritti umani hanno segnalato la detenzione di Radan Davoudi, pastore residente in Malaysia, durante una visita in Iran. I resoconti pubblici disponibili non chiariscono dove si trovi attualmente né i motivi della detenzione.",
+          "body": [
+            "Organizzazioni per i diritti umani hanno riferito che le forze di sicurezza iraniane hanno arrestato il pastore cristiano Radan Davoudi nei pressi di Mashhad il 21 dicembre. Il pastore svolge il suo ministero presso Grace Church, in Malaysia, ed era tornato in Iran per una visita personale.",
+            "Hengaw ha pubblicato il suo resoconto il 24 dicembre. Il giorno seguente anche l'agenzia HRANA, citando Mohabat News, ha riferito del caso. Entrambe descrivono l'arresto e il successivo trasferimento in un luogo non reso noto.",
+            "I resoconti consultati per questa edizione non indicano accuse formali, non chiariscono la base giuridica della detenzione e non confermano dove si trovi Davoudi. Grace District non ha trovato un aggiornamento pubblico verificabile che attesti la sua liberazione. Ciò non prova alcuna specifica imputazione o condizione di detenzione.",
+            "Il caso si colloca in un contesto documentato di restrizioni religiose. Nel documento sull'Iran dell'ottobre 2026, la Commissione statunitense per la libertà religiosa internazionale descrive pressioni sulle comunità cristiane, limitazioni ai luoghi di culto e procedimenti penali a carico di convertiti. Questo quadro non dimostra la motivazione del singolo arresto.",
+            "L'articolo 18 del Patto internazionale sui diritti civili e politici tutela la libertà di pensiero, coscienza e religione, compresa la pratica individuale e comunitaria delle proprie convinzioni. L'incertezza sul caso sottolinea l'importanza della trasparenza e delle garanzie processuali.",
+            "Le questioni immediate riguardano il luogo in cui si trova, l'accesso all'assistenza legale e le ragioni concrete dell'arresto segnalato. Servono risposte sostenute da prove attendibili, non speculazioni. Aggiorneremo il resoconto se emergeranno sviluppi verificabili."
+          ],
+          "editorial": "Grace District ritiene che la fede vissuta pacificamente non debba mai essere considerata un reato. Possiamo pregare per il pastore e per la giustizia senza alimentare ostilità verso un intero popolo o un'altra religione. Ricordare i carcerati, come invita a fare Ebrei 13:3, significa difendere la dignità umana e la verità."
+        },
+        "zh-CN": {
+          "title": "伊朗：基督教牧师被拘留引发宗教自由忧虑",
+          "summary": "两家人权组织称，居住在马来西亚的牧师拉丹·达武迪在访问伊朗期间被拘留。现有公开报道尚未明确他的下落或拘留理由。",
+          "body": [
+            "人权组织报告称，12月21日，伊朗安全部队在马什哈德附近拘留了基督教牧师拉丹·达武迪。他在马来西亚的Grace Church服事，此前因私人访问返回伊朗。",
+            "Hengaw于12月24日公布了相关报道。次日，人权活动者通讯社HRANA援引Mohabat News报道了此案。双方均称，牧师被拘留后被带往未公开的地点。",
+            "本期查阅的公开资料没有说明正式指控、拘留的法律依据，也未确认达武迪目前身在何处。Grace District未找到能够公开核实其获释的消息。这并不能证明他涉及某项特定罪行，也不能证明其被拘留期间受到何种待遇。",
+            "这一事件发生在已有记录的宗教限制背景下。美国国际宗教自由委员会2026年10月发布的伊朗简报指出，基督徒群体面临压力，敬拜场所受到限制，部分改信者受到刑事起诉。但该报告不能证明达武迪个案的拘留动机。",
+            "《公民权利和政治权利国际公约》第18条保障思想、良心和宗教自由，包括个人或与他人共同实践信仰的权利。牧师的处境尚不明确，凸显信息透明和正当法律程序的重要性。",
+            "目前亟待澄清的是他的下落、能否获得法律援助，以及所报告拘留的具体理由。需要的是有可靠证据支持的回答，而不是猜测。如有可核实的新进展，本报道将予以更新。"
+          ],
+          "editorial": "Grace District认为，和平实践信仰绝不应被当作犯罪。我们可以为牧师和公义祷告，同时拒绝对整个民族或其他宗教抱持敌意。正如《希伯来书》13章3节所教导的，记念被囚的人意味着维护人的尊严，并坚持真实报道。"
+        },
+        "ja-JP": {
+          "title": "イラン：キリスト教牧師の拘束に宗教の自由への懸念",
+          "summary": "人権擁護団体2団体は、マレーシア在住のラダン・ダヴーディ牧師がイラン訪問中に拘束されたと報じた。確認できる公開情報では現在の所在や拘束理由は明らかになっていない。",
+          "body": [
+            "人権擁護団体によると、イランの治安当局は12月21日、マシュハド近郊でキリスト教牧師ラダン・ダヴーディ氏を拘束した。同氏はマレーシアのGrace Churchで奉仕しており、私的な訪問のためイランに戻っていた。",
+            "Hengawは12月24日に報告を公表した。翌日、人権活動家通信社HRANAもMohabat Newsを引用してこの件を伝えた。両報告によると、牧師は拘束された後、公開されていない場所へ移された。",
+            "今回確認した公開報告は正式な容疑や拘束の法的根拠、現在の所在を明らかにしていない。Grace Districtは釈放を裏付ける検証可能な新たな公開情報も確認できていない。このことから特定の容疑や拘束中の待遇を断定することはできない。",
+            "背景には、すでに報告されている宗教上の制約がある。米国国際宗教自由委員会は2026年10月のイラン報告で、キリスト教共同体への圧力、礼拝施設の制限、改宗者に対する刑事手続きについて述べている。ただし、この一般的な状況だけでは今回の拘束の動機は証明されない。",
+            "市民的及び政治的権利に関する国際規約第18条は、思想、良心、宗教の自由と、個人または共同で信仰を実践する自由を保障している。牧師をめぐる不透明な状況は、情報公開と適正な手続きの重要性を示す。",
+            "現在の所在、弁護士の援助を受けられるかどうか、報じられた拘束の具体的理由が差し迫った問題である。推測ではなく信頼できる証拠に基づく回答が必要だ。検証可能な進展があれば、本記事を更新する。"
+          ],
+          "editorial": "Grace Districtは、平和的な信仰の実践が犯罪として扱われるべきではないと考える。特定の国民全体や他の宗教への敵意をあおることなく、牧師と正義のために祈りたい。ヘブライ人への手紙13章3節が教えるように、捕らわれている人を覚えることは、人間の尊厳と真実を守ることでもある。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-bf-emma-federation",
+      "published_at": "2026-12-29",
+      "country": "BF",
+      "category": "church",
+      "source": "Christian Daily International",
+      "url": "https://www.christiandaily.com/news/burkina-faso-adds-evangelical-body-to-strengthen-self-regulation",
+      "sources": [
+        {
+          "name": "Christian Daily International (29 December)",
+          "url": "https://www.christiandaily.com/news/burkina-faso-adds-evangelical-body-to-strengthen-self-regulation"
+        },
+        {
+          "name": "Burkina24 (Dec. 2)",
+          "url": "https://burkina24.com/2026/12/02/burkina-faso-une-nouvelle-federation-deglises-evangeliques-voit-le-jour-avec-emma/"
+        },
+        {
+          "name": "leFaso.net (Dec. 2)",
+          "url": "https://lefaso.net/Burkina-Religion-EMMA-une-nouvelle-federation-pour-rassembler-les-eglises"
+        },
+        {
+          "name": "Burkina Faso Legislative Assembly — Law No. 020-2026/ALP",
+          "url": "https://www.an.bf/index.php/loip/431"
+        },
+        {
+          "name": "Burkina Faso Government Information Service (June 20)",
+          "url": "https://gouvernement.gov.bf/actualites/libertes-religieuses-au-burkina-faso-le-projet-de-loi-adopte-a-lunanimite-par-les-deputes-de-lalp/"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Burkina Faso’s new evangelical federation puts cooperation and accountability on the agenda",
+          "summary": "EMMA installed its leadership on December 1 in Ouagadougou. Its organizers propose common training and greater mutual oversight among churches.",
+          "body": [
+            "Evangelical leaders in Burkina Faso have established a new umbrella organization, EMMA (Églises, Missions et Ministères Associés), seeking closer ties among independent churches and ministries. The installation ceremony took place on December 1, 2026, in Ouagadougou. Local outlets Burkina24 and leFaso.net covered the event on December 2; Christian Daily International followed with an international report on December 29.",
+            "Apostle Richard Sawadogo leads the federation. The Rev. Dr. Mamadou Philippe Karambiri presided over the ceremony, a separate role. Addressing those gathered, Karambiri encouraged cooperation with other evangelical organizations and recognition of differences between congregations. He also welcomed participation by younger leaders.",
+            "Sawadogo told local media that isolated ministries can benefit from guidance and scrutiny by their peers. Burkina24 reported that more than twenty churches were already involved and that EMMA was the country’s fifth evangelical federation, according to its president. These are reported figures, not an independently verified membership register.",
+            "The federation’s proposed work includes a Bible and ministry training institute, a recurring annual conference, and practical assistance between congregations. Its leaders intend to contact the four established evangelical federations to learn from their experience. The reports reviewed do not establish that the proposed programs are already operating or give a detailed implementation schedule.",
+            "The initiative comes after Law No. 020-2026/ALP on religious freedoms was adopted on June 20 and promulgated on June 26. The official legislative record confirms those dates. The government describes the law as providing clearer rules for religious activities and places of worship while protecting religious freedom and social cohesion.",
+            "The next test for EMMA is how it turns these commitments into practice, including how concerns about leadership or conduct are handled. The launch reports give no independent assessment of the federation’s effectiveness or evidence of results from its proposed oversight measures."
+          ],
+          "editorial": "Christian unity is not the same as uniformity. We welcome efforts to encourage accountable service and cooperation, while recognizing that a new institution is no guarantee of integrity. Transparent governance, safeguards for vulnerable people and respect for every person’s freedom of conscience will matter more than announcements alone."
+        },
+        "pt-BR": {
+          "title": "Nova federação evangélica de Burkina Faso propõe cooperação e responsabilidade entre igrejas",
+          "summary": "A liderança da EMMA tomou posse em Ouagadougou em 1º de dezembro. A entidade pretende promover formação compartilhada e acompanhamento mútuo.",
+          "body": [
+            "Lideranças evangélicas de Burkina Faso criaram uma nova federação, a EMMA (Églises, Missions et Ministères Associés), para aproximar igrejas e ministérios independentes. A cerimônia de instalação aconteceu em Ouagadougou, em 1º de dezembro de 2026. Os veículos locais Burkina24 e leFaso.net noticiaram o evento no dia 2; o Christian Daily International publicou sua reportagem internacional no dia 29.",
+            "O apóstolo Richard Sawadogo preside a federação. O reverendo doutor Mamadou Philippe Karambiri presidiu a cerimônia, função distinta. Karambiri incentivou a colaboração com outras entidades evangélicas, o reconhecimento das diferenças entre congregações e a participação de jovens lideranças.",
+            "Sawadogo explicou à imprensa local que ministérios isolados podem se beneficiar da orientação e da avaliação de seus pares. Segundo o Burkina24, mais de vinte igrejas já participavam da iniciativa e, de acordo com seu presidente, a EMMA seria a quinta federação evangélica do país. Esses dados são informações divulgadas pela entidade, não um cadastro independente verificado.",
+            "Entre os projetos estão um instituto de formação bíblica e ministerial, uma conferência anual e mecanismos de auxílio entre congregações. A liderança pretende procurar as quatro federações evangélicas existentes para aprender com sua experiência. As reportagens consultadas não demonstram que os projetos já estejam em funcionamento nem apresentam cronograma detalhado.",
+            "A iniciativa ocorre após a aprovação da Lei nº 020-2026/ALP, sobre liberdades religiosas, em 20 de junho, promulgada no dia 26. O registro legislativo oficial confirma essas datas. O governo descreve a lei como meio de esclarecer regras para atividades religiosas e locais de culto, preservando a liberdade religiosa e a coesão social.",
+            "O desafio agora é transformar os compromissos em ações, inclusive estabelecer como serão tratados questionamentos sobre conduta e liderança. As notícias do lançamento ainda não oferecem avaliação independente da eficácia da EMMA nem evidenciam resultados dos mecanismos de acompanhamento propostos."
+          ],
+          "editorial": "Unidade cristã não significa uniformidade. Vemos com esperança iniciativas de cooperação e serviço responsável, sem confundir a criação de uma instituição com garantia de integridade. Transparência, proteção das pessoas vulneráveis e respeito à liberdade de consciência de todos terão mais valor que simples anúncios."
+        },
+        "es-ES": {
+          "title": "La nueva federación evangélica de Burkina Faso apuesta por la cooperación y la rendición de cuentas",
+          "summary": "EMMA instaló a sus dirigentes el 1 de diciembre en Uagadugú y plantea formación común y supervisión mutua.",
+          "body": [
+            "Dirigentes evangélicos de Burkina Faso han creado EMMA (Églises, Missions et Ministères Associés), una federación destinada a acercar a iglesias y ministerios independientes. Su ceremonia de instalación tuvo lugar el 1 de diciembre de 2026 en Uagadugú. Burkina24 y leFaso.net informaron del acto el día 2; Christian Daily International publicó su información internacional el día 29.",
+            "El apóstol Richard Sawadogo dirige la federación. El reverendo doctor Mamadou Philippe Karambiri presidió la ceremonia, una función diferente. Karambiri alentó la colaboración con otras organizaciones evangélicas, el reconocimiento de las diferencias entre congregaciones y la participación de jóvenes dirigentes.",
+            "Sawadogo explicó a la prensa local que los ministerios aislados pueden beneficiarse del asesoramiento y la evaluación entre iguales. Burkina24 informó de la participación de más de veinte iglesias y, según el presidente, EMMA sería la quinta federación evangélica del país. Se trata de cifras comunicadas, no de un registro independiente comprobado.",
+            "Los proyectos incluyen un instituto de formación bíblica y ministerial, una conferencia anual y mecanismos de ayuda entre congregaciones. Los responsables quieren contactar con las cuatro federaciones existentes para aprender de su experiencia. Las fuentes consultadas no acreditan que los proyectos estén ya en funcionamiento ni aportan un calendario detallado.",
+            "La iniciativa llega después de la aprobación de la Ley n.º 020-2026/ALP sobre libertades religiosas el 20 de junio, promulgada el 26. El registro legislativo oficial confirma las fechas. El Gobierno describe la ley como una forma de aclarar las normas de las actividades religiosas y lugares de culto, preservando la libertad religiosa y la cohesión social.",
+            "El reto será convertir los compromisos en actuaciones, incluida la gestión de las inquietudes sobre conducta y liderazgo. Las noticias del lanzamiento no ofrecen una evaluación independiente de la eficacia de EMMA ni muestran resultados de la supervisión propuesta."
+          ],
+          "editorial": "La unidad cristiana no exige uniformidad. Celebramos los esfuerzos por cooperar y servir con responsabilidad, sin considerar que una institución nueva garantice la integridad. La transparencia, la protección de las personas vulnerables y la libertad de conciencia de todos importarán más que los anuncios."
+        },
+        "fr-FR": {
+          "title": "Au Burkina Faso, la nouvelle fédération évangélique EMMA mise sur la coopération et la responsabilité",
+          "summary": "Installée le 1er décembre à Ouagadougou, la direction d’EMMA envisage une formation commune et un accompagnement mutuel.",
+          "body": [
+            "Des responsables évangéliques du Burkina Faso ont créé une nouvelle fédération, EMMA (Églises, Missions et Ministères Associés), afin de rapprocher les Églises et ministères indépendants. La cérémonie d’installation s’est tenue le 1er décembre 2026 à Ouagadougou. Burkina24 et leFaso.net en ont rendu compte le 2 décembre; Christian Daily International a publié son article international le 29 décembre.",
+            "L’apôtre Richard Sawadogo dirige la fédération. Le révérend docteur Mamadou Philippe Karambiri a présidé la cérémonie, ce qui constitue un rôle distinct. Il a encouragé la coopération avec les autres organisations évangéliques, le respect des différences entre assemblées et la participation de jeunes responsables.",
+            "Sawadogo a expliqué à la presse locale que les ministères isolés pouvaient bénéficier du conseil et du regard de leurs pairs. Burkina24 rapporte que plus de vingt Églises participaient déjà à l’initiative et que, selon son président, EMMA serait la cinquième fédération évangélique du pays. Ces chiffres ne constituent pas un registre d’adhésion vérifié indépendamment.",
+            "Les projets comprennent un institut de formation biblique et ministérielle, une conférence annuelle et des moyens d’entraide entre assemblées. Les dirigeants souhaitent rencontrer les quatre fédérations existantes pour profiter de leur expérience. Les sources consultées ne démontrent pas que ces projets fonctionnent déjà et ne présentent pas de calendrier précis.",
+            "L’initiative intervient après l’adoption, le 20 juin, de la loi n° 020-2026/ALP relative aux libertés religieuses, promulguée le 26 juin. Le registre législatif officiel confirme ces dates. Le gouvernement présente le texte comme un moyen de préciser les règles concernant les activités religieuses et les lieux de culte, tout en préservant la liberté religieuse et la cohésion sociale.",
+            "L’enjeu sera désormais de traduire ces engagements en actes, notamment dans le traitement des préoccupations concernant la conduite et la gouvernance. Les articles consacrés au lancement ne fournissent ni évaluation indépendante de l’efficacité d’EMMA ni résultats des dispositifs d’accompagnement envisagés."
+          ],
+          "editorial": "L’unité chrétienne ne suppose pas l’uniformité. Nous saluons les efforts de coopération et de service responsable sans considérer qu’une institution nouvelle soit un gage d’intégrité. La transparence, la protection des personnes vulnérables et le respect de la liberté de conscience de tous compteront davantage que les annonces."
+        },
+        "de-DE": {
+          "title": "Burkina Faso: Neuer evangelikaler Verband setzt auf Zusammenarbeit und Verantwortung",
+          "summary": "Die Leitung von EMMA wurde am 1. Dezember in Ouagadougou eingesetzt. Gemeinsame Ausbildung und gegenseitige Begleitung sind geplant.",
+          "body": [
+            "Evangelikale Verantwortliche in Burkina Faso haben mit EMMA (Églises, Missions et Ministères Associés) einen neuen Dachverband gegründet, um unabhängige Gemeinden und Dienste enger zu vernetzen. Die Einsetzungsfeier fand am 1. Dezember 2026 in Ouagadougou statt. Burkina24 und leFaso.net berichteten am 2. Dezember; Christian Daily International veröffentlichte seinen internationalen Bericht am 29. Dezember.",
+            "Apostel Richard Sawadogo leitet den Verband. Der Geistliche Dr. Mamadou Philippe Karambiri leitete die Feier, was eine eigene Funktion war. Er warb für Zusammenarbeit mit anderen evangelikalen Organisationen, Anerkennung unterschiedlicher Gemeindetraditionen und Beteiligung jüngerer Verantwortlicher.",
+            "Sawadogo erklärte lokalen Medien, dass unabhängig arbeitende Dienste von Beratung und gegenseitiger Überprüfung profitieren könnten. Burkina24 berichtete, dass bereits mehr als zwanzig Gemeinden beteiligt seien und EMMA nach Angaben seines Vorsitzenden der fünfte evangelikale Dachverband des Landes sei. Die Zahlen sind keine unabhängig geprüfte Mitgliederliste.",
+            "Geplant sind ein Institut für biblische und kirchliche Ausbildung, eine jährliche Konferenz und praktische Unterstützung zwischen Gemeinden. Die Leitung möchte mit den vier bestehenden Verbänden Kontakt aufnehmen und von ihren Erfahrungen lernen. Die ausgewerteten Berichte bestätigen weder eine bereits erfolgte Umsetzung noch einen genauen Zeitplan.",
+            "Der Verband entsteht nach der Verabschiedung des Gesetzes Nr. 020-2026/ALP über religiöse Freiheiten am 20. Juni und dessen Verkündung am 26. Juni. Das amtliche Gesetzesregister bestätigt diese Daten. Die Regierung beschreibt das Gesetz als klareren Rahmen für religiöse Tätigkeiten und Gottesdienststätten bei Wahrung von Religionsfreiheit und gesellschaftlichem Zusammenhalt.",
+            "Entscheidend wird sein, wie der neue Verband Zusagen umsetzt, auch im Umgang mit Bedenken zu Verhalten und Leitung. Die Berichte zur Gründung bieten noch keine unabhängige Bewertung seiner Wirksamkeit und keine Ergebnisse der geplanten Kontrollmechanismen."
+          ],
+          "editorial": "Christliche Einheit verlangt keine Gleichförmigkeit. Wir begrüßen Zusammenarbeit und verantwortungsbewussten Dienst, ohne die Gründung einer Institution mit garantierter Integrität gleichzusetzen. Transparenz, der Schutz gefährdeter Menschen und die Gewissensfreiheit aller zählen mehr als Ankündigungen."
+        },
+        "it-IT": {
+          "title": "Burkina Faso: la nuova federazione evangelica punta su collaborazione e responsabilità",
+          "summary": "La dirigenza di EMMA si è insediata il 1° dicembre a Ouagadougou. Sono previste formazione comune e supervisione reciproca.",
+          "body": [
+            "Responsabili evangelici del Burkina Faso hanno creato EMMA (Églises, Missions et Ministères Associés), una federazione che mira ad avvicinare chiese e ministeri indipendenti. La cerimonia di insediamento si è svolta il 1° dicembre 2026 a Ouagadougou. Burkina24 e leFaso.net ne hanno parlato il 2 dicembre; Christian Daily International ha pubblicato il suo articolo internazionale il 29 dicembre.",
+            "L’apostolo Richard Sawadogo guida la federazione. Il reverendo dottor Mamadou Philippe Karambiri ha presieduto la cerimonia, un ruolo distinto. Karambiri ha incoraggiato la collaborazione con le altre organizzazioni evangeliche, il riconoscimento delle differenze tra comunità e il coinvolgimento di giovani responsabili.",
+            "Sawadogo ha spiegato alla stampa locale che i ministeri isolati possono trarre beneficio dai consigli e dalla valutazione reciproca. Burkina24 riferisce che partecipavano già oltre venti chiese e che, secondo il presidente, EMMA sarebbe la quinta federazione evangelica del Paese. Non si tratta di un registro degli aderenti verificato in modo indipendente.",
+            "Tra i progetti figurano un istituto di formazione biblica e ministeriale, una conferenza annuale e forme di sostegno reciproco tra comunità. I dirigenti intendono contattare le quattro federazioni esistenti per imparare dalla loro esperienza. Le fonti consultate non dimostrano che i progetti siano già operativi né indicano un calendario dettagliato.",
+            "L’iniziativa segue l’approvazione, il 20 giugno, della legge n. 020-2026/ALP sulle libertà religiose, promulgata il 26 giugno. Il registro legislativo ufficiale conferma queste date. Il governo descrive la legge come uno strumento per chiarire le regole delle attività religiose e dei luoghi di culto, salvaguardando libertà religiosa e coesione sociale.",
+            "La sfida sarà tradurre gli impegni in pratica, anche attraverso modalità di gestione delle preoccupazioni relative alla condotta e alla dirigenza. Le notizie dell’insediamento non offrono ancora una valutazione indipendente dell’efficacia di EMMA né risultati dei meccanismi di supervisione proposti."
+          ],
+          "editorial": "L’unità cristiana non richiede uniformità. Accogliamo gli sforzi verso la collaborazione e un servizio responsabile, senza scambiare una nuova istituzione per una garanzia di integrità. Trasparenza, tutela delle persone vulnerabili e libertà di coscienza di tutti contano più degli annunci."
+        },
+        "zh-CN": {
+          "title": "布基纳法索新福音派联合会将合作与问责列入议程",
+          "summary": "EMMA于12月1日在瓦加杜古举行领导层就职仪式，拟推动共同培训和相互监督。",
+          "body": [
+            "布基纳法索的福音派领袖成立了新联合会EMMA（Églises, Missions et Ministères Associés），旨在加强独立教会与事工之间的联系。就职仪式于2026年12月1日在首都瓦加杜古举行。当地媒体Burkina24和leFaso.net于12月2日报道，Christian Daily International于12月29日刊发国际报道。",
+            "联合会由理查德·萨瓦多戈（Richard Sawadogo）使徒领导。马马杜·菲利普·卡兰比里（Mamadou Philippe Karambiri）牧师博士主持了就职仪式，二者职责不同。卡兰比里鼓励新组织与其他福音派团体合作，尊重各教会之间的差异，并让年轻领袖参与其中。",
+            "萨瓦多戈向当地媒体表示，独立运作的事工可以从同行的指导和相互审视中受益。Burkina24报道，已有二十多家教会参与；据联合会主席介绍，EMMA是该国第五个福音派联合会。这些数字来自报道和相关人士的陈述，并非经过独立核实的成员名册。",
+            "联合会计划设立圣经与事工培训机构，每年举办会议，并建立教会之间的互助机制。其负责人还希望与现有的四个福音派联合会接触，借鉴其经验。所查阅的报道未证实这些项目已经开始运作，也未给出详细时间表。",
+            "这一举措出台前，布基纳法索于6月20日通过关于宗教自由的第020-2026/ALP号法律，并于6月26日颁布。官方立法记录证实了这些日期。政府称，该法旨在明确宗教活动和礼拜场所的相关规则，同时维护宗教自由与社会凝聚力。",
+            "接下来要观察的是EMMA如何落实承诺，包括如何处理对领导行为和治理方式的疑虑。目前有关成立仪式的报道尚未提供对该联合会成效的独立评估，也未显示其拟议监督措施已经取得成果。"
+          ],
+          "editorial": "基督徒的合一并不意味着凡事一致。我们欢迎促进合作和负责任服事的努力，但新机构的成立本身并不能保证诚信。透明治理、保护弱势群体以及尊重每个人的良心自由，比宣布计划更为重要。"
+        },
+        "ja-JP": {
+          "title": "ブルキナファソの新福音派連盟、協力と相互の説明責任を重視",
+          "summary": "EMMAは12月1日にワガドゥグで指導部の就任式を開催。共同研修や相互支援を計画している。",
+          "body": [
+            "ブルキナファソの福音派指導者らは、独立した教会や宣教団体の連携を深めるため、新たな連盟EMMA（Églises, Missions et Ministères Associés）を設立した。就任式は2026年12月1日に首都ワガドゥグで行われた。現地メディアのBurkina24とleFaso.netは12月2日に報じ、Christian Daily Internationalは29日に国際向け記事を掲載した。",
+            "連盟を率いるのは使徒の称号を持つリチャード・サワドゴ（Richard Sawadogo）氏。就任式を主宰したママドゥ・フィリップ・カランビリ（Mamadou Philippe Karambiri）牧師・博士とは役割が異なる。カランビリ氏は他の福音派組織との協力、教会間の違いの尊重、若手指導者の参加を促した。",
+            "サワドゴ氏は、独立して活動する宣教団体が同じ立場の人々から助言を受け、互いに点検し合うことの意義を現地メディアに説明した。Burkina24によれば、すでに20を超える教会が参加しているという。また同氏によると、EMMAは国内で5番目の福音派連盟となる。これらは報道された数字であり、独立して確認された加盟名簿ではない。",
+            "計画には、聖書と宣教に関する研修機関、年次会議、教会間の相互支援の仕組みが含まれる。指導部は既存の四つの連盟にも接触し、その経験から学ぶ意向を示している。確認した報道からは、計画がすでに実施されているかどうかや、具体的な日程は明らかになっていない。",
+            "この動きに先立ち、宗教の自由に関する法律第020-2026/ALP号が6月20日に採択され、26日に公布された。公式の立法記録はこれらの日付を確認している。政府は、宗教の自由と社会の結束を守りながら、宗教活動や礼拝施設に関する規則を明確にする法律だと説明している。",
+            "今後の課題は、指導者の行動や運営に関する懸念への対応を含め、掲げた方針をどう実行するかだ。設立を伝えた報道には、EMMAの実効性についての独立した評価や、計画中の監督の仕組みによる成果はまだ示されていない。"
+          ],
+          "editorial": "キリスト者の一致は画一性を求めるものではない。協力と責任ある奉仕を促す取り組みを歓迎する一方、新組織の設立が誠実さを保証するとは考えない。透明な運営、弱い立場にある人々の保護、すべての人の良心の自由の尊重こそ、発表以上に重要である。"
+        }
+      }
+    },
     {
       "id": "2026-12-29-us-jesus-tent-revival",
       "published_at": "2026-12-29",
