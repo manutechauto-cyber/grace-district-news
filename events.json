@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:23:15.470Z",
+  "updated_at": "2026-12-30T21:20:02.891Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -168,6 +168,67 @@
         "ja-JP": {
           "title": "Alpha Hour Convocation 2026 – 2日目",
           "summary": "アクラでの年末集会2日目。祈り、賛美、礼拝が行われ、開始予定は現地18時。"
+        }
+      }
+    },
+    {
+      "id": "rio-reveillon-leme-gospel-2027",
+      "country": "BR",
+      "city": "Rio de Janeiro, RJ",
+      "venue": "Praia do Leme",
+      "start_date": "2026-12-31",
+      "start_time": "18:00",
+      "end_date": "2027-01-01",
+      "end_time": "01:45",
+      "timezone": "America/Sao_Paulo",
+      "category": "concert",
+      "source": {
+        "name": "Riotur",
+        "url": "https://www.riotur.rio/eventos/rio-reveillon-2027-palco-leme"
+      },
+      "artists": [
+        "DJ Marcelo Araújo",
+        "Alex Lúcio",
+        "Pastor Cláudio Duarte",
+        "Marcados Pagode Gospel",
+        "Maria Marçal",
+        "Samuel Eleotério"
+      ],
+      "price_text": "Free / Gratuito",
+      "checked_at": "2026-12-30T21:19:35.087Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Rio New Year — Gospel stage at Leme",
+          "summary": "Free New Year's Eve gospel stage at Praia do Leme, with Maria Marçal, Samuel Eleotério and other artists. Check Riotur for the full set schedule."
+        },
+        "pt-BR": {
+          "title": "Réveillon Rio — Palco Gospel do Leme",
+          "summary": "Palco gospel gratuito na Praia do Leme durante a virada, com Maria Marçal, Samuel Eleotério e outros artistas. Consulte a Riotur para os horários completos."
+        },
+        "es-ES": {
+          "title": "Año Nuevo en Río — Escenario Gospel de Leme",
+          "summary": "Escenario gospel gratuito en Praia do Leme durante la noche de Año Nuevo, con Maria Marçal, Samuel Eleotério y otros artistas. Consulte los horarios en Riotur."
+        },
+        "fr-FR": {
+          "title": "Nouvel An à Rio — Scène gospel du Leme",
+          "summary": "Scène gospel gratuite à Praia do Leme pour le réveillon avec Maria Marçal, Samuel Eleotério et d’autres artistes. Horaires complets sur Riotur."
+        },
+        "de-DE": {
+          "title": "Silvester in Rio — Gospelbühne am Leme",
+          "summary": "Kostenlose Gospelbühne an der Praia do Leme zum Jahreswechsel mit Maria Marçal, Samuel Eleotério und weiteren Künstlern. Das vollständige Programm steht bei Riotur."
+        },
+        "it-IT": {
+          "title": "Capodanno a Rio — Palco gospel di Leme",
+          "summary": "Palco gospel gratuito a Praia do Leme per il Capodanno, con Maria Marçal, Samuel Eleotério e altri artisti. Consultare Riotur per gli orari."
+        },
+        "zh-CN": {
+          "title": "里约跨年庆典——莱米海滩福音舞台",
+          "summary": "莱米海滩免费跨年福音音乐舞台，Maria Marçal、Samuel Eleotério 等艺人参加。完整时间表请见 Riotur。"
+        },
+        "ja-JP": {
+          "title": "リオ年越しイベント — レメのゴスペルステージ",
+          "summary": "レメ海岸での無料ゴスペル年越しステージ。Maria Marçal、Samuel Eleotérioほかが出演予定。詳しい時間はRioturで確認。"
         }
       }
     },
@@ -1601,6 +1662,55 @@
       }
     },
     {
+      "id": "sinach-dis-one-2026",
+      "checked_at": "2026-12-30T21:19:35.087Z",
+      "country": "NG",
+      "artists": [
+        "Sinach"
+      ],
+      "release_date": "2026-12-30",
+      "kind": "album",
+      "source": {
+        "name": "Apple Music — GosGem Records",
+        "url": "https://music.apple.com/us/album/dis-one/6836789519"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "DIS ONE",
+          "summary": "Ten-track worship album from the Nigerian gospel artist, including a collaboration with Preye Odede and an acoustic version of the title song."
+        },
+        "pt-BR": {
+          "title": "DIS ONE",
+          "summary": "Álbum de louvor de dez faixas da artista gospel nigeriana, incluindo colaboração com Preye Odede e versão acústica da faixa-título."
+        },
+        "es-ES": {
+          "title": "DIS ONE",
+          "summary": "Álbum de alabanza de diez canciones de la artista gospel nigeriana, con una colaboración con Preye Odede y una versión acústica del tema que le da título."
+        },
+        "fr-FR": {
+          "title": "DIS ONE",
+          "summary": "Album de louange de dix titres de l’artiste gospel nigériane, dont une collaboration avec Preye Odede et une version acoustique du titre éponyme."
+        },
+        "de-DE": {
+          "title": "DIS ONE",
+          "summary": "Zehn Titel umfassendes Lobpreisalbum der nigerianischen Gospelkünstlerin, mit Preye Odede als Gast und einer Akustikversion des Titellieds."
+        },
+        "it-IT": {
+          "title": "DIS ONE",
+          "summary": "Album di lode di dieci brani dell’artista gospel nigeriana, con una collaborazione con Preye Odede e una versione acustica del brano omonimo."
+        },
+        "zh-CN": {
+          "title": "DIS ONE",
+          "summary": "尼日利亚福音歌手推出十首歌曲的敬拜专辑，包括与 Preye Odede 的合作及同名歌曲的原声版本。"
+        },
+        "ja-JP": {
+          "title": "DIS ONE",
+          "summary": "ナイジェリアのゴスペル歌手による全10曲の賛美アルバム。Preye Odedeとの共演曲と表題曲のアコースティック版を収録。"
+        }
+      }
+    },
+    {
       "id": "jesus-filho-de-deus-israel-2026",
       "country": "BR",
       "artists": [
@@ -2103,6 +2213,55 @@
         "ja-JP": {
           "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
           "summary": "伴奏版も収録した合同ゴスペルシングル。12月4日発売、月末にプロジェクトの完結が報じられた。"
+        }
+      }
+    },
+    {
+      "id": "gabrielfah-teu-plano-2026",
+      "checked_at": "2026-12-30T21:19:35.087Z",
+      "country": "BR",
+      "artists": [
+        "gabrielfah"
+      ],
+      "release_date": "2026-10-23",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music — original single",
+        "url": "https://music.amazon.com/albums/B0HKK89MQB"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Teu Plano",
+          "summary": "Artist discovery: an indie gospel single initially released October 23, with December 29 coverage of its music video. Inspired by Isaiah 40:31, according to the artist's press coverage."
+        },
+        "pt-BR": {
+          "title": "Teu Plano",
+          "summary": "Descoberta: single indie gospel lançado originalmente em 23 de outubro; o videoclipe recebeu cobertura em 29 de dezembro. Inspirado em Isaías 40:31, segundo a divulgação."
+        },
+        "es-ES": {
+          "title": "Teu Plano",
+          "summary": "Descubrimiento: sencillo indie gospel publicado el 23 de octubre, cuyo videoclip recibió cobertura el 29 de diciembre. Inspirado en Isaías 40:31, según la información de prensa."
+        },
+        "fr-FR": {
+          "title": "Teu Plano",
+          "summary": "Découverte : single indie gospel paru le 23 octobre, dont le clip a été présenté dans la presse le 29 décembre. Inspiré d’Ésaïe 40:31 selon ces informations."
+        },
+        "de-DE": {
+          "title": "Teu Plano",
+          "summary": "Entdeckung: Indie-Gospel-Single vom 23. Oktober, deren Musikvideo am 29. Dezember in der Presse vorgestellt wurde. Laut Presseinformationen von Jesaja 40,31 inspiriert."
+        },
+        "it-IT": {
+          "title": "Teu Plano",
+          "summary": "Scoperta: singolo indie gospel pubblicato il 23 ottobre; il videoclip ha ricevuto attenzione dalla stampa il 29 dicembre. Ispirato a Isaia 40:31 secondo la promozione."
+        },
+        "zh-CN": {
+          "title": "Teu Plano",
+          "summary": "艺人发现：这首独立福音单曲最初于10月23日发行，音乐视频于12月29日获得媒体报道。据报道，歌曲灵感来自《以赛亚书》40章31节。"
+        },
+        "ja-JP": {
+          "title": "Teu Plano",
+          "summary": "アーティスト発見：10月23日に発売されたインディー系ゴスペルのシングル。12月29日にMVが報じられた。報道によればイザヤ書40章31節に着想を得ている。"
         }
       }
     }
