@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:26:39.178Z",
+  "updated_at": "2026-12-30T17:23:15.470Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -116,6 +116,58 @@
         "ja-JP": {
           "title": "レヴェイヨン・ゴスペル — マナウス",
           "summary": "マナウスの年越し行事がポンタ・ネグラで開幕。Gabriela Rocha、Davi Sacer、地元のアーティストが出演予定。市の入場・交通案内を確認してください。"
+        }
+      }
+    },
+    {
+      "id": "alpha-hour-accra-2026-night-2",
+      "country": "GH",
+      "city": "Accra",
+      "venue": "Accra Sports Stadium",
+      "start_date": "2026-12-31",
+      "start_time": "18:00",
+      "end_date": "2026-12-31",
+      "end_time": null,
+      "timezone": "Africa/Accra",
+      "category": "worship",
+      "source": {
+        "name": "Pastor Elvis Agyemang – official events",
+        "url": "https://elvisagyemang.org/events/"
+      },
+      "checked_at": "2026-12-30T17:22:11.850Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Alpha Hour Convocation 2026 – Night 2",
+          "summary": "The second evening of the year-end gathering in Accra, featuring prayer, praise and worship; the announced start is 18:00 local time."
+        },
+        "pt-BR": {
+          "title": "Alpha Hour Convocation 2026 – Noite 2",
+          "summary": "Segunda noite do encontro de fim de ano em Acra, com oração, louvor e adoração; início anunciado às 18h locais."
+        },
+        "es-ES": {
+          "title": "Alpha Hour Convocation 2026 – Noche 2",
+          "summary": "Segunda noche del encuentro de fin de año en Acra, con oración, alabanza y adoración; inicio anunciado a las 18:00 locales."
+        },
+        "fr-FR": {
+          "title": "Alpha Hour Convocation 2026 – Soirée 2",
+          "summary": "Deuxième soirée du rassemblement de fin d’année à Accra, avec prière, louange et adoration ; début annoncé à 18 h, heure locale."
+        },
+        "de-DE": {
+          "title": "Alpha Hour Convocation 2026 – Zweiter Abend",
+          "summary": "Zweiter Abend des Jahresendtreffens in Accra mit Gebet, Lobpreis und Anbetung; angekündigter Beginn um 18 Uhr Ortszeit."
+        },
+        "it-IT": {
+          "title": "Alpha Hour Convocation 2026 – Seconda serata",
+          "summary": "Seconda serata dell’incontro di fine anno ad Accra, con preghiera, lode e adorazione; inizio annunciato alle 18 locali."
+        },
+        "zh-CN": {
+          "title": "Alpha Hour Convocation 2026 – 第二晚",
+          "summary": "阿克拉年终聚会第二晚，包括祷告、赞美与敬拜；公布的开始时间为当地18时。"
+        },
+        "ja-JP": {
+          "title": "Alpha Hour Convocation 2026 – 2日目",
+          "summary": "アクラでの年末集会2日目。祈り、賛美、礼拝が行われ、開始予定は現地18時。"
         }
       }
     },
@@ -1998,6 +2050,59 @@
         "ja-JP": {
           "title": "Malandza Mbilu",
           "summary": "J JOHNの全17曲のアルバム。"
+        }
+      }
+    },
+    {
+      "id": "o-lugar-da-comunhao-2026",
+      "country": "BR",
+      "artists": [
+        "Mara Lima",
+        "Louvor Eterno Global",
+        "A COMUNHÃO",
+        "Louvor Eterno"
+      ],
+      "release_date": "2026-12-04",
+      "kind": "single",
+      "label": "Louvor Eterno",
+      "source": {
+        "name": "Amazon Music",
+        "url": "https://music.amazon.com/albums/B0HTC467CG"
+      },
+      "checked_at": "2026-12-30T17:22:11.850Z",
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Collective gospel single with a playback version; released December 4, with the project’s conclusion covered at the end of December."
+        },
+        "pt-BR": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Single coletivo gospel com versão playback; lançado em 4 de dezembro, com o encerramento do projeto destacado no fim do mês."
+        },
+        "es-ES": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Sencillo colectivo góspel con versión instrumental; publicado el 4 de diciembre, con el cierre del proyecto destacado a finales del mes."
+        },
+        "fr-FR": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Single gospel collectif avec une version instrumentale ; sorti le 4 décembre, la conclusion du projet ayant été évoquée en fin de mois."
+        },
+        "de-DE": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Gemeinsame Gospel-Single mit Playback-Version; am 4. Dezember veröffentlicht, zum Monatsende wurde über den Projektabschluss berichtet."
+        },
+        "it-IT": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "Singolo gospel collettivo con versione playback; uscito il 4 dicembre, a fine mese è stata riportata la conclusione del progetto."
+        },
+        "zh-CN": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "集体福音单曲，含伴奏版本；12月4日发行，月底报道了项目收官。"
+        },
+        "ja-JP": {
+          "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
+          "summary": "伴奏版も収録した合同ゴスペルシングル。12月4日発売、月末にプロジェクトの完結が報じられた。"
         }
       }
     }
