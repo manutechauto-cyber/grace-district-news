@@ -28,7 +28,7 @@
         }
       ],
       "cover": {
-        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-it-harmonix-life-your-gift.webp",
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-it-harmonix-life-your-gift.jpg",
         "kind": "editorial-illustration"
       },
       "locales": {
@@ -254,7 +254,11 @@
           "editorial": "GD論説：ヤコブ2章14–17節は行いによる信仰を促す。祈り、傾聴、実際の援助で隣人の尊厳を大切にしたい。連帯はニュースの関心が薄れた後も続くべきだ。"
         }
       },
-      "published_at_datetime": "2026-12-31T17:22:12Z"
+      "published_at_datetime": "2026-12-31T17:22:12Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-br-tupancireta-lutheran-relief.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-31-tr-missionaries-entry-ban-court",
@@ -379,7 +383,11 @@
           "editorial": "GD論説：ヘブライ13章3節は苦しむ人々を覚えるよう促す。信教の自由と公正な扱いを求めながら、司法の手続きとすべての人の尊厳を尊重する姿勢を持ちたい。"
         }
       },
-      "published_at_datetime": "2026-12-31T17:22:12Z"
+      "published_at_datetime": "2026-12-31T17:22:12Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-tr-missionaries-entry-ban-court.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-31-br-luiza-possi-gospel-special",
@@ -504,7 +512,11 @@
           "editorial": "GD論説：コロサイ3章17節は言葉と行いを信仰に一致させるよう促す。音楽は尊重をもって聴く機会をつくるが、証しは舞台だけでなく生活の一貫性からも生まれる。霊的価値を視聴率で判断すべきではない。"
         }
       },
-      "published_at_datetime": "2026-12-31T11:27:18Z"
+      "published_at_datetime": "2026-12-31T11:27:18Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-br-luiza-possi-gospel-special.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-31-kr-prayer-revival-120",
@@ -629,7 +641,11 @@
           "editorial": "GD論説：ヤコブ1章22節は御言葉を聴くだけでなく実践することを求める。刷新は集会の大きさや感情だけではなく、謙虚さ、隣人への配慮、キリストへの継続的な忠実さにも表れる。"
         }
       },
-      "published_at_datetime": "2026-12-31T11:27:18Z"
+      "published_at_datetime": "2026-12-31T11:27:18Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-kr-prayer-revival-120.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-us-maryland-church-employment",
@@ -758,7 +774,11 @@
           "editorial": "GD論説：コロサイ3章23節とヤコブ2章1節は、誠実に働くことと、えこひいきせず人の尊厳を尊重することを促す。教会の正当な自治と良心の自由を守ることは、従業員の声に耳を傾け適正な手続を尊重することと両立する。勝敗を先取りせず、事実に基づく注意と祈りが大切だ。"
         }
       },
-      "published_at_datetime": "2026-12-31T02:21:29Z"
+      "published_at_datetime": "2026-12-31T02:21:29Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-us-maryland-church-employment.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-py-loreto-flood-relief",
@@ -891,7 +911,11 @@
           "editorial": "ヤコブの手紙2章15–17節は、憐れみを行動に移すことをクリスチャンに促す。私たちはキリスト教のボランティアと、さまざまな背景を持つ隣人の寛大さを大切にする。一度の支援を長期復旧と同一視することなく、被災者の尊厳、協力、信頼できる情報を重視したい。"
         }
       },
-      "published_at_datetime": "2026-12-30T21:20:03Z"
+      "published_at_datetime": "2026-12-30T21:20:03Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-py-loreto-flood-relief.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-us-liquid-church-christmas-outreach",
@@ -1024,7 +1048,11 @@
           "editorial": "箴言19章17節は、困窮する人への憐れみを神への奉仕と結び付けている。この活動は教会がその信念を具体的に実践する方法を示している。ボランティアの努力をたたえるとともに、確実な配送、透明な報告、受け取る人々の尊厳を重視したい。隣人への奉仕は宣伝や賛同を見返りとして求めるものであってはならない。"
         }
       },
-      "published_at_datetime": "2026-12-30T19:20:54Z"
+      "published_at_datetime": "2026-12-30T19:20:54Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-us-liquid-church-christmas-outreach.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-ar-iglesia-en-las-calles",
@@ -1153,7 +1181,11 @@
           "editorial": "福音は圧力ではなく、愛と自由の中で伝えられるべきだ。隣人に耳を傾け、ともに祈る教会の取り組みを歓迎したい。数字以上に大切なのは一人ひとりの尊厳と、行事の後も続く配慮である。"
         }
       },
-      "published_at_datetime": "2026-12-30T17:24:05Z"
+      "published_at_datetime": "2026-12-30T17:24:05Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-ar-iglesia-en-las-calles.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-us-prestonwood-ai-nativity",
@@ -1278,7 +1310,11 @@
           "editorial": "創作ツールは聖書の物語を伝える助けになり得るが、メッセージと受け取る人々を第一にすべきだ。AI画像の明示、人の目による丁寧な確認、映像が聖書から注意をそらす場合の率直な対話を大切にしたい。技術をめぐる賛否が隣人への愛に取って代わってはならない。"
         }
       },
-      "published_at_datetime": "2026-12-30T17:24:05Z"
+      "published_at_datetime": "2026-12-30T17:24:05Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-us-prestonwood-ai-nativity.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-30-ir-pastor-davoudi",
