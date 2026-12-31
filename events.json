@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:26:59.136Z",
+  "updated_at": "2026-12-31T17:22:08.008Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -1781,6 +1781,55 @@
         "ja-JP": {
           "title": "Kenya Arise & Shine",
           "summary": "The SOG CrewとMC Daveyのコラボが発表。"
+        }
+      }
+    },
+    {
+      "id": "jumbo-aniebiet-just-like-that-live-2026",
+      "checked_at": "2026-12-31T17:22:07.994Z",
+      "country": "US",
+      "artists": [
+        "Jumbo Aniebiet"
+      ],
+      "release_date": "2026-12-31",
+      "kind": "single",
+      "source": {
+        "name": "Apple Music — Jumbo Music",
+        "url": "https://music.apple.com/us/album/just-like-that-live-single/6847050742"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Just Like That (Live)",
+          "summary": "Nigerian-American gospel artist Jumbo Aniebiet releases a live worship single through Jumbo Music, listed on Apple Music December 31."
+        },
+        "pt-BR": {
+          "title": "Just Like That (Live)",
+          "summary": "O cantor gospel nigeriano-americano Jumbo Aniebiet lança single de louvor ao vivo pelo selo Jumbo Music, registrado no Apple Music em 31 de dezembro."
+        },
+        "es-ES": {
+          "title": "Just Like That (Live)",
+          "summary": "El artista góspel nigeriano-estadounidense Jumbo Aniebiet publica un sencillo en vivo con Jumbo Music, registrado en Apple Music el 31 de diciembre."
+        },
+        "fr-FR": {
+          "title": "Just Like That (Live)",
+          "summary": "Le chanteur gospel nigéro-américain Jumbo Aniebiet publie un single de louange en concert chez Jumbo Music, daté du 31 décembre sur Apple Music."
+        },
+        "de-DE": {
+          "title": "Just Like That (Live)",
+          "summary": "Der nigerianisch-amerikanische Gospelkünstler Jumbo Aniebiet veröffentlicht eine Live-Single bei Jumbo Music, auf Apple Music mit Datum 31. Dezember."
+        },
+        "it-IT": {
+          "title": "Just Like That (Live)",
+          "summary": "L'artista gospel nigeriano-americano Jumbo Aniebiet pubblica un singolo di lode dal vivo per Jumbo Music, datato 31 dicembre su Apple Music."
+        },
+        "zh-CN": {
+          "title": "Just Like That (Live)",
+          "summary": "尼日利亚裔美国福音音乐人 Jumbo Aniebiet 通过 Jumbo Music 发行现场敬拜单曲，Apple Music 标注日期为12月31日。"
+        },
+        "ja-JP": {
+          "title": "Just Like That (Live)",
+          "summary": "ナイジェリア系米国ゴスペル歌手Jumbo AniebietがJumbo Musicからライブ賛美シングルを発表。Apple Musicでは12月31日付。"
         }
       }
     },
