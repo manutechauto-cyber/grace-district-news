@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:22:08.008Z",
+  "updated_at": "2026-12-31T21:21:51.954Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -1731,6 +1731,63 @@
           "summary": "フィリピンの出演者によるMall of Asia Arenaでの賛美フェス。"
         }
       }
+    },
+    {
+      "id": "meyer-emilse-marinilla-2027",
+      "country": "CO",
+      "city": "Marinilla, Antioquia",
+      "venue": "Teatro Valerio Antonio Jiménez",
+      "start_date": "2027-03-21",
+      "start_time": "17:00",
+      "end_date": "2027-03-21",
+      "end_time": null,
+      "timezone": "America/Bogota",
+      "category": "concert",
+      "source": {
+        "name": "Meyer Producciones — artist event listing on Bandsintown",
+        "url": "https://www.bandsintown.com/es/e/109326624-meyer-producciones-at-teatro-valerio-antonio-jimenez"
+      },
+      "artists": [
+        "Meyer Jelc",
+        "Emilse de Jelc"
+      ],
+      "price_text": "COP 30,000",
+      "checked_at": "2026-12-31T21:21:51.954Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "A family-oriented Christian music concert announced by the artists in Marinilla."
+        },
+        "pt-BR": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concerto de música cristã para toda a família, anunciado pelo duo em Marinilla."
+        },
+        "es-ES": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concierto de música cristiana para toda la familia anunciado por el dúo en Marinilla."
+        },
+        "fr-FR": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concert de musique chrétienne en famille annoncé par le duo à Marinilla."
+        },
+        "de-DE": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Vom Duo angekündigtes christliches Familienkonzert in Marinilla."
+        },
+        "it-IT": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concerto di musica cristiana per tutta la famiglia annunciato dal duo a Marinilla."
+        },
+        "zh-CN": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "二人组宣布在马里尼利亚举行面向家庭的基督教音乐会。"
+        },
+        "ja-JP": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "デュオがマリニージャで家族向けのキリスト教音楽コンサートを発表。"
+        }
+      }
     }
   ],
   "releases": [
@@ -2639,6 +2696,55 @@
         "ja-JP": {
           "title": "Teu Plano",
           "summary": "アーティスト発見：10月23日に発売されたインディー系ゴスペルのシングル。12月29日にMVが報じられた。報道によればイザヤ書40章31節に着想を得ている。"
+        }
+      }
+    },
+    {
+      "id": "benjamin-dube-gratitude-in-isolation-2027",
+      "country": "ZA",
+      "artists": [
+        "Benjamin Dube"
+      ],
+      "release_date": "2027-03-05",
+      "kind": "album",
+      "source": {
+        "name": "Apple Music — pre-release listing",
+        "url": "https://music.apple.com/us/album/gratitude-in-isolation/6839218720"
+      },
+      "status": "announced",
+      "checked_at": "2026-12-31T21:21:51.954Z",
+      "locales": {
+        "en-US": {
+          "title": "Gratitude In Isolation",
+          "summary": "Fifteen-track gospel album scheduled for March 5, 2027; the three-track preview was already reported in November 2026."
+        },
+        "pt-BR": {
+          "title": "Gratitude In Isolation",
+          "summary": "Álbum gospel de 15 faixas previsto para 5 de março de 2027; a prévia de três faixas já foi noticiada em novembro de 2026."
+        },
+        "es-ES": {
+          "title": "Gratitude In Isolation",
+          "summary": "Álbum gospel de 15 canciones previsto para el 5 de marzo de 2027; el adelanto de tres canciones ya se anunció en noviembre de 2026."
+        },
+        "fr-FR": {
+          "title": "Gratitude In Isolation",
+          "summary": "Album gospel de 15 titres prévu le 5 mars 2027 ; les trois titres en avant-première étaient déjà annoncés en novembre 2026."
+        },
+        "de-DE": {
+          "title": "Gratitude In Isolation",
+          "summary": "Gospelalbum mit 15 Titeln, angekündigt für den 5. März 2027; drei Vorabtitel wurden bereits im November 2026 gemeldet."
+        },
+        "it-IT": {
+          "title": "Gratitude In Isolation",
+          "summary": "Album gospel di 15 brani previsto per il 5 marzo 2027; l'anteprima di tre brani era già stata segnalata a novembre 2026."
+        },
+        "zh-CN": {
+          "title": "Gratitude In Isolation",
+          "summary": "15首福音歌曲的专辑预计于2027年3月5日发行；三首先行曲已于2026年11月报道。"
+        },
+        "ja-JP": {
+          "title": "Gratitude In Isolation",
+          "summary": "全15曲のゴスペルアルバムは2027年3月5日発売予定。先行3曲は2026年11月に報じられている。"
         }
       }
     }
