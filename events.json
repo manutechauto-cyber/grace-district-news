@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:20:02.891Z",
+  "updated_at": "2026-12-31T02:20:02.711Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -116,6 +116,64 @@
         "ja-JP": {
           "title": "レヴェイヨン・ゴスペル — マナウス",
           "summary": "マナウスの年越し行事がポンタ・ネグラで開幕。Gabriela Rocha、Davi Sacer、地元のアーティストが出演予定。市の入場・交通案内を確認してください。"
+        }
+      }
+    },
+    {
+      "id": "sao-paulo-paulista-christian-new-year-2027",
+      "country": "BR",
+      "city": "São Paulo, SP",
+      "venue": "Avenida Paulista, altura do nº 2355",
+      "start_date": "2026-12-31",
+      "start_time": "13:00",
+      "end_date": "2026-12-31",
+      "end_time": null,
+      "timezone": "America/Sao_Paulo",
+      "category": "concert",
+      "source": {
+        "name": "Prefeitura de São Paulo — official schedule",
+        "url": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-na-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
+      },
+      "artists": [
+        "Flavio Vitor",
+        "Frei Gilson",
+        "Padre Marcelo Rossi"
+      ],
+      "price_text": "Free / Gratuito",
+      "checked_at": "2026-12-31T02:20:02.711Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "São Paulo New Year — Christian music on Paulista",
+          "summary": "The city’s free New Year's Eve programme opens its afternoon with Flavio Vitor (13:00), Frei Gilson (14:30) and Padre Marcelo Rossi (15:45), followed by other musical genres. See the municipal schedule for access and accessibility arrangements."
+        },
+        "pt-BR": {
+          "title": "Réveillon na Paulista — música cristã",
+          "summary": "A programação gratuita da Prefeitura abre a tarde com Flavio Vitor (13h), Frei Gilson (14h30) e Padre Marcelo Rossi (15h45), seguida por outros gêneros musicais. Consulte a programação municipal para orientações de acesso e acessibilidade."
+        },
+        "es-ES": {
+          "title": "Año Nuevo en Paulista — música cristiana",
+          "summary": "El programa municipal gratuito de Nochevieja abre la tarde con Flavio Vitor (13:00), Frei Gilson (14:30) y Padre Marcelo Rossi (15:45), seguidos de otros géneros. Consulte el programa oficial para acceso y accesibilidad."
+        },
+        "fr-FR": {
+          "title": "Réveillon sur Paulista — musique chrétienne",
+          "summary": "Le programme municipal gratuit débute l'après-midi avec Flavio Vitor (13h), Frei Gilson (14h30) et Padre Marcelo Rossi (15h45), puis d'autres genres musicaux. Consultez les informations municipales sur l'accès et l'accessibilité."
+        },
+        "de-DE": {
+          "title": "Silvester auf der Paulista — christliche Musik",
+          "summary": "Das kostenlose Silvesterprogramm der Stadt beginnt nachmittags mit Flavio Vitor (13 Uhr), Frei Gilson (14:30 Uhr) und Padre Marcelo Rossi (15:45 Uhr), danach folgen andere Musikgenres. Hinweise zu Anreise und Barrierefreiheit stehen im Stadtprogramm."
+        },
+        "it-IT": {
+          "title": "Capodanno sulla Paulista — musica cristiana",
+          "summary": "Il programma comunale gratuito di Capodanno apre il pomeriggio con Flavio Vitor (13:00), Frei Gilson (14:30) e Padre Marcelo Rossi (15:45), seguiti da altri generi. Consultare il programma ufficiale per accesso e accessibilità."
+        },
+        "zh-CN": {
+          "title": "圣保罗保利斯塔大道跨年——基督教音乐",
+          "summary": "市政府的免费跨年活动下午由 Flavio Vitor（13:00）、Frei Gilson（14:30）和 Padre Marcelo Rossi（15:45）开启，随后安排其他音乐类型。交通及无障碍安排请参阅市政府公告。"
+        },
+        "ja-JP": {
+          "title": "パウリスタ大通りの年越し — キリスト教音楽",
+          "summary": "市主催の無料年越し公演は午後13時のFlavio Vitor、14時30分のFrei Gilson、15時45分のPadre Marcelo Rossiで始まり、その後は別ジャンルの公演が続く。アクセスとバリアフリー情報は市の公式案内を参照。"
         }
       }
     },
@@ -1711,6 +1769,61 @@
       }
     },
     {
+      "id": "hunnid2hebron-christian-anthem-remix-2026",
+      "checked_at": "2026-12-31T02:20:02.711Z",
+      "country": "GB",
+      "artists": [
+        "Hunnid2Hebron",
+        "Britnie Antonia",
+        "Rev J",
+        "N3hemiah",
+        "9R",
+        "The Rebels",
+        "IssoFVR"
+      ],
+      "release_date": "2026-12-26",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music — release and credits",
+        "url": "https://music.amazon.co.uk/albums/B0HXB78HSY"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "UK Christian rap: a December 26 remix bringing Hunnid2Hebron, Britnie Antonia, Rev J and four credited collaborators together. The original single was released July 29."
+        },
+        "pt-BR": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "Rap cristão britânico: remix de 26 de dezembro com Hunnid2Hebron, Britnie Antonia, Rev J e quatro colaboradores creditados. O single original saiu em 29 de julho."
+        },
+        "es-ES": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "Rap cristiano británico: remezcla del 26 de diciembre que reúne a Hunnid2Hebron, Britnie Antonia, Rev J y otros cuatro colaboradores acreditados. El sencillo original salió el 29 de julio."
+        },
+        "fr-FR": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "Rap chrétien britannique : remix du 26 décembre réunissant Hunnid2Hebron, Britnie Antonia, Rev J et quatre autres collaborateurs crédités. Le single original est sorti le 29 juillet."
+        },
+        "de-DE": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "Britischer christlicher Rap: Remix vom 26. Dezember mit Hunnid2Hebron, Britnie Antonia, Rev J und vier weiteren namentlich aufgeführten Mitwirkenden. Die Originalsingle erschien am 29. Juli."
+        },
+        "it-IT": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "Rap cristiano britannico: remix del 26 dicembre con Hunnid2Hebron, Britnie Antonia, Rev J e altri quattro collaboratori accreditati. Il singolo originale è uscito il 29 luglio."
+        },
+        "zh-CN": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "英国基督教说唱：12月26日发行的混音版，由 Hunnid2Hebron、Britnie Antonia、Rev J 和另外四位署名艺人合作完成。原版单曲于7月29日发行。"
+        },
+        "ja-JP": {
+          "title": "CHRISTIAN ANTHEM (REMIX)",
+          "summary": "英国のクリスチャン・ラップ。12月26日発売のリミックスにはHunnid2Hebron、Britnie Antonia、Rev J、ほか4組のアーティストが参加。原曲シングルは7月29日発売。"
+        }
+      }
+    },
+    {
       "id": "jesus-filho-de-deus-israel-2026",
       "country": "BR",
       "artists": [
@@ -2213,6 +2326,55 @@
         "ja-JP": {
           "title": "O Lugar da Comunhão (A Comunhão - Um Projeto Louvor Eterno)",
           "summary": "伴奏版も収録した合同ゴスペルシングル。12月4日発売、月末にプロジェクトの完結が報じられた。"
+        }
+      }
+    },
+    {
+      "id": "thyna-ramos-ta-na-hora-2026",
+      "checked_at": "2026-12-31T02:20:02.711Z",
+      "country": "BR",
+      "artists": [
+        "Thyna Ramos"
+      ],
+      "release_date": "2026-11-27",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music — NVFASE original single",
+        "url": "https://music.amazon.com.br/albums/B0HRM8XNMK"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Tá na Hora",
+          "summary": "Discovery: a November 27 release revisited in December 28 press coverage, inviting listeners to examine their spiritual priorities. Includes a backing-track version."
+        },
+        "pt-BR": {
+          "title": "Tá na Hora",
+          "summary": "Descoberta: lançamento de 27 de novembro retomado na imprensa em 28 de dezembro, convidando a examinar as prioridades da vida espiritual. Inclui versão playback."
+        },
+        "es-ES": {
+          "title": "Tá na Hora",
+          "summary": "Descubrimiento: lanzamiento del 27 de noviembre retomado por la prensa el 28 de diciembre, que invita a examinar las prioridades espirituales. Incluye pista instrumental."
+        },
+        "fr-FR": {
+          "title": "Tá na Hora",
+          "summary": "Découverte : single du 27 novembre remis en lumière dans la presse le 28 décembre, invitant à examiner ses priorités spirituelles. Comprend une version instrumentale."
+        },
+        "de-DE": {
+          "title": "Tá na Hora",
+          "summary": "Entdeckung: Die am 27. November veröffentlichte Single wurde am 28. Dezember erneut in der Presse vorgestellt und regt zur Prüfung der geistlichen Prioritäten an. Mit Instrumentalversion."
+        },
+        "it-IT": {
+          "title": "Tá na Hora",
+          "summary": "Scoperta: singolo del 27 novembre ripreso dalla stampa il 28 dicembre, che invita a riflettere sulle priorità spirituali. Include una versione strumentale."
+        },
+        "zh-CN": {
+          "title": "Tá na Hora",
+          "summary": "艺人发现：11月27日发行的单曲在12月28日再次获得媒体关注，邀请听众反思属灵生命中的优先事项。包含伴奏版本。"
+        },
+        "ja-JP": {
+          "title": "Tá na Hora",
+          "summary": "アーティスト発見：11月27日発売のシングルは12月28日に報道で再紹介され、信仰生活の優先順位を見直すよう促す。インスト版も収録。"
         }
       }
     },
