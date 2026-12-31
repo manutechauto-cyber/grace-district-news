@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T02:20:02.711Z",
+  "updated_at": "2026-12-31T11:26:59.136Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -60,62 +60,6 @@
         "ja-JP": {
           "title": "Passion 2027 — Arlington",
           "summary": "テキサスで賛美と教えを行う二つの青年大会の第一弾。"
-        }
-      }
-    },
-    {
-      "id": "reveillon-gospel-manaus-2026",
-      "country": "BR",
-      "city": "Manaus, AM",
-      "venue": "Complexo turístico da Ponta Negra",
-      "start_date": "2026-12-30",
-      "start_time": "17:00",
-      "end_date": "2026-12-30",
-      "end_time": null,
-      "timezone": "America/Manaus",
-      "category": "concert",
-      "source": {
-        "name": "Prefeitura de Manaus",
-        "url": "https://www.manaus.am.gov.br/noticia/celebracao/programacao-do-reveillon-da-gente-2027/"
-      },
-      "artists": [
-        "Gabriela Rocha",
-        "Davi Sacer"
-      ],
-      "checked_at": "2026-12-30T11:26:39.178Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Réveillon Gospel — Manaus",
-          "summary": "Manaus opens its New Year festivities at Ponta Negra with Gabriela Rocha, Davi Sacer and local musicians. Check the city's access and transport guidance."
-        },
-        "pt-BR": {
-          "title": "Réveillon Gospel — Manaus",
-          "summary": "Manaus abre as celebrações da virada na Ponta Negra com Gabriela Rocha, Davi Sacer e artistas locais. Consulte as orientações municipais de acesso e transporte."
-        },
-        "es-ES": {
-          "title": "Réveillon Gospel — Manaus",
-          "summary": "Manaus abre las celebraciones de fin de año en Ponta Negra con Gabriela Rocha, Davi Sacer y músicos locales. Consulte la información municipal de acceso y transporte."
-        },
-        "fr-FR": {
-          "title": "Réveillon Gospel — Manaus",
-          "summary": "Manaus ouvre les festivités de fin d'année à Ponta Negra avec Gabriela Rocha, Davi Sacer et des artistes locaux. Consultez les informations municipales sur l'accès et les transports."
-        },
-        "de-DE": {
-          "title": "Réveillon Gospel – Manaus",
-          "summary": "Manaus eröffnet die Silvesterfeierlichkeiten in Ponta Negra mit Gabriela Rocha, Davi Sacer und lokalen Künstlern. Bitte beachten Sie die städtischen Hinweise zu Zugang und Verkehr."
-        },
-        "it-IT": {
-          "title": "Réveillon Gospel — Manaus",
-          "summary": "Manaus apre i festeggiamenti di fine anno a Ponta Negra con Gabriela Rocha, Davi Sacer e artisti locali. Consultare le indicazioni comunali su accesso e trasporti."
-        },
-        "zh-CN": {
-          "title": "马瑙斯新年福音音乐会",
-          "summary": "马瑙斯将在蓬塔内格拉开启新年庆祝活动，Gabriela Rocha、Davi Sacer和当地艺人将参加演出。请查看市政府发布的交通和入场指引。"
-        },
-        "ja-JP": {
-          "title": "レヴェイヨン・ゴスペル — マナウス",
-          "summary": "マナウスの年越し行事がポンタ・ネグラで開幕。Gabriela Rocha、Davi Sacer、地元のアーティストが出演予定。市の入場・交通案内を確認してください。"
         }
       }
     },
@@ -575,60 +519,6 @@
       }
     },
     {
-      "id": "wofbec-lagos-2027",
-      "country": "NG",
-      "city": "Lagos",
-      "venue": "The Covenant Place, Iganmu",
-      "start_date": "2027-01-02",
-      "start_time": null,
-      "end_date": "2027-01-10",
-      "end_time": null,
-      "timezone": "Africa/Lagos",
-      "category": "conference",
-      "source": {
-        "name": "WOFBEC",
-        "url": "https://wofbec.org/index.html"
-      },
-      "artists": [],
-      "price_text": null,
-      "checked_at": "2026-12-29T11:23:34.884Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "WOFBEC 2027",
-          "summary": "World Faith Believers’ Convention: nine days of Bible teaching, worship and prayer."
-        },
-        "pt-BR": {
-          "title": "WOFBEC 2027",
-          "summary": "World Faith Believers’ Convention: nove dias de ensino bíblico, louvor e oração."
-        },
-        "es-ES": {
-          "title": "WOFBEC 2027",
-          "summary": "Convención cristiana de nueve días con enseñanza bíblica, adoración y oración."
-        },
-        "fr-FR": {
-          "title": "WOFBEC 2027",
-          "summary": "Convention chrétienne de neuf jours d’enseignement biblique, de louange et de prière."
-        },
-        "de-DE": {
-          "title": "WOFBEC 2027",
-          "summary": "Neuntägige christliche Konferenz mit Bibellehre, Lobpreis und Gebet."
-        },
-        "it-IT": {
-          "title": "WOFBEC 2027",
-          "summary": "Nove giorni di insegnamento biblico, adorazione e preghiera."
-        },
-        "zh-CN": {
-          "title": "WOFBEC 2027",
-          "summary": "为期九天的基督教大会，包括圣经教导、敬拜与祷告。"
-        },
-        "ja-JP": {
-          "title": "WOFBEC 2027",
-          "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
-        }
-      }
-    },
-    {
       "id": "anot-2027-harare-day-2",
       "checked_at": "2026-12-29T21:18:20.365Z",
       "country": "ZW",
@@ -689,6 +579,117 @@
         }
       },
       "price_text": null
+    },
+    {
+      "id": "heart-gospel-rome-2027",
+      "country": "IT",
+      "city": "Roma",
+      "venue": "Auditorium Parco della Musica Ennio Morricone — Cavea",
+      "start_date": "2027-01-02",
+      "start_time": "19:00",
+      "end_date": "2027-01-02",
+      "end_time": null,
+      "timezone": "Europe/Rome",
+      "category": "concert",
+      "artists": [
+        "Heart Gospel in Music",
+        "Johanna Pezone"
+      ],
+      "price_text": "Free / Gratis",
+      "source": {
+        "name": "Auditorium Parco della Musica — official programme",
+        "url": "https://www.auditorium.com/it/event/coro-heart-gospel-in-music/"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Heart Gospel in Music",
+          "summary": "A free choir concert in Rome's Cavea, directed by Johanna Pezone; approximately 40 minutes."
+        },
+        "pt-BR": {
+          "title": "Heart Gospel in Music",
+          "summary": "Concerto gratuito do coral na Cavea, em Roma, sob direção de Johanna Pezone; cerca de 40 minutos."
+        },
+        "es-ES": {
+          "title": "Heart Gospel in Music",
+          "summary": "Concierto coral gratuito en la Cavea de Roma, dirigido por Johanna Pezone; unos 40 minutos."
+        },
+        "fr-FR": {
+          "title": "Heart Gospel in Music",
+          "summary": "Concert choral gratuit à la Cavea de Rome, dirigé par Johanna Pezone ; environ 40 minutes."
+        },
+        "de-DE": {
+          "title": "Heart Gospel in Music",
+          "summary": "Kostenloses Chorkonzert in der Cavea in Rom unter Johanna Pezone; etwa 40 Minuten."
+        },
+        "it-IT": {
+          "title": "Heart Gospel in Music",
+          "summary": "Concerto corale gratuito alla Cavea di Roma, diretto da Johanna Pezone; circa 40 minuti."
+        },
+        "zh-CN": {
+          "title": "Heart Gospel in Music",
+          "summary": "罗马 Cavea 的免费福音合唱音乐会，由 Johanna Pezone 指挥，时长约40分钟。"
+        },
+        "ja-JP": {
+          "title": "Heart Gospel in Music",
+          "summary": "ローマのCaveaでJohanna Pezone指揮による無料ゴスペル合唱公演。約40分。"
+        }
+      },
+      "checked_at": "2026-12-31T11:26:59.136Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "wofbec-lagos-2027",
+      "country": "NG",
+      "city": "Lagos",
+      "venue": "The Covenant Place, Iganmu",
+      "start_date": "2027-01-02",
+      "start_time": null,
+      "end_date": "2027-01-10",
+      "end_time": null,
+      "timezone": "Africa/Lagos",
+      "category": "conference",
+      "source": {
+        "name": "WOFBEC",
+        "url": "https://wofbec.org/index.html"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nine days of Bible teaching, worship and prayer."
+        },
+        "pt-BR": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nove dias de ensino bíblico, louvor e oração."
+        },
+        "es-ES": {
+          "title": "WOFBEC 2027",
+          "summary": "Convención cristiana de nueve días con enseñanza bíblica, adoración y oración."
+        },
+        "fr-FR": {
+          "title": "WOFBEC 2027",
+          "summary": "Convention chrétienne de neuf jours d’enseignement biblique, de louange et de prière."
+        },
+        "de-DE": {
+          "title": "WOFBEC 2027",
+          "summary": "Neuntägige christliche Konferenz mit Bibellehre, Lobpreis und Gebet."
+        },
+        "it-IT": {
+          "title": "WOFBEC 2027",
+          "summary": "Nove giorni di insegnamento biblico, adorazione e preghiera."
+        },
+        "zh-CN": {
+          "title": "WOFBEC 2027",
+          "summary": "为期九天的基督教大会，包括圣经教导、敬拜与祷告。"
+        },
+        "ja-JP": {
+          "title": "WOFBEC 2027",
+          "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
+        }
+      }
     },
     {
       "id": "dante-pride-come-as-you-are-2027",
@@ -863,6 +864,60 @@
       }
     },
     {
+      "id": "hours-of-praise-london-2027",
+      "country": "GB",
+      "city": "London",
+      "venue": "Dominion Centre, 9 The Broadway, Wood Green, N22 6DS",
+      "start_date": "2027-01-16",
+      "start_time": "15:00",
+      "end_date": "2027-01-16",
+      "end_time": null,
+      "timezone": "Europe/London",
+      "category": "concert",
+      "artists": [],
+      "price_text": "Free registration required",
+      "source": {
+        "name": "Hours of Praise — official organizer",
+        "url": "https://hoursofpraise.org/"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Hours of Praise 2027",
+          "summary": "Interdenominational gospel gathering; doors open at 14:00. Free advance registration is required; artist names are not yet announced."
+        },
+        "pt-BR": {
+          "title": "Hours of Praise 2027",
+          "summary": "Encontro gospel interdenominacional; abertura às 14h. Inscrição gratuita obrigatória; artistas ainda não anunciados."
+        },
+        "es-ES": {
+          "title": "Hours of Praise 2027",
+          "summary": "Encuentro góspel interdenominacional; puertas a las 14:00. Inscripción gratuita obligatoria; artistas aún sin anunciar."
+        },
+        "fr-FR": {
+          "title": "Hours of Praise 2027",
+          "summary": "Rencontre gospel interconfessionnelle ; ouverture à 14 h. Inscription gratuite obligatoire ; artistes non encore annoncés."
+        },
+        "de-DE": {
+          "title": "Hours of Praise 2027",
+          "summary": "Überkonfessionelles Gospeltreffen; Einlass um 14 Uhr. Kostenlose Anmeldung erforderlich; Künstler noch nicht namentlich bekannt."
+        },
+        "it-IT": {
+          "title": "Hours of Praise 2027",
+          "summary": "Incontro gospel interdenominazionale; apertura porte alle 14. Registrazione gratuita obbligatoria; artisti non ancora annunciati."
+        },
+        "zh-CN": {
+          "title": "Hours of Praise 2027",
+          "summary": "跨宗派福音音乐聚会，14:00入场；需提前免费登记，艺人名单尚未公布。"
+        },
+        "ja-JP": {
+          "title": "Hours of Praise 2027",
+          "summary": "超教派ゴスペル集会。14時開場、無料の事前登録が必要。出演者名は未発表。"
+        }
+      },
+      "checked_at": "2026-12-31T11:26:59.136Z",
+      "status": "scheduled"
+    },
+    {
       "id": "winter-jam-tampa-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
       "country": "US",
@@ -923,6 +978,67 @@
           "summary": "ラップ、賛美、ロックのクリスチャン音楽ツアー。入場時に寄付。"
         }
       }
+    },
+    {
+      "id": "heshima-gospel-kinshasa-2027",
+      "country": "CD",
+      "city": "Kinshasa",
+      "venue": "Échangeur de Limete",
+      "start_date": "2027-01-17",
+      "start_time": "12:00",
+      "end_date": "2027-01-17",
+      "end_time": null,
+      "timezone": "Africa/Kinshasa",
+      "category": "festival",
+      "artists": [
+        "Makoma",
+        "L’Or Mbongo",
+        "Eunice Manyanga",
+        "Fiston Mbuyi",
+        "Christian Mukuna",
+        "Chorale Heshima"
+      ],
+      "price_text": "USD 10 standard / USD 50 VIP / USD 100 VVIP",
+      "source": {
+        "name": "Heshima Music Group — SombaTicket organizer listing",
+        "url": "https://sombaticket.com/events/heshima-festival-gospel-2027-1797606019904"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "The organizer announces all seven Makoma members alongside Congolese gospel artists for a day of worship and prayer for peace. Tickets listed in USD."
+        },
+        "pt-BR": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "A organização anuncia os sete integrantes do Makoma ao lado de artistas gospel congoleses em um dia de louvor e oração pela paz. Ingressos em dólares."
+        },
+        "es-ES": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "La organización anuncia a los siete integrantes de Makoma junto a artistas góspel congoleños en una jornada de adoración y oración por la paz. Entradas en USD."
+        },
+        "fr-FR": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "L'organisateur annonce les sept membres de Makoma aux côtés d'artistes gospel congolais pour une journée de louange et de prière pour la paix. Billets en USD."
+        },
+        "de-DE": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "Der Veranstalter kündigt alle sieben Mitglieder von Makoma und kongolesische Gospelkünstler für Lobpreis und Friedensgebet an. Tickets in USD."
+        },
+        "it-IT": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "L'organizzatore annuncia i sette membri dei Makoma e artisti gospel congolesi per una giornata di lode e preghiera per la pace. Biglietti in USD."
+        },
+        "zh-CN": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "主办方宣布 Makoma 七位成员与刚果福音艺人一起参与敬拜及和平祷告。门票以美元计价。"
+        },
+        "ja-JP": {
+          "title": "Heshima Festival Gospel 2027",
+          "summary": "主催者はMakomaの7人全員とコンゴのゴスペル歌手が賛美と平和の祈りに参加すると発表。チケットは米ドル建て。"
+        }
+      },
+      "checked_at": "2026-12-31T11:26:59.136Z",
+      "status": "scheduled"
     },
     {
       "id": "winter-jam-duluth-2027",
@@ -987,60 +1103,6 @@
       }
     },
     {
-      "id": "festival-of-praise-manchester-2027",
-      "country": "GB",
-      "city": "Manchester",
-      "venue": "AO Arena",
-      "start_date": "2027-01-21",
-      "start_time": null,
-      "end_date": "2027-01-21",
-      "end_time": null,
-      "timezone": "Europe/London",
-      "category": "worship",
-      "source": {
-        "name": "Festival of Praise Manchester",
-        "url": "https://www.festivalofpraisemanchester.org/"
-      },
-      "price_text": "Free admission; GBP 2.49 administrative fee per entry ticket",
-      "ticket_url": "https://nyfopman16.eventbrite.co.uk",
-      "checked_at": "2026-12-30T11:25:24.121Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "An annual evening of praise, worship and prayer. Doors open at 17:00; an entry ticket is required."
-        },
-        "pt-BR": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Encontro anual de louvor, adoração e oração. Portas abrem às 17h; ingresso obrigatório."
-        },
-        "es-ES": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Encuentro anual de alabanza, adoración y oración. Puertas a las 17:00; entrada obligatoria."
-        },
-        "fr-FR": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Soirée annuelle de louange, d’adoration et de prière. Ouverture à 17 h ; billet obligatoire."
-        },
-        "de-DE": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Jährlicher Abend für Lobpreis, Anbetung und Gebet. Einlass ab 17 Uhr; Eintrittskarte erforderlich."
-        },
-        "it-IT": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Serata annuale di lode, adorazione e preghiera. Porte alle 17; biglietto obbligatorio."
-        },
-        "zh-CN": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "年度赞美、敬拜与祷告活动，17时开门，须持入场券。"
-        },
-        "ja-JP": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "毎年開催される賛美・礼拝・祈りの集い。17時開場、入場券が必要。"
-        }
-      }
-    },
-    {
       "id": "inhabit-singapore-2027",
       "country": "SG",
       "city": "Singapore",
@@ -1093,6 +1155,60 @@
         "ja-JP": {
           "title": "inHabit Singapore 2027",
           "summary": "Every Nation Singapore主催の3日間の賛美と実践的な奉仕研修。"
+        }
+      }
+    },
+    {
+      "id": "festival-of-praise-manchester-2027",
+      "country": "GB",
+      "city": "Manchester",
+      "venue": "AO Arena",
+      "start_date": "2027-01-21",
+      "start_time": null,
+      "end_date": "2027-01-21",
+      "end_time": null,
+      "timezone": "Europe/London",
+      "category": "worship",
+      "source": {
+        "name": "Festival of Praise Manchester",
+        "url": "https://www.festivalofpraisemanchester.org/"
+      },
+      "price_text": "Free admission; GBP 2.49 administrative fee per entry ticket",
+      "ticket_url": "https://nyfopman16.eventbrite.co.uk",
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "An annual evening of praise, worship and prayer. Doors open at 17:00; an entry ticket is required."
+        },
+        "pt-BR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encontro anual de louvor, adoração e oração. Portas abrem às 17h; ingresso obrigatório."
+        },
+        "es-ES": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encuentro anual de alabanza, adoración y oración. Puertas a las 17:00; entrada obligatoria."
+        },
+        "fr-FR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Soirée annuelle de louange, d’adoration et de prière. Ouverture à 17 h ; billet obligatoire."
+        },
+        "de-DE": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Jährlicher Abend für Lobpreis, Anbetung und Gebet. Einlass ab 17 Uhr; Eintrittskarte erforderlich."
+        },
+        "it-IT": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Serata annuale di lode, adorazione e preghiera. Porte alle 17; biglietto obbligatorio."
+        },
+        "zh-CN": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "年度赞美、敬拜与祷告活动，17时开门，须持入场券。"
+        },
+        "ja-JP": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "毎年開催される賛美・礼拝・祈りの集い。17時開場、入場券が必要。"
         }
       }
     },
@@ -1670,7 +1786,7 @@
     },
     {
       "id": "strip-me-down-unashamed-2026",
-      "checked_at": "2026-12-29T11:23:34.884Z",
+      "checked_at": "2026-12-31T11:26:59.136Z",
       "country": "US",
       "artists": [
         "Jason Boggs",
@@ -1678,44 +1794,44 @@
       ],
       "release_date": "2026-12-30",
       "kind": "single",
-      "label": "Independent",
+      "label": "Jesus Muzik Productions",
       "source": {
-        "name": "DistroKid HyperFollow",
-        "url": "https://distrokid.com/hyperfollow/jasonboggsxkendrell/strip-me-down/"
+        "name": "Apple Music — official single catalog",
+        "url": "https://music.apple.com/us/album/strip-me-down-single/6847489216?uo=4"
       },
-      "status": "announced",
+      "status": "released",
       "locales": {
         "en-US": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Independent Christian hip-hop single, announced for December 30."
+          "title": "Strip Me Down",
+          "summary": "Christian hip-hop collaboration released December 30; catalog title confirmed as Strip Me Down."
         },
         "pt-BR": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Single independente de hip-hop cristão, anunciado para 30 de dezembro."
+          "title": "Strip Me Down",
+          "summary": "Colaboração de hip-hop cristão lançada em 30 de dezembro; o catálogo confirma o título Strip Me Down."
         },
         "es-ES": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Sencillo independiente de hip-hop cristiano, anunciado para el 30 de diciembre."
+          "title": "Strip Me Down",
+          "summary": "Colaboración de hip-hop cristiano publicada el 30 de diciembre; título de catálogo confirmado como Strip Me Down."
         },
         "fr-FR": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Single indépendant de hip-hop chrétien annoncé pour le 30 décembre."
+          "title": "Strip Me Down",
+          "summary": "Collaboration hip-hop chrétienne sortie le 30 décembre ; le catalogue confirme le titre Strip Me Down."
         },
         "de-DE": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Unabhängige christliche Hip-Hop-Single, angekündigt für den 30. Dezember."
+          "title": "Strip Me Down",
+          "summary": "Christliche Hip-Hop-Kollaboration, erschienen am 30. Dezember; bestätigter Katalogtitel Strip Me Down."
         },
         "it-IT": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "Singolo indipendente di hip-hop cristiano annunciato per il 30 dicembre."
+          "title": "Strip Me Down",
+          "summary": "Collaborazione hip-hop cristiana uscita il 30 dicembre; titolo di catalogo confermato: Strip Me Down."
         },
         "zh-CN": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "独立基督教嘻哈单曲，计划12月30日发行。"
+          "title": "Strip Me Down",
+          "summary": "基督教嘻哈合作单曲于12月30日发行，官方目录确认标题为 Strip Me Down。"
         },
         "ja-JP": {
-          "title": "Strip Me Down (Unashamed)",
-          "summary": "12月30日に発売予定の独立系クリスチャンヒップホップシングル。"
+          "title": "Strip Me Down",
+          "summary": "12月30日発売のクリスチャン・ヒップホップ共演曲。公式カタログ名はStrip Me Down。"
         }
       }
     },
@@ -2023,6 +2139,56 @@
         "ja-JP": {
           "title": "Prayer Room The Next Chapter",
           "summary": "Jarell Smallsのクリスチャンシングル。"
+        }
+      }
+    },
+    {
+      "id": "da-priest-africa-this-kind-god-2026",
+      "country": "NG",
+      "artists": [
+        "Da Priest Africa"
+      ],
+      "release_date": "2026-12-20",
+      "kind": "single",
+      "label": "Da Priest Africa",
+      "source": {
+        "name": "Amazon Music — artist catalog",
+        "url": "https://music.amazon.ca/albums/B0HV4XTVJB"
+      },
+      "status": "released",
+      "checked_at": "2026-12-31T11:26:59.136Z",
+      "locales": {
+        "en-US": {
+          "title": "This Kind God",
+          "summary": "Discovery: this December 20 Afro-gospel single by the Nigerian singer and producer was featured on December 30 by SelahAfrik, which describes a song celebrating God's faithfulness."
+        },
+        "pt-BR": {
+          "title": "This Kind God",
+          "summary": "Descoberta: single afro-gospel de 20 de dezembro do cantor e produtor nigeriano, destacado em 30 de dezembro pelo SelahAfrik como uma celebração da fidelidade de Deus."
+        },
+        "es-ES": {
+          "title": "This Kind God",
+          "summary": "Descubrimiento: sencillo afrogóspel del cantante y productor nigeriano, publicado el 20 de diciembre y destacado el 30 por SelahAfrik como celebración de la fidelidad de Dios."
+        },
+        "fr-FR": {
+          "title": "This Kind God",
+          "summary": "Découverte : single afro-gospel du chanteur et producteur nigérian sorti le 20 décembre, présenté le 30 par SelahAfrik comme une célébration de la fidélité de Dieu."
+        },
+        "de-DE": {
+          "title": "This Kind God",
+          "summary": "Entdeckung: Die Afro-Gospel-Single des nigerianischen Sängers und Produzenten erschien am 20. Dezember; SelahAfrik stellte sie am 30. als Lied über Gottes Treue vor."
+        },
+        "it-IT": {
+          "title": "This Kind God",
+          "summary": "Scoperta: singolo afro-gospel del cantante e produttore nigeriano uscito il 20 dicembre e presentato il 30 da SelahAfrik come celebrazione della fedeltà di Dio."
+        },
+        "zh-CN": {
+          "title": "This Kind God",
+          "summary": "艺人发现：尼日利亚歌手兼制作人的非洲福音单曲于12月20日发行，12月30日获 SelahAfrik 介绍，主题是神的信实。"
+        },
+        "ja-JP": {
+          "title": "This Kind God",
+          "summary": "アーティスト発見：ナイジェリアの歌手兼プロデューサーによる12月20日発売のアフロ・ゴスペル曲。12月30日にSelahAfrikが神の誠実さをたたえる曲として紹介。"
         }
       }
     },
