@@ -1,7 +1,255 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:26:59.136Z",
+  "updated_at": "2026-12-31T17:22:07.999Z",
   "articles": [
+    {
+      "id": "2026-12-31-br-tupancireta-lutheran-relief",
+      "published_at": "2026-12-31",
+      "country": "BR",
+      "category": "humanitarian",
+      "source": "Mensageiro Luterano / Prefeitura de Tupanciretã / Rádio Tupã",
+      "url": "https://mensageiroluterano.com.br/noticias/tupancireta-rs-recebe-acao-evangelistica/",
+      "sources": [
+        {
+          "name": "Mensageiro Luterano — December 30 report",
+          "url": "https://mensageiroluterano.com.br/noticias/tupancireta-rs-recebe-acao-evangelistica/"
+        },
+        {
+          "name": "Mensageiro Luterano — earlier relief report, December 10",
+          "url": "https://mensageiroluterano.com.br/sem-categoria/ielb-segue-atuante-na-reconstrucao-e-atendimento-a-familias-de-tupancireta-rs/"
+        },
+        {
+          "name": "Municipality of Tupanciretã — emergency declaration",
+          "url": "https://www.tupancireta.rs.gov.br/portal/noticias/0/3/5996/tupancireta-decreta-estado-de-calamidade-publica-em-todo-o-municipio-apos-temporal/"
+        },
+        {
+          "name": "Rádio Tupã — other local church relief efforts",
+          "url": "https://www.tupa.fm.br/index.php/noticias-interna/assembleia-de-deus-mantem-base-de-ajuda-apos-temporal-e-inicia-planejamento-de-reconstrucao-do-templo-em-tupancireta-24219"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Church volunteers bring practical support and worship to storm-hit Tupanciretã",
+          "summary": "The Lutheran Church reports that about 240 people gathered on December 27 as volunteers visited families affected by the November disaster.",
+          "body": [
+            "More than a month after a destructive storm struck Tupanciretã in southern Brazil, Christian volunteers spent December 27 visiting residents and bringing the community together for worship outside. The Evangelical Lutheran Church of Brazil (IELB) described the initiative in a report published on December 30, estimating that about 240 people attended the gathering. It was a further stage of the church's relief response rather than a first visit to the municipality.",
+            "The municipality declared a public calamity following the November 20 storm. Its announcement describes damage to homes and public infrastructure across the area. For people dealing with damaged buildings, disrupted services and the loss of familiar routines, recovery goes well beyond initial emergency supplies. The local government's declaration established a framework for relief and repairs, while community organizations mobilized independently to assist residents.",
+            "According to the church's report, volunteers listened to families during home visits and distributed religious reading materials alongside practical assistance. School supplies in 56 backpacks were given to registered children and teenagers ahead of the 2027 school year. The day concluded with prayer and refreshments, and organizers recognized a local congregation leader whose home had been used to support their relief operation.",
+            "Earlier relief efforts show the scale of continued needs. On December 10, the denomination reported that its temporary kitchen produced 6,150 meals in 13 days before closing on December 5, and that roofing supplies and building materials had been provided. Separate coverage by Rádio Tupã on December 14 also documented emergency assistance organized by the local Assemblies of God congregation, which was assessing its own damaged church building.",
+            "These accounts point to a broader effort in Tupanciretã, involving public authorities, volunteers and churches. The December 27 attendance and distribution figures are the organizing church's own estimates, not a comprehensive assessment of recovery. No final tally of homes restored or remaining needs was established by the sources consulted; rebuilding will require sustained attention beyond the holiday season."
+          ],
+          "editorial": "GD reflection: James 2:14–17 challenges believers to make faith visible through concrete care. Prayer and worship can encourage neighbors experiencing loss, while attentive listening, safe rebuilding and practical support respect their dignity. The need for solidarity continues even after public attention has moved elsewhere."
+        },
+        "pt-BR": {
+          "title": "Igrejas mobilizam solidariedade em Tupanciretã enquanto famílias enfrentam a reconstrução",
+          "summary": "Em relato de 30 de dezembro, a IELB informou que cerca de 240 pessoas participaram da celebração de 27 de dezembro, após visitas às famílias.",
+          "body": [
+            "Mais de um mês depois do temporal que atingiu Tupanciretã, no Rio Grande do Sul, voluntários cristãos dedicaram o dia 27 de dezembro a visitas a moradores e a uma celebração comunitária ao ar livre. A Igreja Evangélica Luterana do Brasil (IELB) divulgou o balanço da mobilização no dia 30, estimando a presença de aproximadamente 240 pessoas no encontro. A iniciativa representa uma nova etapa de um trabalho que começou logo após o desastre, e não uma ação isolada de fim de ano.",
+            "A dimensão do desafio foi reconhecida pela Prefeitura, que declarou estado de calamidade pública em decorrência da tempestade de 20 de novembro. O comunicado municipal registra danos a residências e à infraestrutura em toda a região atingida. Para as famílias que ainda convivem com imóveis danificados e serviços interrompidos, recuperar a rotina depende de muito mais do que o socorro emergencial dos primeiros dias.",
+            "Segundo o relato da igreja, os voluntários ouviram as necessidades dos moradores, ofereceram momentos de oração e distribuíram materiais de leitura cristã. A mobilização também incluiu a entrega de 56 mochilas com material escolar a crianças e adolescentes cadastrados, em preparação para o próximo ano letivo. A programação terminou com louvor, alimentação e reconhecimento ao dirigente local cuja residência havia apoiado a operação solidária.",
+            "O trabalho anterior ajuda a dimensionar a continuidade dessa assistência. No dia 10 de dezembro, a denominação informou que sua cozinha temporária havia preparado 6.150 refeições ao longo de 13 dias, até o encerramento dessa etapa em 5 de dezembro. Também registrou a distribuição de materiais para recuperação de moradias. Em reportagem de 14 de dezembro, a Rádio Tupã documentou uma mobilização independente da Assembleia de Deus local, que prestava ajuda enquanto avaliava os danos em seu próprio templo.",
+            "Os relatos mostram uma recuperação que envolve poder público, moradores, voluntários e comunidades religiosas. Os números da programação de 27 de dezembro foram comunicados pelos organizadores e não constituem uma auditoria independente. As fontes consultadas não estabelecem um balanço final de todas as moradias reconstruídas nem das necessidades remanescentes. O acompanhamento da cidade, portanto, precisa continuar depois das festas."
+          ],
+          "editorial": "Reflexão GD: Tiago 2:14–17 convida a transformar a fé em atitudes concretas de cuidado. Uma oração pode acolher quem perdeu muito, e a disposição de ouvir, ajudar a reconstruir com segurança e atender necessidades reais também expressa amor ao próximo. A solidariedade não deve terminar quando o assunto deixa de ocupar as manchetes."
+        },
+        "es-ES": {
+          "title": "Iglesias ofrecen ayuda y acompañamiento a las familias de Tupanciretã",
+          "summary": "La IELB informó que unas 240 personas participaron el 27 de diciembre en un encuentro tras las visitas a las familias afectadas.",
+          "body": [
+            "Más de un mes después de la tormenta del 20 de noviembre, voluntarios de la Iglesia Evangélica Luterana de Brasil (IELB) visitaron hogares en Tupanciretã, Rio Grande do Sul, y celebraron un encuentro al aire libre. El informe publicado el 30 de diciembre calcula unas 240 personas en la reunión del día 27, una nueva etapa de la ayuda iniciada tras el desastre.",
+            "El municipio declaró una situación de calamidad pública, indicando daños en viviendas e infraestructuras. Recuperar los servicios, los hogares y las rutinas familiares llevará más tiempo que la respuesta inicial. Las autoridades locales y diversas organizaciones de la comunidad trabajan en ese proceso.",
+            "La iglesia relató que los equipos escucharon a residentes, oraron con ellos y distribuyeron materiales cristianos y ayuda práctica. Entregaron 56 mochilas con material escolar a menores inscritos para el curso de 2027. La celebración incluyó alimentos y un reconocimiento a un dirigente cuya casa había servido como base de apoyo.",
+            "El 10 de diciembre, la denominación había informado de 6.150 comidas preparadas durante 13 días de funcionamiento de su cocina temporal, además de materiales de reparación. Rádio Tupã documentó el día 14 una iniciativa independiente de la Asamblea de Dios local, que asistía a familias mientras evaluaba daños en su propio templo.",
+            "Las cifras del encuentro proceden de los organizadores, no de una auditoría independiente. No existe en las fuentes consultadas un balance definitivo de viviendas reparadas ni de todas las necesidades pendientes. La reconstrucción requiere continuidad más allá de las fiestas."
+          ],
+          "editorial": "Reflexión GD: Santiago 2:14–17 nos recuerda que la fe se expresa mediante obras. Escuchar, orar y ofrecer ayuda concreta son formas de respetar la dignidad del prójimo; la solidaridad debe perdurar."
+        },
+        "fr-FR": {
+          "title": "À Tupanciretã, les Églises soutiennent les familles dans la reconstruction",
+          "summary": "L'IELB estime que 240 personnes ont participé à une célébration le 27 décembre après des visites aux familles touchées.",
+          "body": [
+            "Plus d'un mois après la tempête du 20 novembre à Tupanciretã, dans le Rio Grande do Sul, des bénévoles de l'Église évangélique luthérienne du Brésil (IELB) ont rendu visite aux habitants et organisé un rassemblement extérieur le 27 décembre. Le compte rendu du 30 décembre évalue la participation à environ 240 personnes; cette journée prolonge l'aide apportée depuis le sinistre.",
+            "La municipalité a déclaré l'état de calamité publique en raison des dégâts subis par les logements et les infrastructures. Rétablir les services et reconstruire les maisons représente un défi qui dépasse les premiers secours. Les autorités et des organismes locaux participent à cette reconstruction.",
+            "D'après l'Église, les bénévoles ont écouté les familles et proposé des temps de prière, distribué des ressources chrétiennes et offert une aide concrète. Parmi les fournitures figuraient 56 sacs d'école destinés aux jeunes inscrits pour la rentrée de 2027. La rencontre a aussi rendu hommage à un responsable dont le domicile soutenait les opérations.",
+            "Le 10 décembre, l'IELB signalait que sa cuisine temporaire avait préparé 6 150 repas en treize jours et que des matériaux de construction avaient été distribués. Le 14 décembre, Rádio Tupã décrivait également l'aide distincte de l'Assemblée de Dieu locale, qui évaluait les dégâts de son propre lieu de culte.",
+            "Les chiffres de la journée du 27 proviennent des organisateurs et ne constituent pas un audit indépendant. Les sources ne donnent pas de bilan définitif des logements rénovés ni des besoins restants. L'accompagnement doit dépasser la période des fêtes."
+          ],
+          "editorial": "Réflexion GD : Jacques 2,14–17 souligne l'importance d'une foi mise en pratique. Écouter, prier et aider concrètement permettent de respecter la dignité du prochain; la solidarité ne se limite pas à une journée."
+        },
+        "de-DE": {
+          "title": "Kirchen helfen Familien beim Wiederaufbau in Tupanciretã",
+          "summary": "Die IELB berichtet von rund 240 Teilnehmenden an einem Treffen am 27. Dezember nach Besuchen bei betroffenen Familien.",
+          "body": [
+            "Mehr als einen Monat nach dem Unwetter vom 20. November besuchten Freiwillige der Evangelisch-Lutherischen Kirche Brasiliens (IELB) Familien in Tupanciretã, Rio Grande do Sul. Am 27. Dezember fand auch eine Versammlung im Freien statt. Der Bericht vom 30. Dezember nennt rund 240 Teilnehmende; die Aktion setzte bereits geleistete Hilfe fort.",
+            "Die Stadtverwaltung hatte wegen der Schäden an Wohnungen und öffentlicher Infrastruktur den Katastrophenzustand erklärt. Der Wiederaufbau und die Wiederherstellung des Alltags gehen über die akute Nothilfe hinaus. Kommunale Stellen und örtliche Gruppen tragen dazu bei.",
+            "Nach Angaben der Kirche hörten die Freiwilligen den Betroffenen zu, beteten mit ihnen und verteilten christliche Lesematerialien sowie praktische Hilfen. 56 Schulrucksäcke mit Zubehör gingen an angemeldete Kinder und Jugendliche für das Schuljahr 2027. Die Veranstaltung würdigte auch einen Gemeindeleiter, dessen Haus als Stützpunkt gedient hatte.",
+            "Am 10. Dezember berichtete die IELB von 6.150 Mahlzeiten, die ihre provisorische Küche innerhalb von 13 Tagen vorbereitet hatte, und von bereitgestellten Baumaterialien. Rádio Tupã berichtete am 14. Dezember über gesonderte Hilfsaktionen der örtlichen Assembleia de Deus, die zugleich Schäden am Kirchengebäude prüfte.",
+            "Die Angaben zur Veranstaltung stammen von den Organisatoren und sind keine unabhängige Prüfung. Eine abschließende Übersicht über wiederhergestellte Wohnungen oder verbleibende Bedürfnisse liegt in den ausgewerteten Quellen nicht vor. Die Hilfe muss über den Jahreswechsel hinausgehen."
+          ],
+          "editorial": "GD-Reflexion: Jakobus 2,14–17 verbindet Glauben mit Taten. Zuhören, Gebet und konkrete Unterstützung können die Würde der Betroffenen achten. Solidarität sollte auch dann weitergehen, wenn das öffentliche Interesse nachlässt."
+        },
+        "it-IT": {
+          "title": "Le chiese sostengono le famiglie nella ricostruzione di Tupanciretã",
+          "summary": "La IELB riferisce che circa 240 persone hanno partecipato all'incontro del 27 dicembre, dopo le visite alle famiglie colpite.",
+          "body": [
+            "A oltre un mese dalla tempesta del 20 novembre, i volontari della Chiesa evangelica luterana del Brasile (IELB) hanno visitato famiglie a Tupanciretã, nel Rio Grande do Sul, e organizzato una celebrazione all'aperto il 27 dicembre. Il resoconto del 30 dicembre stima circa 240 partecipanti, in continuità con gli aiuti precedenti.",
+            "Il comune ha dichiarato lo stato di calamità pubblica dopo i danni alle abitazioni e alle infrastrutture. Il ripristino dei servizi e della vita quotidiana richiede interventi che vadano oltre la risposta immediata. Autorità e organizzazioni locali partecipano alla ricostruzione.",
+            "Secondo la chiesa, i volontari hanno ascoltato i residenti, condiviso momenti di preghiera e distribuito materiali cristiani e sostegno pratico. Sono stati consegnati 56 zaini con materiale scolastico a bambini e ragazzi registrati per il 2027. L'incontro ha inoltre riconosciuto il contributo di un responsabile locale che aveva messo a disposizione la propria casa.",
+            "Il 10 dicembre la IELB aveva riferito di 6.150 pasti preparati in 13 giorni dalla cucina temporanea, insieme alla fornitura di materiali da costruzione. Rádio Tupã ha documentato il giorno 14 l'assistenza separata dell'Assembleia de Deus locale, impegnata anche a valutare i danni al proprio edificio.",
+            "Le cifre dell'incontro provengono dagli organizzatori e non sono una verifica indipendente. Le fonti non forniscono un bilancio definitivo delle case ripristinate o dei bisogni residui. La ricostruzione richiederà attenzione anche dopo le feste."
+          ],
+          "editorial": "Riflessione GD: Giacomo 2:14–17 invita a rendere visibile la fede nelle opere. Ascolto, preghiera e aiuti concreti possono rispettare la dignità delle persone. La solidarietà continua nel tempo."
+        },
+        "zh-CN": {
+          "title": "巴西图潘西雷坦教会在灾后重建中陪伴家庭",
+          "summary": "巴西福音路德教会称，12月27日探访灾民后举行的户外聚会约有240人参加。",
+          "body": [
+            "11月20日的风暴过后一个多月，巴西福音路德教会（IELB）的志愿者于12月27日在南里奥格兰德州图潘西雷坦探访居民，并举办户外聚会。12月30日的教会报道估计约240人参加，这是灾后救援工作的延续。",
+            "市政府因房屋和公共基础设施受损宣布公共灾害状态。居民重新获得安全住所、公共服务和日常生活，需要比紧急救援更长时间。当地政府及社区组织共同参与恢复工作。",
+            "据教会报道，志愿者倾听家庭需求，与居民祷告并分发基督教读物和实用物资。56个装有学习用品的书包送给已登记的儿童和青少年，为2027学年作准备。聚会也向曾提供住所作救援基地的当地教会负责人表达谢意。",
+            "该教会12月10日曾报告，临时厨房在13天内准备了6150份餐食，并提供修缮材料。当地电台 Rádio Tupã 12月14日另行报道了当地神召会的援助工作，该教会同时评估自身礼拜堂受损情况。",
+            "聚会的数字来自主办者，尚非独立审计。现有消息没有给出全部修复房屋和剩余需求的最终统计。灾后重建需要超越节日期间的持续关注。"
+          ],
+          "editorial": "GD评论：《雅各书》2章14至17节提醒信徒以实际行动彰显信仰。倾听、祷告和切实帮助都能尊重受灾者的尊严。即使公众关注减少，团结互助也应继续。"
+        },
+        "ja-JP": {
+          "title": "ブラジル・トゥパンシレタンで教会が被災家庭の復興を支援",
+          "summary": "ブラジル福音ルーテル教会は、12月27日の家庭訪問後の屋外集会に約240人が参加したと報告した。",
+          "body": [
+            "11月20日の暴風雨から1か月余り、ブラジル福音ルーテル教会（IELB）のボランティアは12月27日、南リオグランデ・ド・スル州トゥパンシレタンの家庭を訪問し、屋外で集会を開いた。12月30日の教会の報告では約240人が参加したとされ、災害直後から続く支援の一環だった。",
+            "市は住宅や公共インフラの被害を受け、災害事態を宣言した。安全な住居や生活基盤を取り戻すには初期の緊急支援を超えた対応が必要である。自治体や地域組織が復旧に取り組んでいる。",
+            "教会によれば、ボランティアは住民の話を聞き、祈り、キリスト教の読み物と生活に役立つ物資を届けた。2027年の学年に向け、登録された子どもたちに学用品入りのリュック56個を配布した。支援活動の拠点として自宅を提供した地域の教会指導者にも感謝が示された。",
+            "IELBは12月10日、臨時厨房が13日間で6150食を用意し、建材も提供したと報告した。地元ラジオ局Rádio Tupãは14日、礼拝堂自体の被害を調べながら住民を支援した地元アッセンブリーズ・オブ・ゴッドの活動も伝えた。",
+            "集会の数値は主催者の報告であり、独立した監査結果ではない。修復された住宅の総数や残る需要の最終的な把握は、参照した資料からはできない。年末年始を過ぎても支援が必要だ。"
+          ],
+          "editorial": "GD論説：ヤコブ2章14–17節は行いによる信仰を促す。祈り、傾聴、実際の援助で隣人の尊厳を大切にしたい。連帯はニュースの関心が薄れた後も続くべきだ。"
+        }
+      }
+    },
+    {
+      "id": "2026-12-31-tr-missionaries-entry-ban-court",
+      "published_at": "2026-12-31",
+      "country": "TR",
+      "category": "religious-freedom",
+      "source": "Evangelicals Now / Evangelical Times / ADF International",
+      "url": "https://www.e-n.org.uk/world-news/2027-01-turkey-christians-resist-ban-on-missionaries/",
+      "sources": [
+        {
+          "name": "Evangelicals Now — December 30",
+          "url": "https://www.e-n.org.uk/world-news/2027-01-turkey-christians-resist-ban-on-missionaries/"
+        },
+        {
+          "name": "Evangelical Times — December 28",
+          "url": "https://www.evangelical-times.org/turkey-christian-missionaries-challenge-entry-bans-at-the-european-court-of-human-rights/"
+        },
+        {
+          "name": "ADF International — November 25 legal update",
+          "url": "https://adfinternational.org/news/christian-missionaries-banned-from-turkiye-advance-challenge-before-human-rights-court/"
+        },
+        {
+          "name": "European Convention on Human Rights — Articles 9 and 14",
+          "url": "https://www.echr.coe.int/documents/604084/839313/Convention_ENG.pdf"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Christian workers challenge entry restrictions on Türkiye at European Court of Human Rights",
+          "summary": "Recent reports revisit an ongoing dispute over entry restrictions. Lawyers argue religious discrimination; Türkiye disputes that account.",
+          "body": [
+            "As 2026 draws to a close, the legal challenge brought by Christian workers prevented from returning to Türkiye is attracting renewed attention in evangelical media. Evangelical Times reported on December 28 and Evangelicals Now followed on December 30. The underlying development is not a new December ruling: ADF International, an organization representing some applicants, said that its written reply was filed on November 18.",
+            "Many applicants describe having lived legally in Türkiye for years before being prevented from returning. The dispute concerns administrative security classifications, which can affect permission to enter the country regardless of someone’s prior residency. ADF says the measures have affected a wider group of Christian workers and their relatives and argues that the pattern is connected to their religious activity. The exact scope varies with the counting method used by organizations reporting the cases.",
+            "The lawyers contend that the government has not identified individual conduct justifying the measures in the cases they represent. Türkiye's position, as described in the legal organization's report and subsequent coverage, is that religion was not the basis for the restrictions. The court proceedings provide a forum for examining these competing arguments, rather than establishing the applicants’ allegations as proven facts.",
+            "Article 9 of the European Convention on Human Rights protects freedom of religion, including its expression subject to conditions laid out in the treaty. Article 14 prohibits discrimination in the enjoyment of the Convention's protected rights. The central issue for the cases is how those protections apply to individual administrative decisions, alongside the state's authority to regulate immigration and its stated security concerns.",
+            "According to ADF, the European Court of Human Rights communicated a group of applications to Türkiye in February and the November reply advanced the ongoing proceedings. The consulted sources do not establish a final judgment, a lifting of specific restrictions or the date of any forthcoming ruling. For affected families and churches, the uncertainty itself can disrupt relationships and the continuity of community work."
+          ],
+          "editorial": "GD reflection: Hebrews 13:3 encourages believers to remember people experiencing hardship. Christians can advocate for fair treatment and religious freedom while respecting due process and the dignity of people of every belief. Faithful solidarity does not require prejudging a court’s findings."
+        },
+        "pt-BR": {
+          "title": "Missionários cristãos questionam restrições de entrada na Turquia perante a Justiça europeia",
+          "summary": "Reportagens recentes retomam a disputa judicial. Advogados alegam discriminação religiosa; o governo turco contesta essa interpretação.",
+          "body": [
+            "Na reta final de 2026, a contestação judicial de trabalhadores cristãos impedidos de retornar à Turquia voltou a receber atenção na imprensa evangélica. O Evangelical Times publicou uma matéria no dia 28 de dezembro, seguido pelo Evangelicals Now no dia 30. A movimentação processual, contudo, não é uma nova sentença de dezembro: a organização jurídica ADF International, que representa parte dos requerentes, informou que apresentou uma resposta escrita em 18 de novembro.",
+            "O caso envolve pessoas que relatam ter residido legalmente na Turquia por longos períodos antes de perder a possibilidade de retornar ao país. Em discussão estão classificações administrativas vinculadas à segurança, que podem interferir na autorização de ingresso mesmo de antigos residentes. A ADF afirma que as medidas atingiram um conjunto maior de trabalhadores cristãos e familiares, e sustenta que existe uma relação com a atividade religiosa dos afetados. Os números divulgados por entidades variam conforme o modo de contabilização.",
+            "Os representantes dos requerentes argumentam que as autoridades não identificaram condutas individuais suficientes para fundamentar as restrições nos processos que acompanham. O governo turco, conforme a posição descrita pela ADF e pela cobertura posterior, nega que a religião tenha motivado as medidas. A tramitação judicial permitirá examinar esses argumentos, sem que a alegação dos requerentes seja confundida com uma decisão definitiva da Corte.",
+            "O artigo 9º da Convenção Europeia dos Direitos Humanos protege a liberdade religiosa e sua manifestação, observadas as condições previstas no próprio tratado. O artigo 14 veda discriminação no exercício dos direitos protegidos pela Convenção. O desafio jurídico é compreender a aplicação dessas garantias a decisões administrativas individuais, considerando também a competência do Estado para regular a imigração e as razões de segurança por ele apresentadas.",
+            "Segundo a ADF, um grupo de processos foi formalmente comunicado à Turquia pela Corte Europeia dos Direitos Humanos em fevereiro, e a resposta de novembro representa uma etapa da tramitação. As fontes consultadas não confirmam sentença definitiva, suspensão específica das restrições ou data para o julgamento. Para as famílias e comunidades envolvidas, essa indefinição pode dificultar a manutenção de vínculos pessoais e iniciativas comunitárias."
+          ],
+          "editorial": "Reflexão GD: Hebreus 13:3 ensina a lembrar daqueles que enfrentam sofrimento. É possível defender a liberdade de fé e o tratamento justo sem antecipar conclusões judiciais nem desrespeitar pessoas de convicções diferentes. A solidariedade cristã se fortalece com verdade, oração e responsabilidade."
+        },
+        "es-ES": {
+          "title": "Trabajadores cristianos impugnan restricciones de entrada en Turquía ante la justicia europea",
+          "summary": "La prensa evangélica retomó el litigio pendiente. Los abogados alegan discriminación religiosa; Turquía lo niega.",
+          "body": [
+            "Al cerrar 2026, Evangelical Times informó el 28 de diciembre y Evangelicals Now el 30 sobre el litigio de trabajadores cristianos a los que se impide regresar a Turquía. No se trata de una sentencia nueva: la organización jurídica ADF International dice haber presentado un escrito de respuesta el 18 de noviembre.",
+            "Los solicitantes incluyen personas que afirman haber residido legalmente en el país durante años. La controversia se refiere a clasificaciones administrativas de seguridad que afectan a la entrada. ADF sostiene que existe un patrón relacionado con la actividad religiosa y que las medidas han afectado también a familias; los recuentos publicados emplean criterios diferentes.",
+            "Los abogados sostienen que no se han identificado conductas individuales que justifiquen las restricciones en sus casos. Según las fuentes consultadas, Turquía niega que la afiliación religiosa determine las medidas. El proceso judicial examinará las posiciones enfrentadas y las alegaciones no equivalen a conclusiones probadas.",
+            "El artículo 9 del Convenio Europeo de Derechos Humanos protege la libertad de religión y su manifestación con las condiciones establecidas en el tratado. El artículo 14 prohíbe la discriminación en los derechos protegidos. Los procedimientos valorarán cómo se aplican esas garantías a decisiones individuales y a las facultades estatales en materia migratoria.",
+            "ADF informa de que un grupo de demandas fue comunicado a Turquía en febrero y que el escrito de noviembre representa una etapa posterior. No se ha verificado una sentencia definitiva, el levantamiento de restricciones concretas ni una fecha de resolución. La incertidumbre afecta a familias y comunidades."
+          ],
+          "editorial": "Reflexión GD: Hebreos 13:3 invita a recordar a quienes sufren. Defender la libertad religiosa y el trato justo es compatible con respetar el proceso judicial y la dignidad de todas las personas."
+        },
+        "fr-FR": {
+          "title": "Des travailleurs chrétiens contestent les restrictions d'entrée en Turquie devant la justice européenne",
+          "summary": "Les avocats invoquent une discrimination religieuse, que la Turquie conteste; la procédure reste en cours.",
+          "body": [
+            "À la fin de 2026, Evangelical Times le 28 décembre puis Evangelicals Now le 30 ont consacré des articles au recours de travailleurs chrétiens empêchés de revenir en Turquie. Il ne s'agit pas d'un nouveau jugement: ADF International, qui représente certains requérants, indique avoir déposé une réponse écrite le 18 novembre.",
+            "Les personnes concernées comprennent des résidents de longue date. Le litige porte sur des classifications administratives motivées par des raisons de sécurité, susceptibles de limiter l'entrée. L'ADF soutient qu'un lien avec l'activité religieuse apparaît dans ces mesures, qui toucheraient aussi des familles; les chiffres varient selon les critères retenus.",
+            "Les avocats estiment qu'aucun comportement individuel suffisant n'a été établi pour justifier les restrictions dans les cas qu'ils défendent. D'après les sources, le gouvernement turc nie que la religion soit à l'origine des mesures. La procédure permet d'examiner ces positions contradictoires sans préjuger du résultat.",
+            "L'article 9 de la Convention européenne des droits de l'homme protège la liberté religieuse et sa manifestation dans les conditions du traité. L'article 14 interdit les discriminations dans l'exercice des droits conventionnels. La question porte sur l'application de ces garanties aux décisions individuelles, compte tenu des compétences étatiques en matière d'immigration.",
+            "Selon l'ADF, plusieurs requêtes ont été communiquées à la Turquie en février et le mémoire de novembre constitue une nouvelle étape. Les sources consultées ne confirment ni jugement définitif ni levée des restrictions ni date de décision. Cette incertitude pèse sur des familles et des communautés."
+          ],
+          "editorial": "Réflexion GD : Hébreux 13,3 invite à se souvenir de ceux qui souffrent. Défendre la liberté de conscience implique aussi de respecter la procédure judiciaire et la dignité de chacun, quelles que soient ses convictions."
+        },
+        "de-DE": {
+          "title": "Christliche Mitarbeiter fechten Einreisebeschränkungen der Türkei vor europäischem Gericht an",
+          "summary": "Die Religionsfreiheit steht im Mittelpunkt eines laufenden Verfahrens. Die Türkei bestreitet den Vorwurf religiöser Diskriminierung.",
+          "body": [
+            "Zum Jahresende 2026 berichteten Evangelical Times am 28. und Evangelicals Now am 30. Dezember über das Verfahren christlicher Mitarbeiter, denen die Rückkehr in die Türkei verweigert wurde. Es liegt kein neues Dezemberurteil vor: ADF International, die einige Antragsteller vertritt, meldete eine schriftliche Erwiderung vom 18. November.",
+            "Zu den Betroffenen gehören Menschen mit langjährigem rechtmäßigem Aufenthalt. Gegenstand des Verfahrens sind administrative Sicherheitsklassifizierungen, die eine Einreise verhindern können. Nach Auffassung der ADF besteht ein Zusammenhang mit religiösen Aktivitäten; auch Familien seien betroffen. Die veröffentlichten Zahlen beruhen auf unterschiedlichen Zählweisen.",
+            "Die Anwälte erklären, in den von ihnen vertretenen Fällen seien keine ausreichend begründenden individuellen Handlungen aufgezeigt worden. Nach den vorliegenden Berichten bestreitet die türkische Regierung, dass die Religion Anlass für die Maßnahmen gewesen sei. Die gegensätzlichen Positionen werden im Verfahren geprüft; die Behauptungen sind keine gerichtlichen Feststellungen.",
+            "Artikel 9 der Europäischen Menschenrechtskonvention schützt die Religionsfreiheit und ihre Ausübung nach den Vertragsbedingungen. Artikel 14 untersagt Diskriminierung bei der Wahrnehmung konventionsgeschützter Rechte. Die Anwendung auf individuelle Verwaltungsentscheidungen unter Berücksichtigung der staatlichen Befugnisse im Einwanderungsbereich steht im Mittelpunkt.",
+            "Laut ADF wurden der Türkei im Februar mehrere Beschwerden zugestellt; die Erwiderung im November war ein weiterer Verfahrensschritt. Die Quellen bestätigen weder ein endgültiges Urteil noch aufgehobene Beschränkungen oder einen Entscheidungstermin. Die Ungewissheit belastet Familien und Gemeinden."
+          ],
+          "editorial": "GD-Reflexion: Hebräer 13,3 ermutigt, Menschen in Not nicht zu vergessen. Der Einsatz für Religionsfreiheit und gerechte Behandlung ist mit der Achtung eines fairen Verfahrens und der Würde aller Menschen vereinbar."
+        },
+        "it-IT": {
+          "title": "Lavoratori cristiani impugnano le restrizioni d'ingresso in Turchia davanti alla giustizia europea",
+          "summary": "Il ricorso riguarda presunte discriminazioni religiose; le autorità turche contestano tale interpretazione.",
+          "body": [
+            "Alla fine del 2026 Evangelical Times, il 28 dicembre, ed Evangelicals Now, il 30, hanno ripreso la controversia sui lavoratori cristiani a cui è stato impedito di rientrare in Turchia. Non è una nuova sentenza: ADF International, legale di alcuni ricorrenti, riferisce di aver depositato una replica scritta il 18 novembre.",
+            "Fra i ricorrenti vi sono persone che affermano di aver vissuto legalmente nel paese per molti anni. Il contenzioso riguarda classificazioni amministrative per ragioni di sicurezza che ostacolano l'ingresso. Secondo ADF vi sarebbe un legame con l'attività religiosa e sarebbero coinvolte anche famiglie; le cifre pubblicate dipendono dai criteri di conteggio.",
+            "Gli avvocati sostengono che nei casi rappresentati non siano state indicate condotte individuali sufficienti a giustificare le restrizioni. Secondo le fonti, il governo turco nega che la religione sia alla base delle misure. Il procedimento consentirà di esaminare le diverse posizioni, senza dare per provate le accuse.",
+            "L'articolo 9 della Convenzione europea dei diritti dell'uomo tutela la libertà religiosa e la sua manifestazione alle condizioni del trattato. L'articolo 14 vieta discriminazioni nel godimento dei diritti convenzionali. La questione è la loro applicazione alle singole decisioni, tenendo conto delle competenze statali sull'immigrazione.",
+            "Secondo ADF un gruppo di ricorsi è stato comunicato alla Turchia a febbraio; la replica di novembre rappresenta un'altra fase. Le fonti non confermano una sentenza definitiva, la revoca di restrizioni specifiche o una data di decisione. L'incertezza può gravare sulle famiglie e sulle comunità."
+          ],
+          "editorial": "Riflessione GD: Ebrei 13:3 invita a ricordare chi soffre. Difendere la libertà religiosa e un trattamento equo è compatibile con il rispetto delle procedure giudiziarie e della dignità di ogni persona."
+        },
+        "zh-CN": {
+          "title": "基督教工作人员在欧洲人权法院挑战土耳其入境限制",
+          "summary": "福音派媒体重新关注尚在审理的案件；代理律师认为涉及宗教歧视，土耳其政府否认。",
+          "body": [
+            "2026年年底，Evangelical Times于12月28日、Evangelicals Now于30日再次报道基督教工作人员无法返回土耳其的诉讼。这并非12月的新判决。为部分申请人提供法律代理的ADF International称，已于11月18日提交书面答复。",
+            "一些申请人称曾在该国合法居住多年。争议涉及以安全理由作出的行政分类，这可能影响曾居住者的入境资格。ADF认为相关措施与宗教活动有关，并波及家庭。不同组织公布的数字所采用的统计方法并不完全相同。",
+            "律师主张在其代理的案件中，当局未指出足以支持限制的个别行为。据现有报道，土耳其政府否认宗教是限制措施的原因。法院程序将审查双方主张，不应将申请人的说法视为已得到判决确认的事实。",
+            "《欧洲人权公约》第9条保护宗教自由及在公约规定条件下表达信仰的权利，第14条禁止在享受公约权利时受到歧视。争点在于这些保障如何适用于个别行政决定，同时考虑国家管理移民的权限及其所述安全理由。",
+            "据ADF报道，欧洲人权法院于2月将一批申请正式通知土耳其，11月的书面答复为后续程序。现有资料未确认最终判决、具体限制解除或下一次裁决日期。对相关家庭和教会而言，不确定性本身可能影响联系和社区工作。"
+          ],
+          "editorial": "GD评论：《希伯来书》13章3节提醒信徒记念处于困境的人。支持宗教自由与公平待遇，同时尊重司法程序及不同信仰者的尊严，才能让关怀以真实和责任为基础。"
+        },
+        "ja-JP": {
+          "title": "キリスト教活動者がトルコの入国制限を欧州人権裁判所で争う",
+          "summary": "福音派メディアが係争中の問題を報道。代理人側は宗教差別を主張し、トルコ側は否定している。",
+          "body": [
+            "2026年末、トルコへの再入国を拒まれたキリスト教活動者の訴訟について、Evangelical Timesが12月28日、Evangelicals Nowが30日に報じた。新しい12月の判決ではない。一部の申立人を代理するADF Internationalは11月18日に書面で反論したと説明している。",
+            "申立人には同国に長年合法的に居住していたとする人々が含まれる。争点は安全上の理由による行政上の分類が入国を制限することだ。ADFは宗教活動との関連を主張し、家族にも影響が及ぶと述べる。公表される数値は集計方法によって異なる。",
+            "代理人側は、担当する事件で制限を正当化する十分な個別行為が示されていないと主張する。報道によるとトルコ政府は宗教が措置の理由であることを否定している。裁判の手続きで双方の主張を検討するのであり、申立人の主張が認定されたわけではない。",
+            "欧州人権条約第9条は条約に定められた条件の下で宗教の自由と信仰の表明を保障し、第14条は条約上の権利における差別を禁止する。移民管理に関する国家の権限や安全上の説明も含め、個別の行政判断にこれらの保障をどう適用するかが問題となる。",
+            "ADFによれば、欧州人権裁判所は2月に複数の申立てをトルコに通知し、11月の書面はその後の手続きに当たる。参照資料から最終判決、個別の制限解除、判断の日程は確認できない。この不確実性は家族や教会の活動に影響し得る。"
+          ],
+          "editorial": "GD論説：ヘブライ13章3節は苦しむ人々を覚えるよう促す。信教の自由と公正な扱いを求めながら、司法の手続きとすべての人の尊厳を尊重する姿勢を持ちたい。"
+        }
+      }
+    },
     {
       "id": "2026-12-31-br-luiza-possi-gospel-special",
       "published_at": "2026-12-31",
