@@ -1580,7 +1580,11 @@
           "editorial": "信仰は苦しむ人々を覚え、思いやりと真実をもって行動するよう私たちを招く（ヘブライ人への手紙13章3節）。祈り、信頼できる支援活動を支え、共同体全体を敵とみなすことなく迫害に反対しよう。正義と愛は共にある。"
         }
       },
-      "published_at_datetime": "2026-12-30T17:24:05Z"
+      "published_at_datetime": "2026-12-30T17:24:05Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-29-gb-canterbury-solidarity.webp",
+        "kind": "editorial-illustration"
+      }
     },
     {
       "id": "2026-12-29-bf-emma-federation",
