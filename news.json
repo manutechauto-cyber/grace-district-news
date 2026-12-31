@@ -1,7 +1,135 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:20:02.891Z",
+  "updated_at": "2026-12-31T02:21:29.346Z",
   "articles": [
+    {
+      "id": "2026-12-30-us-maryland-church-employment",
+      "published_at": "2026-12-30",
+      "country": "US",
+      "category": "religious-freedom",
+      "source": "The Christian Post / Maryland Daily Record / Supreme Court of Maryland",
+      "url": "https://www.christianpost.com/news/churches-say-maryland-law-could-force-them-to-hire-nonbelievers.html",
+      "sources": [
+        {
+          "name": "The Christian Post — December 29 reporting",
+          "url": "https://www.christianpost.com/news/churches-say-maryland-law-could-force-them-to-hire-nonbelievers.html"
+        },
+        {
+          "name": "Maryland Daily Record — December 22 local legal reporting",
+          "url": "https://thedailyrecord.com/2026/12/22/churches-sue-hiring-discrimination-maryland/"
+        },
+        {
+          "name": "Supreme Court of Maryland — John Doe v. Catholic Relief Services, August 14, 2023",
+          "url": "https://www.mdcourts.gov/data/opinions/coa/2023/28a22m.pdf"
+        }
+      ],
+      "locales": {
+        "pt-BR": {
+          "title": "Igrejas batistas de Maryland levam à Justiça disputa sobre contratação e autonomia religiosa",
+          "summary": "Duas congregações contestam a aplicação de leis trabalhistas a funções não pastorais. A ação federal é um pedido de proteção constitucional, não uma decisão judicial definitiva.",
+          "body": [
+            "Uma disputa envolvendo duas congregações batistas dos Estados Unidos reacendeu o debate sobre os limites da autonomia religiosa no ambiente de trabalho. First Baptist Church of Glenarden International e Lexington Park Baptist Church acionaram a Justiça federal de Maryland em 21 de dezembro. O caso voltou ao noticiário em 29 de dezembro, quando o Christian Post detalhou as alegações das igrejas.",
+            "O ponto central não é apenas quem pode exercer o ministério pastoral. As congregações dizem considerar também os trabalhadores de funções administrativas, educacionais e de manutenção participantes da missão cristã. Por isso, sustentam que exigir compromisso com a fé da instituição faz parte de sua identidade. O argumento está sendo apresentado em juízo pelos advogados da Alliance Defending Freedom e ainda terá de ser examinado.",
+            "A legislação estadual contra discriminação no emprego contém uma exceção para entidades religiosas. Em agosto de 2023, no processo John Doe v. Catholic Relief Services, a Suprema Corte de Maryland interpretou essa exceção como aplicável a trabalhadores cujas atribuições contribuem diretamente para a missão central da entidade. O próprio julgamento é público; ele não resolveu antecipadamente a nova ação apresentada pelas duas igrejas.",
+            "Também está em discussão uma segunda norma, o Maryland Worker Freedom Act, em vigor desde outubro. Segundo a reportagem do Christian Post, os autores questionam a proteção concedida aos trabalhadores que se recusam a participar de determinadas comunicações religiosas ou políticas promovidas pelo empregador. As igrejas dizem que reuniões de fé fazem parte de sua rotina institucional.",
+            "Os autores pedem que a Justiça federal examine a constitucionalidade das normas e impeça sua aplicação contra eles na forma contestada. O Maryland Daily Record informou que a assessoria do procurador-geral estadual não comentou o caso em 22 de dezembro. Nas fontes consultadas, não encontramos decisão final ou uma resposta substantiva atual dos réus; a tese jurídica dos autores não deve ser confundida com uma conclusão do tribunal.",
+            "O desfecho interessa a organizações religiosas que empregam pessoas em atividades diversas e aos trabalhadores que dependem de proteções contra discriminação. O processo exigirá distinguir responsabilidades religiosas, deveres profissionais e os limites da intervenção estatal. A redação seguirá acompanhando manifestações documentadas e eventuais decisões."
+          ],
+          "editorial": "A reflexão do GD parte de Colossenses 3:23 e de Tiago 2:1: a fé deve orientar o trabalho com sinceridade, e o respeito à dignidade humana não deve depender de favoritismo. Defender a liberdade de consciência e a autonomia legítima das igrejas é compatível com ouvir os trabalhadores e respeitar o devido processo. O caso pede atenção, oração e precisão, sem presumir que qualquer lado já venceu."
+        },
+        "en-US": {
+          "title": "Maryland Baptist churches take hiring and religious autonomy dispute to federal court",
+          "summary": "Two congregations challenge how employment laws apply outside pastoral roles. Their constitutional claims are pending, not a final court ruling.",
+          "body": [
+            "A dispute involving two Baptist congregations in the United States has renewed attention to religious autonomy in the workplace. First Baptist Church of Glenarden International and Lexington Park Baptist Church brought a federal lawsuit in Maryland on December 21. The Christian Post revisited the case on December 29, reporting the churches' constitutional objections.",
+            "The issue extends well beyond the choice of a pastor. The congregations regard staff in administration, education and maintenance as participants in their Christian mission. They contend that requiring employees to share their faith is part of their institutional identity. Their lawyers at Alliance Defending Freedom are advancing that argument in court, where it still must be tested.",
+            "Maryland's employment nondiscrimination law contains a religious-entity exemption. In its August 2023 opinion in John Doe v. Catholic Relief Services, the state's supreme court interpreted the exemption to cover staff whose duties directly advance an organization's central mission. The published judgment is available for examination, but it did not decide the new case brought by these two congregations.",
+            "A second law, the Maryland Worker Freedom Act, has been in effect since October. According to The Christian Post, the plaintiffs contest protections for employees who decline certain employer-sponsored communications on religion or politics. The churches say that gatherings centered on their beliefs are inherent to their institutional routine.",
+            "The plaintiffs seek federal review of the laws' constitutionality and an order preventing their disputed application against the churches. Maryland Daily Record reported on December 22 that the state attorney general's spokesperson declined to comment. The sources reviewed did not establish a final judgment or a current substantive response from the defendants; the plaintiffs' legal position is not a determination by the court.",
+            "The result matters to faith-based organizations employing workers across different disciplines and to employees who depend on nondiscrimination protections. The case will require careful distinctions between religious responsibilities, professional duties and the boundaries of government intervention. We will follow documented responses and any judgments as they become available."
+          ],
+          "editorial": "GD editorial: Colossians 3:23 and James 2:1 invite believers to serve sincerely while honoring human dignity without favoritism. Defending legitimate church autonomy and freedom of conscience can go hand in hand with listening to employees and respecting due process. The dispute calls for attention, prayer and accuracy rather than prematurely declaring either side victorious."
+        },
+        "es-ES": {
+          "title": "Iglesias bautistas de Maryland llevan a los tribunales la disputa sobre contratación y autonomía religiosa",
+          "summary": "Dos congregaciones impugnan la aplicación de leyes laborales a funciones no pastorales; sus argumentos constitucionales aún no han sido resueltos.",
+          "body": [
+            "Dos congregaciones bautistas de Estados Unidos han reabierto el debate sobre la autonomía religiosa en el trabajo. First Baptist Church of Glenarden International y Lexington Park Baptist Church presentaron una demanda federal en Maryland el 21 de diciembre. El Christian Post retomó el asunto el día 29 con información sobre sus objeciones constitucionales.",
+            "La cuestión no se limita a seleccionar pastores. Las iglesias consideran que los trabajadores de administración, educación y mantenimiento también contribuyen a su misión cristiana. Sostienen que exigir compromiso con su fe forma parte de su identidad institucional. Sus abogados de Alliance Defending Freedom defienden esa tesis, todavía pendiente de examen judicial.",
+            "La legislación estatal contra la discriminación laboral prevé una excepción para las entidades religiosas. En agosto de 2023, en John Doe v. Catholic Relief Services, el tribunal supremo estatal interpretó que la excepción alcanza al personal cuyas funciones contribuyen directamente a la misión central de la entidad. La sentencia es pública y no resolvió la nueva demanda.",
+            "Otra norma controvertida, la Maryland Worker Freedom Act, está vigente desde octubre. Según Christian Post, los demandantes cuestionan las protecciones de los empleados que no desean participar en determinadas comunicaciones religiosas o políticas organizadas por el empleador. Las congregaciones sostienen que las reuniones de fe forman parte de su vida institucional.",
+            "Solicitan que el tribunal federal analice la constitucionalidad de las normas e impida su aplicación contra ellas en los términos impugnados. Maryland Daily Record informó que el portavoz del fiscal general estatal declinó comentar el 22 de diciembre. No encontramos una resolución definitiva ni respuesta sustantiva reciente de los demandados en las fuentes revisadas.",
+            "El resultado interesa tanto a organizaciones religiosas con puestos diversos como a trabajadores amparados por las normas antidiscriminatorias. Será necesario distinguir responsabilidades religiosas, tareas profesionales y límites de la intervención estatal. Seguiremos las respuestas documentadas y las decisiones judiciales."
+          ],
+          "editorial": "Colosenses 3:23 y Santiago 2:1 nos invitan a servir sinceramente y respetar la dignidad de todos sin favoritismos. Defender la autonomía legítima de las iglesias y la libertad de conciencia es compatible con escuchar a los trabajadores y respetar el debido proceso. Oremos y nos informemos sin dar por vencedor a ningún lado."
+        },
+        "fr-FR": {
+          "title": "Deux Églises baptistes du Maryland contestent les règles d’embauche devant la justice fédérale",
+          "summary": "Les congrégations invoquent leur autonomie religieuse pour des postes non pastoraux. Le litige constitutionnel n'est pas tranché.",
+          "body": [
+            "Deux congrégations baptistes américaines ont relancé le débat sur l’autonomie religieuse au travail. First Baptist Church of Glenarden International et Lexington Park Baptist Church ont saisi la justice fédérale du Maryland le 21 décembre. Le Christian Post a repris le dossier le 29 en détaillant leurs objections constitutionnelles.",
+            "Le litige ne porte pas uniquement sur le choix des pasteurs. Les Églises considèrent que les salariés de l’administration, de l’enseignement et de l’entretien participent également à leur mission chrétienne. Elles estiment que l’adhésion à leur foi fait partie de leur identité institutionnelle. C'est la thèse défendue par leurs avocats de l’Alliance Defending Freedom, qui reste à examiner.",
+            "La loi du Maryland contre les discriminations professionnelles prévoit une exception pour les entités religieuses. Dans son arrêt d’août 2023, John Doe v. Catholic Relief Services, la Cour suprême de l’État a interprété cette exception comme concernant les salariés dont les fonctions servent directement la mission centrale de l'organisation. Cet arrêt public ne tranche pas le nouveau recours.",
+            "Une seconde loi, le Maryland Worker Freedom Act, est en vigueur depuis octobre. Selon le Christian Post, les demandeurs contestent la protection des salariés qui refusent de participer à certaines communications religieuses ou politiques organisées par leur employeur. Les Églises affirment que ces rencontres de foi font partie de leur fonctionnement.",
+            "Elles demandent au juge fédéral d’examiner la constitutionnalité des textes et d’empêcher leur application contestée à leur encontre. Le Maryland Daily Record rapportait le 22 décembre le refus de commentaire du porte-parole du procureur général. Les sources consultées ne permettent pas de confirmer un jugement définitif ou une réponse substantielle récente des défendeurs.",
+            "L'issue intéresse les organismes religieux employant des personnes dans divers métiers comme les travailleurs bénéficiant des protections antidiscrimination. Il faudra distinguer fonctions religieuses, obligations professionnelles et limites de l’intervention de l’État. Nous suivrons les réponses documentées et les éventuelles décisions."
+          ],
+          "editorial": "Colossiens 3:23 et Jacques 2:1 encouragent un service sincère et le respect de la dignité humaine sans favoritisme. Défendre l’autonomie légitime des Églises et la liberté de conscience demeure compatible avec l’écoute des salariés et le respect de la procédure. Ce dossier appelle prière, attention et exactitude, sans proclamer de vainqueur."
+        },
+        "de-DE": {
+          "title": "Baptistische Gemeinden in Maryland klagen wegen Einstellungsregeln und religiöser Autonomie",
+          "summary": "Zwei Gemeinden fechten die Anwendung von Arbeitsgesetzen auf nichtpastorale Tätigkeiten an. Ihre Verfassungsargumente sind noch nicht entschieden.",
+          "body": [
+            "Zwei baptistische Gemeinden in den USA haben die Debatte über religiöse Autonomie am Arbeitsplatz neu belebt. First Baptist Church of Glenarden International und Lexington Park Baptist Church reichten am 21. Dezember eine Klage bei einem Bundesgericht in Maryland ein. The Christian Post berichtete am 29. Dezember erneut über ihre verfassungsrechtlichen Einwände.",
+            "Die Frage reicht über die Auswahl von Pastoren hinaus. Die Gemeinden betrachten Mitarbeitende in Verwaltung, Bildung und Instandhaltung ebenfalls als Beteiligte an ihrem christlichen Auftrag. Sie halten die Verpflichtung auf ihre Glaubensüberzeugungen für einen Teil ihrer institutionellen Identität. Ihre Anwälte von Alliance Defending Freedom vertreten dieses Argument, das gerichtlich noch zu prüfen ist.",
+            "Das Arbeitsantidiskriminierungsgesetz Marylands enthält eine Ausnahme für religiöse Einrichtungen. Im Urteil John Doe v. Catholic Relief Services vom August 2023 legte der oberste Gerichtshof des Bundesstaates die Ausnahme so aus, dass sie Beschäftigte erfasst, deren Aufgaben unmittelbar die zentrale Mission der Einrichtung fördern. Das veröffentlichte Urteil hat die neue Klage nicht vorweggenommen.",
+            "Das zweite umstrittene Gesetz, der Maryland Worker Freedom Act, gilt seit Oktober. Laut The Christian Post wenden sich die Kläger gegen den Schutz von Beschäftigten, die an bestimmten vom Arbeitgeber organisierten religiösen oder politischen Mitteilungen nicht teilnehmen wollen. Die Gemeinden erklären, Glaubenstreffen gehörten zu ihrem institutionellen Alltag.",
+            "Die Kläger fordern eine Prüfung der Verfassungsmäßigkeit und ein Verbot der beanstandeten Anwendung gegen ihre Gemeinden. Maryland Daily Record meldete am 22. Dezember, der Sprecher des Generalstaatsanwalts habe eine Stellungnahme abgelehnt. Eine endgültige Entscheidung oder aktuelle inhaltliche Erwiderung der Beklagten wurde in den ausgewerteten Quellen nicht festgestellt.",
+            "Der Ausgang ist für religiöse Arbeitgeber mit vielfältigen Stellen und für Beschäftigte mit Anspruch auf Diskriminierungsschutz bedeutsam. Religiöse Aufgaben, berufliche Pflichten und Grenzen staatlicher Eingriffe müssen sorgfältig unterschieden werden. Wir verfolgen belegte Stellungnahmen und mögliche Gerichtsentscheidungen."
+          ],
+          "editorial": "Kolosser 3,23 und Jakobus 2,1 erinnern an aufrichtigen Dienst und die Würde aller Menschen ohne Bevorzugung. Der Schutz legitimer kirchlicher Autonomie und Gewissensfreiheit ist mit dem Anhören von Beschäftigten und der Achtung rechtsstaatlicher Verfahren vereinbar. Aufmerksamkeit und Gebet sind sinnvoller als ein voreiliges Urteil."
+        },
+        "it-IT": {
+          "title": "Due chiese battiste del Maryland contestano le norme sulle assunzioni davanti al giudice federale",
+          "summary": "Le congregazioni invocano l'autonomia religiosa anche per incarichi non pastorali. Le questioni costituzionali restano aperte.",
+          "body": [
+            "Due congregazioni battiste statunitensi hanno riportato al centro del dibattito l’autonomia religiosa sul lavoro. First Baptist Church of Glenarden International e Lexington Park Baptist Church hanno presentato ricorso federale in Maryland il 21 dicembre. The Christian Post ha ripreso il caso il 29, illustrando le loro obiezioni costituzionali.",
+            "La controversia va oltre la scelta dei pastori. Le chiese considerano anche gli addetti all’amministrazione, all’educazione e alla manutenzione partecipi della missione cristiana. Sostengono che richiedere l’adesione alla fede faccia parte della propria identità istituzionale. Gli avvocati di Alliance Defending Freedom difendono questa tesi, ancora da esaminare in tribunale.",
+            "La legge statale contro le discriminazioni sul lavoro prevede un’eccezione per gli enti religiosi. Nell’agosto 2023, nella decisione John Doe v. Catholic Relief Services, la Corte suprema del Maryland ha interpretato l’eccezione come applicabile ai dipendenti le cui funzioni promuovono direttamente la missione centrale dell’ente. La sentenza è pubblica e non decide il nuovo ricorso.",
+            "È contestata anche una seconda norma, il Maryland Worker Freedom Act, in vigore da ottobre. Secondo The Christian Post, i ricorrenti si oppongono alle tutele dei lavoratori che rifiutano di partecipare a determinate comunicazioni religiose o politiche promosse dal datore di lavoro. Le chiese ritengono che gli incontri di fede siano parte della loro vita istituzionale.",
+            "I ricorrenti chiedono al giudice federale di valutare la costituzionalità delle norme e di impedirne l’applicazione contestata nei loro confronti. Il Maryland Daily Record ha riferito il 22 dicembre che un portavoce del procuratore generale aveva rifiutato di commentare. Le fonti consultate non attestano una sentenza definitiva o una nuova risposta sostanziale dei convenuti.",
+            "L’esito interessa le organizzazioni religiose con personale in diverse mansioni e i dipendenti tutelati dalle leggi antidiscriminatorie. Occorrerà distinguere responsabilità religiose, obblighi professionali e limiti dell’intervento pubblico. Seguiremo le risposte documentate e le eventuali decisioni."
+          ],
+          "editorial": "Colossesi 3:23 e Giacomo 2:1 invitano a servire con sincerità, rispettando la dignità di tutti senza favoritismi. Difendere l’autonomia legittima delle chiese e la libertà di coscienza è compatibile con l’ascolto dei lavoratori e il rispetto del giusto processo. Servono attenzione, preghiera e precisione, non anticipare il verdetto."
+        },
+        "zh-CN": {
+          "title": "美国马里兰州两所浸信会就雇佣规定和宗教自治提起联邦诉讼",
+          "summary": "两所教会质疑劳动法规对非牧职岗位的适用方式；法院尚未对其宪法主张作出最终裁决。",
+          "body": [
+            "美国两所浸信会近日再次引发关于工作场所宗教自治的讨论。First Baptist Church of Glenarden International 和 Lexington Park Baptist Church 于12月21日在马里兰州提起联邦诉讼。Christian Post 于12月29日再次报道了两所教会提出的宪法异议。",
+            "争议不仅涉及牧师的选任。教会认为行政、教育和维护人员同样参与其基督教使命，要求员工认同其信仰是机构身份的一部分。代表两所教会的 Alliance Defending Freedom 律师在诉讼中提出这一主张，法院仍需审查。",
+            "马里兰州禁止就业歧视的法律设有针对宗教组织的豁免条款。2023年8月，州最高法院在 John Doe v. Catholic Relief Services 案中解释说，豁免适用于其职责直接促进机构核心使命的员工。这份判决已公开，但并未预先解决两所教会现在提起的诉讼。",
+            "另一项受到质疑的法律是10月起生效的 Maryland Worker Freedom Act。据 Christian Post 报道，原告反对有关雇员拒绝参与某些由雇主组织的宗教或政治沟通活动时获得保护的规定。教会表示信仰聚会属于其日常机构活动。",
+            "原告要求联邦法院审查有关法规是否符合宪法，并阻止以所质疑的方式对其执行法规。Maryland Daily Record 于12月22日报道，州总检察长办公室发言人拒绝发表评论。我们查阅的资料未能确认最终判决或被告近期的实质性答复；原告主张不能视同法院结论。",
+            "案件结果既关系到聘用不同岗位人员的宗教机构，也关系到受到反歧视法规保护的劳动者。法院需要区分宗教责任、职业职责和国家干预的界限。我们将继续关注有据可查的答复和后续裁决。"
+          ],
+          "editorial": "GD评论：《歌罗西书》3章23节和《雅各书》2章1节提醒信徒真诚地服务，并且不偏袒地尊重人的尊严。维护教会合法自治和良心自由，与倾听员工、尊重正当程序并不矛盾。我们应当关注、祷告并准确了解事实，不预断结果。"
+        },
+        "ja-JP": {
+          "title": "米メリーランド州のバプテスト教会が雇用規則と宗教的自治を巡り提訴",
+          "summary": "2教会が牧師以外の職務への労働法の適用を争う。憲法上の主張について、最終判断はまだ確認されていない。",
+          "body": [
+            "米国のバプテスト系2教会を巡り、職場における宗教的自治が再び議論されている。First Baptist Church of Glenarden InternationalとLexington Park Baptist Churchは12月21日、メリーランド州の連邦裁判所に訴えを起こした。Christian Postは29日、教会側の憲法上の異議を報じた。",
+            "争点は牧師の選任だけではない。両教会は、事務、教育、施設保守の従業員もキリスト教の使命に参加すると考え、信仰への賛同を求めることは組織の一体性に関わると主張する。代理人はAlliance Defending Freedomの弁護士で、この主張は今後司法審査を受ける。",
+            "メリーランド州の雇用差別禁止法には宗教団体に対する例外がある。同州最高裁は2023年8月のJohn Doe v. Catholic Relief Services判決で、この例外は団体の中核的使命に直接資する職務に就く従業員に適用されると解釈した。公開されたこの判断は、今回の新たな訴訟を決着させたものではない。",
+            "10月から施行されているMaryland Worker Freedom Actも争点となっている。Christian Postによると、原告は、雇用主が主催する特定の宗教的・政治的な伝達活動への参加を拒む従業員の保護規定に異議を唱える。教会側は信仰の集会が組織の日常の一部であると説明している。",
+            "原告は連邦裁判所に法律の合憲性の審査と、争っている適用方法の差し止めを求めている。Maryland Daily Recordは12月22日、州司法長官の広報担当がコメントを控えたと報じた。確認した資料からは最終判決や被告側の最新の実質的な回答は確認できなかった。",
+            "この訴訟の行方は、多様な職務を持つ宗教団体と差別禁止法の保護を受ける従業員の双方に関わる。宗教上の責務、職業上の職務、公権力の介入の限界を慎重に区別する必要がある。確認可能な回答と裁判所の判断を追っていく。"
+          ],
+          "editorial": "GD論説：コロサイ3章23節とヤコブ2章1節は、誠実に働くことと、えこひいきせず人の尊厳を尊重することを促す。教会の正当な自治と良心の自由を守ることは、従業員の声に耳を傾け適正な手続を尊重することと両立する。勝敗を先取りせず、事実に基づく注意と祈りが大切だ。"
+        }
+      }
+    },
     {
       "id": "2026-12-30-py-loreto-flood-relief",
       "published_at": "2026-12-30",
