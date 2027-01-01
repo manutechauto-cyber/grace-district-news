@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "id": "2026-12-26-spain-ferede-review",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "6fe799ab5d2f8458af13f0490cd6b332ee2ee80f0edac2d2bafdc7c62c95ca48"
+    },
+    {
+      "id": "2026-12-27-boggs-kendrell-hip-hop",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "90b6707817256563bf786aee5a5fae9300f2166cbf907acc8e0922d34ee602b1"
+    },
+    {
+      "id": "2026-12-27-dallas-christmas-gifts",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "ce1764a1b225340d8ef79205e4bfc79037a76f909c942f84189ea81a4cda4880"
+    },
+    {
+      "id": "2026-12-28-amanhecer-balneario",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "eb678bcf08f205bba3743159321b21b30aa10eddd1d159a31f43e44c3cdc18e5"
+    },
+    {
+      "id": "2026-12-28-dominican-batalla-fe",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "beb7597264ec9612eb7c035251c753252f4fa23517fad1d22db5e4d67afde148"
+    },
+    {
+      "id": "2026-12-28-lebanon-winter-support",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "7c08050be67168924d96203b11c9bd44f9c7808a870cff57d3c8f24544805670"
+    },
+    {
+      "id": "2026-12-28-pl-taize-lodz",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "681633b01467c13e35ab8a33d3c1f3f5b4cf853fa8c4f5333c70b84cd8fb305a"
+    },
+    {
+      "id": "2026-12-28-us-darrell-mansfield",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "dd28656350f5f03d8caa2743e0d4910e3f6ed8b32776c34b5394021394e868d7"
+    },
+    {
+      "id": "2026-12-28-us-hulvey-provident",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "53ed5be033a907314b886073ffd81d5628ee67c5d64bb1a791c1d30a4a3453e7"
+    },
+    {
+      "id": "2026-12-29-bf-emma-federation",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "efb5c6a6226c4325c36d468519b08aa49e63694d538be6259ca2dfe9aa0129d4"
+    },
+    {
+      "id": "2026-12-29-gb-canterbury-solidarity",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "5f3dc316bc8c1416504fa4f9fae0627f22426cf93c9d345ef7f7895345d9cf2c"
+    },
+    {
+      "id": "2026-12-29-mz-church-displaced-families",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "870c675399fd2c6b487422f3c50c5f786f117c44a60e2750767fa1e4b8f779a1"
+    },
+    {
+      "id": "2026-12-29-passion-two-stadiums",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "b7908b748be45b60bae832b6aa86f8f713ebb8664fb5b13b3e39171278be5745"
+    },
+    {
+      "id": "2026-12-29-ps-gaza-christmas-aid",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "ffd3379eec076ab5dd306f215901b94418de1277701a97695633fd2ed41c8655"
+    },
+    {
+      "id": "2026-12-29-us-jesus-tent-revival",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "7428ad9e9e5c33f235b167e8d963a416fcf7e3c8f9bc6d55f9db872af80bce3c"
+    },
+    {
+      "id": "2026-12-29-ve-churches-earthquake-recovery",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "6d0aba0bb6c661f9a71327a770846125c4aa88d9851b8d4242142f2d4738c466"
+    },
+    {
+      "id": "2026-12-30-ar-iglesia-en-las-calles",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "afd4afd2b06ec23d2004518581d6be0e0bf7ff650cc3864ce11c411b66f923f4"
+    },
+    {
+      "id": "2026-12-30-ir-pastor-davoudi",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "777497fc5524e4b78e24432aef7b5b6cd0a0f738ba86731aa876bde56e5d2e26"
+    },
+    {
+      "id": "2026-12-30-py-loreto-flood-relief",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "e19d3f69961583fc9f87aa6b6c8b64b5dc8d61f69489115ad676cc88b622dad7"
+    },
+    {
+      "id": "2026-12-30-us-liquid-church-christmas-outreach",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "86269c753a9280dd968d95c71c6a5138bec24f61e75ed886710948da1e311c0f"
+    },
+    {
+      "id": "2026-12-30-us-maryland-church-employment",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "fa41e72b4b354dcffc76b167981cc7af5714e0efe52d1c7552f2a2e92ef27846"
+    },
+    {
+      "id": "2026-12-30-us-prestonwood-ai-nativity",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "11a2370f9860b8d4977736804e41f4189865034670ac61940df87cf883a3d2f8"
+    },
+    {
+      "id": "2026-12-31-au-tcm-christian-radio-year-end",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "749d3d1784ab225550da29d2075cf695fb19e6962cbb68a4b2d2c47ba98b077d"
+    },
+    {
+      "id": "2026-12-31-br-cuiaba-bible-schools",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "c6d30f5e275f637978b5b1b69788a2395044ad446ae1301cb96a98a952e91840"
+    },
+    {
+      "id": "2026-12-31-br-luiza-possi-gospel-special",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "bc50e43e68ad38f6f865bd7288126ed1941ee590ab4257376dc2de14ae65de6d"
+    },
+    {
+      "id": "2026-12-31-br-tupancireta-lutheran-relief",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "58ad24e1a208982344acdafd8ab732df4859c4ae131afdbfeb986c5e773418b9"
+    },
+    {
+      "id": "2026-12-31-it-harmonix-life-your-gift",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "2282a33c4246c5678aae1ae28e23a6f440c05d846f1fb97d90054f72683b3315"
+    },
+    {
+      "id": "2026-12-31-kr-prayer-revival-120",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "a4ae6a84f24e3ed085c872c19ed5333e86917a975446553fdfb39c9dc576d25d"
+    },
+    {
+      "id": "2026-12-31-tr-missionaries-entry-ban-court",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "0bf6239980abb63908183698002718f6b3c9ce7243920f86a288d1a351b83673"
+    },
+    {
+      "id": "2027-01-01-us-adell-church-solidarity",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "c1a79c6621375260e3eb7a9220250a47812de5eb6d63d5d80521ea4d79d8eeda"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "category": "church",
+  "country": "US",
+  "cover": {
+    "kind": "editorial-illustration",
+    "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-30-us-prestonwood-ai-nativity.webp"
+  },
+  "id": "2026-12-30-us-prestonwood-ai-nativity",
+  "locales": {
+    "de-DE": {
+      "body": [
+        "Die Prestonwood Baptist Church in Plano, Texas, zeigte im Heiligabendgottesdienst bei Kerzenlicht am 24. Dezember 2026 ein Video über die Geburt Jesu. Für die Bilder wurde laut lokalen Medien und einer späteren Stellungnahme in The Christian Post künstliche Intelligenz eingesetzt.",
+        "The Christian Post berichtete, dass Pastor Jack Graham den etwa dreiminütigen Film nach einer Lesung aus dem Matthäusevangelium durch Sängerin Sheila Walsh vorstellte. Die Gemeindewebsite kündigte Heiligabendgottesdienste an; der Artikel verlinkte außerdem eine Aufzeichnung auf dem YouTube-Kanal der Gemeinde.",
+        "Am 28. Dezember berichteten texanische Medien über Kritik von Social-Media-Nutzern am Bildstil und am KI-Einsatz im Gottesdienst. Diese Berichte belegen, dass es Kritik gab. Kommentare im Internet sind aber keine repräsentative Befragung der Gemeinde.",
+        "In einem am 30. Dezember erschienenen Interview verteidigte der Prestonwood-Pastor Jeremiah Johnston die Technologie als Mittel zur Illustration. Er erklärte gegenüber The Christian Post, der biblische Text sei unverändert gelesen worden und KI für die Bilder verwendet worden. Zudem sprach er sich für angemessene Grenzen des KI-Einsatzes in Kirchen aus.",
+        "Der Vorgang verdeutlicht den Unterschied zwischen der Wiedergabe der Heiligen Schrift und ihrer visuellen Interpretation. Die ausgewerteten Quellen nennen weder die verwendete Software noch eine detaillierte Richtlinie für künftige KI-Anwendungen. Die Stellungnahme erklärt daher die Haltung der Gemeinde zu dieser Präsentation, nicht zu allen denkbaren Anwendungen."
+      ],
+      "editorial": "Kreative Werkzeuge können helfen, biblische Geschichten zu vermitteln, doch Botschaft und Menschen sollten im Mittelpunkt stehen. Wir befürworten klare Kennzeichnung von KI-Bildern, sorgfältige menschliche Prüfung und offenen Austausch, wenn Bilder von der Schrift ablenken. Technische Meinungsverschiedenheiten dürfen Nächstenliebe nicht verdrängen.",
+      "summary": "Prestonwood Baptist Church nutzte am 24. Dezember KI-generierte Darstellungen der Geburt Jesu. Ein Pastor verteidigte den Einsatz und forderte angemessene Grenzen.",
+      "title": "Gemeinde in Texas reagiert auf Fragen zu KI-Bildern im Weihnachtsgottesdienst"
+    },
+    "en-US": {
+      "body": [
+        "Prestonwood Baptist Church in Plano, Texas, showed a video depicting the birth of Jesus during its December 24, 2026, candlelight service. The presentation used artificial intelligence to generate visual imagery, according to local media and a subsequent statement reported by The Christian Post.",
+        "The Christian Post reported that Pastor Jack Graham introduced the approximately three-minute presentation after vocalist Sheila Walsh read from Matthew. The church's own website listed Christmas Eve candlelight services; the published news report also linked to a recording on Prestonwood's YouTube channel.",
+        "On December 28, Texas media reported criticism from social media users about the video's visual style and the use of AI in worship. These reports establish that criticism occurred, but online comments cannot be treated as a representative survey of the church's congregation.",
+        "In an interview published December 30, Jeremiah Johnston, a Prestonwood associate pastor, defended using the technology as an illustrative tool. He told The Christian Post that the biblical text was read as written and that AI was used for the images. He also argued that churches should develop appropriate limits for AI use.",
+        "The episode raises a distinction between presenting Scripture and creating visual interpretations of it. The reports reviewed identify neither the production software nor a detailed policy governing the church's future use of AI. The published response therefore explains the church's position on this presentation, not every possible use of the technology."
+      ],
+      "editorial": "Creative tools can help communicate biblical stories, but the message and the people receiving it should come first. We favor clear disclosure of AI imagery, careful human review for accuracy, and honest discussion when artistic choices distract from Scripture. Neither criticism of a production nor support for technology should replace charity toward one another.",
+      "summary": "Prestonwood Baptist Church used AI-generated Nativity illustrations on December 24. A pastor defended their use while acknowledging the need for safeguards.",
+      "title": "Texas church responds to questions over AI imagery in Christmas Eve worship"
+    },
+    "es-ES": {
+      "body": [
+        "Prestonwood Baptist Church, en Plano (Texas), mostró un vídeo sobre el nacimiento de Jesús durante su culto a la luz de las velas del 24 de diciembre de 2026. La producción utilizó inteligencia artificial para generar imágenes, según la prensa local y una declaración posterior publicada por The Christian Post.",
+        "The Christian Post informó de que el pastor Jack Graham presentó el vídeo, de unos tres minutos, tras la lectura de un pasaje de Mateo por la cantante Sheila Walsh. La web de la iglesia anunciaba cultos de Nochebuena; la información también enlazaba a una grabación del canal de Prestonwood en YouTube.",
+        "El 28 de diciembre, medios de Texas informaron de críticas de usuarios de redes sociales al estilo visual del vídeo y a la utilización de IA en el culto. Los artículos demuestran que hubo críticas, pero los comentarios en internet no constituyen una encuesta representativa de la congregación.",
+        "En una entrevista publicada el día 30, Jeremiah Johnston, pastor asociado de Prestonwood, defendió el uso de la tecnología como recurso ilustrativo. Dijo a The Christian Post que el texto bíblico se leyó tal como estaba escrito y que la IA se utilizó para las imágenes. También defendió el establecimiento de límites adecuados en las iglesias.",
+        "El episodio pone de relieve la diferencia entre presentar las Escrituras y elaborar interpretaciones visuales. Las fuentes consultadas no identifican el software utilizado ni una política detallada para usos futuros de la IA. La respuesta publicada explica la postura de la iglesia sobre esta presentación, no sobre todas las aplicaciones posibles."
+      ],
+      "editorial": "Las herramientas creativas pueden ayudar a comunicar historias bíblicas, pero el mensaje y las personas que lo reciben deben ser prioritarios. Defendemos la transparencia sobre imágenes de IA, la revisión humana cuidadosa y el diálogo cuando las decisiones visuales distraen de las Escrituras. Ni la crítica ni el apoyo a la tecnología deben sustituir el amor al prójimo.",
+      "summary": "Prestonwood Baptist Church utilizó imágenes del nacimiento de Jesús generadas por IA el 24 de diciembre. Un pastor defendió el recurso y la necesidad de límites.",
+      "title": "Una iglesia de Texas responde a preguntas sobre imágenes de IA en el culto navideño"
+    },
+    "fr-FR": {
+      "body": [
+        "Prestonwood Baptist Church, à Plano au Texas, a diffusé une vidéo consacrée à la naissance de Jésus lors de son culte aux chandelles du 24 décembre 2026. La production a eu recours à l’intelligence artificielle pour créer des images, selon la presse locale et une déclaration ultérieure publiée par The Christian Post.",
+        "The Christian Post rapporte que le pasteur Jack Graham a présenté la vidéo, d’environ trois minutes, après une lecture de Matthieu par la chanteuse Sheila Walsh. Le site de l’Église annonçait des cultes de la veille de Noël; l’article renvoie aussi à un enregistrement sur la chaîne YouTube de Prestonwood.",
+        "Le 28 décembre, des médias texans ont relayé les critiques d’internautes concernant le style des images et l’usage de l’IA pendant le culte. Ces articles attestent l’existence de critiques, mais les commentaires en ligne ne constituent pas un sondage représentatif de l’assemblée.",
+        "Dans un entretien publié le 30 décembre, Jeremiah Johnston, pasteur associé de Prestonwood, a défendu la technologie comme moyen d’illustration. Il a affirmé à The Christian Post que le texte biblique avait été lu tel qu’il était écrit et que l’IA avait servi aux images. Il a également plaidé pour la définition de limites adaptées dans les Églises.",
+        "L’épisode souligne la distinction entre la présentation des Écritures et leur interprétation visuelle. Les sources consultées ne précisent ni le logiciel utilisé ni une politique détaillée pour les futurs usages de l’IA. La réponse publiée expose donc la position de l’Église sur cette présentation, non sur toutes les applications possibles."
+      ],
+      "editorial": "Les outils créatifs peuvent aider à communiquer les récits bibliques, mais le message et ses destinataires doivent rester prioritaires. Nous privilégions la transparence sur les images générées par IA, une révision humaine attentive et un dialogue honnête lorsqu’un choix visuel détourne l’attention des Écritures. L’amour du prochain doit primer sur les désaccords techniques.",
+      "summary": "Prestonwood Baptist Church a utilisé des illustrations de la Nativité générées par IA le 24 décembre. Un pasteur défend leur usage tout en soulignant la nécessité de limites.",
+      "title": "Une Église du Texas répond aux questions sur les images générées par IA lors du culte de Noël"
+    },
+    "it-IT": {
+      "body": [
+        "La Prestonwood Baptist Church di Plano, in Texas, ha proiettato un video sulla nascita di Gesù durante il culto a lume di candela del 24 dicembre 2026. La produzione ha utilizzato l’intelligenza artificiale per le immagini, secondo la stampa locale e una successiva dichiarazione pubblicata da The Christian Post.",
+        "The Christian Post ha riferito che il pastore Jack Graham ha presentato il video, di circa tre minuti, dopo la lettura di un passo di Matteo da parte della cantante Sheila Walsh. Il sito della chiesa annunciava culti della vigilia di Natale; l’articolo rimandava anche a una registrazione sul canale YouTube di Prestonwood.",
+        "Il 28 dicembre alcuni media texani hanno riportato critiche di utenti dei social network allo stile visivo del filmato e all’impiego dell’IA durante il culto. Questi articoli attestano l’esistenza delle critiche, ma i commenti online non rappresentano un sondaggio della congregazione.",
+        "In un’intervista pubblicata il 30 dicembre, Jeremiah Johnston, pastore associato di Prestonwood, ha difeso l’uso della tecnologia come strumento illustrativo. Ha spiegato a The Christian Post che il testo biblico era stato letto come scritto e che l’IA era stata utilizzata per le immagini. Ha inoltre sostenuto la necessità di limiti adeguati nelle chiese.",
+        "L’episodio evidenzia la differenza tra presentare le Scritture e crearne interpretazioni visive. Le fonti consultate non identificano il software utilizzato né una politica dettagliata per futuri usi dell’IA. La risposta pubblicata chiarisce dunque la posizione della chiesa su questa presentazione, non su tutte le applicazioni possibili."
+      ],
+      "editorial": "Gli strumenti creativi possono aiutare a comunicare le storie bibliche, ma il messaggio e chi lo riceve devono avere la priorità. Auspichiamo trasparenza sulle immagini generate dall’IA, attenta revisione umana e dialogo quando le scelte artistiche distraggono dalle Scritture. Nessuna divergenza tecnica dovrebbe sostituire l’amore per il prossimo.",
+      "summary": "Prestonwood Baptist Church ha utilizzato immagini della Natività generate dall’IA il 24 dicembre. Un pastore ha difeso l’impiego del mezzo e la necessità di limiti.",
+      "title": "Una chiesa del Texas risponde alle domande sulle immagini generate dall’IA nel culto natalizio"
+    },
+    "ja-JP": {
+      "body": [
+        "米テキサス州プレイノのPrestonwood Baptist Churchは2026年12月24日のろうそくをともす礼拝で、イエスの誕生を描いた動画を上映した。地元メディアとThe Christian Postが後日掲載した教会関係者の説明によると、画像の制作には人工知能が使われた。",
+        "The Christian Postによると、歌手のSheila Walshがマタイによる福音書を朗読した後、Jack Graham牧師が約3分の動画を紹介した。教会公式サイトにはクリスマスイブの礼拝予定が掲載されており、同紙の記事は教会のYouTubeチャンネルにある録画にもリンクしている。",
+        "12月28日、テキサス州のメディアは、動画の表現や礼拝でのAI使用に対するSNS利用者の批判を報じた。批判が存在したことは確認できるが、ネット上のコメントは会衆全体の意見を代表する調査ではない。",
+        "12月30日に掲載されたインタビューで、教会の副牧師Jeremiah Johnston氏は、説明を補う手段として技術を使用したことを擁護した。同氏はThe Christian Postに、聖書の言葉はそのまま朗読され、AIは画像に使われたと説明した。また、教会でのAI利用には適切な制限が必要だとの考えを示した。",
+        "この出来事は聖書の言葉を伝えることと、映像によって解釈することの違いを浮き彫りにした。確認した資料には制作ソフトウェアや今後の利用に関する詳細な方針は示されていない。教会の回答は今回の上映に対する見解を説明するもので、あらゆる用途についてのものではない。"
+      ],
+      "editorial": "創作ツールは聖書の物語を伝える助けになり得るが、メッセージと受け取る人々を第一にすべきだ。AI画像の明示、人の目による丁寧な確認、映像が聖書から注意をそらす場合の率直な対話を大切にしたい。技術をめぐる賛否が隣人への愛に取って代わってはならない。",
+      "summary": "Prestonwood Baptist Churchは12月24日にAI生成の降誕場面を上映。牧師は使用を擁護しつつ適切な制限の必要性を訴えた。",
+      "title": "米テキサス州の教会、クリスマス礼拝のAI画像使用に関する疑問に回答"
+    },
+    "pt-BR": {
+      "body": [
+        "A Prestonwood Baptist Church, em Plano, no Texas, exibiu um vídeo sobre o nascimento de Jesus durante o culto à luz de velas de 24 de dezembro de 2026. A produção utilizou inteligência artificial na geração de imagens, segundo a imprensa local e uma declaração posterior publicada pelo The Christian Post.",
+        "O The Christian Post informou que o pastor Jack Graham apresentou o vídeo, de aproximadamente três minutos, após a cantora Sheila Walsh ler uma passagem de Mateus. O site da igreja anunciava cultos de véspera de Natal; a reportagem também incluiu um link para uma gravação no canal da Prestonwood no YouTube.",
+        "Em 28 de dezembro, veículos do Texas repercutiram críticas de usuários das redes sociais ao estilo visual do vídeo e ao uso de IA no culto. As reportagens demonstram que houve críticas, mas comentários na internet não representam necessariamente a opinião de toda a congregação.",
+        "Em entrevista publicada no dia 30, Jeremiah Johnston, pastor associado da Prestonwood, defendeu a tecnologia como recurso ilustrativo. Ele disse ao The Christian Post que o texto bíblico foi lido conforme escrito e que a IA foi usada nas imagens. Também defendeu o estabelecimento de limites adequados para o uso da tecnologia pelas igrejas.",
+        "O episódio ressalta a distinção entre apresentar as Escrituras e criar interpretações visuais do seu conteúdo. As fontes consultadas não identificam o software utilizado nem uma política detalhada para futuros usos da IA na congregação. A resposta publicada esclarece a posição da igreja sobre essa apresentação, não sobre todas as aplicações possíveis."
+      ],
+      "editorial": "Ferramentas criativas podem ajudar a comunicar histórias bíblicas, mas a mensagem e quem a recebe devem vir primeiro. Defendemos transparência sobre imagens geradas por IA, revisão humana cuidadosa e diálogo sincero quando escolhas visuais desviam a atenção das Escrituras. Nem criticar uma produção nem apoiar a tecnologia deve substituir o amor ao próximo.",
+      "summary": "A Prestonwood Baptist Church usou ilustrações do nascimento de Jesus geradas por IA em 24 de dezembro. Um pastor defendeu o recurso e a necessidade de limites.",
+      "title": "Igreja do Texas responde a questionamentos sobre imagens de IA no culto de Natal"
+    },
+    "zh-CN": {
+      "body": [
+        "美国得州普莱诺的Prestonwood浸信会于2026年12月24日烛光礼拜期间播放了一段描绘耶稣降生的视频。据当地媒体及The Christian Post随后刊发的教会人士回应，制作过程使用了人工智能生成图像。",
+        "The Christian Post报道，歌手Sheila Walsh朗读《马太福音》经文后，牧师Jack Graham介绍了这段约三分钟的视频。教会官网列有圣诞前夕烛光礼拜的安排；相关新闻也提供了教会YouTube频道录像的链接。",
+        "12月28日，得州媒体报道了一些社交媒体用户对画面风格以及礼拜中使用AI的批评。这些报道证实批评声确实存在，但网络评论不能被视为对整个会众意见的代表性调查。",
+        "在12月30日刊发的采访中，Prestonwood副牧师Jeremiah Johnston为将技术作为辅助说明工具的做法辩护。他告诉The Christian Post，经文依照原有文字朗读，人工智能用于生成图像。他同时主张教会需要为AI的使用设立适当界限。",
+        "此事凸显了传达圣经经文与创作视觉诠释之间的区别。所查资料未说明具体制作软件，也没有提供该教会未来使用AI的详细政策。因此，公开回应所阐明的是教会对这一次展示的立场，而不是对所有可能应用的评价。"
+      ],
+      "editorial": "创意工具可以帮助传达圣经故事，但信息本身以及接受信息的人应该放在首位。我们支持清楚标明AI生成的图像、由人认真核查内容，并在艺术选择分散人们对经文的注意力时坦诚交流。对技术的支持或批评都不应取代彼此相爱。",
+      "summary": "Prestonwood浸信会12月24日使用AI生成的耶稣降生图像。一名牧师为此作出回应，并强调需要适当的使用界限。",
+      "title": "美国得州教会回应圣诞前夕礼拜使用AI图像的质疑"
+    }
+  },
+  "published_at": "2026-12-30",
+  "published_at_datetime": "2026-12-30T17:24:05Z",
+  "source": "The Christian Post",
+  "sources": [
+    {
+      "name": "The Christian Post",
+      "url": "https://www.christianpost.com/news/prestonwood-defends-ai-video-at-christmas-eve-service.html"
+    },
+    {
+      "name": "Chron, December 28",
+      "url": "https://www.chron.com/texas/article/prestonwood-chruch-christmas-eve-22599668.php"
+    },
+    {
+      "name": "Prestonwood Baptist Church, service streaming",
+      "url": "https://prestonwood.org/media/live-streaming/"
+    },
+    {
+      "name": "Church YouTube recording linked by The Christian Post",
+      "url": "https://www.youtube.com/watch?v=b8YtPbguVfc"
+    }
+  ],
+  "url": "https://www.christianpost.com/news/prestonwood-defends-ai-video-at-christmas-eve-service.html"
+}
