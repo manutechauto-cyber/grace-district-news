@@ -1,7 +1,145 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T02:23:20.629Z",
+  "updated_at": "2027-01-01T04:27:48.507Z",
   "articles": [
+    {
+      "id": "2026-12-31-br-cuiaba-bible-schools",
+      "published_at": "2026-12-31",
+      "country": "BR",
+      "category": "religious-freedom",
+      "source": "g1 Mato Grosso",
+      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/30/camara-de-cuiaba-aprova-distribuicao-gratuita-de-biblias-em-escolas-municipais.ghtml",
+      "sources": [
+        {
+          "name": "g1 Mato Grosso",
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/30/camara-de-cuiaba-aprova-distribuicao-gratuita-de-biblias-em-escolas-municipais.ghtml"
+        },
+        {
+          "name": "Revista Oeste",
+          "url": "https://revistaoeste.com/brasil/camara-de-cuiaba-aprova-projeto-que-autoriza-distribuicao-de-biblias-nas-escolas/"
+        },
+        {
+          "name": "RepórterMT — cobertura da tramitação",
+          "url": "https://www.reportermt.com.br/noticias/camara-de-cuiaba-tera-sessao-dia-29-para-votar-loa-2027"
+        },
+        {
+          "name": "Constituição Federal do Brasil — Presidência da República",
+          "url": "https://www4.planalto.gov.br/legislacao/legis-federal/constituicao"
+        }
+      ],
+      "locales": {
+        "pt-BR": {
+          "title": "Cuiabá aprova proposta de acesso voluntário à Bíblia nas escolas municipais",
+          "summary": "O texto passou pela Câmara Municipal no fim de dezembro, segundo g1 e Revista Oeste. A medida depende de decisão do prefeito e não estabelece leitura obrigatória.",
+          "body": [
+            "A possibilidade de disponibilizar Bíblias e exemplares do Novo Testamento nas escolas municipais de Cuiabá, capital de Mato Grosso, avançou no Legislativo. O g1 e a Revista Oeste noticiaram em 30 de dezembro que os vereadores aprovaram a proposta apresentada por Dilemário Alencar. A aprovação parlamentar não equivale à entrada em vigor de uma lei: o projeto ainda precisa passar pela avaliação do Executivo municipal.",
+            "Segundo o g1, que ouviu o autor, o desenho da iniciativa é permitir que organizações como a Sociedade Bíblica do Brasil e os Gideões Internacionais ofereçam os livros gratuitamente. O financiamento previsto vem de doações, não da compra dos exemplares pelo município. Isso descreve a proposta legislativa, não confirma que essas entidades já firmaram acordos ou iniciaram entregas às escolas.",
+            "O texto relatado pelos veículos não cria uma disciplina bíblica obrigatória. A consulta do material seria uma escolha do estudante, do professor ou de outro integrante da comunidade escolar. O autor defende a importância da Bíblia para a compreensão da língua, da literatura, da música e de outras expressões culturais. Essa caracterização não substitui a liberdade de cada família de interpretar a obra segundo suas próprias convicções.",
+            "A tramitação anterior mostra que a proposta não chegou ao plenário sem debate. Em sua cobertura de 22 de dezembro, o RepórterMT mencionou que a disponibilização da Bíblia nas escolas estava entre os projetos com parecer desfavorável em pauta. Não foi possível consultar a íntegra do texto final, a ata ou o resultado nominal da votação posterior. Portanto, não é possível detalhar quais eventuais alterações foram aprovadas nem atribuir posições individuais aos vereadores.",
+            "O debate envolve dois princípios que não precisam ser tratados como incompatíveis: a liberdade de consciência e de crença protegida pelo artigo 5º da Constituição brasileira e os limites constitucionais à atuação do poder público em matéria religiosa, previstos no artigo 19. A forma concreta de aplicação da proposta será decisiva para avaliar se a oferta permanece voluntária e se estudantes de outras religiões ou sem religião têm seus direitos igualmente respeitados.",
+            "O próximo marco a acompanhar é a decisão do prefeito Abilio Brunini. Em caso de sanção, a publicação oficial permitirá conhecer a redação definitiva e as condições de implementação. Até o fechamento desta matéria, não havia confirmação independente de sanção ou distribuição efetiva dos livros."
+          ],
+          "editorial": "Para o GRACE DISTRICT, ampliar oportunidades de conhecer as Escrituras pode ser um caminho de diálogo e aprendizado. A fé, porém, não depende de imposição. Defendemos o acesso voluntário à Bíblia, o respeito à consciência de cada pessoa e a transparência nas decisões das escolas. Que a liberdade religiosa seja vivida de forma coerente tanto por quem crê quanto por quem escolhe não crer."
+        },
+        "en-US": {
+          "title": "Cuiabá council advances voluntary Bible access in municipal schools",
+          "summary": "Local media report that lawmakers approved the proposal in late December. It awaits the mayor's decision and would not require students to read the Bible.",
+          "body": [
+            "An initiative to make Bibles and New Testaments available in public schools administered by the city of Cuiabá, capital of Brazil's Mato Grosso state, has cleared a legislative hurdle. On December 30, g1 and Revista Oeste reported that the city council had approved a bill introduced by councilman Dilemário Alencar. That vote does not itself make the proposal an enacted law. It still requires consideration by the municipal executive.",
+            "According to g1, which reported comments from the bill's author, the intended mechanism would allow organizations such as the Brazilian Bible Society and Gideons International to provide copies free of charge. The books would be funded by voluntary donations rather than municipal purchases. These are provisions reported about the bill; they do not establish that either organization has entered into an agreement or that delivery to schools has begun.",
+            "The proposal, as described by the news outlets, would not establish a compulsory Bible class. Students, teachers and other members of the school community would choose whether to consult or receive the material. The councilman argues that the Bible has cultural significance for understanding language, literature, music and other fields. Acknowledging that argument does not diminish the freedom of families to approach the work according to their own convictions.",
+            "The earlier legislative process also merits attention. In its December 22 coverage, local outlet RepórterMT identified the Bible access proposal among measures on the agenda that had received an unfavorable opinion. The final bill text, minutes and individual voting record for the subsequent approval were not independently available to this newsroom. We therefore cannot specify whether amendments were adopted or ascribe positions to individual council members.",
+            "The debate touches on two principles that should not be understood as mutually exclusive: freedom of conscience and belief, protected under Article 5 of Brazil's Constitution, and Article 19's limits on government involvement with religious institutions. The way the proposal is implemented would be central to understanding whether access remains voluntary and whether students of other faiths, or of no faith, are treated with equal respect.",
+            "The next development to watch is the decision of Mayor Abilio Brunini. If the bill receives his assent, official publication will clarify its final wording and the conditions for implementation. As of this report, neither assent nor actual distribution of the books has been independently confirmed."
+          ],
+          "editorial": "GRACE DISTRICT welcomes opportunities for people to encounter Scripture through dialogue and learning. Faith, however, cannot be imposed. We support voluntary access to the Bible, respect for each person's conscience and transparent decisions in schools. Religious freedom should be practiced consistently toward people who believe and those who choose not to."
+        },
+        "es-ES": {
+          "title": "Cuiabá avanza hacia el acceso voluntario a la Biblia en las escuelas municipales",
+          "summary": "La prensa brasileña informó de la aprobación legislativa a finales de diciembre. La propuesta espera la decisión del alcalde y no obliga a leer la Biblia.",
+          "body": [
+            "La iniciativa para poner ejemplares de la Biblia y del Nuevo Testamento a disposición de las escuelas municipales de Cuiabá, capital del estado brasileño de Mato Grosso, ha superado una etapa legislativa. El 30 de diciembre, g1 y Revista Oeste informaron de que el concejo municipal aprobó el proyecto del concejal Dilemário Alencar. La votación no equivale a la entrada en vigor de una ley: todavía corresponde al Ejecutivo municipal examinar la propuesta.",
+            "Según g1, que recogió declaraciones del autor, la medida permitiría que organizaciones como la Sociedad Bíblica de Brasil y los Gedeones Internacionales ofrecieran ejemplares gratuitamente. El material se obtendría mediante donaciones voluntarias, no mediante compras municipales. Estas son las características de la iniciativa descrita en la prensa; no consta que esas organizaciones hayan firmado acuerdos ni hayan comenzado a entregar libros en las escuelas.",
+            "El proyecto, según los medios consultados, no establece una asignatura bíblica obligatoria. Los estudiantes, docentes y demás miembros de la comunidad escolar podrían decidir si reciben o consultan las obras. El concejal sostiene que la Biblia tiene relevancia para comprender la lengua, la literatura, la música y otras expresiones culturales. Ese planteamiento no limita la libertad de las familias para interpretar la obra conforme a sus convicciones.",
+            "La tramitación anterior merece atención. En su cobertura del 22 de diciembre, el medio local RepórterMT situó la propuesta de acceso a la Biblia entre los proyectos incluidos en el orden del día que habían recibido un dictamen desfavorable. Esta redacción no pudo consultar de forma independiente el texto final, el acta ni el registro individual de la votación posterior. Por ello, no es posible determinar si se aprobaron enmiendas ni atribuir posturas concretas a cada concejal.",
+            "El debate remite a dos principios compatibles: la libertad de conciencia y de creencias protegida por el artículo 5 de la Constitución brasileña y los límites que establece el artículo 19 en las relaciones del poder público con las instituciones religiosas. La ejecución concreta sería determinante para evaluar si el acceso sigue siendo voluntario y se respeta por igual a estudiantes de otras religiones o sin religión.",
+            "El siguiente paso será la decisión del alcalde Abilio Brunini. Si sanciona la propuesta, la publicación oficial permitirá conocer la redacción definitiva y las condiciones de aplicación. Al cierre de esta información, no se había confirmado de manera independiente ni la sanción ni la distribución efectiva de los libros."
+          ],
+          "editorial": "GRACE DISTRICT valora las oportunidades de conocer las Escrituras mediante el diálogo y el aprendizaje. Pero la fe no se puede imponer. Defendemos el acceso voluntario a la Biblia, el respeto a la conciencia de cada persona y la transparencia en las decisiones escolares. La libertad religiosa debe proteger tanto a quien cree como a quien decide no creer."
+        },
+        "fr-FR": {
+          "title": "Cuiabá avance vers un accès volontaire à la Bible dans les écoles municipales",
+          "summary": "La presse brésilienne rapporte l'adoption du projet par le conseil municipal fin décembre. Son entrée en vigueur reste soumise à la décision du maire.",
+          "body": [
+            "Le projet visant à mettre des exemplaires de la Bible et du Nouveau Testament à la disposition des écoles municipales de Cuiabá, capitale de l'État brésilien du Mato Grosso, a franchi une étape législative. Le 30 décembre, g1 et Revista Oeste ont annoncé que le conseil municipal avait approuvé le texte présenté par l'élu Dilemário Alencar. Ce vote ne signifie pas que la mesure est entrée en vigueur : elle doit encore être examinée par l'exécutif municipal.",
+            "D'après g1, qui a rapporté les déclarations du promoteur du projet, des organisations telles que la Société biblique du Brésil et les Gédéons internationaux pourraient fournir gratuitement les ouvrages. Le financement envisagé repose sur des dons volontaires, et non sur l'achat d'exemplaires par la municipalité. Ces dispositions décrivent le projet ; elles ne confirment ni la conclusion d'accords avec ces organismes ni le début de livraisons dans les écoles.",
+            "Selon les médias consultés, le texte ne créerait pas de cours biblique obligatoire. Élèves, enseignants et autres membres de la communauté scolaire pourraient choisir de recevoir ou de consulter les ouvrages. L'élu met en avant la place de la Bible dans l'histoire de la langue, de la littérature, de la musique et d'autres domaines culturels. Cet argument ne remet pas en cause la liberté de chaque famille d'aborder le texte selon ses propres convictions.",
+            "Le parcours législatif précédent mérite également d'être rappelé. Dans sa couverture du 22 décembre, le média local RepórterMT avait mentionné la mise à disposition de la Bible parmi les projets à l'ordre du jour ayant reçu un avis défavorable. La rédaction n'a pas pu obtenir de manière indépendante le texte final, le procès-verbal ni le détail des votes ultérieurs. Impossible, donc, de préciser si des amendements ont été adoptés ou d'attribuer des positions individuelles aux élus.",
+            "Le débat touche à deux principes compatibles : la liberté de conscience et de croyance, protégée par l'article 5 de la Constitution brésilienne, et les limites fixées à l'action des pouvoirs publics en matière religieuse par l'article 19. Les modalités concrètes de mise en œuvre permettront d'apprécier si l'accès reste réellement facultatif et si les élèves de toute confession ou sans religion bénéficient du même respect.",
+            "La prochaine étape est la décision du maire Abilio Brunini. S'il promulgue le projet, sa publication officielle permettra de connaître la rédaction définitive et les conditions d'application. À ce stade, ni cette décision ni une distribution effective des ouvrages n'ont pu être confirmées indépendamment."
+          ],
+          "editorial": "GRACE DISTRICT accueille favorablement les occasions de découvrir les Écritures par le dialogue et l'apprentissage. La foi ne saurait toutefois être imposée. Nous défendons l'accès volontaire à la Bible, le respect de chaque conscience et la transparence des décisions scolaires. La liberté religieuse doit valoir aussi bien pour les croyants que pour ceux qui ne croient pas."
+        },
+        "de-DE": {
+          "title": "Cuiabá bringt freiwilligen Bibelzugang an städtischen Schulen voran",
+          "summary": "Brasilianische Medien berichten von der Zustimmung des Stadtrats Ende Dezember. Die Entscheidung des Bürgermeisters steht aus; eine Lesepflicht ist nicht vorgesehen.",
+          "body": [
+            "Die Initiative, Bibeln und Neue Testamente an Schulen der Stadt Cuiabá, Hauptstadt des brasilianischen Bundesstaates Mato Grosso, bereitzustellen, hat eine parlamentarische Hürde genommen. Am 30. Dezember berichteten g1 und Revista Oeste, dass der Stadtrat den Vorschlag des Abgeordneten Dilemário Alencar angenommen habe. Damit tritt jedoch noch kein Gesetz in Kraft. Zunächst muss die Stadtverwaltung über den Entwurf entscheiden.",
+            "Laut g1, das Aussagen des Initiators wiedergibt, sollen Organisationen wie die Brasilianische Bibelgesellschaft und die Gideons International die Bücher unentgeltlich bereitstellen können. Die Exemplare wären aus freiwilligen Spenden zu finanzieren und nicht von der Stadt zu kaufen. Das sind die berichteten Eckpunkte des Entwurfs; sie belegen weder abgeschlossene Vereinbarungen mit diesen Organisationen noch bereits erfolgte Lieferungen an Schulen.",
+            "Nach den Berichten sieht die Vorlage keinen verpflichtenden Bibelunterricht vor. Schülerinnen und Schüler, Lehrkräfte und andere Mitglieder der Schulgemeinschaft könnten selbst entscheiden, ob sie die Bücher annehmen oder lesen möchten. Der Initiator verweist auf die Bedeutung der Bibel für Sprache, Literatur, Musik und weitere Kulturbereiche. Diese Begründung ändert nichts an der Freiheit jeder Familie, das Werk entsprechend ihren eigenen Überzeugungen einzuordnen.",
+            "Auch das bisherige Verfahren verdient Beachtung. In seiner Berichterstattung vom 22. Dezember nannte das Lokalmedium RepórterMT den Bibelzugang an Schulen unter den Vorlagen auf der Tagesordnung, zu denen eine ablehnende Stellungnahme vorlag. Den endgültigen Wortlaut, das Sitzungsprotokoll und die namentliche Abstimmung über die spätere Annahme konnte die Redaktion nicht unabhängig einsehen. Deshalb bleibt offen, ob Änderungen angenommen wurden und wie einzelne Ratsmitglieder stimmten.",
+            "Die Debatte berührt zwei miteinander vereinbare Grundsätze: die in Artikel 5 der brasilianischen Verfassung geschützte Gewissens- und Glaubensfreiheit sowie die in Artikel 19 geregelten Grenzen staatlicher Beziehungen zu religiösen Einrichtungen. Entscheidend wäre die praktische Umsetzung, damit die Nutzung tatsächlich freiwillig bleibt und Schülerinnen und Schüler anderer Religionen oder ohne Religionszugehörigkeit gleichberechtigt respektiert werden.",
+            "Nun ist die Entscheidung des Bürgermeisters Abilio Brunini abzuwarten. Sollte er den Entwurf billigen, wird die amtliche Veröffentlichung den endgültigen Wortlaut und die Voraussetzungen der Umsetzung zeigen. Zum Redaktionsschluss waren weder die Billigung noch eine tatsächliche Verteilung der Bücher unabhängig bestätigt."
+          ],
+          "editorial": "GRACE DISTRICT begrüßt Möglichkeiten, die Heilige Schrift durch Dialog und Lernen kennenzulernen. Glaube lässt sich jedoch nicht erzwingen. Wir befürworten freiwilligen Bibelzugang, die Achtung jedes Gewissens und transparente Entscheidungen an Schulen. Religionsfreiheit muss gleichermaßen für Gläubige und Nichtgläubige gelten."
+        },
+        "it-IT": {
+          "title": "Cuiabá porta avanti l'accesso volontario alla Bibbia nelle scuole comunali",
+          "summary": "La stampa brasiliana riferisce che il consiglio comunale ha approvato la proposta a fine dicembre. Rimane la decisione del sindaco; la lettura non sarebbe obbligatoria.",
+          "body": [
+            "La proposta di rendere disponibili Bibbie e Nuovi Testamenti nelle scuole comunali di Cuiabá, capitale dello Stato brasiliano del Mato Grosso, ha superato una tappa legislativa. Il 30 dicembre g1 e Revista Oeste hanno riferito che il consiglio comunale ha approvato il progetto presentato dal consigliere Dilemário Alencar. Il voto non equivale all'entrata in vigore della legge, perché il testo deve ancora essere esaminato dall'esecutivo comunale.",
+            "Secondo g1, che ha riportato le dichiarazioni del proponente, la misura permetterebbe a organizzazioni come la Società biblica del Brasile e i Gedeoni internazionali di offrire gratuitamente i volumi. Gli esemplari proverrebbero da donazioni volontarie, senza acquisti a carico del Comune. Si tratta delle disposizioni riportate sul progetto: non attestano la conclusione di accordi con tali organizzazioni o l'inizio delle consegne nelle scuole.",
+            "Stando alle fonti consultate, il progetto non introdurrebbe una materia biblica obbligatoria. Studenti, docenti e altri membri della comunità scolastica potrebbero decidere se ricevere o consultare i volumi. L'autore sottolinea il rilievo della Bibbia per la lingua, la letteratura, la musica e altre espressioni culturali. Ciò non intacca la libertà delle famiglie di avvicinarsi all'opera secondo le proprie convinzioni.",
+            "Il percorso legislativo precedente merita attenzione. Nel resoconto del 22 dicembre, il portale locale RepórterMT aveva incluso l'accesso alla Bibbia tra le proposte all'ordine del giorno che avevano ricevuto un parere sfavorevole. La redazione non ha potuto consultare indipendentemente il testo finale, il verbale e l'esito nominale della successiva votazione. Non è quindi possibile stabilire se siano state approvate modifiche o attribuire posizioni ai singoli consiglieri.",
+            "Il dibattito riguarda due principi compatibili: la libertà di coscienza e di credo tutelata dall'articolo 5 della Costituzione brasiliana e i limiti ai rapporti tra potere pubblico e istituzioni religiose previsti dall'articolo 19. L'attuazione concreta sarebbe determinante per verificare che l'accesso resti facoltativo e che gli studenti di altre religioni o senza religione ricevano lo stesso rispetto.",
+            "La prossima tappa è la decisione del sindaco Abilio Brunini. Se il testo verrà promulgato, la pubblicazione ufficiale permetterà di conoscerne la formulazione definitiva e le condizioni di applicazione. Alla chiusura dell'articolo, né l'approvazione del sindaco né l'effettiva distribuzione dei libri erano state confermate in modo indipendente."
+          ],
+          "editorial": "GRACE DISTRICT guarda con favore alle opportunità di conoscere le Scritture attraverso il dialogo e l'apprendimento. La fede, tuttavia, non può essere imposta. Sosteniamo l'accesso volontario alla Bibbia, il rispetto della coscienza di ciascuno e la trasparenza delle decisioni scolastiche. La libertà religiosa vale per chi crede e per chi sceglie di non credere."
+        },
+        "zh-CN": {
+          "title": "巴西库亚巴市推进市立学校自愿获取《圣经》的提案",
+          "summary": "巴西媒体报道，市议会于十二月底批准该提案，仍待市长决定，不要求学生强制阅读《圣经》。",
+          "body": [
+            "在巴西马托格罗索州首府库亚巴，旨在让市立学校提供《圣经》和《新约》的提案取得立法进展。12月30日，巴西媒体g1和Revista Oeste报道，市议会已经通过议员迪莱马里奥·阿伦卡尔提出的方案。这次表决并不等于法律正式生效，接下来仍需市政府行政部门审议。",
+            "据g1援引提案人的说法，该方案旨在允许巴西圣经公会、国际基甸会等组织免费提供书籍。按媒体报道，书籍来源应为自愿捐赠，而非由市政财政出资购买。这是提案的内容，并不意味着有关组织已经签署协议，也不能据此认定学校已经开始收到书籍。",
+            "根据上述报道，提案没有设置强制性的圣经课程。学生、教师以及其他学校成员可以自主选择是否领取或者查阅这些书籍。提案人认为，《圣经》对于理解语言、文学、音乐和其他文化领域具有重要意义。这个观点并不影响各个家庭根据自身信念理解书籍的自由。",
+            "此前的立法过程也值得关注。当地媒体RepórterMT在12月22日的报道中提到，学校提供《圣经》的方案曾列在议程中收到不利意见的项目之内。本编辑部未能独立获得最终法案全文、会议记录或后续表决的个人投票结果，因此无法确定是否通过了修订，也不能推定某一位市议员的具体立场。",
+            "这一讨论涉及两个可以并存的原则：巴西宪法第五条保障的良心与信仰自由，以及第十九条为公权力与宗教机构之间的关系规定的限制。具体执行方式十分重要，需要确保书籍获取和阅读始终出于自愿，并同等尊重信仰其他宗教或没有宗教信仰的学生。",
+            "下一步将关注市长阿比利奥·布鲁尼尼的决定。如果提案获批准，正式公布的法律文本将有助于了解最终措辞和实施条件。截至发稿时，市长批准以及实际分发书籍这两件事均未得到独立确认。"
+          ],
+          "editorial": "GRACE DISTRICT珍视人们通过对话和学习认识《圣经》的机会，但信仰不能以强制方式建立。我们支持自愿获取《圣经》，尊重每个人的良心选择，以及学校决策的透明度。宗教自由应同等保护信仰者和不选择信仰的人。"
+        },
+        "ja-JP": {
+          "title": "ブラジル・クイアバ市、学校での任意の聖書利用に向け法案を可決",
+          "summary": "市議会が12月末に法案を可決したと報じられた。市長の判断を待っており、聖書の読書を義務付ける内容ではない。",
+          "body": [
+            "ブラジルのマットグロッソ州の州都クイアバで、市立学校に聖書や新約聖書を提供できるようにする法案が、立法手続きの一段階を通過した。12月30日、g1とRevista Oesteは、ディレマーリオ・アレンカル市議が提出した法案を市議会が可決したと報じた。ただし、議会の可決だけで法律が施行されるわけではなく、市の行政側による判断が残っている。",
+            "g1が伝えた提案者の説明によると、法案はブラジル聖書協会や国際ギデオン協会などの団体が書籍を無償提供できるようにするものだ。書籍は市が購入するのではなく、自発的な寄付で確保することを想定している。これは報道された法案の仕組みであり、団体との協定締結や学校への配送開始が確認されたわけではない。",
+            "報道によれば、法案は聖書の授業を必修化するものではない。児童・生徒、教職員らは書籍を受け取るか、閲覧するかを自ら選べる。提案者は、聖書には言語、文学、音楽などの文化を理解する上で意義があると説明している。その説明は、それぞれの家庭が自分たちの信条に従って作品に向き合う自由を制限するものではない。",
+            "これまでの審議にも注目する必要がある。地元メディアRepórterMTは12月22日の報道で、学校での聖書提供の提案が、否定的な意見を受けた議題の一つだったと伝えている。本編集部は最終法案の全文、議事録、後日の採決における個々の投票結果を独立して確認できなかった。修正案の有無や各市議の立場について断定することはできない。",
+            "この議論には、両立し得る二つの原則が関係する。ブラジル憲法第5条が保障する良心と信仰の自由、そして第19条が定める公権力と宗教団体との関係の制限である。実際にどのように導入されるかが重要であり、利用が任意に保たれ、別の宗教を信仰する生徒や信仰を持たない生徒も等しく尊重される必要がある。",
+            "次に注目されるのはアビリオ・ブルニニ市長の判断である。法案が承認されれば、公式の公布によって最終的な文言や実施条件を確認できる。本記事の締め切り時点では、市長の承認も書籍の実際の配布も独立した形では確認されていない。"
+          ],
+          "editorial": "GRACE DISTRICTは、対話や学びを通じて聖書に触れる機会を大切にしている。しかし信仰は強制されるものではない。任意の聖書利用、一人ひとりの良心への尊重、学校の意思決定の透明性を支持する。信仰の自由は、信じる人にも信じないことを選ぶ人にも等しく保障されるべきだ。"
+        }
+      },
+      "published_at_datetime": "2027-01-01T04:27:48.507Z",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-br-cuiaba-bible-schools.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      }
+    },
     {
       "id": "2026-12-31-au-tcm-christian-radio-year-end",
       "published_at": "2026-12-31",
@@ -3844,143 +3982,6 @@
         {
           "name": "Christian Daily International — December 28 profile and background",
           "url": "https://www.christiandaily.com/news/kenyan-dj-takes-the-gospel-to-the-streets-with-praise-parties"
-        }
-      ],
-      "published_at_datetime": "2026-12-28T21:26:45Z"
-    },
-    {
-      "id": "2026-12-23-manaus-gospel-new-year",
-      "published_at": "2026-12-23",
-      "country": "BR",
-      "category": "music",
-      "source": "Prefeitura de Manaus",
-      "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/",
-      "locales": {
-        "en-US": {
-          "title": "Manaus announces gospel concert before the New Year",
-          "summary": "The city has scheduled a gospel celebration on December 30 at Ponta Negra, featuring Brazilian Christian singers Gabriela Rocha and Davi Sacer.",
-          "body": [
-            "Manaus plans to begin its 2027 New Year celebrations with a night dedicated to Brazilian gospel music. The municipal government announced on December 23 that Gabriela Rocha and Davi Sacer would be among the performers at Ponta Negra on December 30. The currently announced program begins at 5 p.m. local time, one day before the main New Year's Eve celebrations.",
-            "The concert forms part of a two-day municipal program, but is distinct from the December 31 events. According to the original announcement, the city's cultural and events foundation, ManausCult, is organizing the program, with festivities across Ponta Negra, Gigantes da Floresta and Educandos on the following day. The broader lineup includes Christian and other musical traditions.",
-            "Local coverage confirms that nationally known gospel artists are not the only performers expected. Macaíba Gospel reported on December 26 that a poster shared by singer Isaac Almeida also listed Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos and Almeida himself. Individual stage times are not verified in the sources we reviewed.",
-            "This celebration has an institutional history: municipal law 3.238, dated December 21, 2023, placed the annual gospel event on December 30 in the city's official calendar. The public celebration therefore has an established date, rather than being a one-time concert added solely for this year's holiday festivities.",
-            "Preparation involves more than the musical lineup. On December 28, D24AM confirmed the schedule and Rede Onda Digital reported that the wider New Year's program is free, with traffic and transport measures planned around multiple celebration sites. The municipal announcement also described additional bus services for the holiday period.",
-            "What remains unknown is the final attendance, whether individual performance times will change, and whether the planned event will take place exactly as announced. This article was reviewed before December 30. Anyone intending to attend should check the current municipal announcements rather than rely on a previous year's program, which features different artists."
-          ],
-          "editorial": "GD sees an opportunity for gospel music to be heard by people from different walks of life when it takes a public stage. A city celebration should respect different beliefs and musical preferences; Christian participation can offer a testimony of gratitude, humility and service. The success of such an event is not measured solely by the size of a crowd."
-        },
-        "pt-BR": {
-          "title": "Manaus anuncia noite gospel para celebrar a chegada de 2027",
-          "summary": "A prefeitura programou o Réveillon Gospel na praia da Ponta Negra, em 30 de dezembro, com apresentações dos cantores cristãos Gabriela Rocha e Davi Sacer.",
-          "body": [
-            "Manaus pretende iniciar as comemorações da chegada de 2027 com uma noite dedicada à música gospel brasileira. Em 23 de dezembro, a prefeitura anunciou Gabriela Rocha e Davi Sacer entre as atrações na praia da Ponta Negra, em 30 de dezembro. A programação divulgada prevê início às 17h, no horário local, um dia antes das principais celebrações de Réveillon.",
-            "O evento integra uma programação municipal de dois dias, mas é distinto das atrações previstas para 31 de dezembro. Conforme o anúncio original, a Fundação Municipal de Cultura, Turismo e Eventos (ManausCult) organiza a celebração, que terá festas na Ponta Negra, na alameda Gigantes da Floresta e em Educandos no dia seguinte. O conjunto da programação contempla música cristã e outras tradições musicais.",
-            "Reportagens de veículos locais reforçam que o evento prevê mais do que apresentações nacionais. Em 26 de dezembro, o portal Macaíba Gospel informou que um cartaz divulgado pelo cantor Isaac Almeida incluía também Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos e o próprio Isaac. Os horários individuais dos artistas não foram verificados nas fontes consultadas.",
-            "A celebração tem uma história institucional. A Lei Municipal 3.238, de 21 de dezembro de 2023, estabeleceu o dia 30 de dezembro para o Réveillon Gospel e o incluiu no calendário oficial de Manaus. Assim, existe uma data anual estabelecida, e não apenas um espetáculo pontual acrescentado às festividades deste ano.",
-            "A preparação envolve mais do que o palco musical. Em 28 de dezembro, o D24AM confirmou a programação, enquanto a Rede Onda Digital informou que as festas da virada teriam programação gratuita e medidas de trânsito e transporte nos diferentes pontos de celebração. O anúncio municipal também apresentou reforços no serviço de ônibus durante o período festivo.",
-            "Permanecem desconhecidos o público final, possíveis mudanças nos horários dos artistas e se o evento ocorrerá exatamente conforme anunciado. A presente matéria foi revisada antes de 30 de dezembro. Para quem pretende comparecer, é importante consultar os comunicados atuais da prefeitura, porque programações de anos anteriores apresentam atrações diferentes."
-          ],
-          "editorial": "Na visão editorial do GD, a presença do gospel em um palco público abre uma oportunidade de dialogar com pessoas de diferentes trajetórias. Uma celebração municipal deve acolher a diversidade de crenças e preferências musicais; a participação cristã pode transmitir gratidão, humildade e serviço. O valor de uma noite de louvor não se mede apenas pelo tamanho da multidão."
-        },
-        "es-ES": {
-          "title": "Manaos anuncia concierto góspel para recibir el Año Nuevo",
-          "summary": "El ayuntamiento programó una celebración góspel el 30 de diciembre en Ponta Negra, con los cantantes cristianos brasileños Gabriela Rocha y Davi Sacer.",
-          "body": [
-            "Manaos prevé iniciar sus celebraciones de 2027 con una noche de música góspel brasileña. El ayuntamiento anunció el 23 de diciembre a Gabriela Rocha y Davi Sacer entre los artistas del 30 de diciembre en Ponta Negra. El programa está previsto desde las 17:00, hora local, antes de las celebraciones principales.",
-            "El evento forma parte de una programación municipal de dos días, distinta de las actuaciones del 31. ManausCult organiza las fiestas, que al día siguiente tendrán lugar en Ponta Negra, Gigantes da Floresta y Educandos. La programación general incluye música cristiana y otros géneros.",
-            "Macaíba Gospel publicó el 26 de diciembre que un cartel compartido por Isaac Almeida incluía también a Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos y al propio cantante. Las fuentes consultadas no permiten verificar los horarios de cada actuación.",
-            "La ley municipal 3.238, del 21 de diciembre de 2023, incorporó la celebración góspel anual del 30 de diciembre al calendario oficial de Manaos. La cita ya tiene una fecha institucional y no es un concierto aislado añadido este año.",
-            "D24AM confirmó el 28 de diciembre los horarios generales. Rede Onda Digital informó de una programación gratuita de fin de año y medidas de tráfico y transporte alrededor de los lugares. El anuncio municipal también contempló refuerzos de autobuses durante las fiestas.",
-            "La asistencia final, posibles cambios de horarios y la ejecución de las actuaciones siguen sin confirmarse. Este artículo se revisó antes del 30 de diciembre. Quienes quieran acudir deben consultar los comunicados municipales vigentes, en lugar de programas de años anteriores."
-          ],
-          "editorial": "Para GD, llevar el góspel al espacio público abre posibilidades de diálogo con personas diversas. Una celebración municipal debe respetar creencias y gustos musicales distintos; la participación cristiana puede transmitir gratitud, humildad y servicio. El valor de la celebración no se mide únicamente por la cantidad de asistentes."
-        },
-        "fr-FR": {
-          "title": "Manaus annonce un concert gospel avant le Nouvel An",
-          "summary": "La municipalité prévoit une soirée gospel à Ponta Negra le 30 décembre, avec les chanteurs chrétiens brésiliens Gabriela Rocha et Davi Sacer.",
-          "body": [
-            "Manaus prévoit d’ouvrir les fêtes de 2027 par une soirée de gospel brésilien. La municipalité a annoncé le 23 décembre Gabriela Rocha et Davi Sacer parmi les artistes attendus à Ponta Negra le 30 décembre. Le programme est prévu dès 17 heures, heure locale, avant le réveillon principal.",
-            "Cette soirée s’inscrit dans deux jours de festivités, distinctes des concerts du 31. ManausCult assure l’organisation ; le lendemain, les fêtes auront lieu à Ponta Negra, Gigantes da Floresta et Educandos. Le programme général rassemble musique chrétienne et autres genres.",
-            "Le 26 décembre, Macaíba Gospel a indiqué qu’une affiche diffusée par Isaac Almeida mentionnait aussi Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos et le chanteur lui-même. Les horaires individuels ne sont pas vérifiés par les sources consultées.",
-            "La loi municipale 3.238 du 21 décembre 2023 inscrit la célébration gospel annuelle du 30 décembre au calendrier officiel de Manaus. Cette date est institutionnalisée et ne correspond pas à un simple concert ajouté pour cette année.",
-            "Le 28 décembre, D24AM a confirmé la programmation. Rede Onda Digital a rapporté que les fêtes étaient gratuites et que des mesures de circulation et de transport étaient prévues. L’annonce municipale prévoyait également un renfort des transports en commun.",
-            "Le nombre final de participants, les modifications éventuelles du programme et la réalisation des concerts restent inconnus. Cette revue précède le 30 décembre. Les personnes souhaitant assister à la fête doivent vérifier les annonces municipales actuelles plutôt que les programmes des années précédentes."
-          ],
-          "editorial": "Pour GD, une scène publique de gospel est l’occasion de rencontrer des personnes de parcours variés. Une fête municipale doit respecter la diversité des croyances et des goûts ; les chrétiens peuvent y exprimer gratitude, humilité et service. La foule n’est pas le seul critère de valeur."
-        },
-        "de-DE": {
-          "title": "Manaus kündigt Gospelkonzert zum Jahreswechsel an",
-          "summary": "Die Stadt plant für den 30. Dezember in Ponta Negra einen Gospelabend mit den brasilianischen christlichen Sängern Gabriela Rocha und Davi Sacer.",
-          "body": [
-            "Manaus plant den Auftakt der Feiern zum Jahreswechsel 2027 mit einem Abend brasilianischer Gospelmusik. Die Stadt kündigte am 23. Dezember Gabriela Rocha und Davi Sacer für den 30. Dezember in Ponta Negra an. Beginn soll um 17 Uhr Ortszeit sein, vor den Hauptfeiern am Silvesterabend.",
-            "Der Abend gehört zu einem zweitägigen städtischen Programm, ist aber von den Veranstaltungen am 31. Dezember zu unterscheiden. ManausCult organisiert die Feiern, die am Folgetag in Ponta Negra, Gigantes da Floresta und Educandos stattfinden sollen. Das Gesamtprogramm umfasst christliche und andere Musikgenres.",
-            "Macaíba Gospel berichtete am 26. Dezember, dass ein von Isaac Almeida veröffentlichtes Plakat auch Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos und ihn selbst aufführte. Die einzelnen Auftrittszeiten wurden in den geprüften Quellen nicht verifiziert.",
-            "Das Stadtgesetz 3.238 vom 21. Dezember 2023 verankert die jährliche Gospelveranstaltung am 30. Dezember im offiziellen Kalender von Manaus. Sie hat damit einen institutionell festgelegten Termin und ist nicht nur ein einmalig angesetztes Konzert.",
-            "D24AM bestätigte am 28. Dezember das Programm. Rede Onda Digital berichtete zugleich von kostenlosen Jahreswechselfeiern und Maßnahmen für Verkehr und Transport. Auch in der städtischen Ankündigung werden zusätzliche Busverbindungen für die Feiertage beschrieben.",
-            "Endgültige Besucherzahlen, mögliche Änderungen der Auftrittszeiten und der tatsächliche Ablauf sind noch unbekannt. Diese Prüfung erfolgte vor dem 30. Dezember. Wer teilnehmen möchte, sollte die aktuellen städtischen Mitteilungen prüfen, nicht Programme aus Vorjahren."
-          ],
-          "editorial": "GD sieht in einer öffentlichen Gospelbühne die Möglichkeit, Menschen unterschiedlicher Hintergründe zu erreichen. Eine Stadtfeier sollte verschiedene Glaubensrichtungen und Musikgeschmäcker respektieren; christliche Beteiligung kann Dankbarkeit, Demut und Dienst ausdrücken. Der Wert eines Abends bemisst sich nicht allein an der Größe der Menge."
-        },
-        "it-IT": {
-          "title": "Manaus annuncia una serata gospel per il nuovo anno",
-          "summary": "Il comune ha programmato una celebrazione gospel il 30 dicembre a Ponta Negra, con i cantanti cristiani brasiliani Gabriela Rocha e Davi Sacer.",
-          "body": [
-            "Manaus prevede di inaugurare i festeggiamenti per il 2027 con una serata di gospel brasiliano. Il comune ha annunciato il 23 dicembre Gabriela Rocha e Davi Sacer tra gli artisti previsti il 30 dicembre a Ponta Negra. L’inizio è previsto alle 17:00 locali, prima della serata principale di fine anno.",
-            "L’evento rientra in due giorni di festeggiamenti, ma è distinto dagli spettacoli del 31. ManausCult organizza le celebrazioni che il giorno seguente coinvolgeranno Ponta Negra, Gigantes da Floresta ed Educandos. Il programma complessivo comprende musica cristiana e altri generi.",
-            "Il 26 dicembre Macaíba Gospel ha riferito che una locandina diffusa da Isaac Almeida comprendeva anche Jéssica Ribeiro, Emanuele Ribeiro, Bispa Luciana, Eduardo Mattos e lo stesso Almeida. Gli orari dei singoli artisti non sono verificati nelle fonti consultate.",
-            "La legge comunale 3.238 del 21 dicembre 2023 ha inserito nel calendario ufficiale di Manaus una celebrazione gospel annuale il 30 dicembre. Non si tratta quindi soltanto di un concerto occasionale aggiunto quest’anno.",
-            "D24AM ha confermato il programma il 28 dicembre. Rede Onda Digital ha riferito di festeggiamenti gratuiti e misure relative a traffico e trasporti nei luoghi delle manifestazioni. L’annuncio municipale prevedeva anche un potenziamento del servizio autobus.",
-            "La partecipazione finale, eventuali cambiamenti agli orari e lo svolgimento effettivo dei concerti restano da verificare. L’articolo è stato rivisto prima del 30 dicembre. Chi vuole partecipare dovrebbe consultare gli annunci municipali aggiornati, non i programmi di anni precedenti."
-          ],
-          "editorial": "Per GD, il gospel su un palco pubblico offre la possibilità di incontrare persone con percorsi diversi. Una festa comunale deve rispettare le diverse fedi e preferenze musicali; la partecipazione cristiana può esprimere gratitudine, umiltà e servizio. Il valore di una celebrazione non si misura solo dal pubblico."
-        },
-        "zh-CN": {
-          "title": "马瑙斯公布迎新年福音音乐会安排",
-          "summary": "市政府计划于12月30日在蓬塔内格拉举行福音音乐庆典，巴西基督教歌手 Gabriela Rocha 和 Davi Sacer 将参加演出。",
-          "body": [
-            "马瑙斯计划以巴西福音音乐之夜开启迎接2027年的庆祝活动。市政府12月23日公布，Gabriela Rocha 和 Davi Sacer 将参加12月30日在蓬塔内格拉举办的庆典，计划当地时间17时开始，早于跨年主活动。",
-            "这场音乐会是两天市级庆祝安排的一部分，与12月31日的演出有所区别。ManausCult 负责组织；次日预计在蓬塔内格拉、Gigantes da Floresta 大道和 Educandos 举行庆祝活动。整体节目包括基督教音乐和其他音乐类型。",
-            "Macaíba Gospel 12月26日报道，歌手 Isaac Almeida 分享的海报还列出了 Jéssica Ribeiro、Emanuele Ribeiro、Bispa Luciana、Eduardo Mattos 和他本人。查阅的来源尚未核实各位歌手的具体登台时间。",
-            "2023年12月21日的市政法令3.238将每年12月30日的福音庆祝活动列入马瑙斯官方日历。因此，该活动已有固定的制度化日期，而非仅在今年临时增加的音乐会。",
-            "D24AM 于12月28日再次确认节目安排。Rede Onda Digital 报道跨年庆祝活动免费，并将在各庆祝地点实施交通和公共运输安排。市政府原公告也提到节日期间增加公交服务。",
-            "最终参与人数、演出时间是否改变和实际举行情况尚未知晓。本文核查时仍在12月30日前。计划前往的人应查阅市政府最新公告，而非往年的节目，因为不同年份演出阵容不同。"
-          ],
-          "editorial": "GD 认为公共舞台上的福音音乐提供了与不同背景人士交流的机会。城市庆典应尊重不同信仰与音乐喜好；基督徒可以在其中表达感恩、谦卑和服务。庆典的价值不仅由观众人数衡量。"
-        },
-        "ja-JP": {
-          "title": "マナウスが新年を迎えるゴスペル公演を発表",
-          "summary": "市は12月30日にポンタ・ネグラでゴスペルの催しを開催する予定で、ブラジルのキリスト教音楽歌手Gabriela RochaとDavi Sacerが出演する。",
-          "body": [
-            "マナウス市は2027年を迎える祝賀行事をブラジルのゴスペル音楽の夕べから始める予定だ。市は12月23日、12月30日のポンタ・ネグラの催しにGabriela RochaとDavi Sacerが出演すると発表した。開始予定は現地時間17時で、大晦日の本行事の前日となる。",
-            "この音楽会は2日間の市の祝賀行事の一部だが、31日の催しとは別である。ManausCultが企画し、翌日の祝祭はポンタ・ネグラ、Gigantes da Floresta、Educandosの3地域で行われる予定。全体のプログラムにはキリスト教音楽と他のジャンルが含まれる。",
-            "Macaíba Gospelは12月26日、Isaac Almeidaが共有したポスターに、Jéssica Ribeiro、Emanuele Ribeiro、Bispa Luciana、Eduardo Mattosと本人も掲載されたと報じた。個別の出演時間は確認した資料では検証できない。",
-            "2023年12月21日の市条例3.238は、毎年12月30日のゴスペル祝祭を市の公式行事暦に定めている。今年だけ急遽加えられた公演ではなく、制度上の日程を持つ催しである。",
-            "D24AMは12月28日に日程を確認し、Rede Onda Digitalは跨年祝賀行事が無料で、会場周辺の交通措置が予定されていると報じた。市の発表も祝祭期のバス増便を伝えた。",
-            "最終的な参加人数、出演時間の変更、予定通りの開催実績はまだ確認できない。この記事は12月30日より前に見直したものだ。参加予定の人は出演者が異なる過去の年の予定ではなく、市の最新発表を確認したい。"
-          ],
-          "editorial": "GDは公共のゴスペル舞台が多様な人との出会いの機会になると考える。市の祝祭はさまざまな信仰や音楽の好みを尊重し、キリスト者の参加は感謝、謙虚さ、奉仕の表現になり得る。祝祭の意義は観客数だけでは測れない。"
-        }
-      },
-      "sources": [
-        {
-          "name": "Prefeitura de Manaus",
-          "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/"
-        },
-        {
-          "name": "D24AM — updated program",
-          "url": "https://d24am.com/plus/eventos/simaria-raca-negra-e-gospel-veja-a-programacao-do-reveillon-em-manaus/"
-        },
-        {
-          "name": "Manaus Municipal Council — law 3.238/2023",
-          "url": "https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2023/7210/lei_n_3238_de_21_dez_2023.pdf"
-        },
-        {
-          "name": "Rede Onda Digital — program and transport update",
-          "url": "https://redeondadigital.com.br/amazonas/reveillon-em-manaus-veja-programacao-transporte-e-regras"
-        },
-        {
-          "name": "Macaíba Gospel — local and national performer lineup",
-          "url": "https://macaibagospel.com.br/noticia/reveillon-gospel-na-ponta-negra-de-manaus-am-tera-gabriela-rocha-e-davi-sacer-no-dia-30"
         }
       ],
       "published_at_datetime": "2026-12-28T21:26:45Z"
