@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:24:47.206Z",
+  "updated_at": "2027-01-01T17:31:22.438Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -1848,6 +1848,55 @@
     }
   ],
   "releases": [
+    {
+      "id": "ebuka-songs-i-will-pray-ii-2027",
+      "country": "NG",
+      "artists": [
+        "Ebuka Songs"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "EP",
+      "source": {
+        "name": "Apple Music • P.O.H. Records",
+        "url": "https://music.apple.com/us/album/i-will-pray-ii-ep/6849945047"
+      },
+      "status": "released",
+      "checked_at": "2027-01-01T17:31:22.438Z",
+      "locales": {
+        "en-US": {
+          "title": "I WILL PRAY (II)",
+          "summary": "Nigerian gospel artist Ebuka Songs opens 2027 with a one-track, 15-minute prayer-themed EP, released by P.O.H. Records."
+        },
+        "pt-BR": {
+          "title": "I WILL PRAY (II)",
+          "summary": "O artista gospel nigeriano Ebuka Songs abre 2027 com um EP de uma faixa, 15 minutos e tema de oração, lançado pela P.O.H. Records."
+        },
+        "es-ES": {
+          "title": "I WILL PRAY (II)",
+          "summary": "El artista góspel nigeriano Ebuka Songs abre 2027 con un EP de una sola pista de 15 minutos dedicado a la oración, publicado por P.O.H. Records."
+        },
+        "fr-FR": {
+          "title": "I WILL PRAY (II)",
+          "summary": "L’artiste gospel nigérian Ebuka Songs ouvre 2027 avec un EP d’un titre de 15 minutes consacré à la prière, publié par P.O.H. Records."
+        },
+        "de-DE": {
+          "title": "I WILL PRAY (II)",
+          "summary": "Der nigerianische Gospelkünstler Ebuka Songs eröffnet 2027 mit einer 15-minütigen EP zum Gebet, die einen Titel enthält und bei P.O.H. Records erschienen ist."
+        },
+        "it-IT": {
+          "title": "I WILL PRAY (II)",
+          "summary": "L’artista gospel nigeriano Ebuka Songs apre il 2027 con un EP di un brano di 15 minuti dedicato alla preghiera, pubblicato da P.O.H. Records."
+        },
+        "zh-CN": {
+          "title": "I WILL PRAY (II)",
+          "summary": "尼日利亚福音歌手 Ebuka Songs 以祷告为主题开启2027年。P.O.H. Records 发行这张含一首曲目、时长15分钟的EP。"
+        },
+        "ja-JP": {
+          "title": "I WILL PRAY (II)",
+          "summary": "ナイジェリアのゴスペルアーティスト Ebuka Songs が、祈りをテーマにした1曲15分のEPをP.O.H. Recordsから発表し、2027年をスタートした。"
+        }
+      }
+    },
     {
       "id": "eddiem-on-time-2027",
       "country": "US",
