@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:56:14Z",
+  "updated_at": "2027-01-01T19:24:49Z",
   "articles": [
+    {
+      "id": "2027-01-01-ng-osun-missionaries-return",
+      "published_at": "2027-01-01",
+      "published_at_datetime": "2027-01-01T19:24:49Z",
+      "country": "NG",
+      "category": "missions",
+      "source": "PUNCH",
+      "url": "https://punchng.com/osun-monarch-announces-escape-of-six-kidnapped-missionaries/",
+      "locales": {
+        "pt-BR": {
+          "title": "Nigéria: líder tradicional anuncia retorno de seis jovens missionários sequestrados",
+          "summary": "O monarca de Oke-Ila relatou que os missionários recuperaram a liberdade e voltaram às famílias; confirmação policial específica ainda não foi localizada.",
+          "body": [
+            "Uma notícia de esperança chegou às comunidades de Oke-Ila, no estado de Osun, na Nigéria. Em 27 de dezembro de 2026, o líder tradicional Oba Adedokun Abolarin anunciou que seis jovens missionários sequestrados haviam recuperado a liberdade. Segundo a imprensa local, eles retornaram às famílias.",
+            "Abolarin disse que havia conversado diretamente com familiares dos jovens. O jornal PUNCH relatou que as mães confirmaram o retorno, enquanto o Daily Post publicou o testemunho de uma mãe à emissora de rádio Rave FM, de Osogbo. Os relatos convergem quanto à libertação, embora as circunstâncias precisas ainda não estejam estabelecidas de forma independente.",
+            "O líder comunitário descreveu os jovens como recém-formados empenhados em servir a Deus e à sociedade. Ele lembrou que havia pedido apoio às autoridades e à população em favor dos sequestrados. Após receber a notícia, expressou gratidão a Deus e convidou a comunidade a continuar orando por todos os envolvidos.",
+            "Antes desse anúncio, o governo de Osun havia publicado uma nota assegurando apoio às famílias atingidas por sequestros na região, inclusive em Oke-Ila. A nota confirma a preocupação oficial com a segurança local, mas não constitui confirmação governamental da libertação desses seis missionários. O Daily Post registrou que a polícia ainda não havia confirmado o retorno quando publicou sua reportagem.",
+            "A notícia deve ser recebida com esperança e responsabilidade: as informações disponíveis não permitem afirmar com segurança que a motivação desse sequestro tenha sido religiosa, nem esclarecer eventual pagamento de resgate ou prisões. A recuperação das famílias e a proteção de comunidades, trabalhadores e pessoas que exercem sua fé continuam merecendo atenção das autoridades e da sociedade."
+          ],
+          "editorial": "O retorno relatado dessas vidas é motivo de gratidão, sem esquecer quem ainda sofre em silêncio. Hebreus 13:3 nos convida a lembrar dos presos e dos que padecem. A igreja pode unir oração, acolhimento e cuidado responsável com missionários e suas famílias, defendendo a segurança e a dignidade de todas as pessoas. A fé não diminui a necessidade de justiça e proteção."
+        },
+        "en-US": {
+          "title": "Nigeria: traditional leader reports return of six abducted young missionaries",
+          "summary": "Oke-Ila's traditional ruler says the missionaries regained their freedom and returned to their families; specific police confirmation has not been located.",
+          "body": [
+            "A report of hope has reached communities in Oke-Ila, Osun State, Nigeria. On December 27, 2026, traditional ruler Oba Adedokun Abolarin announced that six abducted young missionaries had regained their freedom. Nigerian news outlets reported that they had returned to their families.",
+            "Abolarin said he had spoken directly with relatives of the young people. PUNCH reported that the mothers confirmed their return, while Daily Post carried an account from a mother who spoke to Rave FM in Osogbo. The reports agree on their release, although the precise circumstances have not been independently established.",
+            "The community leader described the young people as graduates committed to serving God and society. He recalled appealing to the authorities and the public for support on behalf of the abducted missionaries. After receiving the news, he expressed gratitude to God and urged continued prayer.",
+            "Before that announcement, the Osun State government had issued a statement promising support for families affected by kidnappings in the region, including Oke-Ila. That statement confirms official concern over local security, but does not independently confirm the release of these six missionaries. Daily Post noted that the police had not confirmed their return when its report was filed.",
+            "The news calls for hope and responsibility. Available evidence does not establish that this kidnapping was motivated by religion, nor does it establish whether a ransom was paid or arrests made. Recovery for affected families and protection for communities, workers and people practicing their faith remain important."
+          ],
+          "editorial": "The reported return of these lives is cause for gratitude, without forgetting those who continue to suffer. Hebrews 13:3 urges us to remember prisoners and people who are mistreated. Churches can combine prayer, compassionate care and responsible support for missionaries and their families, while defending the safety and dignity of everyone. Faith does not lessen the need for justice and protection."
+        },
+        "es-ES": {
+          "title": "Nigeria: un líder tradicional anuncia el regreso de seis jóvenes misioneros secuestrados",
+          "summary": "El monarca de Oke-Ila afirma que recuperaron la libertad y volvieron con sus familias; no se ha localizado confirmación policial específica.",
+          "body": [
+            "Una noticia esperanzadora llegó a Oke-Ila, en el estado de Osun, Nigeria. El 27 de diciembre de 2026, el líder tradicional Oba Adedokun Abolarin anunció que seis jóvenes misioneros secuestrados habían recuperado la libertad. Medios nigerianos informaron de su regreso con sus familias.",
+            "Abolarin dijo haber hablado directamente con familiares de los jóvenes. PUNCH informó de la confirmación de las madres, mientras Daily Post recogió el testimonio de una madre a Rave FM, de Osogbo. Los relatos coinciden en la liberación, aunque las circunstancias precisas no se han establecido de forma independiente.",
+            "El líder comunitario describió a los jóvenes como graduados comprometidos con el servicio a Dios y a la sociedad. Recordó que había solicitado ayuda a las autoridades y a la población. Tras conocer la noticia, expresó su gratitud a Dios y pidió que continuaran las oraciones.",
+            "Antes del anuncio, el gobierno de Osun había publicado un comunicado prometiendo apoyo a familias afectadas por secuestros en la región, incluida Oke-Ila. El comunicado confirma la preocupación oficial por la seguridad local, pero no confirma la liberación de estos seis misioneros. Daily Post señaló que la policía aún no había confirmado el regreso al publicarse su artículo.",
+            "La noticia invita a la esperanza y a la responsabilidad. La información disponible no permite establecer que el secuestro tuviera motivación religiosa, si se pagó un rescate o si hubo detenciones. La recuperación de las familias y la protección de las comunidades y de quienes ejercen su fe merecen atención."
+          ],
+          "editorial": "El regreso anunciado es motivo de gratitud, sin olvidar a quienes siguen sufriendo. Hebreos 13:3 nos llama a recordar a los presos y a los maltratados. Las iglesias pueden unir oración, acogida y apoyo responsable a los misioneros y sus familias, defendiendo la seguridad y dignidad de todos. La fe no reduce la necesidad de justicia y protección."
+        },
+        "fr-FR": {
+          "title": "Nigeria : un chef traditionnel annonce le retour de six jeunes missionnaires enlevés",
+          "summary": "Le souverain d'Oke-Ila annonce qu'ils ont retrouvé leur liberté et leurs familles ; aucune confirmation policière spécifique n'a été retrouvée.",
+          "body": [
+            "Une nouvelle porteuse d'espoir est arrivée à Oke-Ila, dans l'État d'Osun au Nigeria. Le 27 décembre 2026, le chef traditionnel Oba Adedokun Abolarin a annoncé que six jeunes missionnaires enlevés avaient retrouvé la liberté. Des médias nigérians ont fait état de leur retour auprès de leurs familles.",
+            "Abolarin a indiqué avoir parlé directement avec leurs proches. PUNCH rapporte que les mères ont confirmé le retour des jeunes, tandis que Daily Post a relayé le témoignage d'une mère à la radio Rave FM d'Osogbo. Ces récits concordent sur la libération, mais les circonstances précises n'ont pas été établies indépendamment.",
+            "Le chef communautaire a décrit ces jeunes diplômés comme désireux de servir Dieu et la société. Il a rappelé avoir sollicité l'aide des autorités et de la population. Après l'annonce, il a exprimé sa reconnaissance à Dieu et invité la communauté à poursuivre ses prières.",
+            "Avant cette annonce, le gouvernement d'Osun avait publié un communiqué assurant les familles touchées par les enlèvements dans la région, notamment à Oke-Ila, de son soutien. Ce document atteste de la préoccupation officielle pour la sécurité locale, mais ne confirme pas la libération de ces six missionnaires. Daily Post précisait que la police n'avait pas confirmé leur retour lors de sa publication.",
+            "Cette nouvelle appelle à l'espoir et à la responsabilité. Les éléments disponibles n'établissent pas une motivation religieuse de l'enlèvement, ni le paiement éventuel d'une rançon ou des arrestations. Le rétablissement des familles et la protection des communautés et des personnes pratiquant leur foi restent essentiels."
+          ],
+          "editorial": "Le retour annoncé de ces personnes est un motif de reconnaissance, sans oublier ceux qui souffrent encore. Hébreux 13:3 nous appelle à nous souvenir des prisonniers et des personnes maltraitées. Les Églises peuvent unir prière, accueil et soutien responsable envers les missionnaires et leurs familles, en défendant la sécurité et la dignité de tous."
+        },
+        "de-DE": {
+          "title": "Nigeria: Traditioneller Herrscher meldet Rückkehr von sechs entführten jungen Missionaren",
+          "summary": "Nach Angaben des Herrschers von Oke-Ila sind sie wieder frei und bei ihren Familien; eine konkrete Polizeibestätigung liegt nicht vor.",
+          "body": [
+            "Eine hoffnungsvolle Nachricht erreicht Oke-Ila im nigerianischen Bundesstaat Osun. Am 27. Dezember 2026 teilte der traditionelle Herrscher Oba Adedokun Abolarin mit, sechs entführte junge Missionare seien wieder frei. Nigerianische Medien berichteten über ihre Rückkehr zu ihren Familien.",
+            "Abolarin erklärte, er habe direkt mit Angehörigen der jungen Menschen gesprochen. PUNCH berichtete über die Bestätigung durch die Mütter, während Daily Post die Schilderung einer Mutter im Radiosender Rave FM in Osogbo aufgriff. Die Berichte stimmen hinsichtlich ihrer Freilassung überein; die genauen Umstände sind jedoch nicht unabhängig festgestellt.",
+            "Der Gemeindevorsteher beschrieb die jungen Menschen als Hochschulabsolventen, die Gott und der Gesellschaft dienen wollten. Er erinnerte an seinen vorausgegangenen Appell an Behörden und Öffentlichkeit. Nach Erhalt der Nachricht dankte er Gott und rief zum weiteren Gebet auf.",
+            "Zuvor hatte die Regierung des Bundesstaates Osun den von Entführungen in der Region betroffenen Familien, auch in Oke-Ila, Unterstützung zugesichert. Diese Erklärung belegt die behördliche Sorge um die Sicherheit, bestätigt aber nicht die Freilassung dieser sechs Missionare. Daily Post berichtete, dass die Polizei ihre Rückkehr zum Zeitpunkt der Veröffentlichung noch nicht bestätigt hatte.",
+            "Die Nachricht fordert Hoffnung und Verantwortung. Die verfügbaren Informationen belegen weder ein religiöses Motiv für diese Entführung noch eine Lösegeldzahlung oder Festnahmen. Die Erholung der Familien und der Schutz der Gemeinden sowie der Menschen, die ihren Glauben praktizieren, bleiben wichtig."
+          ],
+          "editorial": "Die gemeldete Rückkehr dieser Menschen ist Anlass zur Dankbarkeit, ohne das Leid anderer zu vergessen. Hebräer 13,3 erinnert uns an Gefangene und Misshandelte. Kirchen können Gebet, mitfühlende Begleitung und verantwortliche Hilfe für Missionare und ihre Familien verbinden und zugleich Sicherheit und Würde aller verteidigen."
+        },
+        "it-IT": {
+          "title": "Nigeria: un'autorità tradizionale annuncia il ritorno di sei giovani missionari rapiti",
+          "summary": "Il sovrano di Oke-Ila riferisce che sono tornati liberi e alle loro famiglie; non è stata individuata una conferma specifica della polizia.",
+          "body": [
+            "Una notizia di speranza è giunta a Oke-Ila, nello Stato nigeriano di Osun. Il 27 dicembre 2026 il sovrano tradizionale Oba Adedokun Abolarin ha annunciato che sei giovani missionari rapiti avevano riacquistato la libertà. I media nigeriani hanno riferito del loro ritorno alle famiglie.",
+            "Abolarin ha dichiarato di aver parlato direttamente con i familiari. PUNCH ha riferito la conferma da parte delle madri, mentre Daily Post ha riportato il racconto di una madre a Rave FM, a Osogbo. Le testimonianze concordano sulla liberazione, ma le circostanze precise non sono state accertate in modo indipendente.",
+            "Il leader comunitario ha descritto i giovani come laureati impegnati a servire Dio e la società. Ha ricordato di aver chiesto aiuto alle autorità e alla popolazione. Ricevuta la notizia, ha espresso gratitudine a Dio e ha invitato a continuare a pregare.",
+            "Prima dell'annuncio, il governo di Osun aveva pubblicato una nota promettendo sostegno alle famiglie colpite dai rapimenti nella regione, compresa Oke-Ila. La nota conferma la preoccupazione delle autorità per la sicurezza locale, ma non conferma la liberazione di questi sei missionari. Daily Post ha precisato che al momento della pubblicazione mancava la conferma della polizia.",
+            "La notizia invita alla speranza e alla responsabilità. Le informazioni disponibili non dimostrano un movente religioso del rapimento, né chiariscono eventuali riscatti o arresti. Rimangono importanti la ripresa delle famiglie e la protezione delle comunità e di chi pratica la propria fede."
+          ],
+          "editorial": "Il ritorno annunciato è motivo di gratitudine, senza dimenticare chi soffre ancora. Ebrei 13:3 ci invita a ricordare i prigionieri e i maltrattati. Le chiese possono unire la preghiera, l'accoglienza e il sostegno responsabile ai missionari e alle loro famiglie, difendendo la sicurezza e la dignità di tutti."
+        },
+        "zh-CN": {
+          "title": "尼日利亚传统领袖宣布六名被绑架青年传教士返回家中",
+          "summary": "奥凯伊拉传统领袖称六名青年已重获自由并与家人团聚；尚未找到警方对此事的具体确认。",
+          "body": [
+            "尼日利亚奥孙州奥凯伊拉传来令人欣慰的消息。2026年12月27日，当地传统领袖阿德多昆·阿博拉林宣布，六名被绑架的青年传教士已经重获自由。尼日利亚媒体报道，他们已与家人团聚。",
+            "阿博拉林表示，他直接与青年们的亲属进行了交谈。《PUNCH》报道，母亲们确认了他们的归来；《Daily Post》则报道了一位母亲接受奥索博Rave FM电台采访时的讲述。这些报道对获释的说法一致，但具体情况尚未得到独立查证。",
+            "这位社区领袖称，这些青年是致力于服务上帝和社会的大学毕业生。他回顾自己曾呼吁有关部门及公众提供帮助。获得消息后，他向上帝表达感恩，并呼吁社区继续祷告。",
+            "在此之前，奥孙州政府曾发表声明，承诺支持当地包括奥凯伊拉在内受到绑架事件影响的家庭。该声明表明官方关注社区安全，但并未确认这六名传教士已经获释。《Daily Post》指出，其报道发布时警方尚未确认他们的归来。",
+            "这则消息值得怀抱希望，也应认真对待事实。现有信息无法证实这次绑架的动机与宗教有关，也无法确定是否支付赎金或是否有人被捕。受影响家庭的恢复、社区安全及信仰实践者的保护仍需关注。"
+          ],
+          "editorial": "他们据报平安归来，是值得感恩的消息，同时也不能忘记仍在受苦的人。希伯来书13:3提醒我们记念被囚禁和受苦的人。教会可以通过祷告、关怀和负责任的支持帮助传教士及家庭，维护所有人的安全与尊严。"
+        },
+        "ja-JP": {
+          "title": "ナイジェリア：伝統的指導者が誘拐された若い宣教師6人の帰還を発表",
+          "summary": "オケイラの伝統的首長は宣教師たちが自由を取り戻し家族のもとへ戻ったと発表した。警察による個別の確認は見つかっていない。",
+          "body": [
+            "ナイジェリアのオスン州オケイラに希望をもたらす知らせが届いた。2026年12月27日、伝統的首長のオバ・アデドクン・アボラリンは、誘拐されていた若い宣教師6人が自由を取り戻したと発表した。ナイジェリアの報道機関は、家族のもとに戻ったと伝えた。",
+            "アボラリンは若者たちの家族と直接話したと説明した。PUNCHは母親たちが帰還を確認したと報じ、Daily Postはオソグボのラジオ局Rave FMに語った母親の証言を紹介した。解放については報道が一致しているが、具体的な経緯は独立して確認されていない。",
+            "この指導者は、若者たちを神と社会に仕える志を持つ大学卒業者と説明した。また、当局や市民に支援を呼びかけてきたことを振り返り、知らせを受けて神に感謝し、引き続き祈るよう促した。",
+            "発表に先立ってオスン州政府は、オケイラを含む地域で誘拐の影響を受けた家族を支援する声明を発表していた。これは地域の治安に対する当局の懸念を示すものだが、6人の解放自体を確認したものではない。Daily Postによれば、記事掲載時点で警察による確認はなかった。",
+            "希望を抱きつつも、事実には慎重である必要がある。入手できた情報からは、誘拐の動機が宗教的なものだったか、身代金が支払われたか、逮捕があったかは確認できない。家族の回復や、地域社会と信仰を実践する人々の安全への支援が引き続き重要だ。"
+          ],
+          "editorial": "彼らが帰還したとの知らせは感謝の理由となるが、今も苦しんでいる人々を忘れてはならない。ヘブライ人への手紙13章3節は、拘束されている人や苦しめられている人を覚えるよう促す。教会は宣教師と家族に対する祈りと寄り添い、責任ある支援を結び付け、すべての人の安全と尊厳を守ることができる。"
+        }
+      },
+      "sources": [
+        {
+          "name": "Daily Post Nigeria",
+          "url": "https://dailypost.ng/2026/12/27/osun-monarch-confirm-release-of-six-missionaries-from-kidnappers/"
+        },
+        {
+          "name": "Tribune Online",
+          "url": "https://tribuneonlineng.com/just-in-six-missionaries-abducted-in-oke-ila-escape-kidnappers-den/amp/"
+        },
+        {
+          "name": "Osun State Government",
+          "url": "https://www.osunstate.gov.ng/2026/12/kidnap-victims-osun-govt-assures-victims-families-of-support/"
+        },
+        {
+          "name": "Osun Defender",
+          "url": "https://osundefender.com/six-missionaries-kidnapped-in-oke-ila-escape-amid-confusion-among-captors/"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-01-ng-osun-missionaries-return.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      }
+    },
     {
       "id": "2027-01-01-us-california-new-year-storm",
       "published_at": "2027-01-01",
@@ -3863,123 +3993,6 @@
         }
       ],
       "published_at_datetime": "2026-12-28T21:26:45Z"
-    },
-    {
-      "id": "2026-12-27-boggs-kendrell-hip-hop",
-      "published_at": "2026-12-27",
-      "country": "US",
-      "category": "music",
-      "source": "Jesus Freak Hideout / DistroKid HyperFollow",
-      "url": "https://www.jesusfreakhideout.com/news/2026/12/27.JasonBoggsXKENDRELLReleaseCleanChristianHipHopSingleStripMeDownUnashamedOnDecember302026.asp",
-      "sources": [
-        {
-          "name": "Jesus Freak Hideout — artist announcement",
-          "url": "https://www.jesusfreakhideout.com/news/2026/12/27.JasonBoggsXKENDRELLReleaseCleanChristianHipHopSingleStripMeDownUnashamedOnDecember302026.asp"
-        },
-        {
-          "name": "DistroKid HyperFollow — official presave",
-          "url": "https://distrokid.com/hyperfollow/jasonboggsxkendrell/strip-me-down/"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Jason Boggs and KENDRELL announce new Christian hip-hop single",
-          "summary": "The brothers plan to release Strip Me Down (Unashamed) on December 30; the track is currently available for presave.",
-          "body": [
-            "Independent Christian hip-hop artists Jason Boggs and KENDRELL announced a collaboration titled Strip Me Down (Unashamed). In a December 27 announcement provided by the artists to Jesus Freak Hideout, they give December 30, 2026, as the planned release date.",
-            "The brothers work under Jesus Muzik Productions and Why Not Jesus Music Group respectively. Their announcement describes an assertive rap arrangement with a strong rhythmic foundation and a concept inspired by the Gospel accounts of Jesus' temptation in the wilderness.",
-            "The biblical theme centers on remaining faithful under pressure and refusing compromises. The artists frame the song as a personal testimony rather than a claim about another person's faith. We have not heard the complete released recording and are not evaluating its performance or lyrics.",
-            "The official HyperFollow page operated through DistroKid lists the track as forthcoming with a Spotify presave. It currently uses the shorter title Strip Me Down. This corroborates the existence of the planned release, but does not independently confirm availability everywhere or the final metadata.",
-            "The announcement names December 30, so we are marking the song as announced, not released. Streaming links and final credits should be checked once distribution is complete."
-          ],
-          "editorial": "Christian rap can make room for honest testimony without treating past mistakes as spectacle. We welcome original work that combines thoughtful biblical reflection with the creative vocabulary of hip-hop."
-        },
-        "pt-BR": {
-          "title": "Jason Boggs e KENDRELL anunciam novo single de rap cristão",
-          "summary": "Os irmãos planejam lançar Strip Me Down (Unashamed) em 30 de dezembro; o pré-save está disponível.",
-          "body": [
-            "Os artistas independentes de hip-hop cristão Jason Boggs e KENDRELL anunciaram a colaboração Strip Me Down (Unashamed). Em comunicado encaminhado ao Jesus Freak Hideout e publicado em 27 de dezembro, os músicos indicaram 30 de dezembro de 2026 como data prevista para o lançamento.",
-            "Os irmãos atuam, respectivamente, pela Jesus Muzik Productions e Why Not Jesus Music Group. Segundo a apresentação dos artistas, a proposta reúne uma base rítmica intensa e uma interpretação de rap inspirada nos relatos dos Evangelhos sobre a tentação de Jesus no deserto.",
-            "A temática bíblica gira em torno da fidelidade sob pressão e da recusa de compromissos que contrariem a fé. Os músicos apresentam a obra como testemunho pessoal. Ainda não avaliamos a gravação completa publicada nem suas letras, portanto não fazemos uma crítica musical definitiva.",
-            "A página oficial de pré-save no HyperFollow, da DistroKid, indica que a música ainda está por chegar e usa o título abreviado Strip Me Down. Isso confirma a preparação do lançamento, mas não comprova disponibilidade em todas as plataformas nem os metadados finais.",
-            "Como a data anunciada é 30 de dezembro, registramos a faixa como programada, e não lançada. Links definitivos e créditos deverão ser conferidos quando a distribuição for concluída."
-          ],
-          "editorial": "O rap cristão pode abrir espaço a testemunhos honestos sem transformar erros do passado em espetáculo. Celebramos trabalhos originais que unem reflexão bíblica cuidadosa à linguagem criativa do hip-hop."
-        },
-        "es-ES": {
-          "title": "Jason Boggs y KENDRELL anuncian nuevo sencillo de rap cristiano",
-          "summary": "Los hermanos prevén publicar Strip Me Down (Unashamed) el 30 de diciembre; ya existe un pre-save.",
-          "body": [
-            "Los artistas independientes Jason Boggs y KENDRELL anunciaron su colaboración Strip Me Down (Unashamed). En un comunicado divulgado por Jesus Freak Hideout el 27 de diciembre fijaron el estreno para el 30 de diciembre de 2026.",
-            "Los hermanos trabajan con Jesus Muzik Productions y Why Not Jesus Music Group. Describen una propuesta de rap de ritmo intenso inspirada en los relatos evangélicos de la tentación de Jesús en el desierto.",
-            "El tema gira en torno a la fidelidad ante las presiones y al rechazo de compromisos contrarios a la fe. Los artistas lo presentan como testimonio personal; aún no hemos evaluado la grabación completa ni sus letras.",
-            "La página de HyperFollow de DistroKid anuncia la canción como próxima y permite guardarla anticipadamente en Spotify. Utiliza el título abreviado Strip Me Down; aún no confirma los metadatos definitivos ni la disponibilidad general.",
-            "Por ello, registramos el lanzamiento como anunciado, no publicado. Será necesario comprobar enlaces y créditos una vez completada la distribución."
-          ],
-          "editorial": "El rap cristiano puede ofrecer testimonios honestos sin convertir los errores del pasado en espectáculo. Valoramos la creatividad original unida a una reflexión bíblica cuidadosa."
-        },
-        "fr-FR": {
-          "title": "Jason Boggs et KENDRELL annoncent un nouveau single de rap chrétien",
-          "summary": "Les deux frères prévoient Strip Me Down (Unashamed) pour le 30 décembre ; le pré-enregistrement est disponible.",
-          "body": [
-            "Les artistes indépendants Jason Boggs et KENDRELL annoncent leur collaboration Strip Me Down (Unashamed). Leur communiqué, publié le 27 décembre par Jesus Freak Hideout, fixe la sortie au 30 décembre 2026.",
-            "Ils travaillent respectivement avec Jesus Muzik Productions et Why Not Jesus Music Group. Ils décrivent un rap énergique inspiré des récits évangéliques de la tentation de Jésus au désert.",
-            "Le thème biblique porte sur la fidélité dans l’épreuve et le refus du compromis. Les artistes le présentent comme un témoignage personnel ; l’enregistrement complet et ses paroles n’ont pas encore été évalués.",
-            "La page HyperFollow de DistroKid annonce une parution prochaine et permet le pré-enregistrement Spotify. Elle emploie le titre raccourci Strip Me Down, sans confirmer la disponibilité générale ni les métadonnées finales.",
-            "La sortie reste donc annoncée, non publiée. Les liens et crédits seront à vérifier après distribution."
-          ],
-          "editorial": "Le rap chrétien laisse place au témoignage honnête sans transformer les erreurs passées en spectacle. Nous saluons la créativité originale et la réflexion biblique attentives."
-        },
-        "de-DE": {
-          "title": "Jason Boggs und KENDRELL kündigen christliche Rap-Single an",
-          "summary": "Strip Me Down (Unashamed) soll am 30. Dezember erscheinen; ein Presave ist verfügbar.",
-          "body": [
-            "Die unabhängigen Künstler Jason Boggs und KENDRELL kündigten ihre Zusammenarbeit Strip Me Down (Unashamed) an. Ihre am 27. Dezember bei Jesus Freak Hideout veröffentlichte Mitteilung nennt den 30. Dezember 2026 als Veröffentlichungstermin.",
-            "Die Brüder arbeiten bei Jesus Muzik Productions beziehungsweise Why Not Jesus Music Group. Sie beschreiben energiegeladenen Rap, inspiriert von den Evangelien über Jesu Versuchung in der Wüste.",
-            "Das Thema ist Treue unter Druck und die Ablehnung von Kompromissen gegen den Glauben. Die Künstler verstehen den Song als persönliches Zeugnis; die vollständige Aufnahme und ihre Texte wurden noch nicht beurteilt.",
-            "Die DistroKid-HyperFollow-Seite meldet den Titel als bevorstehend und bietet einen Spotify-Presave. Der verkürzte Titel Strip Me Down bestätigt das Projekt, aber nicht die endgültigen Angaben oder Verfügbarkeit.",
-            "Die Single ist deshalb als angekündigt, nicht veröffentlicht eingetragen. Links und Credits sind nach der Veröffentlichung zu prüfen."
-          ],
-          "editorial": "Christlicher Rap kann ehrliche Zeugnisse vermitteln, ohne vergangene Fehler zur Schau zu stellen. Originalität und sorgfältige biblische Reflexion sind wertvoll."
-        },
-        "it-IT": {
-          "title": "Jason Boggs e KENDRELL annunciano un nuovo singolo rap cristiano",
-          "summary": "Strip Me Down (Unashamed) è previsto per il 30 dicembre; è disponibile il pre-save.",
-          "body": [
-            "Gli artisti indipendenti Jason Boggs e KENDRELL hanno annunciato Strip Me Down (Unashamed). Il comunicato pubblicato il 27 dicembre su Jesus Freak Hideout indica il 30 dicembre 2026 per l’uscita.",
-            "I fratelli operano rispettivamente con Jesus Muzik Productions e Why Not Jesus Music Group. Descrivono un rap energico ispirato agli episodi evangelici della tentazione di Gesù nel deserto.",
-            "Il tema biblico riguarda la fedeltà nella prova e il rifiuto dei compromessi contro la fede. Gli artisti lo presentano come testimonianza personale; non abbiamo ancora valutato la registrazione completa né il testo.",
-            "La pagina HyperFollow di DistroKid presenta il brano come in arrivo e consente il pre-save su Spotify. Usa il titolo abbreviato Strip Me Down senza confermare disponibilità generale o metadati finali.",
-            "Il singolo è quindi annunciato, non ancora pubblicato. Link e crediti andranno verificati dopo la distribuzione."
-          ],
-          "editorial": "Il rap cristiano può dare spazio a testimonianze sincere senza spettacolarizzare gli errori del passato. Apprezziamo originalità e riflessione biblica attenta."
-        },
-        "zh-CN": {
-          "title": "Jason Boggs 与 KENDRELL 公布基督教说唱新单曲",
-          "summary": "兄弟二人计划于12月30日发行 Strip Me Down (Unashamed)，目前可以预存。",
-          "body": [
-            "独立福音说唱音乐人 Jason Boggs 与 KENDRELL 公布合作单曲 Strip Me Down (Unashamed)。Jesus Freak Hideout 12月27日刊载的艺人公告将发行日期定在2026年12月30日。",
-            "两兄弟分别通过 Jesus Muzik Productions 与 Why Not Jesus Music Group 从事音乐创作。他们介绍，这首歌的说唱节奏强劲，灵感来自福音书中耶稣在旷野受试探的记载。",
-            "主题围绕压力下仍忠于信仰、拒绝违背信念的妥协。艺人将其定位为个人见证；完整录音及歌词目前尚未评鉴。",
-            "DistroKid 的 HyperFollow 页面将作品标为即将推出，并提供 Spotify 预存。页面使用简短歌名 Strip Me Down，无法据此确认所有平台已上架或最终版本信息。",
-            "因此歌曲目前状态为已宣布、未发行。待发行后应核实正式链接与创作名单。"
-          ],
-          "editorial": "基督教说唱可以诚实呈现生命见证，而非将过去的错误变成噱头。我们珍视原创音乐与审慎的圣经反思。"
-        },
-        "ja-JP": {
-          "title": "Jason BoggsとKENDRELLがクリスチャンラップの新曲を発表",
-          "summary": "Strip Me Down (Unashamed)は12月30日発売予定で、事前保存が可能。",
-          "body": [
-            "独立系クリスチャンヒップホップのJason BoggsとKENDRELLは共同曲Strip Me Down (Unashamed)を発表した。12月27日にJesus Freak Hideoutに掲載されたアーティストの告知では、2026年12月30日を配信予定日としている。",
-            "兄弟はそれぞれJesus Muzik ProductionsとWhy Not Jesus Music Groupで活動する。彼らによれば、力強いラップの楽曲で、荒野で誘惑を受けたイエスについての福音書の記述に着想を得た。",
-            "主題は圧力の中での信仰の誠実さと、信念に反する妥協を拒むことだ。個人的な証しとして紹介されているが、完成音源や歌詞の評価はまだ行っていない。",
-            "DistroKidのHyperFollowではStrip Me Downの短い曲名で近日配信となっており、Spotifyの事前保存がある。全配信先や最終メタデータを確認できたわけではない。",
-            "発売前のため発表済みとして記録する。実際の配信後にリンクやクレジットを確認する必要がある。"
-          ],
-          "editorial": "クリスチャンラップは過去の失敗を見世物にせず、誠実な証しを表現できる。オリジナルな創作と丁寧な聖書の省察を大切にしたい。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T11:24:10Z"
     }
   ]
 }
