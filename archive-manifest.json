@@ -408,6 +408,20 @@
       "sha256": "0bf6239980abb63908183698002718f6b3c9ce7243920f86a288d1a351b83673"
     },
     {
+      "id": "2027-01-01-ni-new-year-vigil",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "14f09ba78c361b88712c5ed876a742193bd4fc78145943e61ae3f5237e70e5dd"
+    },
+    {
       "id": "2027-01-01-us-adell-church-solidarity",
       "locales": [
         "de-DE",
