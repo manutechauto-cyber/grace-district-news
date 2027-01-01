@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T21:21:51.954Z",
+  "updated_at": "2027-01-01T11:24:47.206Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -519,6 +519,60 @@
       }
     },
     {
+      "id": "wofbec-lagos-2027",
+      "country": "NG",
+      "city": "Lagos",
+      "venue": "The Covenant Place, Iganmu",
+      "start_date": "2027-01-02",
+      "start_time": null,
+      "end_date": "2027-01-10",
+      "end_time": null,
+      "timezone": "Africa/Lagos",
+      "category": "conference",
+      "source": {
+        "name": "WOFBEC",
+        "url": "https://wofbec.org/index.html"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2026-12-29T11:23:34.884Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nine days of Bible teaching, worship and prayer."
+        },
+        "pt-BR": {
+          "title": "WOFBEC 2027",
+          "summary": "World Faith Believers’ Convention: nove dias de ensino bíblico, louvor e oração."
+        },
+        "es-ES": {
+          "title": "WOFBEC 2027",
+          "summary": "Convención cristiana de nueve días con enseñanza bíblica, adoración y oración."
+        },
+        "fr-FR": {
+          "title": "WOFBEC 2027",
+          "summary": "Convention chrétienne de neuf jours d’enseignement biblique, de louange et de prière."
+        },
+        "de-DE": {
+          "title": "WOFBEC 2027",
+          "summary": "Neuntägige christliche Konferenz mit Bibellehre, Lobpreis und Gebet."
+        },
+        "it-IT": {
+          "title": "WOFBEC 2027",
+          "summary": "Nove giorni di insegnamento biblico, adorazione e preghiera."
+        },
+        "zh-CN": {
+          "title": "WOFBEC 2027",
+          "summary": "为期九天的基督教大会，包括圣经教导、敬拜与祷告。"
+        },
+        "ja-JP": {
+          "title": "WOFBEC 2027",
+          "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
+        }
+      }
+    },
+    {
       "id": "anot-2027-harare-day-2",
       "checked_at": "2026-12-29T21:18:20.365Z",
       "country": "ZW",
@@ -636,60 +690,6 @@
       },
       "checked_at": "2026-12-31T11:26:59.136Z",
       "status": "scheduled"
-    },
-    {
-      "id": "wofbec-lagos-2027",
-      "country": "NG",
-      "city": "Lagos",
-      "venue": "The Covenant Place, Iganmu",
-      "start_date": "2027-01-02",
-      "start_time": null,
-      "end_date": "2027-01-10",
-      "end_time": null,
-      "timezone": "Africa/Lagos",
-      "category": "conference",
-      "source": {
-        "name": "WOFBEC",
-        "url": "https://wofbec.org/index.html"
-      },
-      "artists": [],
-      "price_text": null,
-      "checked_at": "2026-12-29T11:23:34.884Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "WOFBEC 2027",
-          "summary": "World Faith Believers’ Convention: nine days of Bible teaching, worship and prayer."
-        },
-        "pt-BR": {
-          "title": "WOFBEC 2027",
-          "summary": "World Faith Believers’ Convention: nove dias de ensino bíblico, louvor e oração."
-        },
-        "es-ES": {
-          "title": "WOFBEC 2027",
-          "summary": "Convención cristiana de nueve días con enseñanza bíblica, adoración y oración."
-        },
-        "fr-FR": {
-          "title": "WOFBEC 2027",
-          "summary": "Convention chrétienne de neuf jours d’enseignement biblique, de louange et de prière."
-        },
-        "de-DE": {
-          "title": "WOFBEC 2027",
-          "summary": "Neuntägige christliche Konferenz mit Bibellehre, Lobpreis und Gebet."
-        },
-        "it-IT": {
-          "title": "WOFBEC 2027",
-          "summary": "Nove giorni di insegnamento biblico, adorazione e preghiera."
-        },
-        "zh-CN": {
-          "title": "WOFBEC 2027",
-          "summary": "为期九天的基督教大会，包括圣经教导、敬拜与祷告。"
-        },
-        "ja-JP": {
-          "title": "WOFBEC 2027",
-          "summary": "聖書の教え、賛美、祈りを行う9日間の大会。"
-        }
-      }
     },
     {
       "id": "dante-pride-come-as-you-are-2027",
@@ -1103,6 +1103,60 @@
       }
     },
     {
+      "id": "festival-of-praise-manchester-2027",
+      "country": "GB",
+      "city": "Manchester",
+      "venue": "AO Arena",
+      "start_date": "2027-01-21",
+      "start_time": null,
+      "end_date": "2027-01-21",
+      "end_time": null,
+      "timezone": "Europe/London",
+      "category": "worship",
+      "source": {
+        "name": "Festival of Praise Manchester",
+        "url": "https://www.festivalofpraisemanchester.org/"
+      },
+      "price_text": "Free admission; GBP 2.49 administrative fee per entry ticket",
+      "ticket_url": "https://nyfopman16.eventbrite.co.uk",
+      "checked_at": "2026-12-30T11:25:24.121Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "An annual evening of praise, worship and prayer. Doors open at 17:00; an entry ticket is required."
+        },
+        "pt-BR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encontro anual de louvor, adoração e oração. Portas abrem às 17h; ingresso obrigatório."
+        },
+        "es-ES": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Encuentro anual de alabanza, adoración y oración. Puertas a las 17:00; entrada obligatoria."
+        },
+        "fr-FR": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Soirée annuelle de louange, d’adoration et de prière. Ouverture à 17 h ; billet obligatoire."
+        },
+        "de-DE": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Jährlicher Abend für Lobpreis, Anbetung und Gebet. Einlass ab 17 Uhr; Eintrittskarte erforderlich."
+        },
+        "it-IT": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "Serata annuale di lode, adorazione e preghiera. Porte alle 17; biglietto obbligatorio."
+        },
+        "zh-CN": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "年度赞美、敬拜与祷告活动，17时开门，须持入场券。"
+        },
+        "ja-JP": {
+          "title": "Festival of Praise Manchester 2027",
+          "summary": "毎年開催される賛美・礼拝・祈りの集い。17時開場、入場券が必要。"
+        }
+      }
+    },
+    {
       "id": "inhabit-singapore-2027",
       "country": "SG",
       "city": "Singapore",
@@ -1155,60 +1209,6 @@
         "ja-JP": {
           "title": "inHabit Singapore 2027",
           "summary": "Every Nation Singapore主催の3日間の賛美と実践的な奉仕研修。"
-        }
-      }
-    },
-    {
-      "id": "festival-of-praise-manchester-2027",
-      "country": "GB",
-      "city": "Manchester",
-      "venue": "AO Arena",
-      "start_date": "2027-01-21",
-      "start_time": null,
-      "end_date": "2027-01-21",
-      "end_time": null,
-      "timezone": "Europe/London",
-      "category": "worship",
-      "source": {
-        "name": "Festival of Praise Manchester",
-        "url": "https://www.festivalofpraisemanchester.org/"
-      },
-      "price_text": "Free admission; GBP 2.49 administrative fee per entry ticket",
-      "ticket_url": "https://nyfopman16.eventbrite.co.uk",
-      "checked_at": "2026-12-30T11:25:24.121Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "An annual evening of praise, worship and prayer. Doors open at 17:00; an entry ticket is required."
-        },
-        "pt-BR": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Encontro anual de louvor, adoração e oração. Portas abrem às 17h; ingresso obrigatório."
-        },
-        "es-ES": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Encuentro anual de alabanza, adoración y oración. Puertas a las 17:00; entrada obligatoria."
-        },
-        "fr-FR": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Soirée annuelle de louange, d’adoration et de prière. Ouverture à 17 h ; billet obligatoire."
-        },
-        "de-DE": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Jährlicher Abend für Lobpreis, Anbetung und Gebet. Einlass ab 17 Uhr; Eintrittskarte erforderlich."
-        },
-        "it-IT": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "Serata annuale di lode, adorazione e preghiera. Porte alle 17; biglietto obbligatorio."
-        },
-        "zh-CN": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "年度赞美、敬拜与祷告活动，17时开门，须持入场券。"
-        },
-        "ja-JP": {
-          "title": "Festival of Praise Manchester 2027",
-          "summary": "毎年開催される賛美・礼拝・祈りの集い。17時開場、入場券が必要。"
         }
       }
     },
@@ -1384,6 +1384,63 @@
         "ja-JP": {
           "title": "The Passion to Praise & Worship",
           "summary": "ヘイズで開催されるキリスト教の賛美・礼拝ライブ。"
+        }
+      }
+    },
+    {
+      "id": "esperanza-santiago-2027",
+      "country": "CL",
+      "city": "Las Condes, Santiago",
+      "venue": "Claro Arena",
+      "start_date": "2027-01-23",
+      "start_time": "18:00",
+      "end_date": "2027-01-24",
+      "timezone": "America/Santiago",
+      "category": "festival",
+      "source": {
+        "name": "Billy Graham Evangelistic Association — official event",
+        "url": "https://billygraham.org/es/events/esperanza-santiago"
+      },
+      "artists": [
+        "Alex Zurdo",
+        "Charity Gayle",
+        "Jahaziel Band",
+        "Franklin Graham"
+      ],
+      "checked_at": "2027-01-01T11:24:47.206Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Free Christian music and evangelistic gathering on January 23 and 24, starting at 6 p.m. local time each day."
+        },
+        "pt-BR": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Encontro evangelístico com música cristã e entrada gratuita nos dias 23 e 24 de janeiro, às 18h locais em ambas as datas."
+        },
+        "es-ES": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Concierto cristiano y encuentro evangelístico gratuito los días 23 y 24 de enero, a las 18:00 locales ambos días."
+        },
+        "fr-FR": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Concert chrétien et rassemblement d’évangélisation gratuits les 23 et 24 janvier, à 18 h locales chaque jour."
+        },
+        "de-DE": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Kostenloses christliches Konzert und Evangelisationsveranstaltung am 23. und 24. Januar, jeweils um 18 Uhr Ortszeit."
+        },
+        "it-IT": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "Concerto cristiano e incontro evangelistico gratuito il 23 e 24 gennaio, alle 18 locali in entrambe le giornate."
+        },
+        "zh-CN": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "1月23日和24日举行免费基督教音乐及福音聚会，每天当地时间18时开始。"
+        },
+        "ja-JP": {
+          "title": "Esperanza Santiago 2027",
+          "summary": "1月23日と24日に開催される無料のクリスチャン音楽・伝道集会。両日とも現地時間18時開始。"
         }
       }
     },
@@ -1616,6 +1673,63 @@
       }
     },
     {
+      "id": "meyer-emilse-marinilla-2027",
+      "country": "CO",
+      "city": "Marinilla, Antioquia",
+      "venue": "Teatro Valerio Antonio Jiménez",
+      "start_date": "2027-03-21",
+      "start_time": "17:00",
+      "end_date": "2027-03-21",
+      "end_time": null,
+      "timezone": "America/Bogota",
+      "category": "concert",
+      "source": {
+        "name": "Meyer Producciones — artist event listing on Bandsintown",
+        "url": "https://www.bandsintown.com/es/e/109326624-meyer-producciones-at-teatro-valerio-antonio-jimenez"
+      },
+      "artists": [
+        "Meyer Jelc",
+        "Emilse de Jelc"
+      ],
+      "price_text": "COP 30,000",
+      "checked_at": "2026-12-31T21:21:51.954Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "A family-oriented Christian music concert announced by the artists in Marinilla."
+        },
+        "pt-BR": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concerto de música cristã para toda a família, anunciado pelo duo em Marinilla."
+        },
+        "es-ES": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concierto de música cristiana para toda la familia anunciado por el dúo en Marinilla."
+        },
+        "fr-FR": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concert de musique chrétienne en famille annoncé par le duo à Marinilla."
+        },
+        "de-DE": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Vom Duo angekündigtes christliches Familienkonzert in Marinilla."
+        },
+        "it-IT": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "Concerto di musica cristiana per tutta la famiglia annunciato dal duo a Marinilla."
+        },
+        "zh-CN": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "二人组宣布在马里尼利亚举行面向家庭的基督教音乐会。"
+        },
+        "ja-JP": {
+          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
+          "summary": "デュオがマリニージャで家族向けのキリスト教音楽コンサートを発表。"
+        }
+      }
+    },
+    {
       "id": "som-do-ceu-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
       "country": "BR",
@@ -1731,66 +1845,107 @@
           "summary": "フィリピンの出演者によるMall of Asia Arenaでの賛美フェス。"
         }
       }
-    },
-    {
-      "id": "meyer-emilse-marinilla-2027",
-      "country": "CO",
-      "city": "Marinilla, Antioquia",
-      "venue": "Teatro Valerio Antonio Jiménez",
-      "start_date": "2027-03-21",
-      "start_time": "17:00",
-      "end_date": "2027-03-21",
-      "end_time": null,
-      "timezone": "America/Bogota",
-      "category": "concert",
-      "source": {
-        "name": "Meyer Producciones — artist event listing on Bandsintown",
-        "url": "https://www.bandsintown.com/es/e/109326624-meyer-producciones-at-teatro-valerio-antonio-jimenez"
-      },
-      "artists": [
-        "Meyer Jelc",
-        "Emilse de Jelc"
-      ],
-      "price_text": "COP 30,000",
-      "checked_at": "2026-12-31T21:21:51.954Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "A family-oriented Christian music concert announced by the artists in Marinilla."
-        },
-        "pt-BR": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "Concerto de música cristã para toda a família, anunciado pelo duo em Marinilla."
-        },
-        "es-ES": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "Concierto de música cristiana para toda la familia anunciado por el dúo en Marinilla."
-        },
-        "fr-FR": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "Concert de musique chrétienne en famille annoncé par le duo à Marinilla."
-        },
-        "de-DE": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "Vom Duo angekündigtes christliches Familienkonzert in Marinilla."
-        },
-        "it-IT": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "Concerto di musica cristiana per tutta la famiglia annunciato dal duo a Marinilla."
-        },
-        "zh-CN": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "二人组宣布在马里尼利亚举行面向家庭的基督教音乐会。"
-        },
-        "ja-JP": {
-          "title": "Ahí estás tú · Meyer y Emilse de Jelc",
-          "summary": "デュオがマリニージャで家族向けのキリスト教音楽コンサートを発表。"
-        }
-      }
     }
   ],
   "releases": [
+    {
+      "id": "eddiem-on-time-2027",
+      "country": "US",
+      "artists": [
+        "eddieM"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Rapzilla Artist roster — release announcement",
+        "url": "https://rapzilla.com/2027-01-2027-01-first-releases-of-2027-dex-eddiem-no-vain-glory/"
+      },
+      "status": "released",
+      "checked_at": "2027-01-01T11:24:47.206Z",
+      "locales": {
+        "en-US": {
+          "title": "On Time",
+          "summary": "Soul-influenced Christian R&B single on trusting God's timing, announced for New Year's Day by the artist roster."
+        },
+        "pt-BR": {
+          "title": "On Time",
+          "summary": "Single cristão de R&B com influência soul, sobre confiar no tempo de Deus, anunciado para o Ano-Novo pela plataforma do artista."
+        },
+        "es-ES": {
+          "title": "On Time",
+          "summary": "Sencillo de R&B cristiano con influencia soul sobre confiar en los tiempos de Dios, anunciado para Año Nuevo."
+        },
+        "fr-FR": {
+          "title": "On Time",
+          "summary": "Single R&B chrétien aux influences soul sur la confiance dans le temps de Dieu, annoncé pour le jour de l’An."
+        },
+        "de-DE": {
+          "title": "On Time",
+          "summary": "Christliche R&B-Single mit Soul-Einflüssen über Vertrauen in Gottes Zeitplan, für Neujahr angekündigt."
+        },
+        "it-IT": {
+          "title": "On Time",
+          "summary": "Singolo R&B cristiano con influenze soul sulla fiducia nei tempi di Dio, annunciato per Capodanno."
+        },
+        "zh-CN": {
+          "title": "On Time",
+          "summary": "受灵魂乐影响的基督教R&B单曲，主题是信靠上帝的时间安排，于元旦推出。"
+        },
+        "ja-JP": {
+          "title": "On Time",
+          "summary": "神の時を信頼することをテーマにしたソウル風クリスチャンR&Bシングル。元日のリリースとして発表。"
+        }
+      }
+    },
+    {
+      "id": "dex-goodbye-2027",
+      "country": "US",
+      "artists": [
+        "Dex the nerd who loves Jesus"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Rapzilla Artist roster — release announcement",
+        "url": "https://rapzilla.com/2027-01-2027-01-first-releases-of-2027-dex-eddiem-no-vain-glory/"
+      },
+      "status": "released",
+      "checked_at": "2027-01-01T11:24:47.206Z",
+      "locales": {
+        "en-US": {
+          "title": "GOODBYE",
+          "summary": "Christian rap single produced by PRAISE, inspired by Philippians 3:13 and the theme of moving beyond the past."
+        },
+        "pt-BR": {
+          "title": "GOODBYE",
+          "summary": "Single de rap cristão produzido por PRAISE, inspirado em Filipenses 3:13 e no tema de deixar o passado para trás."
+        },
+        "es-ES": {
+          "title": "GOODBYE",
+          "summary": "Sencillo de rap cristiano producido por PRAISE, inspirado en Filipenses 3:13 y en dejar atrás el pasado."
+        },
+        "fr-FR": {
+          "title": "GOODBYE",
+          "summary": "Single de rap chrétien produit par PRAISE, inspiré de Philippiens 3:13 et du dépassement du passé."
+        },
+        "de-DE": {
+          "title": "GOODBYE",
+          "summary": "Christliche Rap-Single, produziert von PRAISE, inspiriert von Philipper 3,13 und dem Abschied von der Vergangenheit."
+        },
+        "it-IT": {
+          "title": "GOODBYE",
+          "summary": "Singolo rap cristiano prodotto da PRAISE, ispirato a Filippesi 3:13 e al lasciarsi alle spalle il passato."
+        },
+        "zh-CN": {
+          "title": "GOODBYE",
+          "summary": "由PRAISE制作的基督教说唱单曲，灵感来自《腓立比书》3:13，主题是告别过去。"
+        },
+        "ja-JP": {
+          "title": "GOODBYE",
+          "summary": "PRAISEが制作したクリスチャンラップのシングル。フィリピの信徒への手紙3章13節を着想源に過去を乗り越えることを描く。"
+        }
+      }
+    },
     {
       "id": "kenya-arise-shine-2027",
       "checked_at": "2026-12-28T22:25:36.547Z",
