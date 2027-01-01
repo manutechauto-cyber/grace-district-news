@@ -408,6 +408,20 @@
       "sha256": "0bf6239980abb63908183698002718f6b3c9ce7243920f86a288d1a351b83673"
     },
     {
+      "id": "2027-01-01-ir-renewed-conflict-civilian-protection",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "bcf0e97c424db0652c479e2b75dde4ffc27bcea007fefa6e8bd9186d67e079e1"
+    },
+    {
       "id": "2027-01-01-ng-osun-missionaries-return",
       "locales": [
         "de-DE",

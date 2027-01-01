@@ -1,7 +1,157 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T21:20:29.080Z",
+  "updated_at": "2027-01-01T23:49:18Z",
   "articles": [
+    {
+      "id": "2027-01-01-ir-renewed-conflict-civilian-protection",
+      "published_at": "2027-01-01",
+      "country": "IR",
+      "category": "humanitarian",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
+      "locales": {
+        "en-US": {
+          "title": "US announces renewed strikes on Iran; concern grows for civilians and Christian communities",
+          "summary": "The announcement renews fears of wider conflict. Reports from Reuters and AP, along with humanitarian and religious freedom sources, provide context for the risks civilians face.",
+          "body": [
+            "US President Donald Trump announced renewed military action against Iran in a statement reported by Reuters. The Israeli military separately confirmed participation in the operation. These accounts establish that hostilities have resumed, but do not establish the full impact on civilians. Independent verification of damage and humanitarian needs remains essential.",
+            "The announcement comes against a prolonged conflict between the United States, Israel and Iran. Associated Press reports that regional governments have expressed concern about renewed confrontation and its implications for neighbouring countries. Diplomatic initiatives and warnings have also been reported, but their prospects remain uncertain. Statements from participants should not be mistaken for independent assessments.",
+            "The implications for ordinary people extend beyond the confrontation itself. Essential services, families' livelihoods and access to medical care may be threatened by further escalation. The International Committee of the Red Cross has previously urged all parties in the region to protect civilians and civilian infrastructure and facilitate impartial humanitarian assistance. That appeal remains relevant as the situation develops.",
+            "For Iranian Christians there is an additional concern. Open Doors International documents existing restrictions on worship, particularly for people who convert to Christianity, and reports that tensions with Israel have intensified suspicion of converts. The US Commission on International Religious Freedom also described this pattern in its October 2026 country brief. These are documented pre-existing conditions, not evidence of new incidents linked to the latest announcement.",
+            "On the first day of 2027, Pope Leo XIV marked the World Day of Peace with a message emphasising human dignity and the responsibility of leaders to work for peace. His address concerned peace generally, not a confirmed response to the latest operation. The distinction matters: a renewed conflict is no reason to invent statements by churches or attribute a political position to all believers.",
+            "As further information becomes available, the central questions are whether civilians are protected, humanitarian access is maintained and credible diplomatic channels remain open. The available sources have not yet established a comprehensive account of civilian consequences from these renewed hostilities."
+          ],
+          "editorial": "GRACE DISTRICT reflection — Matthew 5:9 calls believers to be peacemakers. Pray for all civilians, for believers facing persecution and for leaders to pursue justice and restraint. Christian compassion must extend across national and religious boundaries, without treating any population as collectively responsible for the decisions of its government."
+        },
+        "pt-BR": {
+          "title": "EUA anunciam novos ataques ao Irã; cresce a preocupação com civis e cristãos",
+          "summary": "O anúncio renova o temor de uma escalada regional. Reuters e Associated Press confirmam o contexto da retomada das hostilidades, enquanto fontes humanitárias e religiosas ajudam a compreender os riscos para a população.",
+          "body": [
+            "O presidente dos Estados Unidos, Donald Trump, anunciou uma nova ação militar contra o Irã, conforme noticiado pela Reuters. As autoridades militares de Israel também confirmaram a participação na operação. Os relatos estabelecem a retomada das hostilidades, mas não esclarecem toda a dimensão dos impactos sobre a população. A verificação independente dos danos e das necessidades humanitárias continua indispensável.",
+            "O anúncio ocorre em meio ao prolongado conflito entre Estados Unidos, Israel e Irã. Segundo a Associated Press, governos da região expressam preocupação com uma nova escalada e seus efeitos sobre países vizinhos. Há também relatos de iniciativas diplomáticas e advertências, cujo desfecho permanece incerto. É necessário distinguir as declarações das partes envolvidas de avaliações independentes.",
+            "Para a população, os efeitos podem ultrapassar o confronto imediato. A intensificação do conflito pode ameaçar serviços essenciais, o sustento das famílias e o acesso à saúde. O Comitê Internacional da Cruz Vermelha já havia pedido às partes na região que protejam os civis e suas infraestruturas e permitam a assistência humanitária imparcial. Esse apelo continua pertinente diante da nova situação.",
+            "Para os cristãos iranianos, existe uma preocupação adicional. A organização Portas Abertas documenta restrições à liberdade de culto, especialmente entre pessoas que se converteram ao cristianismo, e relata o aumento da desconfiança em relação aos convertidos após conflitos com Israel. A Comissão dos Estados Unidos para a Liberdade Religiosa Internacional também descreveu esse contexto em relatório de outubro de 2026. São condições anteriores documentadas, não comprovação de novos casos decorrentes do anúncio recente.",
+            "No primeiro dia de 2027, o papa Leão XIV marcou o Dia Mundial da Paz com uma mensagem sobre a dignidade humana e a responsabilidade das lideranças na busca da paz. O pronunciamento tratou da paz de maneira geral, não sendo uma reação confirmada à nova operação. Essa distinção importa: não devemos inventar posicionamentos de igrejas nem atribuir uma posição política única a todos os cristãos.",
+            "À medida que surgirem novas informações, as questões centrais serão a proteção da população, a continuidade da assistência humanitária e a preservação de canais diplomáticos confiáveis. Até o fechamento desta matéria, as fontes disponíveis ainda não estabeleciam um relato abrangente das consequências da retomada das hostilidades para os civis."
+          ],
+          "editorial": "Reflexão GRACE DISTRICT — Mateus 5:9 nos chama a promover a paz. Oremos por todos os civis, pelos irmãos perseguidos e para que as lideranças busquem justiça e moderação. A compaixão cristã atravessa fronteiras e religiões, sem responsabilizar coletivamente uma população pelas decisões de seu governo."
+        },
+        "es-ES": {
+          "title": "EE. UU. anuncia nuevos ataques contra Irán; crece la preocupación por civiles y cristianos",
+          "summary": "El anuncio renueva el temor a una escalada regional. Reuters, Associated Press y fuentes humanitarias y religiosas aportan contexto sobre los riesgos para la población.",
+          "body": [
+            "El presidente estadounidense Donald Trump anunció una nueva acción militar contra Irán, según Reuters. Las autoridades militares israelíes confirmaron por separado su participación. Estos informes establecen la reanudación de las hostilidades, pero no su impacto total en la población civil. Sigue siendo imprescindible verificar de forma independiente los daños y las necesidades humanitarias.",
+            "El anuncio se produce en el contexto de un conflicto prolongado entre Estados Unidos, Israel e Irán. Associated Press señala que gobiernos de la región han expresado preocupación por una nueva escalada y sus consecuencias para países vecinos. También se han comunicado iniciativas diplomáticas y advertencias, cuyo resultado sigue siendo incierto. Las declaraciones de las partes no equivalen a evaluaciones independientes.",
+            "Para la población, los efectos pueden superar el propio enfrentamiento. Una escalada podría amenazar servicios esenciales, los medios de vida familiares y el acceso a la atención médica. El Comité Internacional de la Cruz Roja había instado a las partes de la región a proteger a los civiles y la infraestructura civil y permitir la asistencia humanitaria imparcial. Ese llamamiento sigue siendo pertinente.",
+            "Los cristianos iraníes afrontan una preocupación adicional. Puertas Abiertas documenta restricciones al culto, especialmente para quienes se convierten al cristianismo, y señala que las tensiones con Israel han intensificado la desconfianza hacia los conversos. La Comisión estadounidense para la Libertad Religiosa Internacional describió también este contexto en octubre de 2026. Son condiciones previas documentadas, no pruebas de nuevos incidentes relacionados con el anuncio.",
+            "El primer día de 2027, el papa León XIV conmemoró la Jornada Mundial de la Paz con un mensaje sobre la dignidad humana y la responsabilidad de los líderes de buscar la paz. Su intervención se refería a la paz en general y no constituye una respuesta confirmada a la nueva operación. No debemos inventar declaraciones de iglesias ni atribuir una posición política única a todos los creyentes.",
+            "Conforme haya más información, será esencial comprobar la protección de la población, la continuidad de la ayuda humanitaria y la existencia de canales diplomáticos creíbles. Las fuentes disponibles todavía no ofrecen un balance completo de las consecuencias de las nuevas hostilidades para los civiles."
+          ],
+          "editorial": "Reflexión GRACE DISTRICT — Mateo 5:9 nos invita a trabajar por la paz. Oremos por todos los civiles, los creyentes perseguidos y por líderes que busquen justicia y moderación. La compasión cristiana atraviesa fronteras y religiones, sin responsabilizar colectivamente a un pueblo por decisiones de su gobierno."
+        },
+        "fr-FR": {
+          "title": "Les États-Unis annoncent de nouvelles frappes contre l’Iran : inquiétude pour les civils et les chrétiens",
+          "summary": "L’annonce ravive la crainte d’une escalade régionale. Reuters, Associated Press et des sources humanitaires et religieuses éclairent les risques pour la population.",
+          "body": [
+            "Selon Reuters, le président américain Donald Trump a annoncé une nouvelle action militaire contre l’Iran. Les autorités militaires israéliennes ont séparément confirmé leur participation. Ces informations établissent la reprise des hostilités, mais pas l’ensemble de leurs conséquences pour les civils. Une vérification indépendante des dommages et des besoins humanitaires reste indispensable.",
+            "Cette annonce intervient dans le contexte d’un conflit prolongé entre les États-Unis, Israël et l’Iran. Associated Press fait état de préoccupations exprimées par des gouvernements de la région quant à une nouvelle escalade et à ses conséquences pour les pays voisins. Des initiatives diplomatiques et des avertissements ont aussi été rapportés, sans issue certaine. Les déclarations des parties ne sont pas des évaluations indépendantes.",
+            "La population peut subir des conséquences qui dépassent les affrontements eux-mêmes. Une aggravation du conflit pourrait menacer les services essentiels, les moyens de subsistance des familles et l’accès aux soins. Le Comité international de la Croix-Rouge avait déjà exhorté les parties à protéger les civils et les infrastructures civiles et à permettre une aide humanitaire impartiale. Cet appel demeure pertinent.",
+            "Les chrétiens iraniens ont une préoccupation supplémentaire. Portes Ouvertes documente des restrictions à la liberté de culte, particulièrement pour les convertis au christianisme, et décrit une suspicion accrue envers eux dans le contexte des tensions avec Israël. La Commission américaine pour la liberté religieuse internationale a également décrit ces difficultés en octobre 2026. Il s’agit de conditions antérieures documentées, et non de preuves de nouveaux incidents liés à l’annonce.",
+            "Le premier jour de 2027, le pape Léon XIV a marqué la Journée mondiale de la paix par un message sur la dignité humaine et la responsabilité des dirigeants dans la recherche de la paix. Son intervention portait sur la paix en général, et non sur une réaction confirmée à la nouvelle opération. Il convient de ne pas inventer des déclarations d’Églises ni d’attribuer une position politique unique à tous les croyants.",
+            "À mesure que de nouvelles informations seront disponibles, il faudra vérifier la protection des civils, la continuité de l’aide humanitaire et le maintien de voies diplomatiques crédibles. Les sources disponibles n’établissent pas encore un bilan complet des conséquences de ces hostilités pour la population."
+          ],
+          "editorial": "Réflexion GRACE DISTRICT — Matthieu 5:9 invite les croyants à être artisans de paix. Prions pour tous les civils, les chrétiens persécutés et les dirigeants afin qu’ils recherchent justice et retenue. La compassion chrétienne traverse les frontières nationales et religieuses sans rendre un peuple collectivement responsable des décisions de son gouvernement."
+        },
+        "de-DE": {
+          "title": "USA kündigen neue Angriffe auf Iran an: Sorge um Zivilbevölkerung und Christen wächst",
+          "summary": "Die Nachricht verstärkt die Sorge vor einer regionalen Eskalation. Reuters, Associated Press sowie humanitäre und religionsrechtliche Quellen ermöglichen eine Einordnung.",
+          "body": [
+            "US-Präsident Donald Trump hat laut Reuters eine erneute Militäraktion gegen Iran angekündigt. Das israelische Militär bestätigte seine Beteiligung separat. Damit ist die Wiederaufnahme der Feindseligkeiten belegt, nicht jedoch das vollständige Ausmaß der Auswirkungen auf die Zivilbevölkerung. Schäden und humanitärer Bedarf müssen unabhängig überprüft werden.",
+            "Die Ankündigung steht im Zusammenhang mit dem anhaltenden Konflikt zwischen den USA, Israel und Iran. Associated Press berichtet von Sorgen regionaler Regierungen vor einer Eskalation und Folgen für Nachbarstaaten. Auch diplomatische Initiativen und Warnungen wurden bekannt, deren Ausgang ungewiss ist. Erklärungen der Konfliktparteien sind von unabhängigen Bewertungen zu unterscheiden.",
+            "Die Auswirkungen für die Bevölkerung können über die Auseinandersetzungen hinausgehen. Eine Verschärfung könnte wesentliche Dienstleistungen, die Existenzgrundlagen von Familien und den Zugang zu medizinischer Versorgung gefährden. Das Internationale Komitee vom Roten Kreuz hatte die Parteien bereits zum Schutz von Zivilpersonen und ziviler Infrastruktur sowie zur Ermöglichung unparteiischer humanitärer Hilfe aufgefordert. Dieser Appell bleibt relevant.",
+            "Für iranische Christen besteht eine zusätzliche Sorge. Open Doors dokumentiert Einschränkungen der Religionsausübung, insbesondere für Menschen, die zum Christentum konvertiert sind, und berichtet von verstärktem Misstrauen gegen sie im Zusammenhang mit Spannungen mit Israel. Die US-Kommission für internationale Religionsfreiheit beschrieb diese Situation ebenfalls im Oktober 2026. Das sind dokumentierte bestehende Bedingungen, keine Belege für neue Vorfälle infolge der Ankündigung.",
+            "Am ersten Tag des Jahres 2027 würdigte Papst Leo XIV. den Weltfriedenstag mit einer Botschaft über Menschenwürde und die Verantwortung politischer Führung für den Frieden. Seine Ausführungen bezogen sich auf den Frieden allgemein und waren keine bestätigte Reaktion auf die neue Operation. Kirchen dürfen keine erfundenen Aussagen und Gläubigen keine einheitliche politische Haltung zugeschrieben werden.",
+            "Mit weiteren Informationen wird zu klären sein, ob Zivilpersonen geschützt werden, humanitäre Hilfe weiter möglich bleibt und glaubwürdige diplomatische Kanäle offenstehen. Die verfügbaren Quellen erlauben noch keine umfassende Bilanz der Folgen der erneuten Feindseligkeiten für die Zivilbevölkerung."
+          ],
+          "editorial": "GRACE DISTRICT-Reflexion — Matthäus 5,9 ruft Gläubige dazu auf, Frieden zu stiften. Beten wir für alle Zivilpersonen, verfolgte Glaubensgeschwister und dafür, dass Verantwortliche Gerechtigkeit und Zurückhaltung suchen. Christliches Mitgefühl überschreitet nationale und religiöse Grenzen, ohne ein Volk für Entscheidungen seiner Regierung kollektiv verantwortlich zu machen."
+        },
+        "it-IT": {
+          "title": "Gli Stati Uniti annunciano nuovi attacchi contro l’Iran: cresce la preoccupazione per civili e cristiani",
+          "summary": "L’annuncio riaccende il timore di un’escalation regionale. Reuters, Associated Press e fonti umanitarie e religiose aiutano a comprendere i rischi per la popolazione.",
+          "body": [
+            "Il presidente statunitense Donald Trump ha annunciato una nuova azione militare contro l’Iran, secondo Reuters. Le autorità militari israeliane hanno confermato separatamente la propria partecipazione. Queste informazioni attestano la ripresa delle ostilità, ma non il loro impatto complessivo sui civili. È indispensabile verificare in modo indipendente danni e necessità umanitarie.",
+            "L’annuncio si inserisce nel prolungato conflitto tra Stati Uniti, Israele e Iran. Associated Press riferisce che governi della regione hanno espresso preoccupazione per un’escalation e per le conseguenze sui paesi confinanti. Sono state riportate iniziative diplomatiche e avvertimenti, dall’esito incerto. Le dichiarazioni delle parti non equivalgono a valutazioni indipendenti.",
+            "Per la popolazione gli effetti possono andare oltre lo scontro immediato. Un’intensificazione del conflitto potrebbe minacciare i servizi essenziali, il sostentamento delle famiglie e l’accesso alle cure. Il Comitato internazionale della Croce Rossa aveva già invitato le parti a proteggere i civili e le infrastrutture civili e a consentire l’assistenza umanitaria imparziale. L’appello resta pertinente.",
+            "Per i cristiani iraniani c’è un’ulteriore preoccupazione. Porte Aperte documenta restrizioni alla libertà di culto, soprattutto per i convertiti al cristianesimo, e descrive una maggiore diffidenza nei loro confronti nel contesto delle tensioni con Israele. Anche la Commissione statunitense per la libertà religiosa internazionale ha descritto tale situazione nell’ottobre 2026. Sono condizioni preesistenti documentate, non prove di nuovi episodi legati all’annuncio.",
+            "Nel primo giorno del 2027, papa Leone XIV ha ricordato la Giornata mondiale della pace con un messaggio sulla dignità umana e sulla responsabilità dei leader nella ricerca della pace. Il suo intervento riguardava la pace in generale, non era una risposta confermata alla nuova operazione. Non dobbiamo inventare dichiarazioni delle Chiese né attribuire un’unica posizione politica a tutti i credenti.",
+            "Con l’arrivo di nuove informazioni sarà essenziale verificare se i civili sono protetti, se l’assistenza umanitaria può continuare e se rimangono aperti canali diplomatici credibili. Le fonti disponibili non consentono ancora un quadro completo delle conseguenze delle nuove ostilità sulla popolazione civile."
+          ],
+          "editorial": "Riflessione GRACE DISTRICT — Matteo 5:9 invita i credenti a essere operatori di pace. Preghiamo per tutti i civili, per i fratelli perseguitati e perché i leader cerchino giustizia e moderazione. La compassione cristiana supera le frontiere nazionali e religiose senza attribuire a un popolo la responsabilità collettiva delle decisioni del suo governo."
+        },
+        "zh-CN": {
+          "title": "美国宣布重新对伊朗采取军事行动，平民和基督徒的处境引发关注",
+          "summary": "这一消息加剧了对地区冲突升级的担忧。路透社、美联社及人道主义与宗教自由机构的资料为理解平民面临的风险提供了背景。",
+          "body": [
+            "据路透社报道，美国总统唐纳德·特朗普宣布对伊朗采取新的军事行动。以色列军方也单独确认参与行动。这些消息确认了敌对行动的恢复，却尚未说明对平民造成的全部影响。独立核实损失和人道主义需求仍十分重要。",
+            "此次宣布发生在美国、以色列和伊朗长期冲突的背景下。美联社报道，地区多国政府担忧冲突升级及其对邻国的影响。有关外交倡议和警告的报道也已出现，但前景尚不明朗。冲突各方的声明不能等同于独立评估。",
+            "普通民众面临的影响可能超出冲突本身。局势恶化可能威胁基本公共服务、家庭生计和医疗服务。红十字国际委员会此前敦促地区冲突各方保护平民和民用基础设施，并允许公正的人道主义援助。这一呼吁在当前局势下仍然重要。",
+            "伊朗基督徒还面临额外的担忧。国际敞开的门组织记录了宗教活动受到限制的情况，尤其涉及皈依基督教的人，也指出与以色列的紧张关系加深了对皈依者的怀疑。美国国际宗教自由委员会在2026年10月的国别简报中也描述了这一背景。这是有记录的既有状况，而不是最新行动造成新事件的证据。",
+            "2027年首日，教宗良十四世在世界和平日致辞中强调人的尊严以及领导者追求和平的责任。他的讲话针对普遍的和平问题，并非对最新军事行动的已确认回应。我们不应虚构教会的声明，也不应把一种政治立场归于所有信徒。",
+            "随着更多信息公布，关注的重点应是平民是否受到保护，人道主义援助能否继续，以及可信的外交渠道能否保持畅通。目前资料还不足以全面说明恢复敌对行动对平民造成的后果。"
+          ],
+          "editorial": "GRACE DISTRICT 默想——马太福音5:9呼召信徒成为缔造和平的人。让我们为所有平民、受迫害的信徒祷告，也为领导者寻求公义与克制祷告。基督徒的怜悯应跨越国家和宗教界限，不应让整个民族为其政府的决定承担集体责任。"
+        },
+        "ja-JP": {
+          "title": "米国がイランへの新たな攻撃を発表、市民とキリスト教徒への懸念が高まる",
+          "summary": "地域の緊張拡大への懸念が再び高まっている。ロイター通信、AP通信、人道支援・信教の自由に関する機関の情報から市民への影響を考える。",
+          "body": [
+            "ロイター通信によると、米国のドナルド・トランプ大統領はイランに対する新たな軍事行動を発表した。イスラエル軍も別途、作戦への参加を確認した。これらの報道は敵対行為の再開を裏付けるが、市民への影響の全容は明らかになっていない。被害や人道上の必要性について独立した確認が欠かせない。",
+            "この発表は米国、イスラエル、イランの長期化する対立のなかで行われた。AP通信は、周辺諸国の政府が緊張の再拡大や近隣国への影響を懸念していると報じている。外交的な取り組みや警告も報じられているが、先行きは不透明だ。当事者の声明と独立した評価を区別する必要がある。",
+            "一般市民への影響は対立そのものにとどまらない可能性がある。事態の悪化は生活に必要なサービス、家族の生計、医療へのアクセスを脅かしうる。赤十字国際委員会は以前から、各当事者に市民と民間インフラの保護、公平な人道支援の確保を求めてきた。この呼びかけは現在も重要である。",
+            "イランのキリスト教徒にはさらに別の懸念がある。国際団体オープンドアーズは、特にキリスト教に改宗した人々の礼拝に対する制限を記録し、イスラエルとの緊張によって改宗者への疑念が強まったと報告している。米国国際信教の自由委員会も2026年10月の国別報告でこの状況を説明した。これらは以前から確認されている問題であり、今回の発表による新たな事例の証拠ではない。",
+            "2027年の初日、教皇レオ14世は世界平和の日にあたり、人間の尊厳と指導者が平和を追求する責任を強調した。このメッセージは平和全般に関するもので、新たな軍事行動への反応と確認されているわけではない。教会の声明を捏造したり、すべての信仰者に一つの政治的立場を帰したりしてはならない。",
+            "今後情報が増えるにつれ、市民の保護、人道支援の継続、信頼できる外交の道が保たれているかが重要になる。現時点の資料では、敵対行為の再開による市民への影響の全容は確認できていない。"
+          ],
+          "editorial": "GRACE DISTRICTの黙想 — マタイ5:9は信仰者に平和をつくるよう促している。すべての市民と迫害されている信仰者のため、指導者が公正さと自制を求めるよう祈ろう。キリスト教の憐れみは国や宗教の境界を越え、政府の決定の責任を国民全体に負わせない。"
+        }
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/"
+        },
+        {
+          "name": "Reuters — regional developments",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+        },
+        {
+          "name": "ICRC",
+          "url": "https://www.icrc.org/en/statement/middle-east-icrc-president-calls-de-escalation-and-protection-civilians"
+        },
+        {
+          "name": "Open Doors International",
+          "url": "https://www.opendoors.org/wwl/iran"
+        },
+        {
+          "name": "USCIRF — Iran country brief",
+          "url": "https://www.uscirf.gov/sites/default/files/2026-10/2026%20Iran%20Country%20Brief.pdf"
+        },
+        {
+          "name": "Vatican — World Day of Peace",
+          "url": "https://www.vatican.va/content/leo-xiv/en/angelus/2027/documents/20270101-angelus.html"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-01-ir-renewed-conflict-civilian-protection.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "published_at_datetime": "2027-01-01T23:49:18Z"
+    },
     {
       "id": "2027-01-01-us-mercy-ships-volunteer-families",
       "published_at": "2027-01-01",
@@ -3874,131 +4024,6 @@
             "まだ開催前のため実際の参加者数やオンライン視聴規模は不明である。最新情報を公式サイトで確認したい。"
           ],
           "editorial": "年の初めの祈りは、誠実さ、憐れみ、隣人への具体的な奉仕へとつながる時に意味を深める。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T11:24:10Z"
-    },
-    {
-      "id": "2026-12-28-amanhecer-balneario",
-      "published_at": "2026-12-28",
-      "country": "BR",
-      "category": "community",
-      "source": "NSC Total / Prefeitura de Balneário Camboriú",
-      "url": "https://www.nsctotal.com.br/cotidiano/mais-de-100-mil-pessoas-se-reunem-de-madrugada-em-praia-de-balneario-camboriu-para-celebrar-a-fe-ao-nascer-do-sol",
-      "sources": [
-        {
-          "name": "NSC Total",
-          "url": "https://www.nsctotal.com.br/cotidiano/mais-de-100-mil-pessoas-se-reunem-de-madrugada-em-praia-de-balneario-camboriu-para-celebrar-a-fe-ao-nascer-do-sol"
-        },
-        {
-          "name": "Prefeitura — balanço do encontro",
-          "url": "https://www.bc.sc.gov.br/noticia/45395"
-        },
-        {
-          "name": "Prefeitura — calendário municipal",
-          "url": "https://www.bc.sc.gov.br/noticia/45164"
-        },
-        {
-          "name": "CLICSC",
-          "url": "https://clicsc.com.br/balneario-camboriu-amanhecer-praia-central-milhares-fieis-domingo/"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Brazilian Christians gather at sunrise on Balneário Camboriú beach",
-          "summary": "The fifth Amanhecer gathering brought thousands to the seaside for prayer, music and reflection on December 27.",
-          "body": [
-            "On the final Sunday of 2026, the shores of Praia Central in Balneário Camboriú, Santa Catarina, became a gathering place for Christian worship. The free Amanhecer event organized by Epiphany Movement attracted visitors from multiple cities, according to regional reporting and the municipal government.",
-            "Evangelist Deive Leonardo and gospel singer Jottapê were among the announced participants. Rather than assembling in a conventional church auditorium, the community made the beachfront its meeting space, with singing and prayer around sunrise.",
-            "NSC Total reported attendance above 100,000; the municipality describes thousands of participants. We have not found an independently audited count, so the estimate should not be treated as a precise total.",
-            "The coastal city prepared a traffic operation, municipal safety personnel and cleanup teams. The city reported that roads had reopened by 8 a.m.; local coverage noted that the beach was made available to residents and tourists after the meeting.",
-            "Earlier in December, municipal law 5,383/2026 established Amanhecer as a recurring event on the city's official calendar, with editions around Good Friday and late December. The exact next date and program should be verified with the organizers."
-          ],
-          "editorial": "Public worship can build bridges between congregations, families and cities. For GD, a large community event is also a chance to practice respect for shared public spaces and to carry the spirit of service into ordinary life."
-        },
-        "pt-BR": {
-          "title": "Amanhecer reúne cristãos na Praia Central de Balneário Camboriú",
-          "summary": "A quinta edição do encontro, em 27 de dezembro, levou milhares de pessoas ao litoral catarinense para oração, louvor e reflexão.",
-          "body": [
-            "No último domingo de 2026, a Praia Central de Balneário Camboriú, em Santa Catarina, tornou-se um ponto de encontro para cristãos. Organizado pelo Epiphany Movement, o Amanhecer foi gratuito e recebeu visitantes de várias cidades, segundo a prefeitura e veículos regionais de imprensa.",
-            "O evangelista Deive Leonardo e o cantor Jottapê estiveram entre os participantes anunciados. Em vez de um auditório de igreja convencional, a comunidade ocupou o espaço à beira-mar, com momentos de louvor e oração durante o nascer do sol.",
-            "O NSC Total noticiou público superior a 100 mil pessoas; a prefeitura relata milhares de participantes. Não encontramos uma contagem independente auditada, por isso a estimativa não deve ser apresentada como total exato.",
-            "A cidade organizou uma operação de trânsito, segurança municipal e limpeza. Segundo a prefeitura, as vias foram liberadas até as 8h; a imprensa local relatou a preparação da praia para devolver o espaço à população e aos turistas após o encontro.",
-            "No início de dezembro, a Lei municipal 5.383/2026 incluiu o Amanhecer no calendário oficial de eventos, com edições previstas na Sexta-feira da Paixão e no período final de dezembro. Programa e datas específicas da próxima edição devem ser confirmados com os organizadores."
-          ],
-          "editorial": "O louvor público pode criar vínculos entre igrejas, famílias e cidades. Para o GD, encontros assim também convidam a respeitar os espaços coletivos e levar a disposição de servir para além do dia do evento."
-        },
-        "es-ES": {
-          "title": "Cristianos brasileños se reúnen al amanecer en Balneário Camboriú",
-          "summary": "La quinta edición de Amanhecer reunió a miles en la playa el 27 de diciembre.",
-          "body": [
-            "El último domingo de 2026, la Praia Central de Balneário Camboriú acogió una celebración cristiana gratuita organizada por Epiphany Movement. El municipio y medios regionales confirmaron la llegada de visitantes de varias ciudades.",
-            "Entre los invitados estuvieron Deive Leonardo y el cantante Jottapê. La playa fue el espacio de encuentro para la música, la oración y la reflexión al amanecer.",
-            "NSC Total informó de más de 100.000 asistentes; el municipio habla de miles. No se ha localizado un recuento independiente auditado, por lo que esas cifras son estimaciones.",
-            "La ciudad desplegó personal de tráfico, seguridad y limpieza. El ayuntamiento informó que las vías quedaron abiertas a las ocho de la mañana y se devolvió la playa al uso público.",
-            "La ley municipal 5.383/2026 incorporó el encuentro al calendario oficial, con ediciones en torno al Viernes Santo y a finales de diciembre. Las próximas fechas concretas deberán confirmarse."
-          ],
-          "editorial": "La adoración pública puede unir comunidades; también invita a cuidar los espacios compartidos y servir al prójimo durante todo el año."
-        },
-        "fr-FR": {
-          "title": "Des chrétiens brésiliens se rassemblent au lever du soleil à Balneário Camboriú",
-          "summary": "La cinquième édition d’Amanhecer a réuni des milliers de personnes sur la plage le 27 décembre.",
-          "body": [
-            "Le dernier dimanche de 2026, la Praia Central de Balneário Camboriú a accueilli une célébration gratuite organisée par Epiphany Movement. La municipalité et la presse régionale confirment la venue de participants de plusieurs villes.",
-            "L’évangéliste Deive Leonardo et le chanteur Jottapê figuraient parmi les invités. Le bord de mer a servi de lieu de rencontre pour la louange et la prière au lever du soleil.",
-            "NSC Total évoque plus de 100 000 personnes ; la municipalité parle de milliers. Aucun comptage indépendant audité n’a été trouvé, ces chiffres restent donc des estimations.",
-            "La ville a mobilisé des équipes de circulation, de sécurité et de nettoyage. La municipalité indique que les voies étaient rouvertes à 8 h, puis la plage remise à disposition du public.",
-            "La loi municipale 5.383/2026 a inscrit Amanhecer au calendrier officiel, autour du Vendredi saint et de la fin décembre. Les dates précises suivantes restent à confirmer."
-          ],
-          "editorial": "La louange publique peut rapprocher des communautés. Elle invite aussi au respect des espaces communs et au service du prochain tout au long de l’année."
-        },
-        "de-DE": {
-          "title": "Brasilianische Christen versammeln sich bei Sonnenaufgang am Strand",
-          "summary": "Die fünfte Amanhecer-Veranstaltung brachte am 27. Dezember Tausende nach Balneário Camboriú.",
-          "body": [
-            "Am letzten Sonntag 2026 wurde die Praia Central in Balneário Camboriú zum Ort einer kostenlosen christlichen Zusammenkunft des Epiphany Movement. Stadt und regionale Medien berichten von Besuchern aus mehreren Städten.",
-            "Evangelist Deive Leonardo und Sänger Jottapê waren angekündigt. Der Strand diente als Treffpunkt für Lobpreis, Gebet und Besinnung zum Sonnenaufgang.",
-            "NSC Total berichtete von mehr als 100.000 Teilnehmenden; die Stadt sprach von Tausenden. Eine unabhängig geprüfte Zählung liegt nicht vor, daher sind dies Schätzungen.",
-            "Verkehrs-, Sicherheits- und Reinigungskräfte wurden eingesetzt. Laut Stadt waren die Straßen bis acht Uhr morgens wieder geöffnet und der Strand stand der Öffentlichkeit zur Verfügung.",
-            "Mit dem Stadtgesetz 5.383/2026 wurde Amanhecer in den offiziellen Kalender aufgenommen, mit Veranstaltungen um Karfreitag und Ende Dezember. Genaue nächste Termine sind noch zu bestätigen."
-          ],
-          "editorial": "Öffentlicher Lobpreis kann Gemeinden und Familien verbinden. Respekt vor gemeinsamen Räumen und Nächstenliebe im Alltag sind ebenso wichtig."
-        },
-        "it-IT": {
-          "title": "Cristiani brasiliani si riuniscono all’alba sulla spiaggia",
-          "summary": "La quinta edizione di Amanhecer ha portato migliaia di persone a Balneário Camboriú il 27 dicembre.",
-          "body": [
-            "L’ultima domenica del 2026, la Praia Central di Balneário Camboriú ha ospitato una celebrazione gratuita organizzata da Epiphany Movement, confermata dal comune e dalla stampa locale.",
-            "Tra gli ospiti annunciati figuravano l’evangelista Deive Leonardo e il cantante Jottapê. La spiaggia ha accolto momenti di musica, preghiera e riflessione al sorgere del sole.",
-            "NSC Total ha riportato oltre 100.000 presenze; il comune parla di migliaia. Non è stato reperito un conteggio indipendente verificato, quindi si tratta di stime.",
-            "La città ha predisposto servizi per il traffico, la sicurezza e la pulizia. Il comune ha riferito che le vie sono state riaperte entro le otto del mattino e la spiaggia restituita all’uso pubblico.",
-            "La legge comunale 5.383/2026 ha inserito Amanhecer nel calendario ufficiale, intorno al Venerdì santo e a fine dicembre. Le prossime date esatte vanno confermate."
-          ],
-          "editorial": "L’adorazione pubblica può unire comunità e famiglie, ma richiama anche al rispetto degli spazi comuni e al servizio quotidiano del prossimo."
-        },
-        "zh-CN": {
-          "title": "巴西基督徒在巴尔内阿里乌坎博里乌海滩迎接日出",
-          "summary": "12月27日，第五届 Amanhecer 聚会吸引数千人来到海边敬拜。",
-          "body": [
-            "2026年最后一个星期日，圣卡塔琳娜州巴尔内阿里乌坎博里乌中央海滩举行了 Epiphany Movement 免费组织的基督教活动。市政府及当地媒体确认多地信徒到场。",
-            "公布的嘉宾包括传道人 Deive Leonardo 与歌手 Jottapê。海滩成为日出时敬拜、祷告和反思的聚会场所。",
-            "NSC Total 报道人数超过10万，市政府则称数千人参加。没有找到经独立审计的实际统计，因此不应把估计视为精确人数。",
-            "当地安排交通、安全与清洁人员。市政府称道路上午8点前恢复通行，海滩随后重新向居民与游客开放。",
-            "市政法律5.383/2026已将 Amanhecer 纳入官方活动日历，每年在受难日及12月底安排活动，下一届确切日期仍需确认。"
-          ],
-          "editorial": "公共敬拜能够连接不同教会和家庭，也提醒我们尊重共享空间，并把服务邻舍的态度带入日常生活。"
-        },
-        "ja-JP": {
-          "title": "ブラジルのキリスト者が海岸で日の出とともに礼拝",
-          "summary": "12月27日、Amanhecerの第5回集会に数千人がバルネアリオ・カンボリウーに集まった。",
-          "body": [
-            "2026年最後の日曜日、サンタカタリーナ州のPraia CentralでEpiphany Movement主催の無料キリスト教集会が開かれた。市と地元メディアは各地から参加者が訪れたことを報じた。",
-            "伝道者Deive Leonardoと歌手Jottapêらが参加予定者として発表されていた。海辺で日の出を迎えながら、賛美や祈りが行われた。",
-            "NSC Totalは10万人超、市は数千人の参加を伝えている。独立した監査済みの集計は確認できず、推定値と考えるべきだ。",
-            "市は交通、安全、清掃の体制を整えた。市によると道路は午前8時までに開放され、海岸は再び市民や観光客が利用できるようになった。",
-            "市条例5.383/2026によりAmanhecerは公式行事に加わり、聖金曜日と12月末に開催予定となった。次回の正確な日程は要確認である。"
-          ],
-          "editorial": "公共の場での礼拝は教会や家族をつなぎ得る。共有空間への配慮と日常の隣人への奉仕も大切にしたい。"
         }
       },
       "published_at_datetime": "2026-12-29T11:24:10Z"
