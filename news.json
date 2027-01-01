@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T21:20:55.323Z",
+  "updated_at": "2027-01-01T02:22:03.763Z",
   "articles": [
+    {
+      "id": "2026-12-31-au-tcm-christian-radio-year-end",
+      "published_at": "2026-12-31",
+      "country": "AU",
+      "category": "music",
+      "source": "Jesus Freak Hideout / Woodlands Media",
+      "url": "https://www.jesusfreakhideout.com/news/2026/12/31.WeAreMessengersAndForKingCountryLeadTCMs2026AustralianChristianMusicHonours.asp",
+      "sources": [
+        {
+          "name": "Jesus Freak Hideout / Woodlands Media (31 Dec 2026)",
+          "url": "https://www.jesusfreakhideout.com/news/2026/12/31.WeAreMessengersAndForKingCountryLeadTCMs2026AustralianChristianMusicHonours.asp"
+        },
+        {
+          "name": "Curb Records (6 Feb 2026)",
+          "url": "https://www.curb.com/2026/02/we-are-messengers-contemplates-what-matters-most-on-faith-hope-love/"
+        },
+        {
+          "name": "The Music (11 Feb 2026)",
+          "url": "https://themusic.com.au/features/27-years-of-todays-christian-music-charts/bMnSfmFgY2I/11-02-26"
+        },
+        {
+          "name": "Australian Christian Records — TCM partnership",
+          "url": "https://www.ozchristianrecords.com.au/about/partners"
+        }
+      ],
+      "locales": {
+        "en-US": {
+          "title": "Australia's Christian radio closes 2026 with We Are Messengers and for KING + COUNTRY",
+          "summary": "The TCM year-end results spotlight a song about faith, hope and love and the sustained radio presence of an Australian duo.",
+          "body": [
+            "At the close of 2026, Australia's Today's Christian Music (TCM) radio rankings named Faith Hope Love by We Are Messengers the leading song and for KING + COUNTRY the leading artist. The results were reported on December 31 by Jesus Freak Hideout, citing Woodlands Media, the organization behind the rankings.",
+            "The song had already attracted Australian radio attention in February. In its release announcement on February 6, Curb Records placed it second on the TCM chart and described it as a reflection on what matters beyond public recognition. The year-end result points to continued exposure rather than a success confined to its launch week.",
+            "For KING + COUNTRY's artist recognition reflects the combined performance of five songs. The new distinction is the seventh annual artist award for the Australian brothers Joel and Luke Smallbone, according to the announcement. That distinction is separate from the award for a single track.",
+            "The rankings provide a focused view of Christian radio, not of every Australian listening habit. In a February interview with The Music, chart founder Wes Jay explained that TCM grew from a need to understand which recordings other Christian stations were programming. It therefore offers information different from streaming totals, ticket sales or social-media views.",
+            "There is also an independent scene beyond the headline performers. Australian Christian Records describes a partnership with TCM that established a monthly chart exclusively for Australian artists in 2025. Together these initiatives give listeners several ways to discover music rooted in faith. The December figures are those reported by Woodlands Media; they should not be interpreted as an independent audit of the entire music market."
+          ],
+          "editorial": "For Grace District, the year's results recall the priorities of 1 Corinthians 13:13: faith, hope and love. A chart can illuminate an artist's reach; it cannot measure the spiritual value of a song. Churches, radio programmers and listeners can help established and emerging artists by paying attention to both their message and their musical craft."
+        },
+        "pt-BR": {
+          "title": "Rádio cristã australiana encerra 2026 com We Are Messengers e for KING + COUNTRY",
+          "summary": "O balanço anual da TCM destaca uma canção sobre fé, esperança e amor e a presença duradoura de uma dupla australiana nas rádios.",
+          "body": [
+            "A música cristã da Austrália chegou ao encerramento de 2026 com dois destaques da classificação radiofônica Today's Christian Music (TCM). Faith Hope Love, do We Are Messengers, foi escolhida como a faixa do ano; for KING + COUNTRY recebeu o reconhecimento de artista do ano. O resultado foi divulgado em 31 de dezembro pelo Jesus Freak Hideout, com informações da Woodlands Media, responsável pelo levantamento.",
+            "A trajetória da faixa vinha se desenhando desde fevereiro. No anúncio de lançamento de 6 de fevereiro, a gravadora Curb Records registrava a segunda posição da canção na TCM e apresentava uma reflexão sobre aquilo que tem valor para além do reconhecimento público. O resultado anual indica uma presença prolongada na programação, e não restrita à semana de estreia.",
+            "O reconhecimento de for KING + COUNTRY considera o desempenho combinado de cinco músicas, segundo o comunicado. Esta é a sétima vitória anual dos irmãos australianos Joel e Luke Smallbone na categoria de artista do ano. Trata-se de um indicador distinto da premiação destinada a uma única faixa.",
+            "É importante entender o alcance do levantamento. A TCM observa a programação das rádios cristãs australianas, não todos os hábitos de consumo musical do país. Em entrevista ao veículo The Music, publicada em fevereiro, o fundador Wes Jay explicou que a iniciativa nasceu da necessidade de compreender o que outras emissoras cristãs colocavam no ar. O resultado não equivale a um ranking geral de streams, ingressos vendidos ou visualizações nas redes.",
+            "Além dos nomes mais conhecidos, existem iniciativas de descoberta regional. A Australian Christian Records informa que, em parceria com a TCM, criou em 2025 uma classificação mensal restrita a artistas australianos. São caminhos complementares para encontrar música cristã. Os resultados de dezembro são os divulgados pela Woodlands Media, sem equivaler a uma auditoria independente de todo o mercado."
+          ],
+          "editorial": "Para o Grace District, o resultado lembra os valores de 1 Coríntios 13:13: fé, esperança e amor. Um ranking ajuda a compreender o alcance de uma música, mas não mede seu valor espiritual. Igrejas, programadores e ouvintes podem contribuir para que artistas conhecidos e novos sejam apreciados pela mensagem e pela qualidade de seu trabalho."
+        },
+        "es-ES": {
+          "title": "La radio cristiana australiana cierra 2026 con We Are Messengers y for KING + COUNTRY",
+          "summary": "El balance de TCM destaca una canción sobre la fe, la esperanza y el amor y la presencia constante de un dúo australiano en las emisoras.",
+          "body": [
+            "Al concluir 2026, la clasificación radiofónica australiana Today's Christian Music (TCM) reconoció a Faith Hope Love de We Are Messengers como canción del año y a for KING + COUNTRY como artista del año. Jesus Freak Hideout publicó los resultados el 31 de diciembre, atribuyéndolos a Woodlands Media, responsable del estudio.",
+            "La canción ya había llamado la atención de las radios australianas en febrero. Curb Records anunció su lanzamiento el día 6 de ese mes y señaló que ocupaba el segundo puesto de TCM. El sello explicó que el tema reflexionaba sobre lo que tiene valor más allá del reconocimiento público. El resultado anual indica una difusión sostenida.",
+            "El reconocimiento a for KING + COUNTRY se basa en los resultados combinados de cinco canciones. Según el anuncio, esta es la séptima vez que los hermanos australianos Joel y Luke Smallbone reciben el premio anual al artista. Es una distinción diferente a la de una canción individual.",
+            "La clasificación se limita a la radio cristiana y no refleja todos los hábitos musicales australianos. En febrero, el fundador Wes Jay explicó a The Music que TCM nació para comprender qué canciones emitían otras radios cristianas. No equivale a una lista de reproducciones digitales, ventas de entradas o visualizaciones en redes sociales.",
+            "También existe un escenario independiente más allá de los artistas principales. Australian Christian Records describe una colaboración con TCM que creó en 2025 una lista mensual exclusiva de artistas australianos. Estas iniciativas ofrecen distintas vías de descubrimiento. Las cifras de diciembre proceden de Woodlands Media y no constituyen una auditoría de todo el mercado."
+          ],
+          "editorial": "Para Grace District, los resultados evocan 1 Corintios 13:13: fe, esperanza y amor. Una clasificación muestra alcance, no el valor espiritual de una canción. Las iglesias, las emisoras y los oyentes pueden apoyar a artistas consolidados y nuevos valorando tanto su mensaje como su trabajo musical."
+        },
+        "fr-FR": {
+          "title": "La radio chrétienne australienne clôt 2026 avec We Are Messengers et for KING + COUNTRY",
+          "summary": "Le bilan de TCM distingue une chanson autour de la foi, de l'espérance et de l'amour, ainsi que la présence durable d'un duo australien à l'antenne.",
+          "body": [
+            "À la fin de 2026, le classement radiophonique australien Today's Christian Music (TCM) a désigné Faith Hope Love de We Are Messengers comme chanson de l'année, et for KING + COUNTRY comme artiste de l'année. Jesus Freak Hideout a publié ces résultats le 31 décembre en citant Woodlands Media, responsable du classement.",
+            "Le titre avait déjà retenu l'attention des radios australiennes en février. Lors de son lancement le 6 février, Curb Records indiquait sa deuxième place dans le classement TCM et présentait une réflexion sur les valeurs qui dépassent la reconnaissance du public. Le bilan annuel témoigne d'une diffusion prolongée plutôt que d'un succès limité à la sortie.",
+            "La distinction attribuée à for KING + COUNTRY tient aux résultats combinés de cinq chansons. Selon le communiqué, les frères australiens Joel et Luke Smallbone reçoivent pour la septième fois le titre annuel d'artiste de l'année. Ce prix ne se confond pas avec celui d'une chanson particulière.",
+            "TCM observe les radios chrétiennes, et non l'ensemble des habitudes musicales australiennes. Dans un entretien accordé en février à The Music, son fondateur Wes Jay expliquait que l'initiative était née du besoin de connaître les titres programmés par d'autres stations chrétiennes. Ces résultats ne représentent ni les écoutes numériques ni les ventes de billets ni les vues sur les réseaux sociaux.",
+            "Une scène indépendante existe également au-delà des artistes les plus connus. Australian Christian Records présente un partenariat avec TCM qui a lancé en 2025 un classement mensuel réservé aux artistes australiens. Ces initiatives permettent de découvrir différentes expressions musicales de la foi. Les résultats de décembre sont ceux de Woodlands Media, et non un audit indépendant du marché."
+          ],
+          "editorial": "Grace District y voit un rappel de 1 Corinthiens 13:13 : la foi, l'espérance et l'amour. Un classement indique une portée, pas la valeur spirituelle d'une chanson. Les Églises, les radios et le public peuvent encourager les nouveaux talents et les artistes confirmés en appréciant leur message et leur travail musical."
+        },
+        "de-DE": {
+          "title": "Australiens christlicher Rundfunk würdigt We Are Messengers und for KING + COUNTRY",
+          "summary": "Die TCM-Jahreswertung hebt ein Lied über Glaube, Hoffnung und Liebe sowie die anhaltende Radiopräsenz eines australischen Duos hervor.",
+          "body": [
+            "Zum Jahresende 2026 zeichnete die australische Radio-Hitliste Today's Christian Music (TCM) Faith Hope Love von We Are Messengers als Lied des Jahres und for KING + COUNTRY als Künstler des Jahres aus. Jesus Freak Hideout veröffentlichte die Ergebnisse am 31. Dezember unter Berufung auf Woodlands Media, die für die Auswertung verantwortliche Organisation.",
+            "Bereits im Februar hatte der Song die Aufmerksamkeit australischer Radiosender gewonnen. Curb Records meldete zur Veröffentlichung am 6. Februar den zweiten Platz in der TCM-Liste und beschrieb eine Auseinandersetzung mit Werten jenseits öffentlicher Anerkennung. Die Jahreswertung deutet auf eine längerfristige Präsenz im Radioprogramm hin.",
+            "Die Auszeichnung für for KING + COUNTRY beruht laut Mitteilung auf der gemeinsamen Leistung von fünf Liedern. Für die australischen Brüder Joel und Luke Smallbone ist es der siebte Jahressieg in der Künstlerkategorie. Diese Auszeichnung ist von der Würdigung eines einzelnen Liedes zu unterscheiden.",
+            "TCM erfasst das Programm christlicher Radiosender, nicht sämtliche musikalischen Vorlieben Australiens. Im Februar erklärte Gründer Wes Jay gegenüber The Music, das Projekt sei aus dem Wunsch entstanden, die Musikauswahl anderer christlicher Sender besser zu verstehen. Radioeinsätze sind nicht mit Streamingzahlen, Ticketverkäufen oder Aufrufen in sozialen Medien gleichzusetzen.",
+            "Auch außerhalb der bekannten Namen gibt es eine unabhängige Szene. Australian Christian Records beschreibt eine Zusammenarbeit mit TCM, aus der 2025 eine monatliche Hitliste ausschließlich für australische Künstler entstand. Solche Angebote eröffnen unterschiedliche Wege zur Glaubensmusik. Die Dezemberergebnisse stammen von Woodlands Media; sie sind kein unabhängiges Audit des gesamten Musikmarktes."
+          ],
+          "editorial": "Für Grace District erinnert das Ergebnis an 1. Korinther 13,13: Glaube, Hoffnung und Liebe. Eine Hitliste zeigt Reichweite, nicht den geistlichen Wert eines Liedes. Gemeinden, Radiosender und Zuhörer können etablierte und neue Künstler unterstützen, indem sie ihre Botschaft und musikalische Arbeit würdigen."
+        },
+        "it-IT": {
+          "title": "La radio cristiana australiana chiude il 2026 con We Are Messengers e for KING + COUNTRY",
+          "summary": "Il bilancio TCM premia un brano sulla fede, la speranza e l'amore e la presenza costante di un duo australiano nelle radio.",
+          "body": [
+            "Alla fine del 2026, la classifica radiofonica australiana Today's Christian Music (TCM) ha indicato Faith Hope Love dei We Are Messengers come canzone dell'anno e for KING + COUNTRY come artista dell'anno. Jesus Freak Hideout ha pubblicato i risultati il 31 dicembre citando Woodlands Media, responsabile della classifica.",
+            "Il brano aveva attirato l'attenzione delle radio australiane già in febbraio. Nell'annuncio del 6 febbraio, Curb Records segnalava il secondo posto nella classifica TCM e presentava una riflessione su ciò che conta oltre il riconoscimento pubblico. Il risultato annuale indica una presenza prolungata nelle programmazioni.",
+            "Il riconoscimento di for KING + COUNTRY si basa sui risultati complessivi di cinque brani. Secondo il comunicato, è la settima vittoria annuale dei fratelli australiani Joel e Luke Smallbone nella categoria artista dell'anno. Si tratta di una distinzione diversa dal premio assegnato a una singola canzone.",
+            "TCM osserva le radio cristiane, non tutti i consumi musicali in Australia. In un'intervista pubblicata a febbraio da The Music, il fondatore Wes Jay ha spiegato che il progetto è nato dall'esigenza di comprendere quali canzoni fossero programmate da altre emittenti cristiane. Non equivale a una classifica generale di streaming, biglietti o visualizzazioni sui social.",
+            "Esiste anche una scena indipendente al di là dei nomi più celebri. Australian Christian Records descrive una collaborazione con TCM che nel 2025 ha creato una classifica mensile riservata agli artisti australiani. Queste iniziative offrono nuovi percorsi di scoperta. I risultati di dicembre provengono da Woodlands Media e non rappresentano una verifica indipendente dell'intero mercato musicale."
+          ],
+          "editorial": "Per Grace District, questi risultati richiamano 1 Corinzi 13:13: fede, speranza e amore. Una classifica indica la diffusione di una canzone, non il suo valore spirituale. Chiese, radio e ascoltatori possono sostenere artisti emergenti e affermati apprezzandone il messaggio e il lavoro musicale."
+        },
+        "zh-CN": {
+          "title": "澳大利亚基督教电台公布2026年榜单，We Are Messengers与for KING + COUNTRY获年度殊荣",
+          "summary": "TCM年度榜单突出一首关于信心、盼望与爱的歌曲，以及澳大利亚组合持续获得电台播放的表现。",
+          "body": [
+            "2026年年末，澳大利亚基督教电台榜单Today's Christian Music（TCM）将We Are Messengers的Faith Hope Love评为年度歌曲，并将for KING + COUNTRY评为年度艺人。Jesus Freak Hideout于12月31日发布了这一消息，数据来自负责榜单的Woodlands Media。",
+            "这首歌曲早在2月就受到澳大利亚电台关注。Curb Records于2月6日发布歌曲时表示，该曲已位居TCM榜单第二，并介绍了歌曲关于超越公众认可、思考真正重要事物的主题。年末结果表明，歌曲持续得到电台播放。",
+            "根据公告，for KING + COUNTRY的年度艺人殊荣来自五首歌曲的综合表现。这是澳大利亚兄弟Joel与Luke Smallbone第七次获得该年度艺人称号。这一奖项与单曲年度荣誉有所不同。",
+            "TCM关注基督教电台的播放内容，并不代表澳大利亚所有音乐消费习惯。创办人Wes Jay在2月接受The Music采访时解释，项目源于了解其他基督教电台歌曲安排的需要。因此，电台榜单并不等同于流媒体播放量、门票销售或社交媒体浏览次数。",
+            "知名艺人之外还有活跃的独立音乐领域。Australian Christian Records介绍，该组织与TCM合作，于2025年创设了仅收录澳大利亚艺人的月度榜单。这为听众发现信仰音乐提供了更多途径。此次12月榜单结果来自Woodlands Media，并非对整个音乐市场的独立审计。"
+          ],
+          "editorial": "Grace District认为，这些结果让人想起哥林多前书13:13关于信心、盼望与爱的教导。榜单可以反映传播范围，却不能衡量歌曲的属灵价值。教会、电台与听众可以重视音乐作品的信息和创作质量，支持新秀及成熟艺人。"
+        },
+        "ja-JP": {
+          "title": "豪州のクリスチャンラジオ、2026年はWe Are Messengersとfor KING + COUNTRYが年間首位",
+          "summary": "TCMの年間結果は信仰・希望・愛をテーマとする楽曲と、豪州出身デュオの継続的なラジオ放送実績を取り上げた。",
+          "body": [
+            "2026年末、オーストラリアのクリスチャンラジオのチャートToday's Christian Music（TCM）は、We Are MessengersのFaith Hope Loveを年間最優秀楽曲、for KING + COUNTRYを年間最優秀アーティストに選出した。Jesus Freak Hideoutが12月31日、集計を担うWoodlands Mediaの発表をもとに伝えた。",
+            "同曲は2月の時点ですでに豪州のラジオで注目されていた。レーベルのCurb Recordsは2月6日のリリース発表で、同曲がTCMの2位に入っていることを紹介し、世間の評価を超えて大切なものを考える作品だと説明した。年間結果は継続的に放送されたことを示している。",
+            "発表によると、for KING + COUNTRYの年間アーティスト賞には5曲の成績が寄与した。豪州出身の兄弟JoelとLuke Smallboneにとって7度目の受賞となる。個別の楽曲に対する賞とは異なる評価だ。",
+            "TCMが対象とするのはクリスチャンラジオであり、豪州全体の音楽消費ではない。創設者Wes Jayは2月のThe Musicの取材で、他のクリスチャン放送局がどの曲をかけているかを把握する必要から始まったと説明した。この結果は配信再生数、チケット販売数、SNSの閲覧数とは異なる指標である。",
+            "有名アーティスト以外にも独立した音楽シーンがある。Australian Christian Recordsは、TCMとの協力によって2025年に豪州のアーティストに限定した月間チャートを始めたと紹介している。信仰をテーマにした音楽を知る機会は一つではない。今回の数値はWoodlands Mediaの発表によるもので、市場全体の独立した監査ではない。"
+          ],
+          "editorial": "Grace Districtはこの結果から、コリントの信徒への手紙一13章13節の信仰・希望・愛を思い起こす。チャートで曲の広がりを知ることはできても、霊的な価値を測ることはできない。教会、放送局、リスナーは、メッセージと音楽の質に目を向け、新人と実績あるアーティストの双方を支えることができる。"
+        }
+      },
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2026-12-31-au-tcm-christian-radio-year-end.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "published_at_datetime": "2027-01-01T02:22:03.763Z"
+    },
     {
       "id": "2026-12-31-it-harmonix-life-your-gift",
       "published_at": "2026-12-31",
@@ -3827,147 +3957,6 @@
         {
           "name": "Macaíba Gospel — local and national performer lineup",
           "url": "https://macaibagospel.com.br/noticia/reveillon-gospel-na-ponta-negra-de-manaus-am-tera-gabriela-rocha-e-davi-sacer-no-dia-30"
-        }
-      ],
-      "published_at_datetime": "2026-12-28T21:26:45Z"
-    },
-    {
-      "id": "2026-12-23-venezuela-christmas-toys",
-      "published_at": "2026-12-23",
-      "country": "VE",
-      "category": "humanitarian",
-      "source": "Christian Daily International (via The Christian Post)",
-      "url": "https://www.christiandaily.com/news/world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-earthquakes",
-      "locales": {
-        "en-US": {
-          "title": "Christian aid workers bring Christmas gifts to Venezuelan children",
-          "summary": "World Vision staff volunteered to give 172 toys on December 10 at a temporary school in La Guaira, where families were recovering from June’s earthquakes.",
-          "body": [
-            "Christmas approached in La Guaira under very different circumstances this year. After two powerful earthquakes struck north-central Venezuela in June, members of World Vision's local staff organized a gift distribution for children at a temporary school. On December 10 they handed out 172 toys, according to an interview originally published by The Christian Post on December 20 and republished by Christian Daily International on December 23.",
-            "The activity took place in Los Corales, in Caraballeda, where a damaged school was being used as a shelter and classroom for children whose families were living in temporary accommodation. The organization's representative explained that staff members had voluntarily bought the Christmas gifts themselves. The distribution was a personal initiative, not a separately funded institutional gift program.",
-            "The severity of the broader disaster is independently documented. The United Nations Office for the Coordination of Humanitarian Affairs (OCHA) reported that the June 24 earthquakes, estimated at magnitude 7.2 and 7.5, damaged homes, schools, health facilities and other public infrastructure in seven Venezuelan states or territories. La Guaira was among the most severely affected areas.",
-            "Recovery efforts have therefore involved more than restoring buildings. World Vision's published updates describe distributing food and hygiene supplies, protecting children through safe temporary spaces and working with partners on access to health services and basic necessities. The charity has also described cooperation with local congregations, which can provide community connections during emergencies.",
-            "Independent humanitarian figures help illustrate the continuing need for emotional care. On October 5, UNICEF reported that 20,639 children, adolescents and caregivers affected by the earthquakes had received community-based mental health and psychosocial support through its own programs and partners. That total is not a count of beneficiaries of World Vision or of the Christmas gift distribution.",
-            "The holiday initiative shows one aspect of ongoing recovery: creating space for children's daily lives and traditions after profound disruption. But the reported 172 toys do not establish the number of children whose needs have been met, nor do the December sources confirm the latest level of housing restoration. Those questions require more recent, independently verified information."
-          ],
-          "editorial": "GD's editorial view is that practical aid and respect for children's dignity belong together. A moment of Christmas joy can matter deeply, but it cannot substitute for stable housing, schooling, protection and continued support. We encourage readers to remember affected families beyond the holiday season, pray with compassion and support transparent humanitarian work without using children's suffering as a publicity device."
-        },
-        "pt-BR": {
-          "title": "Voluntários cristãos levam presentes de Natal a crianças venezuelanas",
-          "summary": "Funcionários da World Vision se mobilizaram voluntariamente para entregar 172 brinquedos em 10 de dezembro, em uma escola provisória de La Guaira, onde famílias se recuperavam dos terremotos de junho.",
-          "body": [
-            "O Natal se aproximou em La Guaira em circunstâncias muito diferentes neste ano. Meses após dois fortes terremotos atingirem o centro-norte da Venezuela, integrantes da equipe local da World Vision organizaram uma distribuição de presentes a crianças em uma escola provisória. Em 10 de dezembro, entregaram 172 brinquedos, segundo entrevista publicada inicialmente pelo The Christian Post em 20 de dezembro e republicada pelo Christian Daily International no dia 23.",
-            "A atividade aconteceu em Los Corales, na região de Caraballeda, onde uma escola danificada passou a servir como abrigo e sala de aula para crianças de famílias em acomodação provisória. A representante da organização explicou que os próprios funcionários compraram voluntariamente os presentes. Foi uma ação pessoal dos trabalhadores, e não um programa institucional de distribuição com financiamento próprio.",
-            "A gravidade do desastre está documentada por fontes independentes. O Escritório das Nações Unidas para Coordenação de Assuntos Humanitários (OCHA) informou que os terremotos de 24 de junho, estimados em magnitudes 7,2 e 7,5, danificaram moradias, escolas, unidades de saúde e outras estruturas públicas em sete estados ou territórios venezuelanos. La Guaira esteve entre as áreas mais afetadas.",
-            "A recuperação, portanto, envolve mais do que restaurar construções. Atualizações da World Vision detalham entregas de alimentos e materiais de higiene, proteção das crianças por meio de espaços temporários seguros e cooperação com parceiros para acessar serviços de saúde e itens essenciais. A organização também relata parceria com congregações locais, que ajudam a estabelecer vínculos com as comunidades em situações de emergência.",
-            "Dados de outra organização humanitária ajudam a dimensionar a necessidade de apoio emocional. Em 5 de outubro, o UNICEF informou que 20.639 crianças, adolescentes e cuidadores afetados pelos terremotos haviam recebido serviços comunitários de saúde mental e apoio psicossocial por meio de seus próprios projetos e parceiros. Esse total não representa beneficiários da World Vision nem da distribuição natalina.",
-            "A ação de dezembro evidencia um aspecto da recuperação: preservar momentos do cotidiano e das tradições infantis após uma ruptura profunda. Entretanto, a quantidade de 172 brinquedos não permite determinar quantas crianças tiveram suas necessidades atendidas, nem as fontes de dezembro confirmam o estágio atual da reconstrução habitacional. São questões que exigem dados mais recentes e verificação independente."
-          ],
-          "editorial": "Na visão editorial do GD, ajuda prática e respeito pela dignidade das crianças devem caminhar juntos. Um momento de alegria no Natal pode ser muito significativo, mas não substitui moradia estável, educação, proteção e acompanhamento contínuo. Convidamos os leitores a lembrar dessas famílias após as festas, orar com compaixão e apoiar ações humanitárias transparentes, sem transformar o sofrimento infantil em publicidade."
-        },
-        "es-ES": {
-          "title": "Trabajadores cristianos entregan regalos navideños a niños venezolanos",
-          "summary": "Empleados de World Vision se ofrecieron como voluntarios y entregaron 172 juguetes el 10 de diciembre en una escuela provisional de La Guaira, donde las familias se recuperaban de los terremotos de junio.",
-          "body": [
-            "Esta Navidad llegó a La Guaira en circunstancias muy distintas. Después de los terremotos que sacudieron el centro-norte de Venezuela en junio, trabajadores locales de World Vision organizaron una entrega de regalos en una escuela provisional. El 10 de diciembre repartieron 172 juguetes, según una entrevista publicada el día 20 por The Christian Post y republicada el 23 por Christian Daily International.",
-            "La iniciativa tuvo lugar en Los Corales, Caraballeda, donde una escuela dañada servía como refugio y aula para niños de familias en alojamientos temporales. La representante de la entidad explicó que los empleados compraron voluntariamente los regalos. Fue una iniciativa personal de los trabajadores, no un programa institucional financiado por separado.",
-            "OCHA documentó de forma independiente los efectos del desastre. Los sismos del 24 de junio, de magnitudes estimadas 7,2 y 7,5, dañaron viviendas, escuelas, centros sanitarios e infraestructuras públicas en siete estados o territorios venezolanos. La Guaira estuvo entre las zonas más afectadas.",
-            "La recuperación abarca más que la reconstrucción de edificios. World Vision describe distribuciones de alimentos y artículos de higiene, protección infantil mediante espacios temporales seguros y cooperación para el acceso a servicios sanitarios y bienes esenciales. También menciona la colaboración con congregaciones locales.",
-            "El 5 de octubre UNICEF informó de que 20.639 niños, adolescentes y cuidadores afectados habían accedido a servicios comunitarios de salud mental y apoyo psicosocial a través de sus propios proyectos y socios. Ese dato no mide a los beneficiarios de World Vision ni de la entrega navideña.",
-            "La iniciativa de diciembre ilustra la importancia de mantener momentos cotidianos e infantiles tras la catástrofe. Los 172 juguetes no permiten determinar cuántos niños vieron satisfechas sus necesidades, y las fuentes de diciembre no confirman el nivel actual de reconstrucción de viviendas. Hacen falta datos más recientes e independientes."
-          ],
-          "editorial": "Para GD, la ayuda práctica debe respetar la dignidad infantil. Un momento de alegría navideña no sustituye a una vivienda estable, educación, protección o acompañamiento. Recordemos a estas familias después de las fiestas, oremos y apoyemos iniciativas transparentes sin utilizar su sufrimiento como publicidad."
-        },
-        "fr-FR": {
-          "title": "Des humanitaires chrétiens offrent des cadeaux de Noël à des enfants vénézuéliens",
-          "summary": "Des employés de World Vision ont bénévolement distribué 172 jouets le 10 décembre dans une école provisoire de La Guaira, où des familles se remettaient des séismes de juin.",
-          "body": [
-            "À La Guaira, Noël a pris une dimension différente cette année. Après les séismes de juin dans le centre-nord du Venezuela, des employés locaux de World Vision ont organisé une distribution dans une école provisoire. Le 10 décembre, ils ont remis 172 jouets, selon un entretien publié le 20 par The Christian Post et repris le 23 par Christian Daily International.",
-            "À Los Corales, dans la municipalité de Caraballeda, une école endommagée servait d’abri et de salle de classe pour des familles en logement temporaire. La représentante de l’organisation explique que les employés ont acheté les cadeaux bénévolement. Cette démarche personnelle n'était pas un programme institutionnel financé séparément.",
-            "Le Bureau de la coordination des affaires humanitaires de l’ONU (OCHA) documente indépendamment les conséquences. Les séismes du 24 juin, de magnitudes estimées de 7,2 et 7,5, ont endommagé logements, écoles, centres de santé et infrastructures dans sept États ou territoires. La Guaira figurait parmi les zones les plus touchées.",
-            "Le rétablissement dépasse la reconstruction des bâtiments. World Vision décrit des distributions alimentaires et de produits d’hygiène, des espaces temporaires protecteurs pour les enfants et des partenariats pour l’accès aux soins et aux biens essentiels. Elle signale aussi sa collaboration avec des communautés religieuses locales.",
-            "Le 5 octobre, l’UNICEF a indiqué que 20 639 enfants, adolescents et personnes qui en ont la charge avaient bénéficié de services communautaires de santé mentale et de soutien psychosocial via ses programmes et ses partenaires. Ce total ne mesure pas les bénéficiaires de World Vision ni de la distribution de Noël.",
-            "L’action de décembre montre l’importance de préserver des moments du quotidien après une catastrophe. Les 172 jouets ne permettent pas de déterminer combien d’enfants ont vu leurs besoins satisfaits ; les sources de décembre n’établissent pas non plus le niveau actuel de reconstruction des logements. Des données indépendantes plus récentes restent nécessaires."
-          ],
-          "editorial": "Pour GD, l’aide pratique doit préserver la dignité des enfants. La joie de Noël ne remplace ni un logement stable, ni l’éducation, la protection ou l’accompagnement. Souvenons-nous des familles au-delà des fêtes, prions et soutenons une action humanitaire transparente, sans instrumentaliser leur souffrance."
-        },
-        "de-DE": {
-          "title": "Christliche Helfer beschenken venezolanische Kinder zu Weihnachten",
-          "summary": "Mitarbeitende von World Vision verteilten am 10. Dezember freiwillig 172 Spielsachen an einer provisorischen Schule in La Guaira, wo Familien die Folgen der Erdbeben im Juni bewältigten.",
-          "body": [
-            "Weihnachten kam in La Guaira unter besonderen Umständen. Monate nach den Erdbeben im nördlichen Zentrum Venezuelas organisierten lokale Mitarbeitende von World Vision eine Geschenkverteilung an einer provisorischen Schule. Am 10. Dezember wurden 172 Spielsachen verteilt, so ein am 20. Dezember von The Christian Post veröffentlichtes und am 23. von Christian Daily International übernommenes Interview.",
-            "Die Aktion fand in Los Corales in Caraballeda statt, wo eine beschädigte Schule als Unterkunft und Unterrichtsraum für Kinder aus provisorisch untergebrachten Familien diente. Eine Organisationsvertreterin erklärte, Mitarbeitende hätten die Geschenke freiwillig selbst gekauft. Es war eine persönliche Initiative, kein gesondert finanziertes institutionelles Programm.",
-            "Das UN-Koordinierungsbüro OCHA dokumentiert unabhängig die Folgen. Die Beben vom 24. Juni mit geschätzten Magnituden 7,2 und 7,5 beschädigten Wohnungen, Schulen, Gesundheitseinrichtungen und öffentliche Infrastruktur in sieben venezolanischen Staaten oder Gebieten. La Guaira gehörte zu den am stärksten betroffenen Regionen.",
-            "Wiederaufbau ist mehr als die Sanierung von Gebäuden. World Vision berichtet über Lebensmittel- und Hygienehilfe, geschützte provisorische Räume für Kinder und Zusammenarbeit beim Zugang zu Gesundheitsdiensten und Grundbedarf. Die Organisation beschreibt auch Kooperationen mit örtlichen Kirchengemeinden.",
-            "Am 5. Oktober meldete UNICEF, dass 20.639 betroffene Kinder, Jugendliche und Betreuungspersonen gemeindenahe psychosoziale und psychische Unterstützung durch eigene Programme und Partner erhielten. Das ist keine Zahl der Begünstigten von World Vision oder der Weihnachtsaktion.",
-            "Die Dezemberinitiative zeigt, wie bedeutsam Alltagsmomente für Kinder nach Katastrophen sein können. Aus 172 Spielsachen ergibt sich weder die Zahl vollständig versorgter Kinder noch ein Nachweis des aktuellen Wohnungswiederaufbaus. Für diese Fragen sind neuere unabhängig bestätigte Daten nötig."
-          ],
-          "editorial": "Für GD sollten praktische Hilfe und Würde der Kinder zusammengehören. Ein freudiger Weihnachtsmoment ersetzt nicht sichere Wohnung, Bildung, Schutz oder dauerhafte Unterstützung. Erinnern wir uns auch nach den Feiertagen an die Familien und unterstützen transparente Hilfe, ohne ihr Leid als Werbung zu nutzen."
-        },
-        "it-IT": {
-          "title": "Volontari cristiani portano regali natalizi ai bambini venezuelani",
-          "summary": "Dipendenti di World Vision hanno distribuito volontariamente 172 giocattoli il 10 dicembre in una scuola temporanea a La Guaira, dove le famiglie si stavano riprendendo dai terremoti di giugno.",
-          "body": [
-            "Il Natale si è avvicinato a La Guaira in circostanze particolari. Mesi dopo i terremoti di giugno nel Venezuela centro-settentrionale, dipendenti locali di World Vision hanno organizzato una distribuzione di regali in una scuola provvisoria. Il 10 dicembre hanno consegnato 172 giocattoli, secondo un’intervista pubblicata da The Christian Post il 20 e riproposta da Christian Daily International il 23.",
-            "L’attività si è svolta a Los Corales, Caraballeda, dove una scuola danneggiata serviva da rifugio e aula per bambini in sistemazioni temporanee. Una rappresentante ha spiegato che i dipendenti hanno acquistato volontariamente i doni. Era un’iniziativa personale, non un programma istituzionale finanziato separatamente.",
-            "L’ufficio ONU OCHA documenta indipendentemente i danni. I terremoti del 24 giugno, di magnitudo stimata 7,2 e 7,5, hanno danneggiato abitazioni, scuole, strutture sanitarie e infrastrutture pubbliche in sette stati o territori venezuelani. La Guaira è stata tra le aree maggiormente colpite.",
-            "La ripresa richiede più della ricostruzione degli edifici. World Vision descrive distribuzioni di cibo e prodotti per l’igiene, spazi temporanei sicuri per i bambini e collaborazione per l’accesso ai servizi sanitari e ai beni essenziali. L’organizzazione indica anche rapporti con congregazioni locali.",
-            "Il 5 ottobre l’UNICEF ha riferito che 20.639 bambini, adolescenti e persone che si occupano di loro avevano ricevuto sostegno comunitario per la salute mentale e psicosociale tramite i suoi programmi e partner. Non è il numero dei beneficiari di World Vision o dell’attività natalizia.",
-            "L’iniziativa di dicembre mostra l’importanza di conservare momenti quotidiani dei bambini dopo il disastro. Il numero di 172 giocattoli non determina quanti bambini abbiano visto soddisfatti i loro bisogni; le fonti di dicembre non confermano il livello attuale della ricostruzione abitativa. Servono dati indipendenti più recenti."
-          ],
-          "editorial": "Per GD l’aiuto concreto deve tutelare la dignità dei bambini. Un momento di gioia natalizia non sostituisce una casa stabile, istruzione, protezione e sostegno continuativo. Ricordiamo le famiglie anche dopo le feste e sosteniamo iniziative trasparenti, senza utilizzare la sofferenza infantile come pubblicità."
-        },
-        "zh-CN": {
-          "title": "基督教援助人员为委内瑞拉儿童送上圣诞礼物",
-          "summary": "世界宣明会工作人员于12月10日在拉瓜伊拉的一所临时学校自愿捐赠了172件玩具，帮助正在从6月地震中恢复的家庭。",
-          "body": [
-            "今年拉瓜伊拉以不同往常的方式迎来圣诞节。6月委内瑞拉中北部遭遇地震数月后，世界宣明会当地工作人员在一所临时学校组织了礼物发放。12月10日他们送出172件玩具；The Christian Post 12月20日发布采访，Christian Daily International 23日转载。",
-            "活动在 Caraballeda 的 Los Corales 社区举行。当地受损学校被用作临时住所和教室，服务居住在临时安置点的家庭儿童。机构代表解释，礼物是工作人员自行购买的志愿捐赠，而不是另行获得机构经费的正式礼物项目。",
-            "联合国人道主义事务协调厅（OCHA）独立记录了灾害影响。6月24日的两次地震估计震级为7.2和7.5，破坏了委内瑞拉七个州或地区的住宅、学校、医疗设施和公共基础设施。拉瓜伊拉是受灾最严重的地区之一。",
-            "恢复需求远超建筑修复。世界宣明会发布的资料提到食品、卫生用品、临时儿童安全空间，以及与合作伙伴共同促进医疗和基本物资服务。该机构也说明了与当地教会的合作。",
-            "10月5日，联合国儿童基金会报告，受地震影响的20,639名儿童、青少年和照料者通过该机构自身项目和伙伴获得社区心理健康与心理社会支持服务。此数字并非世界宣明会或圣诞礼物活动的受益人数。",
-            "12月的活动显示灾后维持儿童日常生活和传统的重要性。但172件玩具并不代表有多少儿童的需求已满足，12月来源也未确认目前住房重建程度。后续需要更近期且独立核实的资料。"
-          ],
-          "editorial": "GD 认为实际援助应与维护儿童尊严并行。圣诞礼物可以带来喜乐，但不能取代稳定住所、教育、保护和长期支持。愿我们在节日过后仍记念家庭，为他们祷告，支持透明的人道工作，并避免将儿童苦难作为宣传工具。"
-        },
-        "ja-JP": {
-          "title": "キリスト教支援団体の職員がベネズエラの子どもたちに贈り物",
-          "summary": "ワールド・ビジョンの職員が12月10日、6月の地震からの復興が続くラ・グアイラの仮設学校で、ボランティアとして172個のおもちゃを配った。",
-          "body": [
-            "今年のラ・グアイラでは、例年と違う状況でクリスマスが近づいた。6月にベネズエラ中北部を地震が襲って数カ月後、ワールド・ビジョンの現地職員が仮設学校で贈り物の配布を企画した。12月10日に172個のおもちゃを届けたと、The Christian Postの20日の取材記事とChristian Daily Internationalの23日の転載が伝えた。",
-            "活動はカラバジェダのロス・コラレスで行われた。被害を受けた学校は仮設居住中の家庭の子どもにとって避難所と教室になっていた。団体関係者によれば、職員が自発的に費用を出して贈り物を購入した。別途資金を得た組織の配布事業ではなく、個人の取り組みだった。",
-            "国連人道問題調整事務所（OCHA）は災害の影響を独立して記録している。6月24日の推定マグニチュード7.2と7.5の地震は、ベネズエラの7州・地域の住宅、学校、医療施設、公共インフラに被害を与えた。ラ・グアイラは特に大きな被害を受けた地域の一つだ。",
-            "復興には建物の修繕だけでなく、生活支援も必要となる。ワールド・ビジョンは食料や衛生用品、子どものための安全な仮設空間、医療や生活必需品へのアクセスに関する連携を紹介した。地域の教会との協力も報告している。",
-            "ユニセフは10月5日、被災した20,639人の子ども、青少年、養育者が同機関のプログラムと協力団体を通じ、地域に根差した心の健康・心理社会的支援を受けたと発表した。これはワールド・ビジョンや今回の贈り物配布の受益者数ではない。",
-            "12月の活動は災害後も子どもが日常や伝統を取り戻す意義を示している。172個のおもちゃという数から、必要な支援を得た子どもの人数は判断できない。12月の資料では現在の住宅復興状況も確認されていない。新しい独立した資料が必要だ。"
-          ],
-          "editorial": "GDは実際の支援と子どもの尊厳の尊重が不可欠だと考える。クリスマスの喜びは大切だが、安定した住居、教育、保護、継続支援の代わりにはならない。祝祭後も家族を覚えて祈り、子どもの苦しみを宣伝に利用せず、透明性のある支援を続けたい。"
-        }
-      },
-      "sources": [
-        {
-          "name": "Christian Daily International (via The Christian Post)",
-          "url": "https://www.christiandaily.com/news/world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-earthquakes"
-        },
-        {
-          "name": "The Christian Post — original interview",
-          "url": "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html"
-        },
-        {
-          "name": "World Vision — ongoing Venezuela earthquake response",
-          "url": "https://www.wvi.org/emergencies/Venezuela-crisis/venezuela-earthquake-response"
-        },
-        {
-          "name": "World Vision — local response and psychosocial care",
-          "url": "https://www.wvi.org/newsroom/venezuela-crisis/more-520-families-supported-assistance-continues-children-affected"
-        },
-        {
-          "name": "OCHA — Venezuela humanitarian response addendum",
-          "url": "https://www.unocha.org/publications/report/venezuela-bolivarian-republic/terremotos-venezuela-adenda-al-plan-de-respuesta-humanitaria-2026"
-        },
-        {
-          "name": "UNICEF Venezuela — October child and family recovery update",
-          "url": "https://www.unicef.org/venezuela/en/press-releases/unicef-provides-psychosocial-support-aid-recovery-children-and-families-following"
         }
       ],
       "published_at_datetime": "2026-12-28T21:26:45Z"
