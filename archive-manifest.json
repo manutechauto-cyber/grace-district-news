@@ -434,6 +434,20 @@
         "zh-CN"
       ],
       "sha256": "c1a79c6621375260e3eb7a9220250a47812de5eb6d63d5d80521ea4d79d8eeda"
+    },
+    {
+      "id": "2027-01-01-us-california-new-year-storm",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "f69b7821a5997fad688027bf8863ba334ad39f4aef43091d626c555ff2286090"
     }
   ]
 }
