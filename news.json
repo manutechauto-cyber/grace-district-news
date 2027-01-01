@@ -1,7 +1,149 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:24:49Z",
+  "updated_at": "2027-01-01T21:20:29.080Z",
   "articles": [
+    {
+      "id": "2027-01-01-us-mercy-ships-volunteer-families",
+      "published_at": "2027-01-01",
+      "country": "US",
+      "category": "missions",
+      "source": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/",
+      "locales": {
+        "en-US": {
+          "title": "Mercy Ships: a shared calling has brought hundreds of volunteer couples together",
+          "summary": "A new Christianity Today report examines marriages formed through the Christian hospital-ship ministry. Official Mercy Ships records illustrate how family life and humanitarian work can intersect.",
+          "body": [
+            "A hospital ship is a workplace, a home and, for some of its volunteers, the beginning of a family. In its January–February 2027 issue, Christianity Today reports that more than 500 marriages have grown out of service with Mercy Ships since the Christian charity began in 1978. The figure is attributed to the magazine; it is not a count of weddings held aboard the fleet or an independently audited total.",
+            "The organization has its international support center in Texas and concentrates its hospital-ship work along the African coast. Its two vessels, Africa Mercy and Global Mercy, provide surgical care to patients who otherwise face barriers to treatment. Training local clinicians is another part of the mission, intended to leave skills in the communities long after a vessel departs. The work depends on medical staff and people with technical, maritime and administrative skills.",
+            "One account in Mercy Ships' own records offers a particularly long view. Swedish nurse Åsa Gisel joined the early Anastasis project in 1979. She and Lars later returned as a family, eventually leaving shipboard life in 1984. In 2024, four decades after leaving, the couple volunteered again on the Global Mercy in Sierra Leone: Åsa in nursing and Lars in electrical work. Their history illustrates that participation may change with the needs of a family.",
+            "Life aboard a hospital ship requires more than enthusiasm. Mercy Ships describes limited accommodation for couples, school arrangements for approved accompanying children and a process for coordinating roles when spouses apply together. Its published policy also seeks to avoid prolonged separation from family. These safeguards matter because the staff members who care for patients need a sustainable home and working life themselves.",
+            "The new-year reporting is not a promise that volunteering will lead to marriage, nor is that the purpose of the charity. The historical examples describe particular people whose relationships developed through common service. For prospective volunteers, the practical questions remain qualifications, the length of commitment, housing and family circumstances. The organization's official volunteer pages provide current requirements for each role."
+          ],
+          "editorial": "Ecclesiastes 4:9–10 reminds us of the strength of helping one another. A shared vocation can enrich a marriage, but Christian service is valuable whether a person is single or married. The enduring lesson is to care responsibly for patients, colleagues and families alike, rather than treating service as a means of finding a partner."
+        },
+        "pt-BR": {
+          "title": "Mercy Ships: a vocação de servir aproximou centenas de casais voluntários",
+          "summary": "Uma nova reportagem da Christianity Today aborda os casamentos que nasceram no ministério cristão de navios-hospital. Registros da Mercy Ships ajudam a entender a união entre vida familiar e trabalho humanitário.",
+          "body": [
+            "Um navio-hospital é local de trabalho, moradia e, para alguns voluntários, o início de uma família. Na edição de janeiro e fevereiro de 2027, a Christianity Today relata que mais de 500 casamentos nasceram da convivência na Mercy Ships desde o início da organização cristã, em 1978. A cifra é atribuída à revista: não representa um total de cerimônias realizadas a bordo nem uma contagem auditada de forma independente.",
+            "A entidade tem seu centro internacional de apoio no Texas, nos Estados Unidos, e concentra o trabalho dos navios-hospital na costa africana. As embarcações Africa Mercy e Global Mercy oferecem atendimento cirúrgico a pacientes que enfrentam obstáculos para acessar tratamentos. A formação de profissionais locais também integra a missão, para que a capacidade de atendimento permaneça nas comunidades depois da partida do navio. Médicos, enfermeiros, técnicos, marinheiros e pessoal administrativo sustentam essa operação.",
+            "Um relato publicado pela própria organização permite acompanhar uma história de várias décadas. A enfermeira sueca Åsa Gisel entrou no projeto do antigo Anastasis em 1979. Ela e Lars retornaram depois com a família e deixaram a vida a bordo em 1984. Quarenta anos depois, em 2024, os dois voltaram a servir no Global Mercy, em Serra Leoa: Åsa na enfermagem e Lars no setor elétrico. A trajetória mostra que o voluntariado pode acompanhar diferentes etapas da vida familiar.",
+            "A convivência em um navio-hospital exige mais do que entusiasmo. A Mercy Ships descreve vagas limitadas em cabines para casais, estrutura escolar para filhos autorizados a acompanhar os pais e planejamento conjunto das funções para cônjuges que se candidatam a trabalhar no mesmo período. Sua política também procura evitar separações familiares prolongadas. Essas medidas importam porque quem cuida dos pacientes precisa, igualmente, de condições sustentáveis de trabalho e de vida.",
+            "A reportagem de início de ano não significa que todo voluntário encontrará um cônjuge, nem que esse seja o objetivo da instituição. São experiências concretas de pessoas que se conheceram durante o serviço. Para quem pensa em participar, as questões práticas continuam sendo a formação profissional, o tempo de compromisso, a disponibilidade de alojamento e as necessidades da família. As páginas oficiais de voluntariado informam os requisitos de cada função."
+          ],
+          "editorial": "Eclesiastes 4:9–10 lembra a força de caminhar e ajudar uns aos outros. Uma vocação compartilhada pode fortalecer o casamento, mas o serviço cristão tem valor tanto para solteiros quanto para casados. O ensinamento mais duradouro é cuidar com responsabilidade dos pacientes, dos colegas e das próprias famílias, sem transformar a missão em busca de um relacionamento."
+        },
+        "es-ES": {
+          "title": "Mercy Ships: una vocación compartida ha unido a cientos de parejas voluntarias",
+          "summary": "Un nuevo reportaje de Christianity Today examina matrimonios surgidos en el ministerio cristiano de buques hospital. Los registros de Mercy Ships aportan contexto sobre la vida familiar y el servicio humanitario.",
+          "body": [
+            "Un buque hospital es lugar de trabajo, hogar y, para algunos voluntarios, el comienzo de una familia. En su edición de enero y febrero de 2027, Christianity Today informa de más de 500 matrimonios surgidos del servicio con Mercy Ships desde su fundación en 1978. La cifra se atribuye a la revista: no cuenta las bodas celebradas a bordo ni constituye un total auditado independientemente.",
+            "La organización tiene su centro internacional de apoyo en Texas, Estados Unidos, y concentra la labor de sus buques hospital en la costa africana. Africa Mercy y Global Mercy ofrecen atención quirúrgica a pacientes con dificultades para acceder a tratamientos. La formación de profesionales sanitarios locales también forma parte de la misión, con el fin de mantener capacidades en las comunidades tras la partida del barco. La operación necesita tanto personal médico como técnico, marítimo y administrativo.",
+            "Un testimonio publicado por la propia organización permite observar una trayectoria de varias décadas. La enfermera sueca Åsa Gisel se incorporó al antiguo proyecto Anastasis en 1979. Ella y Lars regresaron después con su familia y abandonaron la vida a bordo en 1984. Cuarenta años más tarde, en 2024, volvieron al Global Mercy en Sierra Leona: Åsa en enfermería y Lars en el área eléctrica. Su historia muestra cómo el voluntariado puede adaptarse a las distintas necesidades familiares.",
+            "La vida en un buque hospital exige más que entusiasmo. Mercy Ships explica que las plazas en camarotes para parejas son limitadas y contempla escolarización para los hijos autorizados a acompañar a sus padres. También coordina las funciones cuando ambos cónyuges solicitan servir juntos. Su política busca evitar separaciones familiares prolongadas. Quienes atienden a los pacientes necesitan asimismo unas condiciones sostenibles de vida y trabajo.",
+            "El reportaje de comienzo de año no promete que el voluntariado conduzca al matrimonio, ni ese es el propósito de la entidad. Describe experiencias concretas de personas cuyas relaciones se desarrollaron mediante el servicio. Para los futuros voluntarios siguen importando las cualificaciones, la duración del compromiso, el alojamiento y las circunstancias familiares. Las páginas oficiales de voluntariado detallan los requisitos de cada puesto."
+          ],
+          "editorial": "Eclesiastés 4:9–10 recuerda la fuerza de ayudarse mutuamente. Una vocación compartida puede enriquecer el matrimonio, pero el servicio cristiano es valioso tanto para solteros como para casados. La enseñanza es cuidar responsablemente de los pacientes, los compañeros y las familias, sin convertir la misión en una búsqueda de pareja."
+        },
+        "fr-FR": {
+          "title": "Mercy Ships : une vocation commune a rapproché des centaines de couples bénévoles",
+          "summary": "Un nouveau reportage de Christianity Today évoque les mariages nés au sein du ministère chrétien des navires-hôpitaux. Les archives de Mercy Ships éclairent les liens entre vie familiale et service humanitaire.",
+          "body": [
+            "Un navire-hôpital est un lieu de travail, un foyer et, pour certains bénévoles, le point de départ d’une famille. Dans son numéro de janvier-février 2027, Christianity Today rapporte que plus de 500 mariages sont issus du service au sein de Mercy Ships depuis la création de l’organisation chrétienne en 1978. Ce chiffre est attribué au magazine : il ne dénombre pas les cérémonies célébrées à bord et ne constitue pas un total audité indépendamment.",
+            "L’organisation dispose de son centre international de soutien au Texas, aux États-Unis, et concentre l’activité de ses navires-hôpitaux le long des côtes africaines. L’Africa Mercy et le Global Mercy dispensent des soins chirurgicaux à des patients dont l’accès aux traitements est difficile. La formation des soignants locaux vise aussi à laisser des compétences durables après le départ du navire. L’opération mobilise des équipes médicales, techniques, maritimes et administratives.",
+            "Un récit publié par Mercy Ships permet de suivre une histoire sur plusieurs décennies. L’infirmière suédoise Åsa Gisel a rejoint le projet du navire Anastasis en 1979. Elle et Lars sont ensuite revenus avec leur famille avant de quitter la vie à bord en 1984. Quarante ans plus tard, en 2024, ils ont repris du service sur le Global Mercy en Sierra Leone : Åsa en soins infirmiers et Lars dans le service électrique. Ce parcours montre que l’engagement bénévole peut évoluer avec les besoins familiaux.",
+            "La vie sur un navire-hôpital exige davantage que de l’enthousiasme. Mercy Ships précise que les cabines réservées aux couples sont en nombre limité, que les enfants autorisés à accompagner leurs parents peuvent bénéficier d’une scolarité et que les postes doivent être coordonnés lorsque les conjoints souhaitent servir ensemble. Sa politique cherche également à éviter les séparations familiales prolongées. Les soignants ont eux aussi besoin de conditions de vie et de travail durables.",
+            "Ce reportage de début d’année ne promet pas que le bénévolat conduira au mariage, et tel n’est pas le but de l’organisation. Il décrit des parcours particuliers de personnes rapprochées par le service commun. Pour les futurs bénévoles, les qualifications, la durée de l’engagement, le logement et la situation familiale restent des questions pratiques essentielles. Les pages officielles de recrutement précisent les exigences propres à chaque poste."
+          ],
+          "editorial": "Ecclésiaste 4:9–10 rappelle la force de l’entraide. Une vocation commune peut enrichir le mariage, mais le service chrétien a autant de valeur pour les célibataires que pour les personnes mariées. La leçon demeure celle d’une attention responsable envers les patients, les collègues et les familles, sans transformer la mission en recherche d’un conjoint."
+        },
+        "de-DE": {
+          "title": "Mercy Ships: Eine gemeinsame Berufung brachte Hunderte freiwillige Paare zusammen",
+          "summary": "Ein neuer Bericht von Christianity Today beleuchtet Ehen, die im christlichen Hospitalschiffdienst entstanden. Unterlagen von Mercy Ships zeigen, wie Familienleben und humanitärer Einsatz zusammenkommen können.",
+          "body": [
+            "Ein Hospitalschiff ist Arbeitsplatz, Zuhause und für manche Freiwillige der Ausgangspunkt einer Familie. In seiner Ausgabe für Januar und Februar 2027 berichtet Christianity Today, dass seit der Gründung der christlichen Hilfsorganisation Mercy Ships im Jahr 1978 mehr als 500 Ehen aus dem gemeinsamen Dienst hervorgegangen seien. Die Zahl stammt aus dem Magazin; sie bezeichnet weder die an Bord geschlossenen Ehen noch eine unabhängig geprüfte Gesamtzahl.",
+            "Die Organisation unterhält ihr internationales Unterstützungszentrum in Texas, USA, und konzentriert die Arbeit ihrer Hospitalschiffe auf die afrikanische Küste. Africa Mercy und Global Mercy bieten chirurgische Versorgung für Menschen, die nur eingeschränkt Zugang zu einer Behandlung haben. Auch die Ausbildung örtlicher Gesundheitsfachkräfte gehört zur Mission, damit Kenntnisse nach der Abfahrt eines Schiffes in den Gemeinden verbleiben. Medizinisches, technisches, nautisches und administratives Personal trägt die Arbeit.",
+            "Ein Bericht der Organisation selbst dokumentiert eine jahrzehntelange Geschichte. Die schwedische Krankenschwester Åsa Gisel kam 1979 zum frühen Anastasis-Projekt. Sie und Lars kehrten später mit ihrer Familie zurück und verließen 1984 das Leben an Bord. Vierzig Jahre später, 2024, meldeten sie sich erneut freiwillig auf der Global Mercy in Sierra Leone: Åsa in der Pflege und Lars im Elektrobereich. Ihr Weg zeigt, dass sich der freiwillige Einsatz an verschiedene Familienphasen anpassen kann.",
+            "Das Leben auf einem Hospitalschiff erfordert mehr als Begeisterung. Mercy Ships weist auf begrenzte Kabinen für Paare, Schulmöglichkeiten für zugelassene mitreisende Kinder und die Abstimmung von Aufgaben gemeinsam eingesetzter Ehepartner hin. Die Richtlinien sollen außerdem längere Familientrennungen vermeiden. Solche Vorkehrungen sind wichtig, weil auch diejenigen, die Patienten versorgen, nachhaltige Lebens- und Arbeitsbedingungen brauchen.",
+            "Der Bericht zum Jahresbeginn verspricht nicht, dass freiwillige Arbeit zu einer Ehe führt, und das ist auch nicht das Ziel der Organisation. Er schildert individuelle Erfahrungen von Menschen, die sich beim gemeinsamen Dienst nähergekommen sind. Für Interessierte bleiben Qualifikationen, Dauer des Einsatzes, Unterbringung und familiäre Umstände entscheidend. Die offiziellen Freiwilligenseiten informieren über die Anforderungen der jeweiligen Aufgaben."
+          ],
+          "editorial": "Prediger 4,9–10 erinnert an die Kraft gegenseitiger Hilfe. Eine gemeinsame Berufung kann die Ehe bereichern; christlicher Dienst ist jedoch für alleinstehende und verheiratete Menschen gleichermaßen wertvoll. Entscheidend ist die verantwortungsvolle Fürsorge für Patienten, Kollegen und Familien, nicht die Suche nach einem Partner."
+        },
+        "it-IT": {
+          "title": "Mercy Ships: una vocazione condivisa ha unito centinaia di coppie di volontari",
+          "summary": "Un nuovo reportage di Christianity Today racconta matrimoni nati nel ministero cristiano delle navi ospedale. I documenti di Mercy Ships mostrano l'incontro tra vita familiare e servizio umanitario.",
+          "body": [
+            "Una nave ospedale è un luogo di lavoro, una casa e, per alcuni volontari, l'inizio di una famiglia. Nel numero di gennaio e febbraio 2027, Christianity Today riferisce che oltre 500 matrimoni sono nati dal servizio con Mercy Ships da quando l'organizzazione cristiana è stata fondata nel 1978. Il dato è attribuito alla rivista: non rappresenta il numero delle cerimonie celebrate a bordo né un totale verificato da un ente indipendente.",
+            "L'organizzazione ha il proprio centro internazionale di supporto in Texas, negli Stati Uniti, e concentra l'attività delle navi ospedale lungo la costa africana. Africa Mercy e Global Mercy offrono cure chirurgiche a pazienti che incontrano ostacoli nell'accesso ai trattamenti. La formazione dei professionisti sanitari locali è parte integrante della missione, affinché le competenze rimangano nelle comunità dopo la partenza della nave. Alla missione contribuiscono operatori sanitari, tecnici, marittimi e amministrativi.",
+            "Un racconto pubblicato dalla stessa organizzazione permette di seguire una storia durata decenni. L'infermiera svedese Åsa Gisel entrò nel progetto della vecchia Anastasis nel 1979. Lei e Lars tornarono in seguito con la famiglia e lasciarono la vita a bordo nel 1984. Quarant'anni dopo, nel 2024, ripresero il volontariato sulla Global Mercy in Sierra Leone: Åsa come infermiera e Lars nel settore elettrico. Il loro percorso mostra come il servizio possa adattarsi alle diverse fasi della vita familiare.",
+            "La vita su una nave ospedale richiede più dell'entusiasmo. Mercy Ships spiega che le cabine per le coppie sono limitate, prevede la scuola per i figli autorizzati a seguire i genitori e coordina i ruoli quando i coniugi chiedono di servire insieme. La politica dell'organizzazione mira inoltre a evitare lunghe separazioni familiari. Queste misure sono importanti perché chi si prende cura dei pazienti ha bisogno di condizioni di vita e lavoro sostenibili.",
+            "Il reportage di inizio anno non promette che il volontariato porti al matrimonio, né questo è lo scopo dell'organizzazione. Racconta esperienze individuali di persone avvicinatesi grazie al servizio comune. Per gli aspiranti volontari contano ancora le qualifiche, la durata dell'impegno, l'alloggio e la situazione familiare. Le pagine ufficiali del volontariato illustrano i requisiti di ogni incarico."
+          ],
+          "editorial": "Ecclesiaste 4:9–10 ricorda la forza dell'aiuto reciproco. Una vocazione condivisa può arricchire il matrimonio, ma il servizio cristiano ha valore tanto per chi è single quanto per chi è sposato. La lezione è prendersi cura con responsabilità dei pazienti, dei colleghi e delle famiglie, senza trasformare la missione in una ricerca del partner."
+        },
+        "zh-CN": {
+          "title": "慈善医疗船 Mercy Ships：共同的服事使命让数百对志愿者结为伴侣",
+          "summary": "《今日基督教》新一期报道了在基督教医疗船事工中建立的婚姻。Mercy Ships 的官方资料也展示了家庭生活与人道服务如何相互结合。",
+          "body": [
+            "医疗船既是工作场所，也是生活空间，对一些志愿者而言，还是建立家庭的起点。《今日基督教》2027年1至2月刊报道，自这家基督教慈善机构 Mercy Ships 于1978年成立以来，已有超过500段婚姻源于志愿服务。这一数字来自该杂志，不是船上举行婚礼的次数，也并非经过独立审计的统计总数。",
+            "该机构的国际支持中心位于美国得克萨斯州，医疗船的主要活动集中在非洲沿岸。Africa Mercy 与 Global Mercy 为难以获得治疗的患者提供外科医疗服务。培训当地医护人员也是事工的重要一环，目的是让相关技能在医疗船离开后继续留在社区。除了医疗人员，技术、海事和行政人员也承担着重要工作。",
+            "Mercy Ships 自己发布的一则故事记录了跨越数十年的经历。瑞典护士 Åsa Gisel 于1979年加入早期的 Anastasis 医疗船项目。她与 Lars 后来携家人重返志愿岗位，并于1984年结束船上生活。四十年后的2024年，两人在塞拉利昂的 Global Mercy 再次参加志愿服务，Åsa 从事护理，Lars 负责电气工作。这段经历表明，志愿服务可以随着家庭需要而调整。",
+            "在医疗船上生活需要的不只是热情。Mercy Ships 说明，夫妻舱位数量有限，获准随父母登船的儿童可以接受学校教育，夫妻希望同时参与服务时也需要协调岗位安排。机构的公开政策还尽量避免家庭成员长期分离。提供这些保障十分重要，因为照顾患者的人同样需要可持续的生活和工作条件。",
+            "年初的这篇报道并不意味着志愿者必然找到婚姻伴侣，也不是机构设立的目的。它记录的是一些人在共同服务中建立关系的特定经历。对于有意参加志愿服务的人，专业资格、服务期限、住宿安排和家庭情况仍然是实际需要考虑的因素。机构的官方志愿者网站提供各岗位的现行要求。"
+          ],
+          "editorial": "《传道书》4章9至10节提醒我们互相扶持的力量。共同的使命可以丰富婚姻生活，但无论单身还是已婚，基督徒的服事都具有价值。真正长久的启示是负责任地关爱患者、同事和家人，而不是把事工变成寻找伴侣的途径。"
+        },
+        "ja-JP": {
+          "title": "マーシー・シップス：共に仕える使命が結んだ数百組のボランティア夫婦",
+          "summary": "クリスチャニティ・トゥデイの新しい記事は、キリスト教の病院船活動を通じて生まれた結婚を紹介している。団体の公式資料からも、人道支援と家族生活の関係が見えてくる。",
+          "body": [
+            "病院船は職場であり、生活の場でもある。ボランティアの中には、そこで家族の第一歩を踏み出した人々もいる。クリスチャニティ・トゥデイの2027年1・2月号は、キリスト教慈善団体マーシー・シップスが1978年に発足して以来、活動を通じて500組以上の結婚が生まれたと報じた。この数字は同誌によるもので、船上で挙式した件数でも、独立した監査を経た集計でもない。",
+            "団体は米国テキサス州に国際支援センターを置き、アフリカ沿岸を中心に病院船を運航している。アフリカ・マーシーとグローバル・マーシーは、治療を受けることが難しい患者に外科医療を提供する。寄港地の医療従事者の研修も活動の一部であり、船が離れた後も地域に技術を残すことを目指している。医療、技術、船舶運航、事務などさまざまな職種の人々が支えている。",
+            "団体自身が公開した資料には、数十年にわたる一つの歩みが記録されている。スウェーデンの看護師オーサ・ギセルは1979年、初期の病院船アナスタシスの計画に参加した。夫のラースと家族で再び活動に加わり、1984年に船上生活を終えた。その40年後の2024年、二人はシエラレオネのグローバル・マーシーで再び奉仕した。オーサは看護、ラースは電気部門を担当した。家族の状況に合わせて奉仕の形も変わり得ることを示す経験だ。",
+            "病院船で生活するには熱意だけでは足りない。マーシー・シップスによると、夫婦用の船室には限りがあり、承認を受けて同行する子どものための教育環境が用意されている。夫婦で応募する場合は、それぞれの役割や勤務時期の調整が必要となる。家族が長期間離れて暮らすことを避けるための方針も公表している。患者を支える人々にも、持続可能な生活と労働環境が必要だからだ。",
+            "年始の報道は、ボランティアに参加すれば結婚相手が見つかると約束するものではない。それは団体の目的でもない。紹介されたのは共に奉仕する中で関係を築いた個々の経験である。参加希望者にとって重要なのは、必要な資格、参加期間、住居、家族の事情など現実的な条件だ。公式のボランティア情報では役割ごとの要件が確認できる。"
+          ],
+          "editorial": "伝道者の書4章9～10節は、互いに支え合うことの力を教えている。共通の使命は結婚生活を豊かにし得るが、独身でも既婚でもキリスト者の奉仕には価値がある。患者、仲間、家族を責任を持って大切にすることが教訓であり、奉仕を出会いの手段にすることではない。"
+        }
+      },
+      "sources": [
+        {
+          "name": "Christianity Today",
+          "url": "https://www.christianitytoday.com/2026/12/the-mission-hospital-love-boat/"
+        },
+        {
+          "name": "Mercy Ships — Decades of Dedication",
+          "url": "https://www.mercyships.org/gisel/"
+        },
+        {
+          "name": "Mercy Ships — Hospital ships",
+          "url": "https://www.mercyships.org/our-mission/ships/"
+        },
+        {
+          "name": "Mercy Ships — Volunteer FAQ",
+          "url": "https://volunteer.mercyships.org/faqs/"
+        },
+        {
+          "name": "Mercy Ships — Family Separation Policy",
+          "url": "https://volunteer.mercyships.org/resources/family-separation-policy/"
+        },
+        {
+          "name": "Mercy Ships — International Offices",
+          "url": "https://www.mercyships.org/international/"
+        },
+        {
+          "name": "Mercy Ships — Volunteer opportunities",
+          "url": "https://findyourplace.mercyships.org/"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-01-us-mercy-ships-volunteer-families.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "published_at_datetime": "2027-01-01T21:20:29.080Z"
+    },
     {
       "id": "2027-01-01-ng-osun-missionaries-return",
       "published_at": "2027-01-01",
@@ -3860,139 +4002,6 @@
         }
       },
       "published_at_datetime": "2026-12-29T11:24:10Z"
-    },
-    {
-      "id": "2026-12-28-lebanon-winter-support",
-      "published_at": "2026-12-28",
-      "country": "LB",
-      "category": "missions",
-      "source": "Mission Network News",
-      "url": "https://www.mnnonline.org/news/heart-for-lebanon-shares-christs-love-through-relief-and-discipleship/",
-      "locales": {
-        "en-US": {
-          "title": "Christian ministry supports families through Lebanon's winter",
-          "summary": "Heart for Lebanon is supplying shelter and winter necessities while building relationships with refugees and local families through Christian care.",
-          "body": [
-            "In Lebanon, winter temperatures are exposing displaced families to an additional crisis: the need for a warm, secure place to live. Heart for Lebanon, a Christian ministry, is responding with shelter assistance and seasonal supplies, according to a December 28 report by Mission Network News. Its field teams also visit families and offer continuing spiritual support.",
-            "The ministry's representative explained that material assistance is part of a much longer process of building relationships. The news report described team members staying in contact with a family through home visits, practical help and counseling over several months. This is an example of the organization's approach, not evidence that every person receiving help follows the same path.",
-            "The scale of need extends well beyond any single charity. In an October 30 appeal, the UN refugee agency estimated that 280,000 people in Lebanon would require additional winter assistance. It warned that budget constraints meant it could support only about half of those in need, and that higher fuel prices were straining household budgets.",
-            "The inter-agency Lebanon winter response plan identifies several different risks: uninsulated housing, informal settlements susceptible to flooding, and communities at altitude where access and heating can become unreliable. It lists funding shortfalls, shortages of heating equipment and damage to essential infrastructure as barriers to an effective response.",
-            "Heart for Lebanon's own published program descriptions also show why its work is not limited to winter relief. The organization lists food support, care for vulnerable women, counseling informed by trauma and Bible studies in Arabic and Kurdish. These are descriptions supplied by the ministry itself; UNHCR's reporting independently establishes the broader humanitarian context.",
-            "The December report did not provide a verified count of households served by Heart for Lebanon this winter, the amount allocated to this seasonal response, or an independently assessed outcome. The UNHCR estimate should therefore not be interpreted as the ministry's beneficiary count. As the season unfolds, the important questions will be whether people can reliably keep warm, meet basic needs and access longer-term support."
-          ],
-          "editorial": "Christian compassion should honor human dignity and freedom of conscience. Our editorial perspective is that offering warmth, food and a listening ear is a meaningful form of service; its value does not depend on a recipient making a religious commitment. We invite readers to pray for families facing the winter and consider responsible, transparent ways to support humanitarian work."
-        },
-        "pt-BR": {
-          "title": "Missão cristã apoia famílias durante o inverno no Líbano",
-          "summary": "A Heart for Lebanon oferece abrigo e itens essenciais de inverno, aproximando-se de refugiados e famílias locais por meio do cuidado cristão.",
-          "body": [
-            "No Líbano, a chegada do inverno acrescenta uma dificuldade à vida de famílias deslocadas: encontrar um lugar seguro e aquecido para viver. Segundo reportagem publicada em 28 de dezembro pela Mission Network News, a Heart for Lebanon, missão cristã que atua no país, oferece apoio para abrigo e itens de inverno. Suas equipes também realizam visitas às famílias e acompanhamento espiritual.",
-            "A representante da missão explicou que o auxílio material faz parte de um trabalho mais longo de construção de vínculos. A reportagem relatou o acompanhamento de uma família durante meses, com visitas domiciliares, apoio prático e aconselhamento. Trata-se de um exemplo da atuação da instituição, não de uma descrição do que acontece com todas as pessoas atendidas.",
-            "A dimensão da necessidade vai muito além de qualquer organização isolada. Em apelo publicado em 30 de outubro, o Alto Comissariado das Nações Unidas para Refugiados (ACNUR) estimou que 280 mil pessoas no Líbano precisariam de assistência adicional no inverno. O órgão advertiu que restrições orçamentárias permitiriam alcançar apenas cerca de metade dessas pessoas, em meio ao aumento do custo dos combustíveis.",
-            "O plano interinstitucional de resposta ao inverno no Líbano identifica riscos distintos: moradias sem isolamento adequado, assentamentos informais expostos a inundações e comunidades em regiões de altitude, onde o acesso e o aquecimento podem ser comprometidos. Entre os obstáculos estão a falta de recursos, a escassez de equipamentos de aquecimento e danos à infraestrutura essencial.",
-            "As descrições dos programas publicadas pela própria Heart for Lebanon mostram que o trabalho não se limita à assistência sazonal. A missão apresenta ações de segurança alimentar, cuidado com mulheres vulneráveis, apoio psicológico sensível a traumas e estudos bíblicos em árabe e curdo. Essas informações são fornecidas pela instituição, enquanto os documentos do ACNUR esclarecem de maneira independente o contexto humanitário geral.",
-            "A reportagem de dezembro não apresentou números verificados de famílias assistidas pela Heart for Lebanon neste inverno, valores destinados a essa resposta sazonal ou uma avaliação independente dos resultados. A estimativa do ACNUR não representa, portanto, o total de beneficiários da missão. Ao longo da estação, importará observar se as famílias conseguem manter o aquecimento, suprir necessidades básicas e contar com acompanhamento de longo prazo."
-          ],
-          "editorial": "Na visão editorial do GD, a compaixão cristã deve respeitar a dignidade humana e a liberdade de consciência. Oferecer calor, alimento e escuta é uma forma concreta de servir, cujo valor não depende de quem recebe a ajuda assumir um compromisso religioso. Convidamos nossos leitores a orar pelas famílias que enfrentam o frio e buscar formas responsáveis e transparentes de apoiar o trabalho humanitário."
-        },
-        "es-ES": {
-          "title": "Ministerio cristiano apoya a familias durante el invierno libanés",
-          "summary": "Heart for Lebanon proporciona refugio y artículos de invierno, fortaleciendo sus vínculos con refugiados y familias locales mediante la atención cristiana.",
-          "body": [
-            "En el Líbano, el invierno añade una dificultad a la vida de las familias desplazadas: conseguir un lugar seguro y cálido. Según un reportaje del 28 de diciembre de Mission Network News, Heart for Lebanon ofrece ayuda para el alojamiento, suministros de invierno, visitas a domicilios y acompañamiento espiritual.",
-            "La representante de la misión explicó que la asistencia material forma parte de una relación sostenida. La noticia describe el acompañamiento de una familia durante meses mediante visitas, ayuda práctica y orientación. Es un caso ilustrativo, no una experiencia que pueda generalizarse a todas las personas atendidas.",
-            "La necesidad supera a cualquier entidad aislada. En su llamamiento del 30 de octubre, ACNUR estimó que 280.000 personas del Líbano precisarían ayuda adicional este invierno. Por las limitaciones presupuestarias, advirtió que podría alcanzar aproximadamente a la mitad; el encarecimiento del combustible afecta además al presupuesto familiar.",
-            "El plan interinstitucional de invierno identifica viviendas mal aisladas, asentamientos informales expuestos a inundaciones y regiones elevadas con dificultades de acceso y calefacción. Los déficits de financiación, la escasez de equipos y los daños a infraestructuras esenciales complican la respuesta.",
-            "La propia organización describe programas de asistencia alimentaria, cuidado de mujeres vulnerables, orientación sensible al trauma y estudios bíblicos en árabe y kurdo. Son descripciones del ministerio; ACNUR establece de forma independiente el contexto humanitario.",
-            "La información del 28 de diciembre no aporta un recuento verificado de hogares atendidos por Heart for Lebanon, su presupuesto de invierno ni resultados evaluados independientemente. La cifra de ACNUR no mide a los beneficiarios del ministerio. Importará comprobar el acceso a calefacción, necesidades básicas y apoyo sostenido."
-          ],
-          "editorial": "Desde GD defendemos una compasión cristiana respetuosa de la dignidad y de la libertad de conciencia. Dar abrigo, alimento y escucha es servicio, sin exigir una adhesión religiosa. Invitamos a orar por las familias y buscar maneras responsables y transparentes de apoyar la acción humanitaria."
-        },
-        "fr-FR": {
-          "title": "Une mission chrétienne accompagne les familles durant l’hiver libanais",
-          "summary": "Heart for Lebanon fournit des abris et du matériel pour l’hiver tout en tissant des liens avec les réfugiés et les familles locales par son action chrétienne.",
-          "body": [
-            "Au Liban, l’hiver ajoute une difficulté aux familles déplacées : trouver un logement sûr et chaud. Selon Mission Network News, le 28 décembre, Heart for Lebanon fournit une aide à l’hébergement et des équipements hivernaux, accompagnés de visites aux familles et d’un soutien spirituel.",
-            "La représentante de la mission explique que l’aide matérielle s’inscrit dans des relations de longue durée. Le reportage relate l’accompagnement d’une famille pendant plusieurs mois, avec des visites, une aide pratique et des conseils. Ce cas illustre l’approche, sans décrire nécessairement le parcours de chaque bénéficiaire.",
-            "Les besoins dépassent une seule organisation. Dans son appel du 30 octobre, le HCR estime que 280 000 personnes au Liban auront besoin d’une aide hivernale supplémentaire. En raison des restrictions financières, il ne pourrait en joindre qu’environ la moitié. Le renchérissement du combustible alourdit le budget des ménages.",
-            "Le plan interinstitutions identifie les logements mal isolés, les installations informelles exposées aux inondations et les zones d’altitude où l’accès et le chauffage sont difficiles. Les financements insuffisants, le manque d’équipements de chauffage et les dégâts aux infrastructures compliquent la réponse.",
-            "La mission présente elle-même des programmes d’aide alimentaire, de soutien aux femmes vulnérables, d’accompagnement tenant compte des traumatismes et d’études bibliques en arabe et kurde. Ces descriptions viennent de l’organisation ; les documents du HCR établissent indépendamment le contexte humanitaire.",
-            "Le reportage de décembre ne fournit ni décompte vérifié des foyers aidés par cette mission cet hiver, ni budget, ni évaluation indépendante des résultats. L’estimation du HCR ne constitue donc pas son nombre de bénéficiaires. Il importe de suivre l’accès au chauffage, aux produits essentiels et à l’accompagnement durable."
-          ],
-          "editorial": "Pour GD, la compassion chrétienne respecte la dignité et la liberté de conscience. Abriter, nourrir et écouter est un service dont la valeur ne dépend pas d’une adhésion religieuse. Prions pour les familles et cherchons des moyens responsables et transparents d’aider."
-        },
-        "de-DE": {
-          "title": "Christliche Mission unterstützt Familien im libanesischen Winter",
-          "summary": "Heart for Lebanon versorgt Familien mit Unterkünften und Winterbedarf und baut durch christliche Hilfe Beziehungen zu Geflüchteten und Einheimischen auf.",
-          "body": [
-            "Im Libanon stellt der Winter vertriebene Familien vor eine weitere Schwierigkeit: sicheren, warmen Wohnraum zu finden. Mission Network News berichtete am 28. Dezember, dass Heart for Lebanon Unterkunftshilfe und Winterbedarf mit Hausbesuchen und geistlicher Begleitung verbindet.",
-            "Eine Vertreterin der Mission erklärte, materielle Hilfe sei Teil einer längerfristigen Beziehungsarbeit. Der Bericht schildert, wie eine Familie über Monate durch Besuche, praktische Hilfe und Beratung begleitet wurde. Das ist ein Beispiel, keine allgemeingültige Beschreibung aller Hilfsempfänger.",
-            "Der Bedarf reicht weit über einzelne Organisationen hinaus. In seinem Aufruf vom 30. Oktober schätzte das UNHCR, dass 280.000 Menschen im Libanon zusätzliche Winterhilfe benötigen. Wegen knapper Mittel könne es etwa die Hälfte erreichen; höhere Brennstoffpreise belasten Haushalte zusätzlich.",
-            "Der gemeinsame Winterhilfeplan nennt unzureichend isolierte Wohnungen, überflutungsgefährdete Siedlungen und Höhenlagen, in denen Zugang und Heizung schwierig werden können. Finanzierungslücken, fehlende Heizgeräte und beschädigte Infrastruktur erschweren die Hilfe.",
-            "Die Mission selbst beschreibt Programme für Lebensmittelhilfe, gefährdete Frauen, traumasensible Beratung und Bibelstudien auf Arabisch und Kurdisch. Diese Angaben stammen von der Einrichtung; UNHCR-Dokumente belegen unabhängig den humanitären Rahmen.",
-            "Der Dezemberbericht nennt keine verifizierte Zahl der von Heart for Lebanon im Winter unterstützten Haushalte, kein entsprechendes Budget und keine unabhängige Ergebnisbewertung. Die UNHCR-Zahl ist keine Empfängerzahl der Mission. Entscheidend bleibt, ob die Menschen Wärme, Grundbedarf und längerfristige Unterstützung erhalten."
-          ],
-          "editorial": "Aus Sicht von GD muss christliches Mitgefühl die Menschenwürde und Gewissensfreiheit achten. Wärme, Nahrung und ein offenes Ohr anzubieten ist wertvoll, ohne eine religiöse Entscheidung vorauszusetzen. Beten wir für die Familien und suchen transparente, verantwortungsvolle Hilfswege."
-        },
-        "it-IT": {
-          "title": "Missione cristiana sostiene le famiglie durante l’inverno in Libano",
-          "summary": "Heart for Lebanon offre riparo e beni essenziali per l’inverno, costruendo relazioni con profughi e famiglie locali attraverso l’assistenza cristiana.",
-          "body": [
-            "In Libano l’inverno aggiunge una difficoltà alle famiglie sfollate: trovare un alloggio sicuro e caldo. Nel servizio del 28 dicembre, Mission Network News riferisce che Heart for Lebanon offre aiuti per l’alloggio e beni invernali, accompagnati da visite domiciliari e sostegno spirituale.",
-            "Una rappresentante della missione ha spiegato che l’aiuto materiale fa parte di una relazione duratura. Il reportage racconta il sostegno prestato a una famiglia per mesi con visite, aiuti pratici e consulenza. È un esempio, non una descrizione generalizzabile a tutti i beneficiari.",
-            "Il bisogno supera ogni singola organizzazione. In un appello del 30 ottobre, l’UNHCR ha stimato che 280.000 persone in Libano necessiterebbero di sostegno invernale aggiuntivo. I limiti finanziari consentirebbero di raggiungerne circa la metà; il rincaro dei combustibili pesa sulle famiglie.",
-            "Il piano interagenzia individua abitazioni mal isolate, insediamenti informali esposti a inondazioni e aree di montagna in cui accesso e riscaldamento possono essere difficili. Mancanza di fondi, carenza di apparecchi di riscaldamento e danni alle infrastrutture complicano la risposta.",
-            "La missione descrive programmi di assistenza alimentare, sostegno a donne vulnerabili, consulenza attenta ai traumi e studi biblici in arabo e curdo. Queste sono informazioni dell’organizzazione; i documenti UNHCR attestano indipendentemente il contesto umanitario.",
-            "Il servizio di dicembre non indica un totale verificato delle famiglie aiutate dalla missione in questo inverno, né il budget o risultati valutati indipendentemente. La stima UNHCR non rappresenta i suoi beneficiari. Sarà importante verificare accesso al riscaldamento, beni essenziali e assistenza duratura."
-          ],
-          "editorial": "Per GD la compassione cristiana deve rispettare dignità e libertà di coscienza. Offrire calore, cibo e ascolto è prezioso indipendentemente dalle scelte religiose di chi riceve. Preghiamo per le famiglie e cerchiamo modalità responsabili e trasparenti di sostegno."
-        },
-        "zh-CN": {
-          "title": "基督教事工帮助黎巴嫩家庭度过冬季",
-          "summary": "Heart for Lebanon 提供住所和御寒物资，并通过基督徒的关怀与难民及当地家庭建立联系。",
-          "body": [
-            "黎巴嫩的冬季加剧了流离失所家庭的困难：他们需要安全、温暖的住所。Mission Network News 12月28日报道，基督教事工 Heart for Lebanon 提供住所援助、御寒物资，同时开展家访和持续的属灵关怀。",
-            "该事工代表解释，物质援助是长期建立关系的一部分。报道介绍了团队数月内通过家访、实际帮助和辅导支持一个家庭的经历。这是事工方式的一个例子，不能概括所有受助者的经历。",
-            "援助需求远超过任何单一机构的能力。联合国难民署在10月30日发布的呼吁中估计，黎巴嫩有28万人在今冬需要额外援助。受资金限制，该机构预计只能覆盖约一半人群；燃料价格上涨也加重了家庭负担。",
-            "黎巴嫩跨机构冬季应对计划指出，保暖条件差的住宅、容易遭遇洪水的非正式聚居点，以及取暖和交通受限的高海拔地区面临不同风险。资金不足、供暖设备短缺和基础设施损坏阻碍了援助工作。",
-            "Heart for Lebanon 自己公布的项目还包括食物援助、弱势妇女支持、关注创伤的辅导，以及阿拉伯语和库尔德语圣经学习。这些是该机构的自述；联合国难民署独立说明了更广泛的人道背景。",
-            "12月的报道没有提供该事工今冬帮助家庭的核实总数、季节性援助预算或独立评估结果。因此，联合国难民署的数字不是该事工受益者人数。后续应关注家庭能否获得取暖、基本生活物资和长期支持。"
-          ],
-          "editorial": "GD 的观点是，基督徒的怜悯应尊重人的尊严与良心自由。提供温暖、食物和倾听本身就有价值，不以受助者作出宗教承诺为条件。愿读者为寒冬中的家庭祷告，并以负责任、透明的方式支持人道援助。"
-        },
-        "ja-JP": {
-          "title": "キリスト教団体がレバノンの家庭の越冬を支援",
-          "summary": "Heart for Lebanonは住まいや冬の必需品を提供し、キリスト教の精神に基づく支援を通じて難民や地域の家庭との関係を築いている。",
-          "body": [
-            "レバノンでは冬を迎え、避難生活を送る家庭に安全で暖かい住まいを確保する課題が重なっている。Mission Network Newsの12月28日の報道によると、Heart for Lebanonは住居や冬の物資の支援、家庭訪問、継続的な信仰面での伴走を行っている。",
-            "同団体の関係者は、物資の提供が長期的な関係づくりの一部だと説明した。記事では家庭訪問、実際的な援助、相談を通して一つの家庭に数カ月寄り添った活動が紹介された。これは支援の一例であり、すべての受益者に当てはまるとは限らない。",
-            "支援の必要性は一団体の能力を超える。国連難民高等弁務官事務所（UNHCR）は10月30日の要請で、この冬レバノンで28万人が追加支援を必要とすると推定した。資金の制約で支援可能なのは約半数にとどまり、燃料価格の上昇も家計を圧迫しているという。",
-            "冬季の機関共同対応計画は、断熱が不十分な住居、洪水に弱い非公式居住地、交通と暖房の確保が難しい高地などの危険を指摘している。資金や暖房設備の不足、重要なインフラの損傷が対応を難しくしている。",
-            "Heart for Lebanonは食料援助、脆弱な立場の女性への支援、トラウマに配慮した相談、アラビア語やクルド語での聖書の学びも紹介する。これらは同団体自身の説明であり、UNHCRの資料が独立した人道的背景を示している。",
-            "12月の記事ではこの冬に支援した世帯の確認済み総数、季節支援予算、第三者評価の結果は示されていない。UNHCRの推計は同団体の支援人数ではない。今後は暖房、生活必需品、長期支援へのアクセスに注目したい。"
-          ],
-          "editorial": "GDでは、キリスト者の思いやりは人の尊厳と良心の自由を尊重すべきだと考える。暖かさや食事を届け、耳を傾ける行為には、相手の宗教的な選択にかかわらず価値がある。家族のために祈り、透明性のある責任ある支援を探したい。"
-        }
-      },
-      "sources": [
-        {
-          "name": "Mission Network News",
-          "url": "https://www.mnnonline.org/news/heart-for-lebanon-shares-christs-love-through-relief-and-discipleship/"
-        },
-        {
-          "name": "Heart for Lebanon — ministry programs",
-          "url": "https://heartforlebanon.org/programs/women/"
-        },
-        {
-          "name": "UNHCR — winter needs appeal",
-          "url": "https://www.unhcr.org/news/press-releases/unhcr-winter-appeal-9m-people-urgently-need-winter-aid-resources-dwindle-and"
-        },
-        {
-          "name": "UNHCR Lebanon — winter preparedness and response",
-          "url": "https://ialebanon.unhcr.org/winter.html"
-        }
-      ],
-      "published_at_datetime": "2026-12-28T21:26:45Z"
     }
   ]
 }

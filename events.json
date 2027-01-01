@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T17:31:22.438Z",
+  "updated_at": "2027-01-01T21:20:29.080Z",
   "events": [
     {
       "id": "passion-arlington-2026",
@@ -60,177 +60,6 @@
         "ja-JP": {
           "title": "Passion 2027 — Arlington",
           "summary": "テキサスで賛美と教えを行う二つの青年大会の第一弾。"
-        }
-      }
-    },
-    {
-      "id": "sao-paulo-paulista-christian-new-year-2027",
-      "country": "BR",
-      "city": "São Paulo, SP",
-      "venue": "Avenida Paulista, altura do nº 2355",
-      "start_date": "2026-12-31",
-      "start_time": "13:00",
-      "end_date": "2026-12-31",
-      "end_time": null,
-      "timezone": "America/Sao_Paulo",
-      "category": "concert",
-      "source": {
-        "name": "Prefeitura de São Paulo — official schedule",
-        "url": "https://prefeitura.sp.gov.br/w/r%C3%A9veillon-na-paulista-ter%C3%A1-14-horas-de-shows-e-16-minutos-de-queima-de-fogos-com-efeitos-visuais"
-      },
-      "artists": [
-        "Flavio Vitor",
-        "Frei Gilson",
-        "Padre Marcelo Rossi"
-      ],
-      "price_text": "Free / Gratuito",
-      "checked_at": "2026-12-31T02:20:02.711Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "São Paulo New Year — Christian music on Paulista",
-          "summary": "The city’s free New Year's Eve programme opens its afternoon with Flavio Vitor (13:00), Frei Gilson (14:30) and Padre Marcelo Rossi (15:45), followed by other musical genres. See the municipal schedule for access and accessibility arrangements."
-        },
-        "pt-BR": {
-          "title": "Réveillon na Paulista — música cristã",
-          "summary": "A programação gratuita da Prefeitura abre a tarde com Flavio Vitor (13h), Frei Gilson (14h30) e Padre Marcelo Rossi (15h45), seguida por outros gêneros musicais. Consulte a programação municipal para orientações de acesso e acessibilidade."
-        },
-        "es-ES": {
-          "title": "Año Nuevo en Paulista — música cristiana",
-          "summary": "El programa municipal gratuito de Nochevieja abre la tarde con Flavio Vitor (13:00), Frei Gilson (14:30) y Padre Marcelo Rossi (15:45), seguidos de otros géneros. Consulte el programa oficial para acceso y accesibilidad."
-        },
-        "fr-FR": {
-          "title": "Réveillon sur Paulista — musique chrétienne",
-          "summary": "Le programme municipal gratuit débute l'après-midi avec Flavio Vitor (13h), Frei Gilson (14h30) et Padre Marcelo Rossi (15h45), puis d'autres genres musicaux. Consultez les informations municipales sur l'accès et l'accessibilité."
-        },
-        "de-DE": {
-          "title": "Silvester auf der Paulista — christliche Musik",
-          "summary": "Das kostenlose Silvesterprogramm der Stadt beginnt nachmittags mit Flavio Vitor (13 Uhr), Frei Gilson (14:30 Uhr) und Padre Marcelo Rossi (15:45 Uhr), danach folgen andere Musikgenres. Hinweise zu Anreise und Barrierefreiheit stehen im Stadtprogramm."
-        },
-        "it-IT": {
-          "title": "Capodanno sulla Paulista — musica cristiana",
-          "summary": "Il programma comunale gratuito di Capodanno apre il pomeriggio con Flavio Vitor (13:00), Frei Gilson (14:30) e Padre Marcelo Rossi (15:45), seguiti da altri generi. Consultare il programma ufficiale per accesso e accessibilità."
-        },
-        "zh-CN": {
-          "title": "圣保罗保利斯塔大道跨年——基督教音乐",
-          "summary": "市政府的免费跨年活动下午由 Flavio Vitor（13:00）、Frei Gilson（14:30）和 Padre Marcelo Rossi（15:45）开启，随后安排其他音乐类型。交通及无障碍安排请参阅市政府公告。"
-        },
-        "ja-JP": {
-          "title": "パウリスタ大通りの年越し — キリスト教音楽",
-          "summary": "市主催の無料年越し公演は午後13時のFlavio Vitor、14時30分のFrei Gilson、15時45分のPadre Marcelo Rossiで始まり、その後は別ジャンルの公演が続く。アクセスとバリアフリー情報は市の公式案内を参照。"
-        }
-      }
-    },
-    {
-      "id": "alpha-hour-accra-2026-night-2",
-      "country": "GH",
-      "city": "Accra",
-      "venue": "Accra Sports Stadium",
-      "start_date": "2026-12-31",
-      "start_time": "18:00",
-      "end_date": "2026-12-31",
-      "end_time": null,
-      "timezone": "Africa/Accra",
-      "category": "worship",
-      "source": {
-        "name": "Pastor Elvis Agyemang – official events",
-        "url": "https://elvisagyemang.org/events/"
-      },
-      "checked_at": "2026-12-30T17:22:11.850Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Alpha Hour Convocation 2026 – Night 2",
-          "summary": "The second evening of the year-end gathering in Accra, featuring prayer, praise and worship; the announced start is 18:00 local time."
-        },
-        "pt-BR": {
-          "title": "Alpha Hour Convocation 2026 – Noite 2",
-          "summary": "Segunda noite do encontro de fim de ano em Acra, com oração, louvor e adoração; início anunciado às 18h locais."
-        },
-        "es-ES": {
-          "title": "Alpha Hour Convocation 2026 – Noche 2",
-          "summary": "Segunda noche del encuentro de fin de año en Acra, con oración, alabanza y adoración; inicio anunciado a las 18:00 locales."
-        },
-        "fr-FR": {
-          "title": "Alpha Hour Convocation 2026 – Soirée 2",
-          "summary": "Deuxième soirée du rassemblement de fin d’année à Accra, avec prière, louange et adoration ; début annoncé à 18 h, heure locale."
-        },
-        "de-DE": {
-          "title": "Alpha Hour Convocation 2026 – Zweiter Abend",
-          "summary": "Zweiter Abend des Jahresendtreffens in Accra mit Gebet, Lobpreis und Anbetung; angekündigter Beginn um 18 Uhr Ortszeit."
-        },
-        "it-IT": {
-          "title": "Alpha Hour Convocation 2026 – Seconda serata",
-          "summary": "Seconda serata dell’incontro di fine anno ad Accra, con preghiera, lode e adorazione; inizio annunciato alle 18 locali."
-        },
-        "zh-CN": {
-          "title": "Alpha Hour Convocation 2026 – 第二晚",
-          "summary": "阿克拉年终聚会第二晚，包括祷告、赞美与敬拜；公布的开始时间为当地18时。"
-        },
-        "ja-JP": {
-          "title": "Alpha Hour Convocation 2026 – 2日目",
-          "summary": "アクラでの年末集会2日目。祈り、賛美、礼拝が行われ、開始予定は現地18時。"
-        }
-      }
-    },
-    {
-      "id": "rio-reveillon-leme-gospel-2027",
-      "country": "BR",
-      "city": "Rio de Janeiro, RJ",
-      "venue": "Praia do Leme",
-      "start_date": "2026-12-31",
-      "start_time": "18:00",
-      "end_date": "2027-01-01",
-      "end_time": "01:45",
-      "timezone": "America/Sao_Paulo",
-      "category": "concert",
-      "source": {
-        "name": "Riotur",
-        "url": "https://www.riotur.rio/eventos/rio-reveillon-2027-palco-leme"
-      },
-      "artists": [
-        "DJ Marcelo Araújo",
-        "Alex Lúcio",
-        "Pastor Cláudio Duarte",
-        "Marcados Pagode Gospel",
-        "Maria Marçal",
-        "Samuel Eleotério"
-      ],
-      "price_text": "Free / Gratuito",
-      "checked_at": "2026-12-30T21:19:35.087Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Rio New Year — Gospel stage at Leme",
-          "summary": "Free New Year's Eve gospel stage at Praia do Leme, with Maria Marçal, Samuel Eleotério and other artists. Check Riotur for the full set schedule."
-        },
-        "pt-BR": {
-          "title": "Réveillon Rio — Palco Gospel do Leme",
-          "summary": "Palco gospel gratuito na Praia do Leme durante a virada, com Maria Marçal, Samuel Eleotério e outros artistas. Consulte a Riotur para os horários completos."
-        },
-        "es-ES": {
-          "title": "Año Nuevo en Río — Escenario Gospel de Leme",
-          "summary": "Escenario gospel gratuito en Praia do Leme durante la noche de Año Nuevo, con Maria Marçal, Samuel Eleotério y otros artistas. Consulte los horarios en Riotur."
-        },
-        "fr-FR": {
-          "title": "Nouvel An à Rio — Scène gospel du Leme",
-          "summary": "Scène gospel gratuite à Praia do Leme pour le réveillon avec Maria Marçal, Samuel Eleotério et d’autres artistes. Horaires complets sur Riotur."
-        },
-        "de-DE": {
-          "title": "Silvester in Rio — Gospelbühne am Leme",
-          "summary": "Kostenlose Gospelbühne an der Praia do Leme zum Jahreswechsel mit Maria Marçal, Samuel Eleotério und weiteren Künstlern. Das vollständige Programm steht bei Riotur."
-        },
-        "it-IT": {
-          "title": "Capodanno a Rio — Palco gospel di Leme",
-          "summary": "Palco gospel gratuito a Praia do Leme per il Capodanno, con Maria Marçal, Samuel Eleotério e altri artisti. Consultare Riotur per gli orari."
-        },
-        "zh-CN": {
-          "title": "里约跨年庆典——莱米海滩福音舞台",
-          "summary": "莱米海滩免费跨年福音音乐舞台，Maria Marçal、Samuel Eleotério 等艺人参加。完整时间表请见 Riotur。"
-        },
-        "ja-JP": {
-          "title": "リオ年越しイベント — レメのゴスペルステージ",
-          "summary": "レメ海岸での無料ゴスペル年越しステージ。Maria Marçal、Samuel Eleotérioほかが出演予定。詳しい時間はRioturで確認。"
         }
       }
     },
@@ -1848,6 +1677,56 @@
     }
   ],
   "releases": [
+    {
+      "id": "gaise-baba-krizbeatz-afope-2027",
+      "country": "NG",
+      "artists": [
+        "Gaise Baba",
+        "Krizbeatz"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music • 464 Projects / ONErpm",
+        "url": "https://music.amazon.com/albums/B0HWH27L1Q"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "Nigerian Afrogospel artist Gaise Baba joins Krizbeatz for a New Year's single, released January 1 by 464 Projects / ONErpm. The recording runs 5 minutes 54 seconds."
+        },
+        "pt-BR": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "O artista nigeriano de afrogospel Gaise Baba se une a Krizbeatz em um single de Ano Novo, lançado em 1º de janeiro pela 464 Projects / ONErpm. A gravação dura 5 minutos e 54 segundos."
+        },
+        "es-ES": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "El artista nigeriano de afrogóspel Gaise Baba se une a Krizbeatz en un sencillo de Año Nuevo, publicado el 1 de enero por 464 Projects / ONErpm. Dura 5 minutos y 54 segundos."
+        },
+        "fr-FR": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "L’artiste nigérian d’afrogospel Gaise Baba s’associe à Krizbeatz pour un single du Nouvel An, publié le 1er janvier par 464 Projects / ONErpm. Le titre dure 5 minutes et 54 secondes."
+        },
+        "de-DE": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "Der nigerianische Afrogospel-Künstler Gaise Baba veröffentlicht mit Krizbeatz eine Neujahrssingle, erschienen am 1. Januar bei 464 Projects / ONErpm. Die Aufnahme dauert 5 Minuten und 54 Sekunden."
+        },
+        "it-IT": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "L’artista nigeriano di afrogospel Gaise Baba collabora con Krizbeatz in un singolo di Capodanno, pubblicato il 1º gennaio da 464 Projects / ONErpm. La registrazione dura 5 minuti e 54 secondi."
+        },
+        "zh-CN": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "尼日利亚非洲福音音乐人 Gaise Baba 与 Krizbeatz 合作推出新年单曲，由 464 Projects / ONErpm 于1月1日发行，时长5分54秒。"
+        },
+        "ja-JP": {
+          "title": "Af’ope (NTWAOG)",
+          "summary": "ナイジェリアのアフロゴスペルアーティスト Gaise Baba が Krizbeatz と共演した新年のシングル。464 Projects / ONErpm から1月1日に発売され、収録時間は5分54秒。"
+        }
+      },
+      "checked_at": "2027-01-01T21:20:29.080Z"
+    },
     {
       "id": "ebuka-songs-i-will-pray-ii-2027",
       "country": "NG",
