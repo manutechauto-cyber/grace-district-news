@@ -1,7 +1,263 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:33:41.579Z",
+  "updated_at": "2027-01-02T11:27:59.673Z",
   "articles": [
+    {
+      "id": "2027-01-02-ir-internet-blackout-civilians",
+      "published_at": "2027-01-02",
+      "published_at_datetime": "2027-01-02T11:27:59.673Z",
+      "country": "IR",
+      "category": "humanitarian",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a"
+        },
+        {
+          "name": "AFP via Arab News",
+          "url": "https://www.arabnews.com/middle-east/iran-experiencing-near-total-internet-blackout-netblocks-monitor-3018538"
+        },
+        {
+          "name": "Iran International — NetBlocks update",
+          "url": "https://www.iranintl.com/en/202701024573"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-internet-now-in-almost-total-blackout-watchdog-says-BmIslmxI314FyKWTT1Hs"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-02-ir-internet-blackout-civilians.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Iran's internet blackout isolates civilians as conflict deepens",
+          "summary": "Network monitor NetBlocks reports a severe loss of connectivity. Families, communities and humanitarian responders face fresh uncertainty as independent information becomes harder to obtain.",
+          "body": [
+            "International news organizations reported on January 2 that access to the internet in Iran had declined sharply amid renewed conflict involving the United States and Israel. NetBlocks, an independent network monitoring organization, described the disruption as nearly nationwide. Its earlier measurements indicated connectivity at about eight percent of normal levels; a subsequent update reported a further decline.",
+            "An internet connectivity measurement is not a precise count of the people who can still get online. Different networks and services can remain available unevenly, and national figures do not establish the conditions in any particular home, church, or neighborhood. The duration of the disruption and the timetable for recovery remain uncertain.",
+            "For ordinary residents, the loss of connectivity compounds the uncertainty of conflict. Contacting relatives, consulting reliable public information and coordinating practical help can become more difficult. The ability of news organizations and civil society to verify what is happening is also constrained.",
+            "This development adds a distinct concern to the renewed hostilities reported yesterday. Reports from AP, AFP and other outlets all attribute the connectivity finding to NetBlocks; they are not independent measurements of separate networks. The scale of humanitarian needs cannot be inferred from the network data alone.",
+            "Reliable reporting must remain cautious as information becomes scarce. Claims about particular communities, incidents or outcomes should not be circulated as facts without verification. The priority is civilian safety, access to essential information, and the restoration of communication."
+          ],
+          "editorial": "GRACE DISTRICT reflection: Romans 12:15 invites believers to share the suffering of others. Prayer for peace is compatible with responsible reporting, compassion across national and religious lines, and practical support for civilians without amplifying unverified claims."
+        },
+        "pt-BR": {
+          "title": "Apagão da internet no Irã isola civis em meio ao agravamento do conflito",
+          "summary": "O monitor NetBlocks registrou uma forte queda da conectividade. Famílias, comunidades e agentes humanitários enfrentam mais incerteza justamente quando informações independentes são essenciais.",
+          "body": [
+            "Veículos internacionais informaram neste sábado, 2 de janeiro, que o acesso à internet no Irã sofreu uma queda expressiva durante a retomada do conflito envolvendo Estados Unidos e Israel. A organização independente de monitoramento de redes NetBlocks descreveu a interrupção como quase generalizada. A medição anterior indicava conectividade em torno de oito por cento do nível habitual; uma atualização posterior registrou nova redução.",
+            "Esse índice não equivale a uma contagem exata das pessoas que ainda conseguem acessar a rede. Serviços e operadoras podem apresentar condições diferentes, e a medição nacional não permite concluir o que acontece em uma casa, igreja ou bairro específico. A duração do bloqueio e o prazo de recuperação continuam incertos.",
+            "Para os moradores, a dificuldade de comunicação amplia a insegurança causada pelo conflito. Manter contato com familiares, consultar orientações públicas confiáveis e coordenar ajuda prática são tarefas que podem se tornar mais difíceis. O trabalho da imprensa e de organizações civis para confirmar acontecimentos também sofre limitações.",
+            "O apagão acrescenta uma preocupação distinta à retomada das hostilidades noticiada ontem. AP, AFP e outros veículos atribuem os dados de conectividade à mesma organização, NetBlocks; não são medições independentes de redes diferentes. A dimensão das necessidades humanitárias não pode ser deduzida apenas desses indicadores.",
+            "Quanto mais escassa a informação, maior a responsabilidade de verificar antes de divulgar. Relatos sobre comunidades específicas, ocorrências ou consequências não devem ser tratados como fatos sem comprovação. A prioridade continua sendo a segurança dos civis, o acesso a informações essenciais e o restabelecimento da comunicação."
+          ],
+          "editorial": "Reflexão GRACE DISTRICT: Romanos 12:15 nos convida a compartilhar o sofrimento do próximo. Orar pela paz combina com informação responsável, compaixão sem distinção de nacionalidade ou religião e apoio prático aos civis, sem dar força a boatos."
+        },
+        "es-ES": {
+          "title": "El apagón de internet en Irán aísla a civiles mientras se agrava el conflicto",
+          "summary": "NetBlocks registra una caída severa de la conectividad; familias y comunidades afrontan mayor incertidumbre en un momento crucial para el acceso a información fiable.",
+          "body": [
+            "Medios internacionales informaron el 2 de enero de una caída drástica del acceso a internet en Irán durante la reanudación del conflicto entre Estados Unidos, Israel e Irán. NetBlocks, organización independiente de vigilancia de redes, describió una interrupción casi generalizada. Una medición anterior situó la conectividad en torno al ocho por ciento del nivel habitual; otra actualización indicó un descenso adicional.",
+            "El indicador no representa un recuento exacto de las personas que todavía pueden conectarse. La disponibilidad puede variar según operador y servicio, y los datos nacionales no permiten determinar las condiciones de una vivienda, iglesia o barrio concreto. No se conoce cuánto durará la interrupción ni cuándo se recuperará el servicio.",
+            "Para la población, la pérdida de comunicación añade incertidumbre al conflicto. Contactar con familiares, consultar información pública fiable y coordinar ayuda práctica puede resultar más difícil. También se limita la capacidad de periodistas y organizaciones civiles para comprobar los hechos.",
+            "El apagón constituye una nueva preocupación dentro de la escalada ya comunicada ayer. AP, AFP y otros medios atribuyen las mediciones a NetBlocks; no son mediciones independientes de distintas redes. Las necesidades humanitarias no pueden calcularse a partir de esta cifra por sí sola.",
+            "En un contexto de escasez informativa es fundamental verificar antes de compartir. Los relatos sobre comunidades específicas o consecuencias no deben convertirse en hechos sin pruebas. La seguridad de civiles, la información esencial y el restablecimiento de las comunicaciones son prioridades."
+          ],
+          "editorial": "Reflexión de GRACE DISTRICT: Romanos 12:15 invita a acompañar el sufrimiento del prójimo. Orar por la paz implica también informar con responsabilidad, mostrar compasión sin distinción de nacionalidad o religión y ayudar sin difundir rumores."
+        },
+        "fr-FR": {
+          "title": "En Iran, la coupure d’internet isole les civils alors que le conflit s’aggrave",
+          "summary": "NetBlocks constate une chute de la connectivité, accentuant l’incertitude des familles et des communautés à un moment où l’information fiable est essentielle.",
+          "body": [
+            "Le 2 janvier, plusieurs médias internationaux ont rapporté une baisse brutale de l'accès à internet en Iran dans le contexte de la reprise du conflit impliquant les États-Unis et Israël. NetBlocks, organisme indépendant de surveillance du réseau, a décrit une interruption presque généralisée. Une mesure précédente indiquait environ huit pour cent du niveau habituel; une mise à jour a signalé une nouvelle baisse.",
+            "Cet indicateur ne constitue pas un décompte précis des personnes encore connectées. La situation peut varier d'un opérateur ou d'un service à l'autre, et les données nationales ne décrivent pas l'état d'une maison, d'une église ou d'un quartier donné. La durée de la perturbation et le calendrier du rétablissement restent incertains.",
+            "Pour les habitants, ces difficultés de communication s’ajoutent à l’incertitude du conflit. Joindre ses proches, consulter des informations publiques fiables et organiser une aide concrète peuvent devenir plus difficiles. La presse et les organisations civiles rencontrent également davantage d’obstacles pour vérifier les événements.",
+            "Cette coupure ajoute une préoccupation nouvelle aux hostilités rapportées la veille. AP, AFP et d'autres médias attribuent les données au même organisme, NetBlocks; il ne s'agit pas de mesures indépendantes de réseaux différents. Les besoins humanitaires ne sauraient être déduits de ces seuls chiffres.",
+            "Lorsque les informations se raréfient, il importe de vérifier avant de diffuser. Les récits concernant des communautés particulières ou des conséquences précises ne doivent pas être présentés comme des faits sans éléments probants. La sécurité des civils, l'accès aux informations essentielles et le rétablissement des communications restent prioritaires."
+          ],
+          "editorial": "Réflexion de GRACE DISTRICT : Romains 12:15 invite à partager la souffrance d'autrui. Prier pour la paix va de pair avec une information responsable, la compassion au-delà des frontières nationales et religieuses et l'aide concrète sans propager les rumeurs."
+        },
+        "de-DE": {
+          "title": "Internetausfall im Iran isoliert Zivilisten inmitten des eskalierenden Konflikts",
+          "summary": "NetBlocks meldet einen starken Einbruch der Internetverbindungen. Für Familien und Gemeinschaften wächst die Unsicherheit in einer Zeit, in der verlässliche Informationen besonders wichtig sind.",
+          "body": [
+            "Internationale Medien berichteten am 2. Januar über einen massiven Rückgang des Internetzugangs im Iran im Zusammenhang mit dem erneut aufflammenden Konflikt mit den USA und Israel. Die unabhängige Netzwerkbeobachtung NetBlocks beschrieb eine nahezu landesweite Unterbrechung. Eine frühere Messung ergab rund acht Prozent des üblichen Niveaus; eine spätere Aktualisierung meldete einen weiteren Rückgang.",
+            "Die Messgröße ist keine genaue Zählung der Menschen, die noch online gehen können. Die Verfügbarkeit kann je nach Anbieter und Dienst unterschiedlich sein. Landesweite Daten erlauben keine Aussagen über einzelne Haushalte, Kirchen oder Stadtviertel. Die Dauer der Störung und die Wiederherstellung der Verbindungen bleiben ungewiss.",
+            "Für die Bevölkerung verschärfen die Kommunikationsprobleme die ohnehin unsichere Lage. Kontakt mit Angehörigen, Zugang zu verlässlichen öffentlichen Informationen und die Organisation praktischer Hilfe können schwieriger werden. Auch die Möglichkeiten der Presse und zivilgesellschaftlicher Organisationen, Ereignisse zu überprüfen, sind eingeschränkt.",
+            "Der Ausfall ist eine zusätzliche Sorge neben den bereits gestern gemeldeten erneuten Kampfhandlungen. AP, AFP und andere Medien führen die Daten auf dieselbe Quelle, NetBlocks, zurück; es sind keine unabhängigen Messungen verschiedener Netze. Der Umfang humanitärer Bedürfnisse lässt sich daraus allein nicht ableiten.",
+            "Je knapper die Informationen, desto wichtiger ist eine Überprüfung vor der Weitergabe. Berichte über einzelne Gemeinschaften oder Folgen dürfen ohne Belege nicht als Tatsachen verbreitet werden. Der Schutz von Zivilisten, der Zugang zu wichtigen Informationen und die Wiederherstellung der Kommunikation haben Vorrang."
+          ],
+          "editorial": "Reflexion von GRACE DISTRICT: Römer 12,15 ruft dazu auf, das Leid anderer mitzutragen. Friedensgebet und verantwortungsvolle Berichterstattung gehören zusammen, ebenso Mitgefühl über nationale und religiöse Grenzen hinweg und praktische Hilfe ohne Gerüchte."
+        },
+        "it-IT": {
+          "title": "In Iran il blackout di internet isola i civili mentre il conflitto si aggrava",
+          "summary": "NetBlocks rileva un forte calo della connettività; famiglie e comunità affrontano maggiore incertezza proprio quando servono informazioni affidabili.",
+          "body": [
+            "Il 2 gennaio diversi organi d’informazione internazionali hanno riferito un brusco calo dell’accesso a internet in Iran nel contesto della ripresa del conflitto con Stati Uniti e Israele. NetBlocks, organizzazione indipendente di monitoraggio delle reti, ha descritto un’interruzione quasi generalizzata. Una rilevazione precedente indicava circa l’otto per cento del livello abituale; un aggiornamento successivo ha registrato un ulteriore calo.",
+            "L’indicatore non è un conteggio esatto delle persone ancora connesse. La disponibilità può differire tra operatori e servizi, e i dati nazionali non descrivono le condizioni di una singola casa, chiesa o quartiere. La durata dell’interruzione e i tempi del ripristino restano incerti.",
+            "Per i residenti, le difficoltà di comunicazione aggravano l’incertezza del conflitto. Contattare i familiari, consultare informazioni pubbliche attendibili e coordinare aiuti concreti può diventare più difficile. Anche il lavoro di verifica della stampa e delle organizzazioni civili incontra nuovi ostacoli.",
+            "Il blackout rappresenta una preoccupazione aggiuntiva rispetto alle ostilità già riportate ieri. AP, AFP e altri media attribuiscono le misurazioni a NetBlocks, non a rilevazioni indipendenti su reti diverse. L'entità delle necessità umanitarie non può essere ricavata soltanto da questi dati.",
+            "Quando le informazioni scarseggiano occorre verificare con maggiore attenzione prima di diffonderle. Notizie su comunità specifiche o conseguenze particolari non sono fatti accertati senza prove. La sicurezza dei civili, l’accesso alle informazioni essenziali e il ripristino delle comunicazioni sono le priorità."
+          ],
+          "editorial": "Riflessione GRACE DISTRICT: Romani 12:15 invita a condividere il dolore altrui. Pregare per la pace significa anche informare responsabilmente, mostrare compassione al di là delle appartenenze nazionali e religiose e offrire aiuto senza diffondere voci non verificate."
+        },
+        "zh-CN": {
+          "title": "伊朗互联网大范围中断，冲突加剧下民众沟通受阻",
+          "summary": "网络监测机构 NetBlocks 报告连接能力显著下降。对正需要可靠信息的家庭和社区而言，不确定性进一步增加。",
+          "body": [
+            "1月2日，多家国际媒体报道，随着涉及美国和以色列的冲突再度升级，伊朗互联网接入急剧下降。独立网络监测机构 NetBlocks 称中断接近全国范围。此前测量显示连接水平约为正常值的8%，随后更新又报告进一步下降。",
+            "这一指标并不是仍能上网的人数统计。不同运营商和服务的可用情况可能不同，全国数据也不能说明某个家庭、教会或街区的具体状况。中断将持续多久以及何时恢复，目前仍不确定。",
+            "对普通居民来说，通信困难加重了冲突带来的不安。联系亲友、查阅可靠的公共信息和协调实际援助都可能更加困难。媒体和民间组织核实事件的能力也受到限制。",
+            "通信中断是昨天报道的冲突重启之外的新问题。美联社、法新社等媒体引用的连接数据均来自 NetBlocks，并非针对不同网络的独立测量。单凭这些指标不能推断人道主义需求的规模。",
+            "信息越稀缺，传播前的核实就越重要。关于特定社区、事件或后果的说法，没有证据就不应当作事实传播。保障平民安全、获得必要信息以及恢复通信仍然是首要任务。"
+          ],
+          "editorial": "GRACE DISTRICT 默想：罗马书12章15节提醒信徒分担他人的痛苦。为和平祷告，也意味着负责任地传递信息，不分国籍与宗教关怀平民，并以行动帮助他们，而不传播谣言。"
+        },
+        "ja-JP": {
+          "title": "イランでインターネットが広範囲に途絶、紛争激化の中で市民の連絡に支障",
+          "summary": "ネット監視機関NetBlocksが接続状況の急低下を報告。確かな情報が必要な時期に、家族や地域社会の不安が増している。",
+          "body": [
+            "1月2日、国際メディアは米国とイスラエルが関わる紛争の再開に伴い、イランのインターネット接続が急落したと報じた。独立した監視機関NetBlocksは、ほぼ全国的な通信途絶だと説明した。先の測定では通常の約8％の水準に落ち、その後の更新でさらに低下したことが報告された。",
+            "この指標は、まだ接続できる人の正確な人数を示すものではない。事業者やサービスによって利用状況は異なり、全国の数値から個別の家庭、教会、地域の状況を断定することはできない。通信途絶の期間や復旧時期も明らかではない。",
+            "住民にとって、通信の困難は紛争下の不安をさらに増す。親族と連絡を取ること、信頼できる公共情報を得ること、実際の支援を調整することが難しくなる可能性がある。報道機関や市民団体による事実確認にも制約が生じる。",
+            "この通信途絶は、前日に報じられた戦闘再開とは別の懸念を加える。AP通信やAFPなどが引用した接続データは同一のNetBlocksの測定であり、異なるネットワークを独立して測った数値ではない。人道的な支援の必要性をこれだけで算定することはできない。",
+            "情報が乏しいときほど、共有する前の確認が重要になる。個別の共同体や出来事、結果に関する主張は、裏付けなしに事実として伝えてはならない。市民の安全、必要な情報へのアクセス、通信の復旧が優先される。"
+          ],
+          "editorial": "GRACE DISTRICTの黙想：ローマの信徒への手紙12章15節は他者の苦しみを分かち合うよう勧める。平和を祈ることは、国籍や宗教を超えて思いやりを示し、未確認情報を広めず責任ある報道と具体的な支援を行うことにもつながる。"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-ke-victor-maestro-gospel-rebuild",
+      "published_at": "2027-01-02",
+      "published_at_datetime": "2027-01-02T11:27:59.673Z",
+      "country": "KE",
+      "category": "music",
+      "source": "K24 Digital",
+      "url": "https://k24.digital/entertainment/celebrity/agape-bands-victor-maestro-gets-emotional-as-he-thanks-kenyans-for-fundraising-to-buy-him-a-car",
+      "sources": [
+        {
+          "name": "K24 Digital",
+          "url": "https://k24.digital/entertainment/celebrity/agape-bands-victor-maestro-gets-emotional-as-he-thanks-kenyans-for-fundraising-to-buy-him-a-car"
+        },
+        {
+          "name": "Pulse Kenya",
+          "url": "https://www.pulse.co.ke/story/victor-maestro-uhuru-park-2027-performance-2026123123204796973"
+        },
+        {
+          "name": "K24 Digital — event announcement",
+          "url": "https://k24.digital/entertainment/celebrity/surviving-agape-member-victor-maestro-set-to-perform-at-nairobis-uhuru-park"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-02-ke-victor-maestro-gospel-rebuild.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Victor Maestro returns to the stage in Nairobi and vows to rebuild Agape Gospel Band",
+          "summary": "The Tanzanian worship leader thanked Kenyan supporters at Light Up ’27 and expressed his hope of restarting the band's ministry after the loss of colleagues in December.",
+          "body": [
+            "Tanzanian gospel musician Victor Maestro performed at Nairobi’s Uhuru Park during the New Year gathering organized by City Lighters Church. Kenyan outlets K24 Digital and Pulse Kenya reported on January 1 that his appearance combined worship, remembrance and thanks to supporters after the devastating road tragedy suffered by Agape Gospel Band in December.",
+            "Maestro addressed the community that had rallied around the surviving musicians. Supporters had organized a fundraising initiative for personal transport. Rather than keeping that goal centered on himself, he asked that the contribution be directed toward transport that could support the surviving group collectively.",
+            "During the gathering, the singer paid tribute to colleagues who had died and received prayer. He then performed music familiar to audiences across East Africa. The evening highlighted how shared musical traditions can bring people from different countries together in a time of mourning.",
+            "The singer also expressed his intention to return with Agape Gospel Band and continue its work. His words amount to a commitment to rebuilding, not confirmation that a new lineup, transport arrangements or a performance date have been finalized.",
+            "The story is one of community support as much as artistic return. A faithful rebuilding process will take time, and the people affected by the loss deserve space to grieve. The development to watch in the coming months is what the group itself confirms about its next steps."
+          ],
+          "editorial": "GRACE DISTRICT reflection: Galatians 6:2 calls believers to carry one another's burdens. Solidarity does not require anyone to conceal sorrow; it means helping a brother or sister find the strength and resources to take the next step."
+        },
+        "pt-BR": {
+          "title": "Victor Maestro volta ao palco em Nairóbi e promete reconstruir a Agape Gospel Band",
+          "summary": "O cantor tanzaniano agradeceu o apoio dos quenianos no Light Up ’27 e manifestou o desejo de retomar o ministério musical do grupo após a perda de colegas em dezembro.",
+          "body": [
+            "O músico gospel tanzaniano Victor Maestro apresentou-se no Uhuru Park, em Nairóbi, durante a celebração de Ano-Novo organizada pela City Lighters Church. Reportagens publicadas em 1º de janeiro pelo K24 Digital e pelo Pulse Kenya descrevem uma participação marcada por louvor, homenagem e gratidão após a tragédia rodoviária que atingiu a Agape Gospel Band em dezembro.",
+            "Maestro falou à comunidade que vinha apoiando os músicos sobreviventes. Fãs haviam organizado uma arrecadação para ajudá-lo a adquirir transporte pessoal. Em vez de concentrar a iniciativa em si mesmo, o cantor propôs que os recursos fossem destinados a um veículo capaz de atender o grupo coletivamente.",
+            "Durante o encontro, ele prestou homenagem aos colegas falecidos e recebeu oração. Em seguida, apresentou músicas conhecidas pelo público da África Oriental. A celebração mostrou como a cultura musical compartilhada pode aproximar pessoas de países diferentes em momentos de luto.",
+            "O cantor também manifestou o compromisso de voltar com a Agape Gospel Band e continuar sua atuação musical. O anúncio representa uma intenção de reconstrução, não a confirmação de que a nova formação, o transporte ou a data de uma próxima apresentação estejam definidos.",
+            "A história é tanto sobre apoio comunitário quanto sobre retorno artístico. Reconstruir um projeto após uma perda exige tempo, e os envolvidos precisam ter espaço para atravessar o luto. Os próximos passos devem ser acompanhados conforme o próprio grupo os confirmar."
+          ],
+          "editorial": "Reflexão GRACE DISTRICT: Gálatas 6:2 nos chama a levar as cargas uns dos outros. Solidariedade não exige que alguém esconda a dor; significa oferecer ao irmão ou à irmã força e recursos para dar o próximo passo."
+        },
+        "es-ES": {
+          "title": "Victor Maestro regresa al escenario en Nairobi y promete reconstruir Agape Gospel Band",
+          "summary": "El cantante tanzano agradeció el respaldo de Kenia durante Light Up ’27 y expresó su intención de continuar el ministerio musical tras la pérdida de compañeros en diciembre.",
+          "body": [
+            "El músico góspel tanzano Victor Maestro actuó en Uhuru Park, Nairobi, en la celebración de Año Nuevo organizada por City Lighters Church. K24 Digital y Pulse Kenya informaron el 1 de enero de una participación marcada por la adoración, el homenaje y la gratitud después de la tragedia vial que afectó a Agape Gospel Band en diciembre.",
+            "Maestro se dirigió a la comunidad que había respaldado a los músicos supervivientes. Los seguidores habían organizado una recaudación para ayudarle a conseguir transporte personal. En lugar de centrar esa ayuda en sí mismo, propuso destinar los recursos a un vehículo al servicio del grupo.",
+            "Durante el encuentro rindió homenaje a los compañeros fallecidos y recibió oración. Después interpretó música conocida por el público de África oriental. La celebración mostró cómo las tradiciones musicales compartidas acercan a personas de distintos países durante el duelo.",
+            "El cantante también expresó su intención de volver con Agape Gospel Band y proseguir su ministerio. Se trata de un compromiso de reconstrucción, no de una confirmación de que la nueva formación, el transporte o la fecha de otra actuación estén definidos.",
+            "La historia trata del apoyo comunitario tanto como del regreso artístico. La reconstrucción después de una pérdida lleva tiempo y las personas afectadas merecen espacio para vivir el duelo. Los próximos pasos deberán seguirse según los confirme el propio grupo."
+          ],
+          "editorial": "Reflexión de GRACE DISTRICT: Gálatas 6:2 nos llama a llevar las cargas unos de otros. La solidaridad no exige ocultar el dolor; significa ayudar al hermano o hermana a encontrar la fuerza y los recursos necesarios para seguir adelante."
+        },
+        "fr-FR": {
+          "title": "Victor Maestro retrouve la scène à Nairobi et s’engage à reconstruire Agape Gospel Band",
+          "summary": "Le chanteur tanzanien a remercié les soutiens kényans lors de Light Up ’27 et exprimé son souhait de poursuivre le ministère musical après la perte de ses collègues en décembre.",
+          "body": [
+            "Le musicien gospel tanzanien Victor Maestro s’est produit au parc Uhuru de Nairobi durant la célébration du Nouvel An organisée par City Lighters Church. Le 1er janvier, K24 Digital et Pulse Kenya ont décrit une prestation mêlant louange, hommage et gratitude après le drame routier qui a frappé Agape Gospel Band en décembre.",
+            "Maestro s’est adressé à la communauté qui s’était mobilisée pour les musiciens survivants. Des admirateurs avaient organisé une collecte pour lui permettre d'acquérir un moyen de transport personnel. Il a souhaité que cette aide serve plutôt à financer un véhicule pour l'ensemble du groupe.",
+            "Au cours de la rencontre, le chanteur a rendu hommage à ses collègues décédés et a reçu des prières. Il a ensuite interprété des titres connus du public d'Afrique de l'Est. Cette soirée a montré comment des traditions musicales communes peuvent rapprocher les habitants de différents pays dans le deuil.",
+            "L’artiste a également exprimé son intention de revenir avec Agape Gospel Band et de poursuivre son ministère. Il s'agit d'un engagement à reconstruire, et non d'une confirmation d'une nouvelle formation, d'un transport acquis ou d'une date de concert.",
+            "Cette histoire parle autant de solidarité communautaire que de retour artistique. Reconstruire après une perte prend du temps, et les personnes concernées doivent pouvoir faire leur deuil. Les prochaines étapes seront à suivre selon les confirmations apportées par le groupe lui-même."
+          ],
+          "editorial": "Réflexion de GRACE DISTRICT : Galates 6:2 appelle à porter les fardeaux les uns des autres. La solidarité ne demande pas de masquer sa peine; elle consiste à aider son frère ou sa sœur à trouver la force et les moyens d'avancer."
+        },
+        "de-DE": {
+          "title": "Victor Maestro kehrt in Nairobi auf die Bühne zurück und will Agape Gospel Band wieder aufbauen",
+          "summary": "Der tansanische Gospelsänger dankte bei Light Up ’27 den kenianischen Unterstützern und bekräftigte seinen Wunsch, den musikalischen Dienst nach dem Verlust von Kollegen fortzusetzen.",
+          "body": [
+            "Der tansanische Gospelmusiker Victor Maestro trat bei der von City Lighters Church organisierten Neujahrsfeier im Uhuru Park in Nairobi auf. K24 Digital und Pulse Kenya berichteten am 1. Januar von einem Auftritt mit Lobpreis, Gedenken und Dankbarkeit nach dem schweren Verkehrsunfall, der Agape Gospel Band im Dezember getroffen hatte.",
+            "Maestro wandte sich an die Gemeinschaft, die die überlebenden Musiker unterstützt hatte. Fans hatten eine Spendensammlung für ein persönliches Fahrzeug organisiert. Der Sänger bat darum, das Geld stattdessen für ein Transportmittel zu verwenden, das der gesamten Gruppe zugutekommen kann.",
+            "Während der Feier gedachte er seiner verstorbenen Kollegen und empfing Gebet. Anschließend sang er Musik, die dem Publikum in Ostafrika vertraut ist. Der Abend machte sichtbar, wie gemeinsame musikalische Traditionen Menschen aus verschiedenen Ländern in Zeiten der Trauer verbinden können.",
+            "Zudem äußerte der Sänger die Absicht, mit Agape Gospel Band zurückzukehren und den musikalischen Dienst fortzusetzen. Dies ist eine Zusage zum Wiederaufbau, keine Bestätigung einer neuen Besetzung, eines bereits beschafften Fahrzeugs oder eines festgelegten Auftrittstermins.",
+            "Die Geschichte handelt sowohl von gemeinschaftlichem Rückhalt als auch von einer künstlerischen Rückkehr. Ein Neuanfang nach einem Verlust braucht Zeit, und Betroffene brauchen Raum für ihre Trauer. Die nächsten Schritte sollten anhand der eigenen Mitteilungen der Gruppe verfolgt werden."
+          ],
+          "editorial": "Reflexion von GRACE DISTRICT: Galater 6,2 fordert dazu auf, die Lasten des anderen zu tragen. Solidarität verlangt nicht, den Schmerz zu verbergen, sondern hilft Brüdern und Schwestern, Kraft und Mittel für den nächsten Schritt zu finden."
+        },
+        "it-IT": {
+          "title": "Victor Maestro torna sul palco a Nairobi e promette di ricostruire gli Agape Gospel Band",
+          "summary": "Il cantante tanzaniano ha ringraziato il pubblico keniota al Light Up ’27 e manifestato il desiderio di continuare il ministero musicale dopo la perdita dei colleghi a dicembre.",
+          "body": [
+            "Il musicista gospel tanzaniano Victor Maestro si è esibito all’Uhuru Park di Nairobi durante la celebrazione di Capodanno organizzata da City Lighters Church. Il 1° gennaio K24 Digital e Pulse Kenya hanno descritto una partecipazione segnata da adorazione, ricordo e gratitudine dopo la tragedia stradale che ha colpito Agape Gospel Band a dicembre.",
+            "Maestro si è rivolto alla comunità che aveva sostenuto i musicisti sopravvissuti. Alcuni sostenitori avevano organizzato una raccolta per aiutarlo ad acquistare un mezzo personale. Il cantante ha proposto di destinare le risorse invece a un veicolo utile a tutto il gruppo.",
+            "Durante l’incontro ha ricordato i colleghi scomparsi e ricevuto preghiere. Ha poi interpretato brani conosciuti dal pubblico dell’Africa orientale. La serata ha mostrato come tradizioni musicali condivise possano unire persone di paesi diversi nel lutto.",
+            "Il cantante ha inoltre manifestato l’intenzione di tornare con Agape Gospel Band e continuare il ministero musicale. È un impegno a ricostruire, non la conferma di una nuova formazione, di un mezzo già ottenuto o di una data fissata per un concerto.",
+            "La vicenda parla tanto del sostegno comunitario quanto del ritorno artistico. Ricostruire dopo una perdita richiede tempo, e le persone coinvolte meritano spazio per il lutto. I prossimi passi andranno seguiti in base alle conferme del gruppo stesso."
+          ],
+          "editorial": "Riflessione GRACE DISTRICT: Galati 6:2 invita a portare i pesi gli uni degli altri. La solidarietà non chiede di nascondere il dolore, ma offre a un fratello o una sorella la forza e i mezzi per compiere il prossimo passo."
+        },
+        "zh-CN": {
+          "title": "Victor Maestro重返内罗毕舞台，承诺重建Agape Gospel Band",
+          "summary": "这位坦桑尼亚福音歌手在Light Up ’27活动中感谢肯尼亚支持者，并表示希望在去年12月失去同伴后继续乐队的音乐事工。",
+          "body": [
+            "坦桑尼亚福音音乐人Victor Maestro在City Lighters Church主办的内罗毕乌胡鲁公园跨年聚会中登台。肯尼亚媒体K24 Digital和Pulse Kenya于1月1日报道，这场演出包含敬拜、追思与感谢。此前12月，Agape Gospel Band遭遇严重交通事故。",
+            "Maestro向一直支持幸存乐手的群体致谢。歌迷曾组织筹款，希望帮助他购置个人交通工具。他提出，与其让这笔帮助只服务自己，不如将资金用于购买可供乐队共同使用的交通工具。",
+            "聚会期间，他追思逝去的同伴，并接受祷告。随后，他演唱了东非听众熟悉的音乐。这个夜晚展现了共同的音乐传统如何在哀伤中把不同国家的人联系在一起。",
+            "歌手还表示希望与Agape Gospel Band再次登台，继续音乐事工。这是重建的承诺，并不意味着新的乐队阵容、交通工具或下一场演出的日期已经确定。",
+            "这个故事既关乎艺术家的回归，也关乎群体的支持。经历失去之后的重建需要时间，当事人也应有哀悼的空间。未来几个月的下一步，应以乐队自身确认的信息为准。"
+          ],
+          "editorial": "GRACE DISTRICT 默想：加拉太书6章2节呼吁信徒彼此担当重担。团结并不要求人隐藏悲伤，而是帮助弟兄姐妹获得继续前行的力量与资源。"
+        },
+        "ja-JP": {
+          "title": "ビクター・マエストロ、ナイロビで舞台復帰　Agape Gospel Band再建の意向を表明",
+          "summary": "タンザニアのゴスペル歌手がLight Up ’27でケニアの支援者に感謝し、12月に仲間を失った後も音楽による奉仕を続けたいと語った。",
+          "body": [
+            "タンザニアのゴスペル歌手ビクター・マエストロは、City Lighters Churchが主催したナイロビのウフル公園での新年集会に出演した。1月1日、ケニアのK24 DigitalとPulse Kenyaは、12月にAgape Gospel Bandを襲った交通事故を経て、賛美と追悼、感謝が交わされた公演だったと報じた。",
+            "マエストロは生き残った演奏者を支えてきた人々に語りかけた。ファンは彼個人の移動手段を購入するための募金を企画したが、彼は資金をバンド全体が使える交通手段のために役立ててほしいと提案した。",
+            "集会では亡くなった仲間を追悼し、祈りを受けた後、東アフリカの聴衆になじみ深い曲を披露した。共通の音楽文化が、悲しみの中で異なる国の人々をつなぐ場となった。",
+            "歌手はまた、Agape Gospel Bandと共に戻り、音楽による奉仕を続ける意向を示した。これは再建への決意であり、新たなメンバー構成、移動手段の確保、次回公演の日程が決まったことを意味しない。",
+            "この物語は芸術家の復帰だけでなく、地域社会による支援の物語でもある。喪失からの再建には時間がかかり、関係者には悲しむための時間が必要だ。今後の進展はバンド自身の発表を確かめながら見守りたい。"
+          ],
+          "editorial": "GRACE DISTRICTの黙想：ガラテヤの信徒への手紙6章2節は互いの重荷を担うよう勧めている。連帯とは悲しみを隠すことを求めるのではなく、兄弟姉妹が次の一歩を踏み出す力と手段を得られるよう支えることだ。"
+        }
+      }
+    },
     {
       "id": "2027-01-02-id-aldi-adilang-faith-testimony-2018",
       "published_at": "2027-01-02",
@@ -3780,268 +4036,10 @@
         }
       },
       "published_at_datetime": "2026-12-29T17:25:37Z"
-    },
-    {
-      "id": "2026-12-29-passion-two-stadiums",
-      "published_at": "2026-12-29",
-      "country": "US",
-      "category": "church",
-      "source": "Passion Conferences / Globe Life Field",
-      "url": "https://www.passion2027.com/",
-      "sources": [
-        {
-          "name": "Passion 2027 — official program",
-          "url": "https://www.passion2027.com/"
-        },
-        {
-          "name": "Globe Life Field — event",
-          "url": "https://globelifefield.com/event/passion-2027-20261231/"
-        },
-        {
-          "name": "Passion — Arlington",
-          "url": "https://www.passion2027.com/globe-life-field"
-        },
-        {
-          "name": "Passion — Atlanta",
-          "url": "https://www.passion2027.com/mercedes-benz-stadium"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Passion 2027 begins in Texas, with Atlanta gathering to follow",
-          "summary": "The youth-focused Christian conference is scheduled for December 29–31 in Arlington and February 5–6 in Atlanta.",
-          "body": [
-            "The annual Passion gathering is expanding to two stadiums for the first time. The opening program at Globe Life Field in Arlington, Texas, begins today, December 29, and runs through December 31; the second gathering is planned for February 5–6 at Mercedes-Benz Stadium in Atlanta, Georgia.",
-            "The conference began in 1997 with a focus on university-age Christians. Its organizers say the new arrangement makes space for more young people. The program is intended primarily for ages 18–25, including high-school seniors and the adult ministry leaders accompanying them.",
-            "Louie and Shelley Giglio and Passion Music will lead both events. The Texas program lists Crowder, Christine Caine, Cody and Kari Jobe Carnes and Brooke Ligertwood, among others. Atlanta's lineup includes Christian hip-hop artist KB, John Piper and Priscilla Shirer.",
-            "The two venues have different schedules, but the organizers say each gathering will offer six sessions. Registration is listed at $199 on the respective official pages, where visitors can check availability and accessibility information.",
-            "The stadium confirms the Arlington dates. At the time of this report, actual attendance and the outcomes of the gathering cannot be measured; Atlanta remains a future event. Participants should consult the organizer for changes."
-          ],
-          "editorial": "A stadium full of young people can be encouraging, but lasting discipleship also depends on communities that welcome questions, cultivate accountability and accompany young Christians after the event. We are particularly glad to see hip-hop represented alongside other styles of worship."
-        },
-        "pt-BR": {
-          "title": "Passion 2027 começa no Texas e terá encontro em Atlanta",
-          "summary": "A conferência cristã para jovens acontece de 29 a 31 de dezembro em Arlington e de 5 a 6 de fevereiro em Atlanta.",
-          "body": [
-            "Pela primeira vez, o encontro anual Passion terá programação em dois estádios. A etapa de abertura no Globe Life Field, em Arlington, Texas, está marcada para começar hoje, dia 29, e terminar em 31 de dezembro. A segunda edição será no Mercedes-Benz Stadium, em Atlanta, Geórgia, nos dias 5 e 6 de fevereiro de 2027.",
-            "Criado em 1997, o movimento dedica especial atenção à geração universitária. A organização afirma que o formato em dois locais permitirá receber mais jovens. O público principal tem de 18 a 25 anos; concluintes do ensino médio e líderes que acompanham grupos também podem participar.",
-            "Louie e Shelley Giglio e a Passion Music conduzirão os dois encontros. A agenda do Texas reúne nomes como Crowder, Christine Caine, Cody e Kari Jobe Carnes e Brooke Ligertwood. Entre os convidados de Atlanta estão o rapper cristão KB, John Piper e Priscilla Shirer.",
-            "Embora as agendas sejam diferentes, os organizadores informam que cada edição terá seis sessões. A inscrição aparece por US$ 199 nas páginas oficiais, que também apresentam informações sobre acessibilidade e disponibilidade.",
-            "O estádio confirmou as datas de Arlington. A presença efetiva de público e os resultados do encontro ainda não podem ser avaliados; a etapa de Atlanta permanece futura. Quem planeja participar deve verificar eventuais mudanças diretamente com a organização."
-          ],
-          "editorial": "Um estádio cheio de jovens pode inspirar, mas o discipulado duradouro depende de comunidades que acolhem perguntas, cultivam responsabilidade e acompanham a nova geração depois do encontro. Celebramos especialmente a presença do hip-hop ao lado de outras expressões de louvor."
-        },
-        "es-ES": {
-          "title": "Passion 2027 comienza en Texas y continúa en Atlanta",
-          "summary": "La conferencia juvenil cristiana está prevista del 29 al 31 de diciembre en Arlington y del 5 al 6 de febrero en Atlanta.",
-          "body": [
-            "Por primera vez, Passion organizará su encuentro anual en dos estadios. La primera etapa comienza el 29 de diciembre en Globe Life Field, Arlington, y concluye el 31. La segunda tendrá lugar el 5 y 6 de febrero de 2027 en Mercedes-Benz Stadium, Atlanta.",
-            "Desde 1997, el movimiento se centra en jóvenes universitarios. Los organizadores pretenden acoger a más participantes con este formato. Está destinado principalmente a personas de 18 a 25 años, estudiantes del último curso de secundaria y líderes acompañantes.",
-            "Louie y Shelley Giglio y Passion Music dirigirán ambas citas. El programa de Texas incluye a Crowder, Christine Caine y Brooke Ligertwood. En Atlanta figuran el rapero cristiano KB, John Piper y Priscilla Shirer.",
-            "Los horarios difieren, pero cada encuentro contará con seis sesiones, según la organización. El precio anunciado es de 199 dólares; la disponibilidad y la accesibilidad se consultan en las páginas oficiales.",
-            "El estadio confirma las fechas de Arlington. Aún no hay cifras finales de participación ni resultados de la reunión; Atlanta sigue siendo una cita futura. Conviene comprobar cualquier cambio."
-          ],
-          "editorial": "La fe madura también en comunidades que acompañan a los jóvenes después de los grandes encuentros. Celebramos la presencia del hip-hop entre diversas expresiones de adoración."
-        },
-        "fr-FR": {
-          "title": "Passion 2027 débute au Texas avant une étape à Atlanta",
-          "summary": "La conférence chrétienne pour les jeunes se tient du 29 au 31 décembre à Arlington, puis les 5 et 6 février à Atlanta.",
-          "body": [
-            "Pour la première fois, Passion répartit sa rencontre annuelle entre deux stades. Le programme d’Arlington débute le 29 décembre au Globe Life Field et se termine le 31. Le Mercedes-Benz Stadium d’Atlanta accueillera la deuxième étape les 5 et 6 février 2027.",
-            "Depuis 1997, le mouvement s’adresse particulièrement aux jeunes adultes. Il entend accueillir davantage de participants. La conférence vise surtout les 18–25 ans, les lycéens en terminale et les responsables qui les accompagnent.",
-            "Louie et Shelley Giglio et Passion Music conduiront les deux rencontres. Crowder, Christine Caine et Brooke Ligertwood figurent au Texas ; Atlanta accueillera notamment le rappeur chrétien KB, John Piper et Priscilla Shirer.",
-            "Les horaires diffèrent, mais six sessions sont annoncées dans chaque ville. Le tarif affiché est de 199 dollars ; les sites officiels précisent l’accessibilité et la disponibilité.",
-            "Le stade confirme les dates texanes. La fréquentation finale et les résultats ne sont pas encore connus, et Atlanta reste à venir. Vérifiez les changements auprès de l’organisation."
-          ],
-          "editorial": "L’enthousiasme d’un stade peut encourager la foi ; l’accompagnement durable dans les communautés demeure essentiel. La place du hip-hop dans cette diversité de louange nous réjouit."
-        },
-        "de-DE": {
-          "title": "Passion 2027 startet in Texas, Atlanta folgt",
-          "summary": "Die christliche Jugendkonferenz ist vom 29.–31. Dezember in Arlington und vom 5.–6. Februar in Atlanta geplant.",
-          "body": [
-            "Erstmals findet das jährliche Passion-Treffen in zwei Stadien statt. Die erste Veranstaltung beginnt am 29. Dezember im Globe Life Field in Arlington und endet am 31. Dezember. Am 5. und 6. Februar 2027 folgt das Mercedes-Benz Stadium in Atlanta.",
-            "Seit 1997 richtet sich die Bewegung besonders an junge Erwachsene. Das neue Format soll mehr Teilnehmenden Platz bieten. Im Mittelpunkt stehen 18- bis 25-Jährige, Schulabsolventen und begleitende Gemeindeleiter.",
-            "Louie und Shelley Giglio sowie Passion Music leiten beide Treffen. In Texas sind Crowder, Christine Caine und Brooke Ligertwood angekündigt; in Atlanta unter anderem der christliche Rapper KB, John Piper und Priscilla Shirer.",
-            "Die Zeitpläne unterscheiden sich; laut Veranstalter gibt es jeweils sechs Programmsitzungen. Die Anmeldung wird für 199 US-Dollar angeboten. Verfügbarkeit und Barrierefreiheit stehen auf den offiziellen Seiten.",
-            "Das Stadion bestätigt die Termine in Arlington. Endgültige Teilnehmerzahlen und Ergebnisse liegen noch nicht vor. Atlanta bleibt eine zukünftige Veranstaltung; Änderungen sind beim Veranstalter zu prüfen."
-          ],
-          "editorial": "Große Treffen können junge Menschen im Glauben ermutigen. Nachhaltige Begleitung geschieht auch im örtlichen Gemeindeleben. Die Vielfalt der Musik, einschließlich christlichen Hip-Hops, ist erfreulich."
-        },
-        "it-IT": {
-          "title": "Passion 2027 parte dal Texas e prosegue ad Atlanta",
-          "summary": "La conferenza cristiana giovanile è prevista dal 29 al 31 dicembre ad Arlington e il 5 e 6 febbraio ad Atlanta.",
-          "body": [
-            "Per la prima volta Passion organizza l’incontro annuale in due stadi. La prima tappa comincia il 29 dicembre al Globe Life Field di Arlington e termina il 31. La seconda si terrà il 5 e 6 febbraio 2027 al Mercedes-Benz Stadium di Atlanta.",
-            "Dal 1997 il movimento si rivolge soprattutto ai giovani adulti. Il nuovo formato mira ad accogliere più persone. L’iniziativa è pensata per i 18–25enni, gli studenti dell’ultimo anno delle superiori e i responsabili che li accompagnano.",
-            "Louie e Shelley Giglio e Passion Music guideranno entrambi gli incontri. In Texas sono annunciati Crowder, Christine Caine e Brooke Ligertwood; ad Atlanta anche il rapper cristiano KB, John Piper e Priscilla Shirer.",
-            "I programmi differiscono, ma ciascuna tappa prevede sei sessioni. L’iscrizione indicata costa 199 dollari; disponibilità e accessibilità vanno controllate sui siti ufficiali.",
-            "Lo stadio conferma le date di Arlington. Non sono ancora noti i dati finali di partecipazione e gli esiti; Atlanta resta un evento futuro. Verificare eventuali modifiche."
-          ],
-          "editorial": "Un grande raduno può incoraggiare la fede dei giovani; l’accompagnamento nelle comunità resta fondamentale. Accogliamo con favore la presenza dell’hip-hop tra diverse espressioni di adorazione."
-        },
-        "zh-CN": {
-          "title": "Passion 2027 在得州开幕，随后移师亚特兰大",
-          "summary": "面向基督徒青年人的大会将于12月29日至31日在阿灵顿举行，2027年2月5日至6日在亚特兰大举行。",
-          "body": [
-            "这届年度 Passion 大会首次在两座体育场举行。得克萨斯州阿灵顿的 Globe Life Field 活动于12月29日开始、31日结束；佐治亚州亚特兰大的 Mercedes-Benz Stadium 将于次年2月5日至6日举办第二场。",
-            "该运动自1997年起关注青年信徒。主办方表示，两地举办旨在让更多年轻人参加，主要对象是18至25岁青年、高中毕业年级学生及带队牧者。",
-            "Louie 和 Shelley Giglio 以及 Passion Music 将主持两场活动。得州嘉宾包括 Crowder、Christine Caine 和 Brooke Ligertwood；亚特兰大安排了基督教说唱歌手 KB、John Piper 及 Priscilla Shirer 等。",
-            "两地日程不同，但主办方公布每场均设六个环节。官方网页显示报名费为199美元，并提供名额及无障碍设施信息。",
-            "场馆已确认阿灵顿活动日期；最终人数及活动成效目前未知，亚特兰大仍属未来安排。参加者应向主办方核实最新变化。"
-          ],
-          "editorial": "大型聚会能够鼓励年轻信徒；持续的门徒训练仍需要当地教会陪伴。我们欣喜看到福音说唱融入多元敬拜。"
-        },
-        "ja-JP": {
-          "title": "Passion 2027がテキサスで開幕、次はアトランタへ",
-          "summary": "若者向けキリスト教大会が12月29〜31日にアーリントン、2月5〜6日にアトランタで開かれる予定。",
-          "body": [
-            "Passionの年次大会が初めて二つのスタジアムで開催される。テキサス州アーリントンのGlobe Life Fieldで12月29日から31日まで、次いで2027年2月5日から6日までアトランタのMercedes-Benz Stadiumで行われる。",
-            "1997年に始まった運動は若い世代に重点を置く。主催者は参加の機会を広げる狙いを説明している。対象は主に18〜25歳、高校最終学年の生徒、引率する教会指導者だ。",
-            "LouieとShelley Giglio、Passion Musicが両会場を導く。テキサスにはCrowder、Christine Caine、Brooke Ligertwood、アトランタにはクリスチャンラッパーKB、John Piper、Priscilla Shirerらが予定されている。",
-            "日程は会場ごとに異なるが、いずれも6セッションが予定される。公式ページの参加費は199ドル。空席やアクセシビリティ情報は公式サイトで確認できる。",
-            "会場はアーリントンの日程を確認している。参加者の最終人数や成果はまだ不明で、アトランタは今後の開催予定である。変更は主催者に確認したい。"
-          ],
-          "editorial": "大規模な集会は若者の信仰を励ますが、その後も地域の共同体で支えることが欠かせない。ヒップホップが多様な賛美の一つとして参加することを歓迎したい。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T11:24:10Z"
-    },
-    {
-      "id": "2026-12-28-us-darrell-mansfield",
-      "published_at": "2026-12-28",
-      "country": "US",
-      "category": "music",
-      "source": "The Christian Post",
-      "url": "https://www.christianpost.com/news/christian-rock-musician-darrell-mansfield-dies-on-christmas-day.html",
-      "sources": [
-        {
-          "name": "The Christian Post",
-          "url": "https://www.christianpost.com/news/christian-rock-musician-darrell-mansfield-dies-on-christmas-day.html"
-        },
-        {
-          "name": "CHVN Radio",
-          "url": "https://www.chvnradio.com/articles/christian-rock-pioneer-darrell-mansfield-dies-on-christmas-day"
-        },
-        {
-          "name": "Heaven’s Metal Magazine",
-          "url": "https://heavensmetalmagazine.com/index.php/2026/12/28/remembering-darrell-mansfield-christian-rock-pioneer/"
-        },
-        {
-          "name": "Charisma Magazine",
-          "url": "https://mycharisma.com/news/christian-rock-pioneer-and-jesus-movement-evangelist-darrell-mansfield-dies-at-76/"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Remembering Darrell Mansfield, who gave Christian music a blues-rock voice",
-          "summary": "The American singer and harmonica player died on December 25. His decades of music stretched from the Jesus movement to the development of Christian heavy metal.",
-          "body": [
-            "Christian musicians are remembering Darrell Mansfield, whose death on Christmas Day was announced through his official website and reported by CHVN Radio on December 26. The announcement said he died in his sleep. Published accounts disagree on whether he was 75 or 76; no cause of death was disclosed in the reports reviewed.",
-            "Mansfield began his recording career in the era when young American believers were seeking forms of worship and evangelism that spoke to their generation. The Jesus movement of the late 1960s and early 1970s gave musicians room to carry their testimony into rock, folk and blues rather than limiting their work to the conventions of established church music.",
-            "His first group, Jubal, took shape in 1974 and later became Gentle Faith. The band's debut album appeared in 1976. Mansfield established his own band the following year, eventually building an international touring career and a substantial discography that crossed gospel blues, country rock and heavier sounds.",
-            "The harmonica was central to his musical identity. CHVN reports that his playing earned recognition from the Hohner Harmonica Hall of Fame in 1980 and the Blues Hall of Fame in 2009. He also worked with mainstream performers. That history offers a glimpse of the cultural exchange between artists with different audiences and backgrounds.",
-            "His influence extended behind the recording desk. Heaven's Metal notes that Mansfield produced the self-titled 1986 debut of Christian metal band Bloodgood. His support for younger musicians helped create another avenue for faith-based music, beyond the styles most listeners associated with worship at the time.",
-            "Mansfield also spoke publicly about depression, exhaustion and the importance of professional mental health care alongside spiritual support. Those public conversations remain relevant as churches and creative communities consider how to care for artists and ministers under pressure. The available tributes focus on his work and ministry, rather than providing additional details about his death."
-          ],
-          "editorial": "Christian hip-hop shares a lesson with this history: a testimony need not fit one musical tradition to speak faithfully. Mansfield's legacy also invites us to support the next generation and to care for the people behind the songs. Prayer, compassion and qualified professional care need not compete."
-        },
-        "pt-BR": {
-          "title": "Darrell Mansfield deixa um legado que aproximou o blues e o rock da música cristã",
-          "summary": "O cantor e gaitista americano faleceu no dia de Natal. Sua trajetória atravessou o movimento Jesus Music e chegou à produção de bandas de metal cristão.",
-          "body": [
-            "A comunidade da música cristã começou a homenagear Darrell Mansfield após a notícia de sua morte, ocorrida em 25 de dezembro. O comunicado no site oficial do músico, repercutido pela rádio CHVN no dia 26, informou que ele faleceu enquanto dormia. As reportagens divergem entre 75 e 76 anos de idade e não divulgaram a causa da morte.",
-            "Mansfield começou a gravar em uma época em que jovens cristãos dos Estados Unidos procuravam uma maneira de expressar sua fé com a linguagem musical de sua geração. O movimento Jesus Music, associado ao despertar religioso do fim dos anos 1960 e início dos anos 1970, aproximou a mensagem do Evangelho de estilos como folk, rock e blues, sem depender exclusivamente da música tradicional das igrejas.",
-            "Seu primeiro grupo, Jubal, surgiu em 1974 e posteriormente adotou o nome Gentle Faith. O álbum de estreia saiu em 1976. No ano seguinte, o artista formou sua própria banda e construiu uma carreira internacional, com dezenas de gravações que passeavam do country rock ao gospel blues e ao rock mais pesado.",
-            "A gaita se tornou uma marca de sua identidade artística. Segundo a CHVN, o músico recebeu reconhecimento do Hall da Fama da Hohner em 1980 e do Blues Hall of Fame em 2009. Colaborou igualmente com artistas do circuito musical não religioso, uma trajetória que ilustra o intercâmbio entre músicos de públicos e estilos diferentes.",
-            "O trabalho de Mansfield não se restringia ao palco. A revista Heaven's Metal registra que ele produziu o disco de estreia da banda cristã Bloodgood, lançado em 1986. Esse incentivo a uma geração mais jovem ajudou a abrir novos caminhos para músicos que comunicavam a fé por meio de sonoridades pouco associadas ao louvor convencional.",
-            "Outro aspecto importante de sua história foi a disposição de falar publicamente sobre depressão, esgotamento e a importância do acompanhamento profissional de saúde mental além do cuidado espiritual. Sua experiência integra uma reflexão necessária sobre o cuidado com artistas e líderes religiosos expostos a grandes pressões. As homenagens disponíveis celebram sua trajetória e não esclarecem outros detalhes da morte."
-          ],
-          "editorial": "Para o Gospel Hip-Hop, essa história traz uma lição: não existe um único gênero capaz de comunicar a fé. O legado de Mansfield também lembra que apoiar os próximos artistas e cuidar das pessoas por trás da música faz parte da caminhada cristã. Oração, acolhimento e assistência profissional não precisam competir."
-        },
-        "es-ES": {
-          "title": "Darrell Mansfield deja un legado que unió el blues y el rock con la música cristiana",
-          "summary": "El cantante y armonicista estadounidense falleció el día de Navidad. Su trayectoria abarcó desde Jesus Music hasta la producción de metal cristiano.",
-          "body": [
-            "El mundo de la música cristiana recuerda a Darrell Mansfield tras anunciarse su fallecimiento el 25 de diciembre. Su sitio oficial comunicó que murió mientras dormía, según informó la radio CHVN el día 26. Las noticias difieren sobre si tenía 75 o 76 años; las informaciones consultadas no precisan la causa de la muerte.",
-            "Mansfield comenzó a grabar cuando muchos jóvenes creyentes estadounidenses buscaban expresar su fe en el lenguaje musical de su generación. El movimiento Jesus Music, vinculado al despertar religioso de finales de los años sesenta y principios de los setenta, llevó el testimonio cristiano al folk, el rock y el blues, más allá de las convenciones musicales de las iglesias.",
-            "Su primer grupo, Jubal, nació en 1974 y luego pasó a llamarse Gentle Faith. Publicó su álbum debut en 1976. Un año después creó su propia banda e inició una trayectoria internacional con decenas de grabaciones que transitaron por el country rock, el blues góspel y el rock más contundente.",
-            "La armónica definió buena parte de su identidad artística. Según CHVN, recibió el reconocimiento del salón de la fama de Hohner en 1980 y del Blues Hall of Fame en 2009. También trabajó con músicos ajenos al circuito religioso, reflejando el intercambio entre intérpretes de distintos estilos y públicos.",
-            "Su aportación se extendió a la producción discográfica. La revista Heaven's Metal recuerda que produjo el debut homónimo de la banda cristiana Bloodgood, publicado en 1986. Su apoyo a artistas jóvenes abrió otra vía para comunicar la fe mediante sonidos poco asociados entonces con la adoración convencional.",
-            "Mansfield habló públicamente de la depresión, el agotamiento y la necesidad de atención profesional en salud mental junto al apoyo espiritual. Sus palabras conservan relevancia para las iglesias y comunidades creativas que buscan cuidar a sus músicos y ministros sometidos a presión. Los homenajes consultados se centran en su trayectoria y ministerio, sin aclarar otras circunstancias de su muerte."
-          ],
-          "editorial": "El hip-hop cristiano comparte una enseñanza con este legado: el testimonio no está limitado a un género musical. Apoyar a quienes crean y cuidar a las personas que hay detrás de las canciones también forma parte de nuestro caminar. La oración, la compasión y la atención profesional pueden complementarse."
-        },
-        "fr-FR": {
-          "title": "Darrell Mansfield, une voix du blues et du rock au service de la musique chrétienne",
-          "summary": "Le chanteur et harmoniciste américain est décédé le jour de Noël. Son parcours relie le mouvement Jesus Music à la production de metal chrétien.",
-          "body": [
-            "Les artistes de la scène chrétienne rendent hommage à Darrell Mansfield, décédé le 25 décembre. Selon le communiqué officiel relayé par CHVN Radio le lendemain, le musicien est mort dans son sommeil. Les articles divergent quant à son âge, 75 ou 76 ans, et ne précisent pas la cause du décès.",
-            "Mansfield a commencé à enregistrer lorsque de jeunes croyants américains cherchaient une expression de leur foi dans le langage musical de leur génération. Associé au réveil spirituel de la fin des années 1960 et du début des années 1970, le mouvement Jesus Music a fait dialoguer le témoignage chrétien avec le folk, le rock et le blues, au-delà des traditions musicales ecclésiales.",
-            "Son premier groupe, Jubal, créé en 1974, a ensuite pris le nom de Gentle Faith. Un premier album est paru en 1976. L'année suivante, Mansfield a fondé son propre groupe, avant de multiplier les tournées internationales et les enregistrements, du country rock au blues gospel et au rock plus lourd.",
-            "L'harmonica occupait une place essentielle dans son identité musicale. CHVN rappelle qu'il a été reconnu par le Hohner Harmonica Hall of Fame en 1980 et le Blues Hall of Fame en 2009. Ses collaborations avec des artistes de la scène généraliste témoignent aussi des échanges entre musiciens aux publics différents.",
-            "Son engagement dépassait la scène. Heaven's Metal souligne qu'il a produit le premier album éponyme de Bloodgood, groupe de metal chrétien, en 1986. En soutenant cette jeune génération, il a contribué à élargir les possibilités artistiques pour les musiciens désirant exprimer leur foi par des sonorités inhabituelles dans les églises.",
-            "Mansfield a également évoqué publiquement la dépression, l'épuisement et l'importance des soins professionnels de santé mentale en complément de l'accompagnement spirituel. Son témoignage invite encore les communautés chrétiennes et artistiques à prendre soin des personnes soumises à de fortes pressions. Les hommages consultés portent sur sa musique et son ministère, sans préciser davantage les circonstances du décès."
-          ],
-          "editorial": "Pour le hip-hop chrétien, ce parcours rappelle qu'aucun genre musical ne détient le monopole du témoignage. Encourager la relève et prendre soin des personnes derrière les chansons fait aussi partie de notre cheminement. Prière, compassion et accompagnement professionnel peuvent aller de pair."
-        },
-        "de-DE": {
-          "title": "Darrell Mansfield: Eine Stimme des Blues und Rock für die christliche Musik",
-          "summary": "Der amerikanische Sänger und Mundharmonikaspieler starb am ersten Weihnachtstag. Sein Lebenswerk verbindet Jesus Music und die Entstehung christlichen Metals.",
-          "body": [
-            "Die christliche Musikszene nimmt Abschied von Darrell Mansfield, dessen Tod am 25. Dezember auf seiner offiziellen Website bekannt gegeben wurde. Wie CHVN Radio am folgenden Tag berichtete, starb er im Schlaf. Die Berichte nennen unterschiedliche Altersangaben von 75 oder 76 Jahren; eine Todesursache wurde dort nicht genannt.",
-            "Mansfields Karriere begann, als junge amerikanische Gläubige musikalische Ausdrucksformen für ihren Glauben suchten, die ihrer Generation entsprachen. Die Jesus-Music-Bewegung im Zusammenhang mit der religiösen Erneuerung der späten 1960er und frühen 1970er Jahre brachte christliches Zeugnis mit Folk, Rock und Blues zusammen, über die herkömmliche Kirchenmusik hinaus.",
-            "Seine erste Band Jubal entstand 1974 und nannte sich später Gentle Faith. Ihr Debütalbum erschien 1976. Im Jahr darauf gründete Mansfield eine eigene Band. Internationale Auftritte und zahlreiche Aufnahmen führten ihn vom Countryrock über Gospelblues bis zu härteren Rockklängen.",
-            "Die Mundharmonika prägte sein musikalisches Profil. CHVN zufolge wurde sein Spiel 1980 von der Hohner Harmonica Hall of Fame und 2009 von der Blues Hall of Fame gewürdigt. Auch die Zusammenarbeit mit Künstlern außerhalb der christlichen Musikszene zeigt, wie Musiker unterschiedlicher Stilrichtungen und Publika voneinander profitieren können.",
-            "Sein Einfluss reichte bis ins Tonstudio. Heaven's Metal erinnert daran, dass Mansfield 1986 das gleichnamige Debütalbum der christlichen Metalband Bloodgood produzierte. Seine Unterstützung junger Musiker trug dazu bei, neue Ausdruckswege für den Glauben jenseits der damals üblichen Lobpreismusik zu eröffnen.",
-            "Mansfield sprach öffentlich über Depressionen, Erschöpfung und die Bedeutung professioneller psychischer Gesundheitsversorgung neben geistlicher Begleitung. Das bleibt für Kirchen und Kreativgemeinschaften relevant, die Menschen unter hohem Druck unterstützen möchten. Die vorliegenden Nachrufe konzentrieren sich auf sein Werk und seinen Dienst, ohne weitere Umstände seines Todes zu klären."
-          ],
-          "editorial": "Auch der christliche Hip-Hop kann aus dieser Geschichte lernen: Glaubenszeugnis ist nicht auf eine Musikrichtung begrenzt. Nachwuchsförderung und Fürsorge für die Menschen hinter den Liedern gehören zum christlichen Weg. Gebet, Mitgefühl und fachliche Hilfe können sich ergänzen."
-        },
-        "it-IT": {
-          "title": "Darrell Mansfield, la voce che ha avvicinato blues e rock alla musica cristiana",
-          "summary": "Il cantante e armonicista americano è morto il giorno di Natale. La sua carriera ha attraversato il movimento Jesus Music e lo sviluppo del metal cristiano.",
-          "body": [
-            "Il panorama della musica cristiana rende omaggio a Darrell Mansfield, scomparso il 25 dicembre secondo un annuncio sul suo sito ufficiale. CHVN Radio ha riferito la notizia il giorno seguente, precisando che l'artista è morto nel sonno. Le fonti riportano età diverse, 75 o 76 anni, senza indicare la causa del decesso.",
-            "Mansfield iniziò a incidere in un periodo in cui i giovani credenti americani cercavano di esprimere la fede attraverso il linguaggio musicale della propria generazione. Il movimento Jesus Music, legato al risveglio spirituale tra la fine degli anni Sessanta e l'inizio dei Settanta, portò la testimonianza cristiana nel folk, nel rock e nel blues, oltre i confini della musica ecclesiastica tradizionale.",
-            "Il suo primo gruppo, Jubal, nacque nel 1974 e divenne poi Gentle Faith. L'album d'esordio uscì nel 1976. L'anno seguente Mansfield fondò la sua band, avviando una lunga carriera internazionale con decine di registrazioni tra country rock, gospel blues e rock più duro.",
-            "L'armonica fu determinante nella sua identità musicale. Secondo CHVN, ricevette riconoscimenti dalla Hohner Harmonica Hall of Fame nel 1980 e dalla Blues Hall of Fame nel 2009. Collaborò anche con artisti del circuito non religioso, mostrando la possibilità di scambi creativi tra musicisti con pubblici differenti.",
-            "Il suo contributo si estese al lavoro in studio. Heaven's Metal ricorda che nel 1986 Mansfield produsse il debutto omonimo del gruppo metal cristiano Bloodgood. Il sostegno dato a giovani artisti contribuì ad ampliare le possibilità espressive di chi desiderava comunicare la fede con sonorità lontane dalla musica di culto convenzionale.",
-            "Mansfield parlò pubblicamente della depressione, dell'esaurimento e dell'importanza dell'assistenza professionale per la salute mentale insieme al sostegno spirituale. Queste riflessioni restano rilevanti per le chiese e le comunità artistiche che cercano di prendersi cura di musicisti e ministri sotto pressione. I tributi consultati ricordano la sua opera e il suo ministero, senza precisare ulteriori circostanze della morte."
-          ],
-          "editorial": "Il gospel hip-hop condivide una lezione con questa storia: la testimonianza di fede non appartiene a un solo genere musicale. Sostenere chi verrà dopo di noi e prenderci cura delle persone dietro le canzoni fa parte del cammino cristiano. Preghiera, compassione e assistenza professionale possono andare insieme."
-        },
-        "zh-CN": {
-          "title": "纪念达雷尔·曼斯菲尔德：让布鲁斯与摇滚走进基督教音乐",
-          "summary": "这位美国歌手兼口琴演奏家于圣诞节去世。他的音乐生涯从 Jesus Music 运动延伸至基督教重金属音乐制作。",
-          "body": [
-            "基督教音乐界正在悼念达雷尔·曼斯菲尔德。其官方网站宣布，他于12月25日在睡梦中去世；加拿大电台CHVN于次日转述了这一消息。媒体报道他的年龄为75岁或76岁，尚不一致；公开报道没有说明死因。",
-            "曼斯菲尔德开始录音的时代，许多美国年轻信徒正在寻找属于自己一代的信仰表达方式。与20世纪60年代末至70年代初宗教复兴联系密切的 Jesus Music 运动，让信徒能够借助民谣、摇滚和布鲁斯传扬信仰，而不局限于传统教会音乐。",
-            "1974年，他组建了Jubal乐队，后来更名为Gentle Faith，并于1976年发行首张专辑。次年他成立自己的乐队，逐渐开展国际巡演，录制了数十张作品，曲风涵盖乡村摇滚、福音布鲁斯及较为厚重的摇滚音乐。",
-            "口琴是他音乐身份的重要组成部分。CHVN报道称，他在1980年获得霍纳口琴名人堂的认可，并于2009年获布鲁斯名人堂表彰。他也曾与非宗教音乐领域的艺人合作，体现了不同音乐风格及听众群体之间的艺术交流。",
-            "他的贡献并不限于舞台。音乐杂志Heaven's Metal指出，曼斯菲尔德于1986年制作了基督教金属乐队Bloodgood的同名首张专辑。他对年轻音乐人的支持，为希望通过不同于传统敬拜的声音表达信仰的创作者带来新的空间。",
-            "曼斯菲尔德还公开谈论抑郁、疲惫，以及在属灵支持之外接受专业心理健康服务的重要性。这些经历提醒教会和文化团体重视承受压力的音乐人与事奉人员。现有悼念报道主要回顾他的作品和事奉，并没有进一步披露其死亡情况。"
-          ],
-          "editorial": "基督教嘻哈音乐也能从这段历史中得到启发：信仰见证不属于某一种曲风。扶持新一代创作者、关怀歌曲背后的真实的人，同样是信仰实践的一部分。祷告、关爱与专业帮助可以同行。"
-        },
-        "ja-JP": {
-          "title": "ダレル・マンスフィールドをしのぶ：ブルースとロックをキリスト教音楽につないだ声",
-          "summary": "米国の歌手・ハーモニカ奏者がクリスマスの日に死去。Jesus Musicからクリスチャン・メタルの制作まで、その歩みを振り返る。",
-          "body": [
-            "キリスト教音楽界では、12月25日に亡くなったダレル・マンスフィールドへの追悼が広がっている。本人の公式サイトによる発表を翌26日にCHVNラジオが報じ、睡眠中に亡くなったことを伝えた。報道には75歳と76歳の両方の記述があり、死因は明らかにされていない。",
-            "マンスフィールドが録音活動を始めた当時、米国の若い信徒たちは自分たちの世代の音楽で信仰を表現する道を模索していた。1960年代末から1970年代初めの信仰復興と結びついたJesus Music運動は、従来の教会音楽にとどまらず、フォーク、ロック、ブルースを通じた証しを広げた。",
-            "1974年に結成した最初のバンドJubalは、後にGentle Faithと改名し、1976年にデビューアルバムを発表。翌年に自らのバンドを結成し、カントリー・ロックやゴスペル・ブルース、より重厚なロックなど幅広い音楽で国際的な活動を続けた。",
-            "その音楽を特徴づける楽器がハーモニカだった。CHVNによれば、1980年にはホーナーのハーモニカ殿堂、2009年にはブルースの殿堂から評価を受けた。キリスト教音楽以外の分野のアーティストとも共演し、異なるジャンルや聴衆を結ぶ交流を生み出した。",
-            "活動はステージだけに限られなかった。Heaven's Metal誌は、彼が1986年にクリスチャン・メタルバンドBloodgoodのセルフタイトルのデビュー作をプロデュースしたことを振り返っている。若い音楽家への支援は、当時の一般的な礼拝音楽とは異なる音で信仰を伝える道を広げた。",
-            "マンスフィールドはうつ病や疲弊、そして信仰に基づく支えとともに専門家による心理的ケアを受ける大切さについても公に語った。大きな重圧を抱える音楽家や教会奉仕者をどう支えるかという課題に、その経験は今も示唆を与える。追悼記事は音楽と奉仕の歩みに焦点を当て、死去の詳しい事情には触れていない。"
-          ],
-          "editorial": "クリスチャン・ヒップホップにも通じる教訓がある。信仰の証しは一つの音楽ジャンルに限定されない。次世代の表現者を応援し、歌の背後にいる人々を大切にすることも信仰の歩みである。祈り、思いやり、専門的な支援は両立できる。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T21:20:56Z"
     }
   ],
   "editorial_highlight": {
-    "date": "2027-01-01",
-    "article_id": "2027-01-01-ir-renewed-conflict-civilian-protection"
+    "date": "2027-01-02",
+    "article_id": "2027-01-02-ir-internet-blackout-civilians"
   }
 }

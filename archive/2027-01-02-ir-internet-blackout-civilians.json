@@ -1,0 +1,130 @@
+{
+  "category": "humanitarian",
+  "country": "IR",
+  "cover": {
+    "kind": "editorial-illustration",
+    "presentation": "headline",
+    "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-02-ir-internet-blackout-civilians.webp"
+  },
+  "id": "2027-01-02-ir-internet-blackout-civilians",
+  "locales": {
+    "de-DE": {
+      "body": [
+        "Internationale Medien berichteten am 2. Januar über einen massiven Rückgang des Internetzugangs im Iran im Zusammenhang mit dem erneut aufflammenden Konflikt mit den USA und Israel. Die unabhängige Netzwerkbeobachtung NetBlocks beschrieb eine nahezu landesweite Unterbrechung. Eine frühere Messung ergab rund acht Prozent des üblichen Niveaus; eine spätere Aktualisierung meldete einen weiteren Rückgang.",
+        "Die Messgröße ist keine genaue Zählung der Menschen, die noch online gehen können. Die Verfügbarkeit kann je nach Anbieter und Dienst unterschiedlich sein. Landesweite Daten erlauben keine Aussagen über einzelne Haushalte, Kirchen oder Stadtviertel. Die Dauer der Störung und die Wiederherstellung der Verbindungen bleiben ungewiss.",
+        "Für die Bevölkerung verschärfen die Kommunikationsprobleme die ohnehin unsichere Lage. Kontakt mit Angehörigen, Zugang zu verlässlichen öffentlichen Informationen und die Organisation praktischer Hilfe können schwieriger werden. Auch die Möglichkeiten der Presse und zivilgesellschaftlicher Organisationen, Ereignisse zu überprüfen, sind eingeschränkt.",
+        "Der Ausfall ist eine zusätzliche Sorge neben den bereits gestern gemeldeten erneuten Kampfhandlungen. AP, AFP und andere Medien führen die Daten auf dieselbe Quelle, NetBlocks, zurück; es sind keine unabhängigen Messungen verschiedener Netze. Der Umfang humanitärer Bedürfnisse lässt sich daraus allein nicht ableiten.",
+        "Je knapper die Informationen, desto wichtiger ist eine Überprüfung vor der Weitergabe. Berichte über einzelne Gemeinschaften oder Folgen dürfen ohne Belege nicht als Tatsachen verbreitet werden. Der Schutz von Zivilisten, der Zugang zu wichtigen Informationen und die Wiederherstellung der Kommunikation haben Vorrang."
+      ],
+      "editorial": "Reflexion von GRACE DISTRICT: Römer 12,15 ruft dazu auf, das Leid anderer mitzutragen. Friedensgebet und verantwortungsvolle Berichterstattung gehören zusammen, ebenso Mitgefühl über nationale und religiöse Grenzen hinweg und praktische Hilfe ohne Gerüchte.",
+      "summary": "NetBlocks meldet einen starken Einbruch der Internetverbindungen. Für Familien und Gemeinschaften wächst die Unsicherheit in einer Zeit, in der verlässliche Informationen besonders wichtig sind.",
+      "title": "Internetausfall im Iran isoliert Zivilisten inmitten des eskalierenden Konflikts"
+    },
+    "en-US": {
+      "body": [
+        "International news organizations reported on January 2 that access to the internet in Iran had declined sharply amid renewed conflict involving the United States and Israel. NetBlocks, an independent network monitoring organization, described the disruption as nearly nationwide. Its earlier measurements indicated connectivity at about eight percent of normal levels; a subsequent update reported a further decline.",
+        "An internet connectivity measurement is not a precise count of the people who can still get online. Different networks and services can remain available unevenly, and national figures do not establish the conditions in any particular home, church, or neighborhood. The duration of the disruption and the timetable for recovery remain uncertain.",
+        "For ordinary residents, the loss of connectivity compounds the uncertainty of conflict. Contacting relatives, consulting reliable public information and coordinating practical help can become more difficult. The ability of news organizations and civil society to verify what is happening is also constrained.",
+        "This development adds a distinct concern to the renewed hostilities reported yesterday. Reports from AP, AFP and other outlets all attribute the connectivity finding to NetBlocks; they are not independent measurements of separate networks. The scale of humanitarian needs cannot be inferred from the network data alone.",
+        "Reliable reporting must remain cautious as information becomes scarce. Claims about particular communities, incidents or outcomes should not be circulated as facts without verification. The priority is civilian safety, access to essential information, and the restoration of communication."
+      ],
+      "editorial": "GRACE DISTRICT reflection: Romans 12:15 invites believers to share the suffering of others. Prayer for peace is compatible with responsible reporting, compassion across national and religious lines, and practical support for civilians without amplifying unverified claims.",
+      "summary": "Network monitor NetBlocks reports a severe loss of connectivity. Families, communities and humanitarian responders face fresh uncertainty as independent information becomes harder to obtain.",
+      "title": "Iran's internet blackout isolates civilians as conflict deepens"
+    },
+    "es-ES": {
+      "body": [
+        "Medios internacionales informaron el 2 de enero de una caída drástica del acceso a internet en Irán durante la reanudación del conflicto entre Estados Unidos, Israel e Irán. NetBlocks, organización independiente de vigilancia de redes, describió una interrupción casi generalizada. Una medición anterior situó la conectividad en torno al ocho por ciento del nivel habitual; otra actualización indicó un descenso adicional.",
+        "El indicador no representa un recuento exacto de las personas que todavía pueden conectarse. La disponibilidad puede variar según operador y servicio, y los datos nacionales no permiten determinar las condiciones de una vivienda, iglesia o barrio concreto. No se conoce cuánto durará la interrupción ni cuándo se recuperará el servicio.",
+        "Para la población, la pérdida de comunicación añade incertidumbre al conflicto. Contactar con familiares, consultar información pública fiable y coordinar ayuda práctica puede resultar más difícil. También se limita la capacidad de periodistas y organizaciones civiles para comprobar los hechos.",
+        "El apagón constituye una nueva preocupación dentro de la escalada ya comunicada ayer. AP, AFP y otros medios atribuyen las mediciones a NetBlocks; no son mediciones independientes de distintas redes. Las necesidades humanitarias no pueden calcularse a partir de esta cifra por sí sola.",
+        "En un contexto de escasez informativa es fundamental verificar antes de compartir. Los relatos sobre comunidades específicas o consecuencias no deben convertirse en hechos sin pruebas. La seguridad de civiles, la información esencial y el restablecimiento de las comunicaciones son prioridades."
+      ],
+      "editorial": "Reflexión de GRACE DISTRICT: Romanos 12:15 invita a acompañar el sufrimiento del prójimo. Orar por la paz implica también informar con responsabilidad, mostrar compasión sin distinción de nacionalidad o religión y ayudar sin difundir rumores.",
+      "summary": "NetBlocks registra una caída severa de la conectividad; familias y comunidades afrontan mayor incertidumbre en un momento crucial para el acceso a información fiable.",
+      "title": "El apagón de internet en Irán aísla a civiles mientras se agrava el conflicto"
+    },
+    "fr-FR": {
+      "body": [
+        "Le 2 janvier, plusieurs médias internationaux ont rapporté une baisse brutale de l'accès à internet en Iran dans le contexte de la reprise du conflit impliquant les États-Unis et Israël. NetBlocks, organisme indépendant de surveillance du réseau, a décrit une interruption presque généralisée. Une mesure précédente indiquait environ huit pour cent du niveau habituel; une mise à jour a signalé une nouvelle baisse.",
+        "Cet indicateur ne constitue pas un décompte précis des personnes encore connectées. La situation peut varier d'un opérateur ou d'un service à l'autre, et les données nationales ne décrivent pas l'état d'une maison, d'une église ou d'un quartier donné. La durée de la perturbation et le calendrier du rétablissement restent incertains.",
+        "Pour les habitants, ces difficultés de communication s’ajoutent à l’incertitude du conflit. Joindre ses proches, consulter des informations publiques fiables et organiser une aide concrète peuvent devenir plus difficiles. La presse et les organisations civiles rencontrent également davantage d’obstacles pour vérifier les événements.",
+        "Cette coupure ajoute une préoccupation nouvelle aux hostilités rapportées la veille. AP, AFP et d'autres médias attribuent les données au même organisme, NetBlocks; il ne s'agit pas de mesures indépendantes de réseaux différents. Les besoins humanitaires ne sauraient être déduits de ces seuls chiffres.",
+        "Lorsque les informations se raréfient, il importe de vérifier avant de diffuser. Les récits concernant des communautés particulières ou des conséquences précises ne doivent pas être présentés comme des faits sans éléments probants. La sécurité des civils, l'accès aux informations essentielles et le rétablissement des communications restent prioritaires."
+      ],
+      "editorial": "Réflexion de GRACE DISTRICT : Romains 12:15 invite à partager la souffrance d'autrui. Prier pour la paix va de pair avec une information responsable, la compassion au-delà des frontières nationales et religieuses et l'aide concrète sans propager les rumeurs.",
+      "summary": "NetBlocks constate une chute de la connectivité, accentuant l’incertitude des familles et des communautés à un moment où l’information fiable est essentielle.",
+      "title": "En Iran, la coupure d’internet isole les civils alors que le conflit s’aggrave"
+    },
+    "it-IT": {
+      "body": [
+        "Il 2 gennaio diversi organi d’informazione internazionali hanno riferito un brusco calo dell’accesso a internet in Iran nel contesto della ripresa del conflitto con Stati Uniti e Israele. NetBlocks, organizzazione indipendente di monitoraggio delle reti, ha descritto un’interruzione quasi generalizzata. Una rilevazione precedente indicava circa l’otto per cento del livello abituale; un aggiornamento successivo ha registrato un ulteriore calo.",
+        "L’indicatore non è un conteggio esatto delle persone ancora connesse. La disponibilità può differire tra operatori e servizi, e i dati nazionali non descrivono le condizioni di una singola casa, chiesa o quartiere. La durata dell’interruzione e i tempi del ripristino restano incerti.",
+        "Per i residenti, le difficoltà di comunicazione aggravano l’incertezza del conflitto. Contattare i familiari, consultare informazioni pubbliche attendibili e coordinare aiuti concreti può diventare più difficile. Anche il lavoro di verifica della stampa e delle organizzazioni civili incontra nuovi ostacoli.",
+        "Il blackout rappresenta una preoccupazione aggiuntiva rispetto alle ostilità già riportate ieri. AP, AFP e altri media attribuiscono le misurazioni a NetBlocks, non a rilevazioni indipendenti su reti diverse. L'entità delle necessità umanitarie non può essere ricavata soltanto da questi dati.",
+        "Quando le informazioni scarseggiano occorre verificare con maggiore attenzione prima di diffonderle. Notizie su comunità specifiche o conseguenze particolari non sono fatti accertati senza prove. La sicurezza dei civili, l’accesso alle informazioni essenziali e il ripristino delle comunicazioni sono le priorità."
+      ],
+      "editorial": "Riflessione GRACE DISTRICT: Romani 12:15 invita a condividere il dolore altrui. Pregare per la pace significa anche informare responsabilmente, mostrare compassione al di là delle appartenenze nazionali e religiose e offrire aiuto senza diffondere voci non verificate.",
+      "summary": "NetBlocks rileva un forte calo della connettività; famiglie e comunità affrontano maggiore incertezza proprio quando servono informazioni affidabili.",
+      "title": "In Iran il blackout di internet isola i civili mentre il conflitto si aggrava"
+    },
+    "ja-JP": {
+      "body": [
+        "1月2日、国際メディアは米国とイスラエルが関わる紛争の再開に伴い、イランのインターネット接続が急落したと報じた。独立した監視機関NetBlocksは、ほぼ全国的な通信途絶だと説明した。先の測定では通常の約8％の水準に落ち、その後の更新でさらに低下したことが報告された。",
+        "この指標は、まだ接続できる人の正確な人数を示すものではない。事業者やサービスによって利用状況は異なり、全国の数値から個別の家庭、教会、地域の状況を断定することはできない。通信途絶の期間や復旧時期も明らかではない。",
+        "住民にとって、通信の困難は紛争下の不安をさらに増す。親族と連絡を取ること、信頼できる公共情報を得ること、実際の支援を調整することが難しくなる可能性がある。報道機関や市民団体による事実確認にも制約が生じる。",
+        "この通信途絶は、前日に報じられた戦闘再開とは別の懸念を加える。AP通信やAFPなどが引用した接続データは同一のNetBlocksの測定であり、異なるネットワークを独立して測った数値ではない。人道的な支援の必要性をこれだけで算定することはできない。",
+        "情報が乏しいときほど、共有する前の確認が重要になる。個別の共同体や出来事、結果に関する主張は、裏付けなしに事実として伝えてはならない。市民の安全、必要な情報へのアクセス、通信の復旧が優先される。"
+      ],
+      "editorial": "GRACE DISTRICTの黙想：ローマの信徒への手紙12章15節は他者の苦しみを分かち合うよう勧める。平和を祈ることは、国籍や宗教を超えて思いやりを示し、未確認情報を広めず責任ある報道と具体的な支援を行うことにもつながる。",
+      "summary": "ネット監視機関NetBlocksが接続状況の急低下を報告。確かな情報が必要な時期に、家族や地域社会の不安が増している。",
+      "title": "イランでインターネットが広範囲に途絶、紛争激化の中で市民の連絡に支障"
+    },
+    "pt-BR": {
+      "body": [
+        "Veículos internacionais informaram neste sábado, 2 de janeiro, que o acesso à internet no Irã sofreu uma queda expressiva durante a retomada do conflito envolvendo Estados Unidos e Israel. A organização independente de monitoramento de redes NetBlocks descreveu a interrupção como quase generalizada. A medição anterior indicava conectividade em torno de oito por cento do nível habitual; uma atualização posterior registrou nova redução.",
+        "Esse índice não equivale a uma contagem exata das pessoas que ainda conseguem acessar a rede. Serviços e operadoras podem apresentar condições diferentes, e a medição nacional não permite concluir o que acontece em uma casa, igreja ou bairro específico. A duração do bloqueio e o prazo de recuperação continuam incertos.",
+        "Para os moradores, a dificuldade de comunicação amplia a insegurança causada pelo conflito. Manter contato com familiares, consultar orientações públicas confiáveis e coordenar ajuda prática são tarefas que podem se tornar mais difíceis. O trabalho da imprensa e de organizações civis para confirmar acontecimentos também sofre limitações.",
+        "O apagão acrescenta uma preocupação distinta à retomada das hostilidades noticiada ontem. AP, AFP e outros veículos atribuem os dados de conectividade à mesma organização, NetBlocks; não são medições independentes de redes diferentes. A dimensão das necessidades humanitárias não pode ser deduzida apenas desses indicadores.",
+        "Quanto mais escassa a informação, maior a responsabilidade de verificar antes de divulgar. Relatos sobre comunidades específicas, ocorrências ou consequências não devem ser tratados como fatos sem comprovação. A prioridade continua sendo a segurança dos civis, o acesso a informações essenciais e o restabelecimento da comunicação."
+      ],
+      "editorial": "Reflexão GRACE DISTRICT: Romanos 12:15 nos convida a compartilhar o sofrimento do próximo. Orar pela paz combina com informação responsável, compaixão sem distinção de nacionalidade ou religião e apoio prático aos civis, sem dar força a boatos.",
+      "summary": "O monitor NetBlocks registrou uma forte queda da conectividade. Famílias, comunidades e agentes humanitários enfrentam mais incerteza justamente quando informações independentes são essenciais.",
+      "title": "Apagão da internet no Irã isola civis em meio ao agravamento do conflito"
+    },
+    "zh-CN": {
+      "body": [
+        "1月2日，多家国际媒体报道，随着涉及美国和以色列的冲突再度升级，伊朗互联网接入急剧下降。独立网络监测机构 NetBlocks 称中断接近全国范围。此前测量显示连接水平约为正常值的8%，随后更新又报告进一步下降。",
+        "这一指标并不是仍能上网的人数统计。不同运营商和服务的可用情况可能不同，全国数据也不能说明某个家庭、教会或街区的具体状况。中断将持续多久以及何时恢复，目前仍不确定。",
+        "对普通居民来说，通信困难加重了冲突带来的不安。联系亲友、查阅可靠的公共信息和协调实际援助都可能更加困难。媒体和民间组织核实事件的能力也受到限制。",
+        "通信中断是昨天报道的冲突重启之外的新问题。美联社、法新社等媒体引用的连接数据均来自 NetBlocks，并非针对不同网络的独立测量。单凭这些指标不能推断人道主义需求的规模。",
+        "信息越稀缺，传播前的核实就越重要。关于特定社区、事件或后果的说法，没有证据就不应当作事实传播。保障平民安全、获得必要信息以及恢复通信仍然是首要任务。"
+      ],
+      "editorial": "GRACE DISTRICT 默想：罗马书12章15节提醒信徒分担他人的痛苦。为和平祷告，也意味着负责任地传递信息，不分国籍与宗教关怀平民，并以行动帮助他们，而不传播谣言。",
+      "summary": "网络监测机构 NetBlocks 报告连接能力显著下降。对正需要可靠信息的家庭和社区而言，不确定性进一步增加。",
+      "title": "伊朗互联网大范围中断，冲突加剧下民众沟通受阻"
+    }
+  },
+  "published_at": "2027-01-02",
+  "published_at_datetime": "2027-01-02T11:27:59.673Z",
+  "source": "Associated Press",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a"
+    },
+    {
+      "name": "AFP via Arab News",
+      "url": "https://www.arabnews.com/middle-east/iran-experiencing-near-total-internet-blackout-netblocks-monitor-3018538"
+    },
+    {
+      "name": "Iran International — NetBlocks update",
+      "url": "https://www.iranintl.com/en/202701024573"
+    },
+    {
+      "name": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-internet-now-in-almost-total-blackout-watchdog-says-BmIslmxI314FyKWTT1Hs"
+    }
+  ],
+  "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a"
+}

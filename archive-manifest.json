@@ -532,6 +532,34 @@
         "zh-CN"
       ],
       "sha256": "5f97494c1809febb9d84518d951c20ea8be4e4343a3562518b925fb45640a1f3"
+    },
+    {
+      "id": "2027-01-02-ir-internet-blackout-civilians",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "ea82bdc7235ff2abd3cdd2e6bcf5aadc9eba3c7e3e25760096446b49e7e8bdb1"
+    },
+    {
+      "id": "2027-01-02-ke-victor-maestro-gospel-rebuild",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "a19a7deb39502c3921403560809eb32717bc0283a62740cb28121cf5c3ee9130"
     }
   ]
 }
