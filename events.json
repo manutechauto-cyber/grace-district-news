@@ -1,68 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T21:20:29.080Z",
+  "updated_at": "2027-01-02T02:21:54.945Z",
   "events": [
-    {
-      "id": "passion-arlington-2026",
-      "country": "US",
-      "city": "Arlington, TX",
-      "venue": "Globe Life Field",
-      "start_date": "2026-12-29",
-      "start_time": "19:00",
-      "end_date": "2026-12-31",
-      "end_time": null,
-      "timezone": "America/Chicago",
-      "category": "conference",
-      "source": {
-        "name": "Passion Conferences",
-        "url": "https://www.passion2027.com/globe-life-field"
-      },
-      "artists": [
-        "Passion Music",
-        "Crowder",
-        "Christine Caine",
-        "Brooke Ligertwood",
-        "Cody Carnes",
-        "Kari Jobe Carnes"
-      ],
-      "price_text": "USD 199",
-      "checked_at": "2026-12-29T11:23:34.884Z",
-      "status": "scheduled",
-      "locales": {
-        "en-US": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "The first of two youth conferences, with worship and teaching in Texas."
-        },
-        "pt-BR": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "Primeira das duas conferências de jovens, com louvor e ensino no Texas."
-        },
-        "es-ES": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "Primera de dos conferencias juveniles, con adoración y enseñanza en Texas."
-        },
-        "fr-FR": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "Première des deux conférences de jeunes, avec louange et enseignement au Texas."
-        },
-        "de-DE": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "Erste von zwei Jugendkonferenzen mit Lobpreis und Lehre in Texas."
-        },
-        "it-IT": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "Prima delle due conferenze giovanili, con adorazione e insegnamento in Texas."
-        },
-        "zh-CN": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "两场青年大会的首场，在得州举行敬拜和教导。"
-        },
-        "ja-JP": {
-          "title": "Passion 2027 — Arlington",
-          "summary": "テキサスで賛美と教えを行う二つの青年大会の第一弾。"
-        }
-      }
-    },
     {
       "id": "new-beginnings-gospel-picnic-midrand-2027",
       "country": "ZA",
@@ -112,6 +51,114 @@
         "ja-JP": {
           "title": "New Beginnings Gospel Picnic Concert",
           "summary": "賛美と礼拝で新年を迎える家族向けゴスペルイベント。"
+        }
+      }
+    },
+    {
+      "id": "seek-columbus-2027",
+      "country": "US",
+      "city": "Columbus, OH",
+      "venue": "Greater Columbus Convention Center",
+      "start_date": "2027-01-01",
+      "start_time": "12:00",
+      "end_date": "2027-01-05",
+      "end_time": "11:45",
+      "timezone": "America/New_York",
+      "category": "conference",
+      "source": {
+        "name": "FOCUS • SEEK 2027",
+        "url": "https://seek.focus.org/columbus-oh/"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2027-01-02T02:21:43.663Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Five-day Catholic conference organized by FOCUS, with worship, prayer, talks and programming for students and adults. Consult the official program for each day."
+        },
+        "pt-BR": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Conferência católica de cinco dias organizada pela FOCUS, com oração, louvor, palestras e programação para estudantes e adultos. Consulte o programa oficial de cada dia."
+        },
+        "es-ES": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Conferencia católica de cinco días organizada por FOCUS, con oración, adoración, charlas y actividades para estudiantes y adultos. Consulte el programa oficial de cada día."
+        },
+        "fr-FR": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Congrès catholique de cinq jours organisé par FOCUS, avec prière, louange, conférences et activités pour étudiants et adultes. Consultez le programme officiel de chaque journée."
+        },
+        "de-DE": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Fünftägige katholische Konferenz von FOCUS mit Gebet, Lobpreis, Vorträgen und Angeboten für Studierende und Erwachsene. Das offizielle Tagesprogramm enthält die Einzelheiten."
+        },
+        "it-IT": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "Conferenza cattolica di cinque giorni organizzata da FOCUS, con preghiera, adorazione, interventi e attività per studenti e adulti. Consultare il programma ufficiale giornaliero."
+        },
+        "zh-CN": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "FOCUS 举办的为期五天的天主教会议，包括祷告、敬拜、讲座以及面向学生和成人的活动。每日详情请查阅官方日程。"
+        },
+        "ja-JP": {
+          "title": "SEEK 2027 — Columbus",
+          "summary": "FOCUSが主催する5日間のカトリック大会。祈り、賛美、講演、学生と成人向けのプログラムがある。各日の詳細は公式日程を参照。"
+        }
+      }
+    },
+    {
+      "id": "seek-san-antonio-2027",
+      "country": "US",
+      "city": "San Antonio, TX",
+      "venue": "Henry B. González Convention Center",
+      "start_date": "2027-01-01",
+      "start_time": "12:00",
+      "end_date": "2027-01-05",
+      "end_time": "11:45",
+      "timezone": "America/Chicago",
+      "category": "conference",
+      "source": {
+        "name": "FOCUS • SEEK 2027",
+        "url": "https://seek.focus.org/san-antonio-tx/"
+      },
+      "artists": [],
+      "price_text": null,
+      "checked_at": "2027-01-02T02:21:43.663Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Five-day Catholic conference organized by FOCUS, with worship, prayer, talks and programming for students and adults. Consult the official program for each day."
+        },
+        "pt-BR": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Conferência católica de cinco dias organizada pela FOCUS, com oração, louvor, palestras e programação para estudantes e adultos. Consulte o programa oficial de cada dia."
+        },
+        "es-ES": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Conferencia católica de cinco días organizada por FOCUS, con oración, adoración, charlas y actividades para estudiantes y adultos. Consulte el programa oficial de cada día."
+        },
+        "fr-FR": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Congrès catholique de cinq jours organisé par FOCUS, avec prière, louange, conférences et activités pour étudiants et adultes. Consultez le programme officiel de chaque journée."
+        },
+        "de-DE": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Fünftägige katholische Konferenz von FOCUS mit Gebet, Lobpreis, Vorträgen und Angeboten für Studierende und Erwachsene. Das offizielle Tagesprogramm enthält die Einzelheiten."
+        },
+        "it-IT": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "Conferenza cattolica di cinque giorni organizzata da FOCUS, con preghiera, adorazione, interventi e attività per studenti e adulti. Consultare il programma ufficiale giornaliero."
+        },
+        "zh-CN": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "FOCUS 举办的为期五天的天主教会议，包括祷告、敬拜、讲座以及面向学生和成人的活动。每日详情请查阅官方日程。"
+        },
+        "ja-JP": {
+          "title": "SEEK 2027 — San Antonio",
+          "summary": "FOCUSが主催する5日間のカトリック大会。祈り、賛美、講演、学生と成人向けのプログラムがある。各日の詳細は公式日程を参照。"
         }
       }
     },
@@ -1328,6 +1375,62 @@
       }
     },
     {
+      "id": "hle-live-pretoria-2027",
+      "country": "ZA",
+      "city": "Pretoria",
+      "venue": "Heartfelt Arena",
+      "start_date": "2027-01-30",
+      "start_time": "17:00",
+      "end_date": "2027-01-30",
+      "end_time": null,
+      "timezone": "Africa/Johannesburg",
+      "category": "concert",
+      "source": {
+        "name": "HLE • Official Events",
+        "url": "https://www.hlelive.org/Pages/Events.asp"
+      },
+      "artists": [
+        "HLE"
+      ],
+      "price_text": null,
+      "checked_at": "2027-01-02T02:21:43.663Z",
+      "status": "scheduled",
+      "locales": {
+        "en-US": {
+          "title": "HLE Live Worship Experience",
+          "summary": "South African gospel artist HLE hosts an evening of worship, prayer and live recording in Pretoria. Her official event page confirms the date and venue; the supporting lineup has not been announced."
+        },
+        "pt-BR": {
+          "title": "HLE Live Worship Experience",
+          "summary": "A cantora gospel sul-africana HLE promove uma noite de louvor, oração e gravação ao vivo em Pretória. A página oficial confirma data e local; os convidados ainda não foram anunciados."
+        },
+        "es-ES": {
+          "title": "HLE Live Worship Experience",
+          "summary": "La cantante sudafricana de góspel HLE ofrece una noche de adoración, oración y grabación en vivo en Pretoria. La página oficial confirma fecha y lugar; no se ha anunciado el elenco invitado."
+        },
+        "fr-FR": {
+          "title": "HLE Live Worship Experience",
+          "summary": "La chanteuse de gospel sud-africaine HLE propose une soirée de louange, de prière et d’enregistrement en public à Pretoria. La date et le lieu sont confirmés sur son site officiel; les autres artistes ne sont pas annoncés."
+        },
+        "de-DE": {
+          "title": "HLE Live Worship Experience",
+          "summary": "Die südafrikanische Gospelsängerin HLE lädt in Pretoria zu Lobpreis, Gebet und einer Liveaufnahme ein. Termin und Ort stehen auf ihrer offiziellen Website; weitere Mitwirkende sind noch nicht bekannt."
+        },
+        "it-IT": {
+          "title": "HLE Live Worship Experience",
+          "summary": "La cantante gospel sudafricana HLE propone a Pretoria una serata di adorazione, preghiera e registrazione dal vivo. Data e luogo sono confermati sul sito ufficiale; gli ospiti non sono ancora annunciati."
+        },
+        "zh-CN": {
+          "title": "HLE Live Worship Experience",
+          "summary": "南非福音歌手 HLE 将在比勒陀利亚举行敬拜、祷告和现场录音活动。官方网站已确认日期和地点，其他参与艺人尚未公布。"
+        },
+        "ja-JP": {
+          "title": "HLE Live Worship Experience",
+          "summary": "南アフリカのゴスペル歌手HLEがプレトリアで賛美、祈り、ライブ収録の集いを開催する。公式サイトで日程と会場が確認されており、共演者は未発表。"
+        }
+      }
+    },
+    {
       "id": "passion-atlanta-2027",
       "country": "US",
       "city": "Atlanta, GA",
@@ -1677,6 +1780,58 @@
     }
   ],
   "releases": [
+    {
+      "id": "o-canto-das-igrejas-creio-2027",
+      "country": "BR",
+      "artists": [
+        "O Canto das Igrejas",
+        "Netto",
+        "Gabi Sampaio",
+        "Som do Céu"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "O Canto das Igrejas • official release",
+        "url": "https://www.youtube.com/watch?v=3G-rMgSdNlg"
+      },
+      "status": "released",
+      "checked_at": "2027-01-02T02:21:43.663Z",
+      "locales": {
+        "en-US": {
+          "title": "Creio",
+          "summary": "The Brazilian worship collective opens its new project with a collaboration recorded at its 2026 conference. The artists present it as a message of trusting God amid uncertainty."
+        },
+        "pt-BR": {
+          "title": "Creio",
+          "summary": "O coletivo brasileiro de louvor abre seu novo projeto com uma colaboração gravada ao vivo na conferência OCDI 2026. Os artistas apresentam a faixa como uma mensagem de confiança em Deus em meio às incertezas."
+        },
+        "es-ES": {
+          "title": "Creio",
+          "summary": "El colectivo brasileño de adoración inaugura su nuevo proyecto con una colaboración grabada en su conferencia de 2026. Los artistas presentan el tema como un mensaje de confianza en Dios ante la incertidumbre."
+        },
+        "fr-FR": {
+          "title": "Creio",
+          "summary": "Le collectif brésilien de louange inaugure son nouveau projet par une collaboration enregistrée lors de sa conférence de 2026. Les artistes présentent ce titre comme un message de confiance en Dieu face à l’incertitude."
+        },
+        "de-DE": {
+          "title": "Creio",
+          "summary": "Das brasilianische Lobpreiskollektiv eröffnet sein neues Projekt mit einer Zusammenarbeit, die auf seiner Konferenz 2026 aufgenommen wurde. Die Künstler beschreiben das Lied als Botschaft des Gottvertrauens in unsicheren Zeiten."
+        },
+        "it-IT": {
+          "title": "Creio",
+          "summary": "Il collettivo brasiliano di adorazione inaugura il suo nuovo progetto con una collaborazione registrata durante la conferenza del 2026. Gli artisti presentano il brano come un messaggio di fiducia in Dio nell’incertezza."
+        },
+        "zh-CN": {
+          "title": "Creio",
+          "summary": "巴西敬拜团体以一首在2026年会议现场录制的合作单曲开启新项目。艺人将其描述为在不确定中信靠上帝的信息。"
+        },
+        "ja-JP": {
+          "title": "Creio",
+          "summary": "ブラジルの賛美グループが2026年の大会でライブ収録したコラボ曲で新企画を始動。不確かな状況でも神を信頼するメッセージを伝える作品と紹介している。"
+        }
+      }
+    },
     {
       "id": "gaise-baba-krizbeatz-afope-2027",
       "country": "NG",
