@@ -1,7 +1,141 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:49:18Z",
+  "updated_at": "2027-01-02T00:39:19Z",
   "articles": [
+    {
+      "id": "2027-01-01-us-manhattan-truck-explosion",
+      "published_at": "2027-01-01",
+      "country": "US",
+      "category": "community",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/truck-explosion-injuries-0a7cdb1bb419814f713b3f6b04cfbd3f",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/truck-explosion-injuries-0a7cdb1bb419814f713b3f6b04cfbd3f"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/amp/US/5-injured-after-box-truck-explodes-new-york/story?id=139299385"
+        },
+        {
+          "name": "CBS News New York",
+          "url": "https://www.cbsnews.com/newyork/news/east-village-truck-explosion/"
+        },
+        {
+          "name": "NBC News (via AOL)",
+          "url": "https://www.aol.com/articles/three-hospitalized-truck-explodes-york-173257000.html"
+        },
+        {
+          "name": "St. Mark’s Church in-the-Bowery",
+          "url": "https://stmarksbowery.org/stmarks-welcome-center"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-01-us-manhattan-truck-explosion.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "locales": {
+        "pt-BR": {
+          "title": "Explosão em Manhattan deixa oito feridos; autoridades apontam acidente",
+          "summary": "O episódio no East Village mobilizou equipes de emergência e assustou moradores, inclusive quem trabalha numa igreja próxima. Investigação inicial não encontrou indício de ação intencional.",
+          "body": [
+            "Uma explosão envolvendo um caminhão estacionado no East Village, em Manhattan, deixou oito pessoas feridas no primeiro dia de 2027. A ocorrência afetou uma área residencial e comercial de Nova York, atingindo vitrines e janelas de imóveis próximos. A Associated Press e a ABC News confirmaram o balanço divulgado pelas autoridades.",
+            "Segundo o Corpo de Bombeiros de Nova York, cinco pessoas foram encaminhadas a hospitais e duas apresentavam ferimentos graves. Equipes de socorro atuaram na região, enquanto inspetores municipais examinaram os edifícios atingidos. O CBS News New York informou posteriormente que não foi identificado dano estrutural nos imóveis vizinhos inspecionados e que moradores receberam autorização para retornar.",
+            "A polícia informou que a avaliação preliminar indica um acidente e que, até então, não haviam sido encontrados indícios de uma ação deliberada. A apuração sobre a causa e as circunstâncias seguia aberta. É importante distinguir os primeiros resultados oficiais de uma conclusão definitiva, especialmente diante de vídeos que circulam nas redes sociais.",
+            "O impacto também foi sentido por quem estava nas imediações de St. Mark’s Church in-the-Bowery, uma comunidade episcopal do bairro. Um funcionário da igreja relatou à NBC News que, depois de sentir o abalo no edifício, verificou as janelas e o interior do templo. O testemunho ajuda a compreender a dimensão do susto experimentado pelos moradores, sem indicar que a igreja tenha sido alvo do ocorrido.",
+            "A recuperação não termina com a liberação das ruas. Famílias afetadas ainda podem precisar de apoio durante o atendimento médico e o retorno à rotina. A própria St. Mark’s mantém, independentemente deste episódio, um centro de acolhimento que oferece refeições, roupas e orientação a pessoas em vulnerabilidade. Não há confirmação de uma ação especial da igreja em resposta à explosão; seu trabalho regular, porém, exemplifica a importância de redes de cuidado existentes antes das emergências."
+          ],
+          "editorial": "Em Lucas 10:25–37, Jesus ensina que amar o próximo exige disposição concreta para ajudar. Nossa oração é pelos feridos, suas famílias e os profissionais de emergência. Que a solidariedade não dependa da origem ou das circunstâncias de quem precisa dela, e que a busca pela verdade preserve a dignidade de todos."
+        },
+        "en-US": {
+          "title": "Manhattan truck explosion injures eight; authorities point to an accident",
+          "summary": "The East Village incident prompted an emergency response and shook the surrounding community, including a nearby church. Preliminary findings indicate no deliberate act.",
+          "body": [
+            "Eight people were injured in Manhattan's East Village on the first day of 2027 after a parked truck exploded. The incident disrupted a residential and commercial neighborhood in New York City, damaging windows and shopfronts. The Associated Press and ABC News corroborated the authorities' injury figures.",
+            "New York City's fire department said five people were transported to hospitals and two were seriously injured. Emergency crews responded while city building inspectors assessed neighboring properties. CBS News New York subsequently reported that inspectors found no structural damage to the buildings they examined and residents were permitted to return.",
+            "Police said their initial assessment indicated an accident and that investigators had not found evidence of deliberate action. The investigation into the circumstances and cause continued. That distinction matters: preliminary official findings are not a final determination, and footage circulating online does not establish what happened on its own.",
+            "The impact was also felt near St. Mark's Church in-the-Bowery, an Episcopal congregation in the neighborhood. A church employee told NBC News that the building shook, prompting him to check its windows and interior. His account helps convey the disruption experienced by local people, without suggesting the church was a target.",
+            "Recovery does not end when streets reopen. Families affected may need support as medical treatment and everyday routines continue. St. Mark's separately operates a longstanding welcome center providing meals, clothing and practical guidance to vulnerable people. No special church response to the explosion has been confirmed; its regular work nevertheless illustrates the value of community care networks already in place before emergencies occur."
+          ],
+          "editorial": "In Luke 10:25–37, Jesus teaches that love of neighbor calls for practical help. We pray for the injured, their families and emergency workers. May solidarity reach everyone who needs it, whatever their background or circumstances, and may the pursuit of truth safeguard every person's dignity."
+        },
+        "es-ES": {
+          "title": "Una explosión en Manhattan deja ocho heridos; las autoridades apuntan a un accidente",
+          "summary": "El suceso del East Village movilizó a los servicios de emergencia y alarmó al vecindario, incluida una iglesia cercana. Los primeros indicios descartan por ahora una acción deliberada.",
+          "body": [
+            "Ocho personas resultaron heridas el primer día de 2027 tras la explosión de un camión estacionado en el East Village de Manhattan. El suceso afectó a una zona residencial y comercial de Nueva York y dañó ventanas y escaparates. Associated Press y ABC News corroboraron el balance de las autoridades.",
+            "El cuerpo de bomberos de Nueva York informó que cinco personas fueron trasladadas a hospitales y dos sufrieron lesiones graves. Mientras actuaban los equipos de emergencia, inspectores municipales examinaron los inmuebles próximos. CBS News New York informó después que no detectaron daños estructurales en los edificios inspeccionados y que los vecinos pudieron regresar.",
+            "La policía señaló que su evaluación inicial apuntaba a un accidente y que no había encontrado indicios de una acción intencional. La investigación de las circunstancias y la causa seguía abierta. Es importante diferenciar los resultados preliminares de una conclusión definitiva: los vídeos que circulan en redes no establecen por sí solos lo ocurrido.",
+            "El impacto se sintió también en las inmediaciones de St. Mark’s Church in-the-Bowery, una comunidad episcopal del barrio. Un trabajador de la iglesia relató a NBC News que el edificio tembló y que comprobó sus ventanas y su interior. Su testimonio ayuda a entender el sobresalto de los vecinos, sin indicar que la iglesia fuera un objetivo.",
+            "La recuperación no termina cuando se reabren las calles. Las familias afectadas pueden necesitar apoyo durante la atención médica y el regreso a su vida cotidiana. St. Mark’s mantiene, independientemente del incidente, un centro de acogida que ofrece comidas, ropa y orientación a personas vulnerables. No se ha confirmado una respuesta específica de la iglesia a la explosión; su labor habitual ilustra el valor de las redes comunitarias que existen antes de las emergencias."
+          ],
+          "editorial": "En Lucas 10:25–37, Jesús enseña que el amor al prójimo exige ayuda concreta. Oramos por los heridos, sus familias y los profesionales de emergencias. Que la solidaridad alcance a todos los que la necesitan y que la búsqueda de la verdad preserve su dignidad."
+        },
+        "fr-FR": {
+          "title": "Explosion à Manhattan : huit blessés, la piste accidentelle privilégiée",
+          "summary": "L'incident dans l'East Village a mobilisé les secours et bouleversé les habitants, jusque dans une église voisine. Les premières constatations ne révèlent pas d'acte délibéré.",
+          "body": [
+            "Huit personnes ont été blessées le premier jour de 2027 après l'explosion d'un camion garé dans l'East Village, à Manhattan. L'incident a perturbé un quartier résidentiel et commerçant de New York, endommageant des vitres et des devantures. Associated Press et ABC News ont confirmé le bilan communiqué par les autorités.",
+            "Selon les pompiers de New York, cinq personnes ont été transportées à l'hôpital et deux ont été grièvement blessées. Les secours sont intervenus tandis que des inspecteurs municipaux examinaient les immeubles voisins. CBS News New York a ensuite indiqué qu'aucun dommage structurel n'avait été constaté dans les bâtiments inspectés et que les habitants avaient pu rentrer.",
+            "La police a indiqué que les premières constatations privilégiaient l'hypothèse d'un accident et qu'aucun élément ne révélait un acte intentionnel. L'enquête sur les circonstances et la cause se poursuivait. Il faut distinguer cette évaluation provisoire d'une conclusion définitive : les vidéos diffusées sur Internet ne suffisent pas à établir les faits.",
+            "Le choc a également été ressenti près de St. Mark’s Church in-the-Bowery, une communauté épiscopale du quartier. Un employé de l'église a expliqué à NBC News que le bâtiment avait tremblé et qu'il avait vérifié les fenêtres et l'intérieur. Son témoignage montre l'inquiétude vécue par les habitants, sans indiquer que l'église ait été visée.",
+            "La reconstruction ne s'achève pas avec la réouverture des rues. Les familles touchées peuvent avoir besoin de soutien pendant les soins et le retour à la vie quotidienne. St. Mark’s dispose par ailleurs d'un centre d'accueil proposant repas, vêtements et accompagnement aux personnes vulnérables. Aucune intervention spéciale de l'église après l'explosion n'a été confirmée ; son action régulière illustre néanmoins l'importance des réseaux d'entraide déjà présents avant les urgences."
+          ],
+          "editorial": "Dans Luc 10:25–37, Jésus enseigne que l'amour du prochain appelle une aide concrète. Nous prions pour les blessés, leurs proches et les secouristes. Que la solidarité touche chacun dans le besoin et que la recherche de la vérité préserve la dignité de tous."
+        },
+        "de-DE": {
+          "title": "Explosion in Manhattan: acht Verletzte, Behörden gehen von einem Unfall aus",
+          "summary": "Der Vorfall im East Village löste einen Rettungseinsatz aus und erschütterte die Nachbarschaft, auch eine nahe gelegene Kirche. Erste Erkenntnisse sprechen gegen eine vorsätzliche Tat.",
+          "body": [
+            "Am ersten Tag des Jahres 2027 wurden acht Menschen verletzt, als ein geparkter Lastwagen im East Village in Manhattan explodierte. Der Vorfall beeinträchtigte ein Wohn- und Geschäftsviertel von New York City; Fenster und Schaufenster wurden beschädigt. Associated Press und ABC News bestätigten die Angaben der Behörden.",
+            "Nach Angaben der New Yorker Feuerwehr wurden fünf Personen in Krankenhäuser gebracht, zwei erlitten schwere Verletzungen. Rettungskräfte waren vor Ort, während städtische Bauinspektoren die Nachbargebäude untersuchten. CBS News New York berichtete anschließend, dass bei den geprüften Gebäuden keine strukturellen Schäden festgestellt wurden und Bewohner zurückkehren durften.",
+            "Die Polizei erklärte, erste Erkenntnisse deuteten auf einen Unfall hin; Hinweise auf eine absichtliche Tat lägen bisher nicht vor. Die Untersuchung der Ursache und Umstände dauerte an. Vorläufige Erkenntnisse sind von einem abschließenden Ergebnis zu unterscheiden. Videos in sozialen Medien können den Ablauf nicht für sich allein belegen.",
+            "Auch im Umfeld der St. Mark’s Church in-the-Bowery, einer episkopalen Gemeinde im Viertel, war die Erschütterung spürbar. Ein Mitarbeiter der Kirche berichtete NBC News, das Gebäude habe gezittert, woraufhin er Fenster und Innenräume überprüft habe. Seine Schilderung verdeutlicht den Schrecken für die Anwohner, ohne darauf hinzuweisen, dass die Kirche Ziel des Vorfalls gewesen wäre.",
+            "Mit der Freigabe der Straßen ist die Erholung nicht abgeschlossen. Betroffene Familien können während der medizinischen Behandlung und bei der Rückkehr in den Alltag Unterstützung benötigen. St. Mark’s betreibt unabhängig davon ein Aufnahmezentrum mit Mahlzeiten, Kleidung und Beratung für Menschen in schwierigen Lebenslagen. Eine besondere Hilfsaktion der Kirche nach der Explosion ist nicht bestätigt; ihre reguläre Arbeit zeigt jedoch den Wert von Hilfsnetzwerken, die bereits vor Notfällen bestehen."
+          ],
+          "editorial": "In Lukas 10,25–37 lehrt Jesus, dass Nächstenliebe konkrete Hilfe verlangt. Wir beten für die Verletzten, ihre Familien und die Rettungskräfte. Solidarität möge alle erreichen, die sie brauchen, und die Suche nach der Wahrheit die Würde jedes Menschen schützen."
+        },
+        "it-IT": {
+          "title": "Esplosione a Manhattan: otto feriti, le autorità ipotizzano un incidente",
+          "summary": "L'episodio nell'East Village ha mobilitato i soccorsi e scosso il quartiere, compresa una chiesa vicina. Le indagini preliminari non indicano un gesto intenzionale.",
+          "body": [
+            "Otto persone sono rimaste ferite il primo giorno del 2027 dopo l'esplosione di un camion parcheggiato nell'East Village di Manhattan. L'episodio ha coinvolto una zona residenziale e commerciale di New York, danneggiando finestre e vetrine. Associated Press e ABC News hanno confermato il bilancio delle autorità.",
+            "Secondo i vigili del fuoco di New York, cinque persone sono state trasportate in ospedale e due hanno riportato ferite gravi. I soccorritori sono intervenuti mentre gli ispettori comunali valutavano gli edifici vicini. CBS News New York ha poi riferito che non erano stati riscontrati danni strutturali negli immobili esaminati e che gli abitanti avevano potuto rientrare.",
+            "La polizia ha dichiarato che le prime valutazioni indicavano un incidente e che non erano emersi elementi di un atto deliberato. L'indagine sulle cause e sulle circostanze proseguiva. È importante distinguere le conclusioni preliminari da quelle definitive: i filmati diffusi sui social non bastano da soli a stabilire i fatti.",
+            "L'impatto è stato avvertito anche nei pressi di St. Mark’s Church in-the-Bowery, una comunità episcopale del quartiere. Un dipendente della chiesa ha raccontato a NBC News che l'edificio aveva tremato, inducendolo a controllare le finestre e l'interno. La sua testimonianza aiuta a comprendere lo spavento dei residenti, senza indicare che la chiesa fosse un bersaglio.",
+            "La ripresa non finisce con la riapertura delle strade. Le famiglie colpite possono avere bisogno di sostegno durante le cure e il ritorno alla vita quotidiana. St. Mark’s gestisce, indipendentemente dall'episodio, un centro di accoglienza che offre pasti, abiti e orientamento a persone vulnerabili. Non è stata confermata un'iniziativa specifica della chiesa dopo l'esplosione; la sua attività regolare mostra comunque il valore delle reti di solidarietà già esistenti prima delle emergenze."
+          ],
+          "editorial": "In Luca 10:25–37, Gesù insegna che amare il prossimo richiede un aiuto concreto. Preghiamo per i feriti, le loro famiglie e i soccorritori. La solidarietà raggiunga chiunque ne abbia bisogno e la ricerca della verità tuteli la dignità di ogni persona."
+        },
+        "zh-CN": {
+          "title": "曼哈顿卡车爆炸致八人受伤，警方初步判断为意外",
+          "summary": "纽约东村的事故引发紧急救援，也让附近居民及一座教堂受到震动。初步调查未发现蓄意行为的证据。",
+          "body": [
+            "2027年第一天，一辆停放在曼哈顿东村的卡车发生爆炸，造成八人受伤。事故影响了纽约市一个住宅与商业混合街区，周边房屋的窗户和商铺玻璃受损。美联社与美国广播公司新闻均证实了官方公布的伤者人数。",
+            "纽约市消防部门表示，五人被送往医院，两人伤势严重。救援人员在现场工作，市政府建筑检查人员同时评估附近建筑。CBS纽约随后报道，检查人员未发现受检相邻建筑存在结构性损坏，居民获准返回住所。",
+            "警方表示，初步评估指向意外事故，目前没有发现蓄意行为的证据。事故原因和具体情况仍在调查中。应区分初步官方信息与最终调查结论，网络流传的视频本身不足以确定事件经过。",
+            "附近圣马可教堂（St. Mark’s Church in-the-Bowery）同样感受到了震动。这是一座属于美国圣公会传统的教堂。一名工作人员告诉NBC新闻，他感到建筑摇晃，随后检查了教堂的窗户和内部。他的叙述反映了附近居民的惊恐，并不意味着教堂是事故目标。",
+            "街道重新开放并不代表恢复工作已经结束。受影响的家庭在接受医疗服务和恢复日常生活的过程中可能仍需要支持。圣马可教堂原本就设有接待中心，向处境困难的人提供餐食、衣物和实用指导。目前尚无证据表明教堂专门针对此次爆炸开展救助行动；其日常服务说明，在紧急事件发生之前建立社区关怀网络具有重要价值。"
+          ],
+          "editorial": "在《路加福音》10:25–37中，耶稣教导我们以实际行动爱邻舍。我们为伤者、他们的家人和救援人员祈祷。愿每一位有需要的人都得到关怀，无论其背景和处境如何；愿追求真相的过程保护每个人的尊严。"
+        },
+        "ja-JP": {
+          "title": "マンハッタンでトラックが爆発、8人負傷　当局は事故との見方",
+          "summary": "イーストビレッジで救助活動が行われ、近隣住民や教会にも衝撃が広がった。初期調査では意図的な行為を示す証拠は見つかっていない。",
+          "body": [
+            "2027年の元日、ニューヨーク・マンハッタンのイーストビレッジで駐車中のトラックが爆発し、8人が負傷した。住宅や商店が並ぶ地区で、周囲の建物の窓や店先が破損した。AP通信とABCニュースは、当局が発表した負傷者数を確認している。",
+            "ニューヨーク市消防局によると、5人が病院に搬送され、2人が重傷を負った。救急隊が対応する一方、市の建築検査官が周辺の建物を調査した。CBSニューヨークはその後、検査対象の近隣建物に構造上の損傷は確認されず、住民が帰宅を許可されたと報じた。",
+            "警察は、初期調査では事故とみられ、故意の行為を示す証拠は見つかっていないと発表した。原因や詳しい状況の調査は続いている。暫定的な見解と最終的な結論を区別する必要があり、SNSの映像だけで事実関係を断定することはできない。",
+            "近くにある米国聖公会のセントマークス教会でも衝撃が感じられた。教会の職員はNBCニュースの取材に、建物が揺れたため窓や内部を確認したと語った。この証言は地域住民が経験した驚きを伝えるものであり、教会が標的になったことを示すものではない。",
+            "道路の通行が再開しても、暮らしの回復が終わるわけではない。被害を受けた家族は治療や日常生活への復帰に際し支援を必要とする可能性がある。同教会は今回の事故とは別に、困難な状況にある人々に食事や衣類、生活上の相談を提供する受け入れセンターを運営している。爆発を受けた特別な支援活動は確認されていないが、日頃の活動は災害発生前から地域の助け合いの仕組みを築く大切さを示している。"
+          ],
+          "editorial": "ルカによる福音書10章25～37節で、イエスは隣人への愛を具体的な行動で示すよう教えている。負傷者とその家族、救助にあたった人々のために祈る。必要とするすべての人に支えが届き、真実を求める過程で一人ひとりの尊厳が守られるよう願う。"
+        }
+      },
+      "published_at_datetime": "2027-01-02T00:39:19Z"
+    },
     {
       "id": "2027-01-01-ir-renewed-conflict-civilian-protection",
       "published_at": "2027-01-01",
@@ -3902,131 +4036,6 @@
         }
       },
       "published_at_datetime": "2026-12-29T17:25:37Z"
-    },
-    {
-      "id": "2026-12-28-dominican-batalla-fe",
-      "published_at": "2026-12-28",
-      "country": "DO",
-      "category": "church",
-      "source": "La Batalla de la Fe / De Último Minuto",
-      "url": "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-2027/",
-      "sources": [
-        {
-          "name": "Organização — La Batalla de la Fe",
-          "url": "https://labatalladelafe.org/"
-        },
-        {
-          "name": "De Último Minuto",
-          "url": "https://deultimominuto.com/nacionales/la-batalla-de-la-fe-2027/"
-        },
-        {
-          "name": "TuBoleta — entradas",
-          "url": "https://eventos.tuboleta.com.do/eventperformances.asp?evt=1149"
-        },
-        {
-          "name": "El Día",
-          "url": "https://eldia.com.do/la-batalla-de-la-fe-espera-50-mil-personas-y-mas-de-2-7-millones-de-conexiones-digitales/"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Dominican evangelicals prepare New Year's Day gathering",
-          "summary": "The 63rd La Batalla de la Fe is planned for January 1 in Santo Domingo, with music, prayer and free admission.",
-          "body": [
-            "The organizers of La Batalla de la Fe confirmed on December 28 that the national evangelical meeting will take place on January 1, 2027, at Estadio Olímpico Félix Sánchez in Santo Domingo. The program is scheduled to begin at 4 p.m. local time; doors open at 2:30 p.m., according to the official site.",
-            "The gathering traces its tradition to 1963. This year's theme, El Despertar de la Fe, conveys a call to spiritual renewal. The ministry presents the meeting as an opportunity for families and congregations to begin the year in prayer and reflection.",
-            "The organizers announced musicians Tercer Cielo, Raisa Díaz and Matty Martínez. The program combines congregational worship, preaching and prayer for the country. Coverage by De Último Minuto and El Día confirms the preparations.",
-            "Admission is free, but participants should obtain a digital or physical ticket. The official event page lists accessible areas, first aid and a live broadcast. Organizers' estimates of attendance are projections, not verified counts.",
-            "The program has not yet taken place, so the attendance and digital reach remain uncertain. Readers can consult the organizers for any changes before traveling or watching the broadcast."
-          ],
-          "editorial": "Faith expressed publicly need not be measured by the size of a crowd. Beginning a year in prayer can be meaningful when it is followed by integrity, mercy and practical care for neighbors."
-        },
-        "pt-BR": {
-          "title": "Evangélicos dominicanos preparam encontro de Ano Novo",
-          "summary": "A 63ª edição da Batalla de la Fe está marcada para 1º de janeiro em Santo Domingo, com louvor, oração e entrada gratuita.",
-          "body": [
-            "O ministério La Batalla de la Fe confirmou em 28 de dezembro a realização da concentração evangélica nacional em 1º de janeiro de 2027, no Estádio Olímpico Félix Sánchez, em Santo Domingo. A programação está prevista para as 16h, horário local; a abertura dos portões ocorrerá às 14h30, informa a organização.",
-            "A tradição remonta a 1963. Neste ano, o lema El Despertar de la Fe propõe renovação espiritual. Os responsáveis apresentam a reunião como oportunidade para famílias e congregações iniciarem o calendário em oração e reflexão.",
-            "Entre os artistas anunciados estão Tercer Cielo, Raisa Díaz e Matty Martínez. O programa combina louvor coletivo, pregação e oração pela República Dominicana. Os veículos De Último Minuto e El Día confirmaram os preparativos anunciados em coletiva.",
-            "A entrada é gratuita, mas exige ingresso digital ou físico. O site do evento informa áreas acessíveis, primeiros socorros e uma transmissão ao vivo. As estimativas de público divulgadas pelos organizadores são projeções, não contagens efetivas.",
-            "O encontro ainda não aconteceu, portanto permanecem incertos os números reais de participantes e o alcance digital. Antes de viajar ou acompanhar a transmissão, é importante conferir alterações no canal oficial."
-          ],
-          "editorial": "A fé expressa publicamente não precisa ser medida pelo tamanho de uma multidão. Começar o ano em oração ganha sentido quando esse compromisso se reflete em integridade, misericórdia e cuidado concreto com o próximo."
-        },
-        "es-ES": {
-          "title": "Evangélicos dominicanos preparan su encuentro de Año Nuevo",
-          "summary": "La edición 63 de La Batalla de la Fe se celebrará el 1 de enero en Santo Domingo, con entrada gratuita.",
-          "body": [
-            "El ministerio confirmó el 28 de diciembre la concentración del 1 de enero de 2027 en el Estadio Olímpico Félix Sánchez. El programa está previsto a las 16:00 hora local y las puertas abrirán a las 14:30.",
-            "La tradición se remonta a 1963. Esta edición, bajo el lema El Despertar de la Fe, propone que familias y congregaciones comiencen el año en oración y reflexión.",
-            "Tercer Cielo, Raisa Díaz y Matty Martínez figuran entre los artistas anunciados. La agenda combina música, predicación y oración por el país. De Último Minuto y El Día informaron sobre los preparativos.",
-            "La entrada es gratuita, con boleta física o digital. El sitio oficial informa de áreas accesibles, primeros auxilios y transmisión en vivo. Las estimaciones de asistencia son proyecciones.",
-            "Como el encuentro aún no se ha celebrado, no hay cifras definitivas de asistencia ni alcance digital. Consulte los canales oficiales antes del viaje."
-          ],
-          "editorial": "La oración al comenzar el año cobra sentido cuando inspira integridad, misericordia y servicio al prójimo, más allá del número de asistentes."
-        },
-        "fr-FR": {
-          "title": "Les évangéliques dominicains préparent leur rassemblement du Nouvel An",
-          "summary": "La 63e édition de La Batalla de la Fe est prévue le 1er janvier à Saint-Domingue, avec entrée gratuite.",
-          "body": [
-            "Le ministère a confirmé le 28 décembre la rencontre du 1er janvier 2027 au stade olympique Félix Sánchez. Le programme doit commencer à 16 h, les portes s’ouvrir à 14 h 30.",
-            "La tradition remonte à 1963. Le thème El Despertar de la Fe invite au renouveau spirituel ; familles et Églises sont conviées à commencer l’année dans la prière.",
-            "Tercer Cielo, Raisa Díaz et Matty Martínez sont annoncés. Louange, prédication et prière pour le pays rythmeront la rencontre. De Último Minuto et El Día ont rapporté ces préparatifs.",
-            "L’entrée est gratuite mais nécessite un billet papier ou numérique. Le site officiel précise les aménagements accessibles, les premiers secours et la diffusion en direct. Les estimations de fréquentation restent des prévisions.",
-            "La manifestation n’a pas encore eu lieu : l’affluence réelle et l’audience en ligne sont inconnues. Vérifiez les modifications auprès des organisateurs."
-          ],
-          "editorial": "Commencer l’année dans la prière prend tout son sens lorsqu’elle se traduit par intégrité, compassion et service concret du prochain."
-        },
-        "de-DE": {
-          "title": "Dominikanische Evangelikale bereiten Neujahrstreffen vor",
-          "summary": "Die 63. La Batalla de la Fe ist am 1. Januar in Santo Domingo geplant; der Eintritt ist frei.",
-          "body": [
-            "Das Ministerium bestätigte am 28. Dezember das Treffen am 1. Januar 2027 im Stadion Félix Sánchez. Das Programm soll um 16 Uhr Ortszeit beginnen, Einlass ist ab 14.30 Uhr.",
-            "Die Tradition geht auf 1963 zurück. Das Motto El Despertar de la Fe lädt zur geistlichen Erneuerung ein. Familien und Gemeinden sollen das Jahr mit Gebet beginnen.",
-            "Tercer Cielo, Raisa Díaz und Matty Martínez sind angekündigt. Auf dem Programm stehen Lobpreis, Predigt und Gebet für das Land. De Último Minuto und El Día berichteten über die Vorbereitungen.",
-            "Der Eintritt ist frei, ein digitales oder gedrucktes Ticket wird benötigt. Die offizielle Seite nennt barrierefreie Bereiche, Erste Hilfe und einen Livestream. Erwartete Besucherzahlen sind Prognosen.",
-            "Das Treffen steht noch bevor; tatsächliche Besucherzahlen und Online-Reichweite sind daher unbekannt. Aktuelle Änderungen sind beim Veranstalter zu prüfen."
-          ],
-          "editorial": "Ein Jahresbeginn im Gebet gewinnt an Bedeutung, wenn sich daraus Integrität, Barmherzigkeit und konkrete Nächstenliebe entwickeln."
-        },
-        "it-IT": {
-          "title": "Gli evangelici dominicani preparano il raduno di Capodanno",
-          "summary": "La 63ª Batalla de la Fe è prevista il 1º gennaio a Santo Domingo con ingresso gratuito.",
-          "body": [
-            "Il ministero ha confermato il 28 dicembre l’incontro del 1º gennaio 2027 allo stadio olimpico Félix Sánchez. Il programma inizierà alle 16 locali; apertura alle 14:30.",
-            "La tradizione risale al 1963. Il tema El Despertar de la Fe invita al rinnovamento spirituale: famiglie e comunità sono chiamate a iniziare l’anno in preghiera.",
-            "Sono annunciati Tercer Cielo, Raisa Díaz e Matty Martínez. Il programma comprende musica, predicazione e preghiera per il Paese. De Último Minuto ed El Día hanno riportato i preparativi.",
-            "L’ingresso è gratuito, con biglietto cartaceo o digitale. Il sito ufficiale indica aree accessibili, primo soccorso e diretta streaming. Le stime del pubblico sono previsioni.",
-            "L’evento non si è ancora svolto; affluenza effettiva e pubblico online non sono noti. Controllare eventuali aggiornamenti presso gli organizzatori."
-          ],
-          "editorial": "Iniziare l’anno nella preghiera acquista valore quando ispira integrità, misericordia e servizio concreto al prossimo."
-        },
-        "zh-CN": {
-          "title": "多米尼加福音派筹备新年聚会",
-          "summary": "第63届 La Batalla de la Fe 将于1月1日在圣多明各举行，免费入场。",
-          "body": [
-            "该事工12月28日确认，2027年1月1日全国福音派聚会将在 Félix Sánchez 奥林匹克体育场举行。当地时间下午4点开始，2点30分开门。",
-            "这一传统始于1963年。本届主题 El Despertar de la Fe 呼吁属灵更新，邀请家庭和教会以祷告、反思开启新年。",
-            "公布的音乐嘉宾包括 Tercer Cielo、Raisa Díaz 和 Matty Martínez。日程包括敬拜、讲道与为国家祷告。De Último Minuto 与 El Día 均报道了筹备情况。",
-            "活动免费，但需实体或电子门票。官网介绍无障碍区域、急救及直播安排。预计人数只是预测，不能当作实际统计。",
-            "活动尚未举办，实际到场及线上观看人数未知。出行或收看前请核对官方更新。"
-          ],
-          "editorial": "新年祷告的意义并非取决于人群规模，而在于之后能否以正直、怜悯和行动关怀邻舍。"
-        },
-        "ja-JP": {
-          "title": "ドミニカ共和国の福音派が新年集会を準備",
-          "summary": "第63回La Batalla de la Feは1月1日、サントドミンゴで無料開催予定。",
-          "body": [
-            "主催団体は12月28日、2027年1月1日にFélix Sánchezオリンピック競技場で全国集会を開くと発表した。開始は現地時間16時、開門は14時30分の予定。",
-            "1963年にさかのぼる伝統で、今回のテーマはEl Despertar de la Fe。家庭や教会が祈りと省察をもって新年を迎えるよう呼びかける。",
-            "Tercer Cielo、Raisa Díaz、Matty Martínezが出演予定。賛美、説教、国のための祈りが組まれ、De Último MinutoとEl Díaが準備を報じた。",
-            "入場無料だが紙または電子チケットが必要。公式サイトはバリアフリー区域、救護、ライブ配信を案内する。予想参加人数は実測ではない。",
-            "まだ開催前のため実際の参加者数やオンライン視聴規模は不明である。最新情報を公式サイトで確認したい。"
-          ],
-          "editorial": "年の初めの祈りは、誠実さ、憐れみ、隣人への具体的な奉仕へとつながる時に意味を深める。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T11:24:10Z"
     }
   ]
 }

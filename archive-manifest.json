@@ -478,6 +478,20 @@
       "sha256": "f69b7821a5997fad688027bf8863ba334ad39f4aef43091d626c555ff2286090"
     },
     {
+      "id": "2027-01-01-us-manhattan-truck-explosion",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "43f05b012b02e71a8297e4fb725d3b8cecc6f8b38eacfbf6ea8fd6a8954643aa"
+    },
+    {
       "id": "2027-01-01-us-mercy-ships-volunteer-families",
       "locales": [
         "de-DE",
