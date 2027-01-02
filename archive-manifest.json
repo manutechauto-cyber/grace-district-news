@@ -548,6 +548,20 @@
       "sha256": "ea82bdc7235ff2abd3cdd2e6bcf5aadc9eba3c7e3e25760096446b49e7e8bdb1"
     },
     {
+      "id": "2027-01-02-ir-trump-press-conference-escalation",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "8469170be208f220f363b96bd1fd507f57515be9119fbadeed00b2149a2bb3cc"
+    },
+    {
       "id": "2027-01-02-ke-victor-maestro-gospel-rebuild",
       "locales": [
         "de-DE",
