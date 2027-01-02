@@ -1,7 +1,128 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:06:44.553Z",
+  "updated_at": "2027-01-02T15:58:15.235Z",
   "articles": [
+    {
+      "id": "2027-01-02-us-grace-district-free-indeed",
+      "published_at": "2027-01-02",
+      "country": "US",
+      "category": "music",
+      "source": "Grace District Music (Official)",
+      "url": "https://www.youtube.com/watch?v=zhujVLhrJSc",
+      "sources": [
+        {
+          "name": "Grace District Music — Official Music Video",
+          "url": "https://www.youtube.com/watch?v=zhujVLhrJSc"
+        },
+        {
+          "name": "Grace District Music — Official Lyric Video",
+          "url": "https://www.youtube.com/watch?v=wEoCc3-9uTo"
+        },
+        {
+          "name": "Grace District Music — Official Short",
+          "url": "https://www.youtube.com/shorts/orJi1zrbmkc"
+        }
+      ],
+      "locales": {
+        "pt-BR": {
+          "title": "FREE INDEED: Grace District abre 2027 com rap cristão em três idiomas",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR é o primeiro lançamento de 2027 do projeto, que reúne inglês, espanhol e português em uma mensagem sobre liberdade em Cristo. A estreia chega ao YouTube com uma identidade visual criada para representar essa união.",
+          "body": [
+            "O Grace District começa 2027 com FREE INDEED / UNA FE / UM SALVADOR. O primeiro single do ano reúne inglês, espanhol e português em uma mesma composição de gospel hip-hop, apresentada no canal oficial do projeto no YouTube. A proposta é levar uma mensagem de fé a públicos de diferentes idiomas sem dividir a música em versões separadas.",
+            "O título reúne três expressões complementares: liberdade verdadeira, uma fé e um Salvador. A música tem como fundamento João 8:36, passagem em que Jesus fala da liberdade oferecida pelo Filho. A ideia central é que a esperança cristã não depende de nacionalidade, da língua que falamos ou do lugar de onde viemos.",
+            "A produção visual acompanha essa intenção. Três intérpretes compartilham um mesmo cenário, com a câmera circulando entre eles e alternando o foco. O Short destaca a passagem pelos três idiomas; as jaquetas e a cruz reforçam a identidade do Grace District, enquanto cada representação conserva sua individualidade. A sequência foi criada com assistência de inteligência artificial.",
+            "O projeto fez também uma versão com a letra, pensada para que quem escuta possa acompanhar as barras e compreender o conteúdo. Não é necessário dominar os três idiomas para participar: a proposta do single é justamente aproximar as pessoas pela mensagem compartilhada. As letras originais e suas traduções poderão ser acompanhadas na área de singles do Portal Oficial.",
+            "O YouTube é o primeiro destino anunciado para esta estreia. Os links diretos das plataformas de streaming serão acrescentados ao portal quando estiverem confirmados. A nova faixa abre o calendário musical de 2027 do Grace District, com o compromisso de fazer do hip-hop uma linguagem de expressão da fé."
+          ],
+          "editorial": "Reflexão GD: João 8:36 nos leva a pensar de onde vem a verdadeira liberdade. O evangelho não exige que todos venhamos do mesmo lugar ou falemos da mesma maneira. A unidade cristã pode respeitar essas diferenças e, ao mesmo tempo, reconhecer uma esperança comum em Jesus Cristo."
+        },
+        "en-US": {
+          "title": "FREE INDEED: Grace District opens 2027 with Christian rap in three languages",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR is the project's first release of 2027, bringing English, Spanish and Portuguese together in a message about freedom in Christ. The YouTube premiere has a visual identity designed to express that unity.",
+          "body": [
+            "Grace District begins 2027 with FREE INDEED / UNA FE / UM SALVADOR. The project's first single of the year brings English, Spanish and Portuguese together in one gospel hip-hop composition, presented on its official YouTube channel. Rather than divide the music into separate language editions, the project seeks to reach listeners through a shared expression of Christian faith.",
+            "The title combines three related ideas: genuine freedom, one faith and one Savior. The song draws on John 8:36, where Jesus speaks of the freedom the Son provides. Its central message is that Christian hope is not dependent on nationality, our language or the place we come from.",
+            "The visual production follows the same intention. Three performers share a single setting, while the camera moves around them and shifts its focus. The Short highlights the transitions between the three languages; the jackets and the cross reinforce Grace District's identity while each representation retains its individuality. The sequence was created with AI assistance.",
+            "A lyric video has also been prepared so listeners can follow the bars and understand their meaning. Fluency in all three languages is not required to take part: bringing people together through a shared message is the purpose of the single. The original lyrics and translations will be available in the singles section of the Official Portal.",
+            "YouTube is the first announced destination for this release. Direct streaming links will be added to the portal when confirmed. The new track opens Grace District's 2027 music calendar with a commitment to using hip-hop as a language for expressing faith."
+          ],
+          "editorial": "GD reflection: John 8:36 invites us to consider the source of real freedom. The gospel does not require us to come from the same place or speak in the same way. Christian unity can respect those differences while recognizing a common hope in Jesus Christ."
+        },
+        "es-ES": {
+          "title": "FREE INDEED: Grace District abre 2027 con rap cristiano en tres idiomas",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR es el primer lanzamiento del proyecto en 2027. Reúne inglés, español y portugués en un mensaje sobre la libertad en Cristo, con un estreno en YouTube cuya identidad visual representa esa unión.",
+          "body": [
+            "Grace District comienza 2027 con FREE INDEED / UNA FE / UM SALVADOR. El primer sencillo del año reúne inglés, español y portugués en una misma composición de hip-hop góspel, presentada en su canal oficial de YouTube. En lugar de dividir la música en ediciones separadas, el proyecto busca llegar a distintos públicos con una expresión compartida de la fe cristiana.",
+            "El título combina tres ideas que se complementan: la verdadera libertad, una fe y un Salvador. La canción se fundamenta en Juan 8:36, donde Jesús habla de la libertad que ofrece el Hijo. Su mensaje central es que la esperanza cristiana no depende de nuestra nacionalidad, idioma ni lugar de origen.",
+            "La producción visual sigue esa intención. Tres intérpretes comparten un mismo escenario mientras la cámara gira a su alrededor y alterna el enfoque. El Short destaca la transición entre los tres idiomas; las chaquetas y la cruz refuerzan la identidad de Grace District sin borrar la individualidad de cada representación. La secuencia se creó con asistencia de inteligencia artificial.",
+            "También se ha preparado un vídeo con la letra para que los oyentes puedan seguir los versos y entender su mensaje. No es necesario dominar los tres idiomas para participar: acercar a las personas mediante un mensaje compartido es precisamente el propósito del sencillo. Las letras originales y sus traducciones podrán consultarse en la sección de sencillos del Portal Oficial.",
+            "YouTube es el primer destino anunciado para este estreno. Los enlaces directos a las plataformas de streaming se añadirán al portal cuando estén confirmados. La nueva canción abre el calendario musical de 2027 de Grace District con el compromiso de hacer del hip-hop un lenguaje para expresar la fe."
+          ],
+          "editorial": "Reflexión GD: Juan 8:36 nos invita a considerar de dónde procede la verdadera libertad. El evangelio no exige que todos vengamos del mismo lugar ni que hablemos de la misma manera. La unidad cristiana puede respetar esas diferencias y reconocer, al mismo tiempo, una esperanza común en Jesucristo."
+        },
+        "fr-FR": {
+          "title": "FREE INDEED : Grace District ouvre 2027 avec un rap chrétien en trois langues",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR est la première sortie du projet en 2027. Elle réunit l’anglais, l’espagnol et le portugais autour de la liberté en Christ, avec une première sur YouTube dont l’identité visuelle exprime cette unité.",
+          "body": [
+            "Grace District commence 2027 avec FREE INDEED / UNA FE / UM SALVADOR. Le premier single de l’année réunit l’anglais, l’espagnol et le portugais dans une même composition de hip-hop gospel, présentée sur la chaîne YouTube officielle du projet. Plutôt que de proposer des versions linguistiques séparées, le projet cherche à toucher différents publics par une expression commune de la foi chrétienne.",
+            "Le titre associe trois idées complémentaires : la liberté véritable, une foi et un Sauveur. Le morceau s’inspire de Jean 8,36, où Jésus parle de la liberté offerte par le Fils. Son message central est que l’espérance chrétienne ne dépend ni de notre nationalité, ni de notre langue, ni de notre origine.",
+            "La production visuelle suit cette intention. Trois interprètes partagent un même décor, tandis que la caméra tourne autour d’eux et alterne les mises au point. Le Short souligne le passage entre les trois langues ; les vestes et la croix renforcent l’identité de Grace District, tout en préservant l’individualité de chaque représentation. La séquence a été créée avec l’aide de l’intelligence artificielle.",
+            "Une vidéo avec les paroles a également été préparée pour permettre aux auditeurs de suivre les couplets et d’en comprendre le sens. Il n’est pas nécessaire de maîtriser les trois langues : rapprocher les personnes par un message commun est justement l’objectif du single. Les paroles originales et leurs traductions pourront être consultées dans la rubrique des singles du Portail officiel.",
+            "YouTube est la première destination annoncée pour cette sortie. Les liens directs vers les plateformes de streaming seront ajoutés au portail dès leur confirmation. Ce morceau ouvre le calendrier musical 2027 de Grace District, avec la volonté de faire du hip-hop un langage d’expression de la foi."
+          ],
+          "editorial": "Réflexion GD : Jean 8,36 nous invite à réfléchir à l’origine de la véritable liberté. L’Évangile n’exige pas que nous venions tous du même endroit ou que nous parlions de la même manière. L’unité chrétienne peut respecter ces différences et reconnaître une espérance commune en Jésus-Christ."
+        },
+        "de-DE": {
+          "title": "FREE INDEED: Grace District startet 2027 mit christlichem Rap in drei Sprachen",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR ist die erste Veröffentlichung des Projekts im Jahr 2027. Englisch, Spanisch und Portugiesisch verbinden sich in einer Botschaft über Freiheit in Christus. Die visuelle Gestaltung der YouTube-Premiere steht für diese Einheit.",
+          "body": [
+            "Grace District beginnt 2027 mit FREE INDEED / UNA FE / UM SALVADOR. Die erste Single des Jahres vereint Englisch, Spanisch und Portugiesisch in einer Gospel-Hip-Hop-Komposition, die auf dem offiziellen YouTube-Kanal des Projekts vorgestellt wird. Statt getrennte Sprachversionen anzubieten, möchte das Projekt unterschiedliche Hörergruppen mit einem gemeinsamen Ausdruck des christlichen Glaubens erreichen.",
+            "Der Titel verbindet drei einander ergänzende Gedanken: wahre Freiheit, einen Glauben und einen Erlöser. Grundlage des Liedes ist Johannes 8,36, wo Jesus von der Freiheit spricht, die der Sohn schenkt. Seine zentrale Botschaft lautet, dass christliche Hoffnung nicht von Nationalität, Sprache oder Herkunft abhängt.",
+            "Die visuelle Umsetzung folgt derselben Idee. Drei Interpreten teilen sich eine Kulisse, während die Kamera sie umkreist und den Fokus wechselt. Der Short betont die Übergänge zwischen den drei Sprachen. Jacken und Kreuz unterstreichen die Identität von Grace District, ohne die Individualität der einzelnen Darstellungen aufzuheben. Die Sequenz wurde mit Unterstützung künstlicher Intelligenz erstellt.",
+            "Auch ein Lyric-Video wurde vorbereitet, damit die Zuhörer den Versen folgen und ihre Bedeutung verstehen können. Es ist nicht notwendig, alle drei Sprachen zu beherrschen: Menschen durch eine gemeinsame Botschaft zusammenzubringen, ist gerade das Ziel der Single. Die Originaltexte und Übersetzungen werden im Single-Bereich des offiziellen Portals angeboten.",
+            "YouTube ist das erste angekündigte Ziel dieser Veröffentlichung. Direkte Links zu den Streaming-Plattformen werden nach ihrer Bestätigung im Portal ergänzt. Der neue Titel eröffnet den Musikkalender 2027 von Grace District, verbunden mit dem Anliegen, Hip-Hop als Ausdrucksform des Glaubens zu nutzen."
+          ],
+          "editorial": "GD-Redaktionsgedanke: Johannes 8,36 lädt uns ein, über den Ursprung wahrer Freiheit nachzudenken. Das Evangelium verlangt nicht, dass wir alle vom selben Ort kommen oder auf dieselbe Weise sprechen. Christliche Einheit kann diese Unterschiede respektieren und zugleich eine gemeinsame Hoffnung in Jesus Christus erkennen."
+        },
+        "it-IT": {
+          "title": "FREE INDEED: Grace District apre il 2027 con il rap cristiano in tre lingue",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR è la prima uscita del progetto nel 2027. Inglese, spagnolo e portoghese si incontrano in un messaggio sulla libertà in Cristo, con un debutto su YouTube la cui identità visiva rappresenta questa unione.",
+          "body": [
+            "Grace District inizia il 2027 con FREE INDEED / UNA FE / UM SALVADOR. Il primo singolo dell’anno riunisce inglese, spagnolo e portoghese in un’unica composizione gospel hip-hop, presentata sul canale YouTube ufficiale del progetto. Anziché dividere la musica in versioni linguistiche separate, il progetto vuole raggiungere diversi pubblici attraverso un’espressione condivisa della fede cristiana.",
+            "Il titolo unisce tre idee complementari: la vera libertà, una fede e un Salvatore. Il brano trae ispirazione da Giovanni 8,36, dove Gesù parla della libertà donata dal Figlio. Il messaggio centrale è che la speranza cristiana non dipende dalla nazionalità, dalla lingua o dal luogo di provenienza.",
+            "La produzione visiva segue la stessa intenzione. Tre interpreti condividono la medesima ambientazione, mentre la telecamera gira intorno a loro e alterna la messa a fuoco. Lo Short mette in evidenza il passaggio tra le tre lingue; le giacche e la croce rafforzano l’identità di Grace District, preservando l’individualità di ogni rappresentazione. La sequenza è stata creata con l’assistenza dell’intelligenza artificiale.",
+            "È stato preparato anche un lyric video, affinché gli ascoltatori possano seguire i versi e comprenderne il significato. Non serve conoscere tutte e tre le lingue: avvicinare le persone mediante un messaggio comune è proprio lo scopo del singolo. I testi originali e le traduzioni saranno consultabili nella sezione dei singoli del Portale ufficiale.",
+            "YouTube è la prima destinazione annunciata per questo debutto. I collegamenti diretti alle piattaforme di streaming saranno aggiunti al portale dopo la loro conferma. Il nuovo brano apre il calendario musicale 2027 di Grace District, con l’impegno di fare dell’hip-hop un linguaggio per esprimere la fede."
+          ],
+          "editorial": "Riflessione GD: Giovanni 8,36 ci invita a riflettere sulla fonte della vera libertà. Il Vangelo non richiede che tutti proveniamo dallo stesso luogo o che parliamo nello stesso modo. L’unità cristiana può rispettare queste differenze e riconoscere, al tempo stesso, una speranza comune in Gesù Cristo."
+        },
+        "zh-CN": {
+          "title": "FREE INDEED：Grace District 以三语基督教说唱开启 2027 年",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR 是 Grace District 在 2027 年的首个音乐发行作品，以英语、西班牙语和葡萄牙语传递在基督里得自由的信息。作品在 YouTube 首发，视觉设计体现三种语言的融合。",
+          "body": [
+            "Grace District 以 FREE INDEED / UNA FE / UM SALVADOR 开启 2027 年。这首年度首支单曲将英语、西班牙语和葡萄牙语融入同一首福音嘻哈作品，并在项目的官方 YouTube 频道发布。它并非将歌曲分成不同语言版本，而是希望借由共同的基督教信仰表达，触及不同语言的听众。",
+            "歌名包含三个彼此呼应的概念：真正的自由、同一信仰和同一位救主。歌曲以《约翰福音》8:36 为信仰基础，其中耶稣谈到圣子所赐的自由。核心信息是：基督教信仰中的盼望并不取决于国籍、语言或出身。",
+            "视觉制作也延续这一理念。三位表演者出现在同一场景中，镜头围绕他们移动并交替对焦。短视频突出三种语言之间的转换；外套与十字架强化了 Grace District 的视觉身份，同时保留各个形象的个性。 该影像片段由人工智能辅助制作。",
+            "项目还制作了歌词视频，让听众跟随说唱段落并理解其中的含义。参与并不要求掌握三种语言，因为借由共同的信息拉近人与人之间的距离，正是这首单曲的目的。歌曲原文和译文将在官方网站的单曲栏目提供查阅。",
+            "YouTube 是目前公布的首发平台。流媒体平台的直接链接将在得到确认后添加至官方网站。这首新作开启了 Grace District 的 2027 年音乐计划，继续致力于以嘻哈作为表达信仰的语言。"
+          ],
+          "editorial": "GD 编辑感悟：《约翰福音》8:36 邀请我们思考真正自由的来源。福音并不要求每个人来自同一个地方，或以同一种方式讲话。基督徒之间的合一，可以尊重这些差异，同时认同在耶稣基督里的共同盼望。"
+        },
+        "ja-JP": {
+          "title": "FREE INDEED：Grace District が3言語のクリスチャンラップで2027年を始動",
+          "summary": "FREE INDEED / UNA FE / UM SALVADOR は、Grace District にとって2027年最初のリリース。英語・スペイン語・ポルトガル語を一つの曲に融合し、キリストにある自由を伝える。YouTube での公開に合わせ、その一致を表す映像も制作された。",
+          "body": [
+            "Grace District は FREE INDEED / UNA FE / UM SALVADOR で2027年を始動する。今年最初のシングルは、英語、スペイン語、ポルトガル語を一つのゴスペル・ヒップホップ作品に融合し、公式 YouTube チャンネルで紹介されている。言語ごとに楽曲を分けるのではなく、キリスト教の信仰を共通の表現としてさまざまな聴衆に届けることを目指している。",
+            "タイトルには、本当の自由、一つの信仰、一人の救い主という三つの相補的な意味が込められている。楽曲の土台となるのは、イエスが御子の与える自由を語ったヨハネの福音書8章36節である。キリスト教の希望は、国籍や言葉、出身地に左右されないというメッセージが中心にある。",
+            "映像制作もこの意図に沿っている。三人の表現者が同じ舞台を共有し、カメラがその周囲を回りながら交互に焦点を合わせる。ショート動画では三つの言語の切り替わりを強調し、ジャケットと十字架が Grace District のアイデンティティーを伝える一方、それぞれの表現の個性を保っている。 この映像シーケンスはAIの支援を受けて制作された。",
+            "聴く人がラップの歌詞を追い、その意味を理解できるよう、リリックビデオも制作された。三つの言語すべてに通じている必要はない。共通のメッセージによって人々を近づけることこそ、このシングルの目的だからだ。原文の歌詞と翻訳は公式ポータルのシングル欄で確認できるようになる。",
+            "今回のリリースについて最初に発表された公開先は YouTube である。ストリーミングサービスの直接リンクは確認でき次第、公式ポータルに追加される。この新曲は、ヒップホップを信仰の表現の一つとして用いる Grace District の2027年の音楽活動の幕開けとなる。"
+          ],
+          "editorial": "GDの考察：ヨハネの福音書8章36節は、本当の自由がどこから来るのかを考えさせる。福音は、すべての人が同じ場所から来て同じ言葉を話すことを求めてはいない。クリスチャンの一致とは、互いの違いを尊重しながら、イエス・キリストにある共通の希望を認めることでもある。"
+        }
+      },
+      "published_at_datetime": "2027-01-02T15:58:15.235Z"
+    },
     {
       "id": "2027-01-02-ir-trump-press-conference-escalation",
       "published_at": "2027-01-02",
@@ -3920,143 +4041,11 @@
         }
       },
       "published_at_datetime": "2026-12-29T21:23:42Z"
-    },
-    {
-      "id": "2026-12-29-ps-gaza-christmas-aid",
-      "published_at": "2026-12-29",
-      "country": "PS",
-      "category": "humanitarian",
-      "source": "Petra – Jordan News Agency",
-      "url": "https://www.petra.gov.jo/ar/index.php/en/news/jordan-launches-relief-initiative-for-gazan-christian-families-jhco%C2%A0",
-      "sources": [
-        {
-          "name": "Petra – Jordan News Agency",
-          "url": "https://www.petra.gov.jo/ar/index.php/en/news/jordan-launches-relief-initiative-for-gazan-christian-families-jhco%C2%A0"
-        },
-        {
-          "name": "Berita Harian",
-          "url": "https://www.beritaharian.sg/singapura/humanity-matters-badan-amal-jordan-sebar-keceriaan-sempena-krismas-di-gaza"
-        },
-        {
-          "name": "Singapore Ministry of Culture, Community and Youth",
-          "url": "https://www.mccy.gov.sg/about-us/news-and-resources/sg-for-humanity-commits-more-than-s-200-000-to-provide-winter-relief-supplies-for-gaza-in-its-first-joint-humanitarian-initiative/"
-        },
-        {
-          "name": "Latin Patriarchate of Jerusalem",
-          "url": "https://www.lpj.org/en/news/in-gaza-cardinal-pizzaballa-bears-witness-to-the-light-of-christmas"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Jordanian and Singaporean partners deliver Christmas food aid to Christians in Gaza",
-          "summary": "A relief project involving the Holy Family Church supplied basic foods to Gaza’s Christian community. Organisers reported broad coverage on December 29, though the total has not been independently established.",
-          "body": [
-            "Jordanian relief organisations and Singapore-based Humanity Matters collaborated to provide basic food to Christian households in Gaza during the Christmas and New Year period. The Jordan News Agency, Petra, reported the project on December 29, citing the Jordan Hashemite Charity Organization, known as JHCO. The local distribution was carried out through its partner, the Jordanian Relief Campaign.",
-            "Two days earlier, Singapore's Malay-language newspaper Berita Harian described a joint effort with the Holy Family Church. A video released by Humanity Matters showed staff and volunteers preparing packages containing flour and cooking oil before their transfer to the church. This supports the account of a food aid initiative, but does not establish its overall reach.",
-            "In its statement, JHCO said the operation had covered every Christian family in the territory. Neither that statement nor Berita Harian provided a household count or documentation permitting an independent assessment of complete coverage. The organisation described the targeted Christmas assistance as part of its wider humanitarian work for people of different religious backgrounds.",
-            "The Catholic Holy Family parish has also been a point of community care during the crisis. In a separate account of a pastoral visit from December 17 to 20, the Latin Patriarchate of Jerusalem described local worship, visits to displaced Palestinian families and living conditions made more difficult by rain. That account provides context for the parish's role, not a further confirmation of the number of food parcels delivered.",
-            "Humanity Matters had previously provided winter shelter to displaced households in southern Gaza, according to Berita Harian. It also participates in SG for Humanity alongside three other Singaporean aid organisations. On December 15, Singapore's Ministry of Culture, Community and Youth announced that the network had committed more than S$200,000 to winter assistance, including blankets and water containers.",
-            "The separate Singapore relief shipment is planned for handover to the Egyptian Red Crescent in January 2027, according to the reports. It should not be counted as part of the completed Christmas food project. These efforts address some immediate needs, while the long-term food, water, shelter and healthcare requirements described by aid organisations remain unresolved."
-          ],
-          "editorial": "Practical care is an expression of neighbourly love, especially when families are experiencing insecurity. Cooperation among people and organisations of different traditions can support vulnerable neighbours without requiring them to share a particular belief. We encourage prayer for peace, sustained humanitarian access and accountable assistance for all civilians, without using suffering as a political instrument."
-        },
-        "pt-BR": {
-          "title": "Jordânia e Singapura levam alimentos de Natal a famílias cristãs de Gaza",
-          "summary": "Uma iniciativa humanitária com participação da Igreja da Sagrada Família forneceu alimentos básicos à comunidade cristã de Gaza. A organização responsável divulgou a abrangência do atendimento em 29 de dezembro, ainda sem uma contagem independente.",
-          "body": [
-            "Organizações humanitárias da Jordânia e a entidade singapuriana Humanity Matters trabalharam juntas para entregar alimentos básicos a famílias cristãs em Gaza durante o período de Natal e Ano Novo. A agência de notícias jordaniana Petra publicou a informação em 29 de dezembro, com base em comunicado da Organização Beneficente Hachemita da Jordânia (JHCO). A execução local coube à sua parceira, a Campanha Jordaniana de Socorro.",
-            "Dois dias antes, o jornal singapuriano Berita Harian, publicado em língua malaia, descreveu a atuação conjunta com a Igreja da Sagrada Família. Um vídeo divulgado pela Humanity Matters mostrou funcionários e voluntários preparando kits com farinha e óleo de cozinha para encaminhamento à igreja. Esse registro corrobora a existência da ação alimentar, mas não permite medir sua abrangência total.",
-            "A JHCO afirmou no comunicado que a distribuição alcançou todas as famílias cristãs do território. Nem a nota da organização nem a reportagem do Berita Harian informaram o número de domicílios atendidos ou apresentaram documentação que permita verificar de forma independente essa cobertura integral. A entidade situou a iniciativa natalina dentro de sua atuação humanitária mais ampla, destinada a pessoas de diferentes crenças.",
-            "A paróquia católica da Sagrada Família também tem sido um ponto de apoio comunitário durante a crise. Em relato separado sobre visita pastoral de 17 a 20 de dezembro, o Patriarcado Latino de Jerusalém registrou momentos de oração, visitas a famílias palestinas deslocadas e condições de moradia agravadas pelas chuvas. Esse contexto ajuda a compreender a importância da paróquia, mas não comprova o número de cestas distribuídas.",
-            "Segundo o Berita Harian, a Humanity Matters já havia fornecido abrigos de inverno a famílias deslocadas no sul de Gaza. A entidade integra ainda a rede SG for Humanity com outras três organizações singapurianas. Em 15 de dezembro, o Ministério da Cultura, Comunidade e Juventude de Singapura anunciou compromisso superior a 200 mil dólares singapurianos para assistência de inverno, incluindo cobertores e recipientes de água.",
-            "Essa remessa de ajuda de inverno está prevista para ser entregue ao Crescente Vermelho Egípcio em janeiro de 2027, conforme as reportagens. É uma ação distinta da distribuição alimentar de Natal e não deve ser apresentada como já concluída. As iniciativas atendem necessidades imediatas, enquanto as demandas prolongadas de alimentação, água, abrigo e saúde permanecem em aberto."
-          ],
-          "editorial": "O cuidado concreto é uma expressão do amor ao próximo, especialmente para quem vive em situação de insegurança. A cooperação entre pessoas e instituições de tradições diferentes pode amparar famílias vulneráveis sem exigir delas uma crença em particular. Que a oração pela paz se traduza em assistência responsável, acesso humanitário contínuo e respeito à dignidade de todos os civis, sem instrumentalizar seu sofrimento."
-        },
-        "es-ES": {
-          "title": "Jordania y Singapur llevan alimentos navideños a familias cristianas de Gaza",
-          "summary": "La iniciativa contó con la colaboración de la iglesia de la Sagrada Familia. La entidad organizadora informó de su alcance el 29 de diciembre, sin una cifra verificada de forma independiente.",
-          "body": [
-            "Organizaciones de ayuda jordanas y Humanity Matters, de Singapur, distribuyeron alimentos básicos a hogares cristianos de Gaza durante las fiestas de Navidad y Año Nuevo. La agencia jordana Petra publicó la información el 29 de diciembre, citando a la Organización Benéfica Hachemita de Jordania (JHCO), cuya entidad colaboradora local ejecutó el proyecto.",
-            "Dos días antes, el diario singapurense Berita Harian había descrito la colaboración con la iglesia de la Sagrada Familia. Un vídeo de Humanity Matters mostraba a empleados y voluntarios preparando paquetes con harina y aceite de cocina para enviarlos a la parroquia. El material respalda la existencia de la iniciativa, no su alcance total.",
-            "JHCO aseguró que todas las familias cristianas del territorio fueron atendidas. Las fuentes consultadas no ofrecen un recuento de hogares ni documentación que permita verificar esa cobertura completa de manera independiente. La organización presenta la acción navideña como parte de su asistencia a personas de distintas creencias.",
-            "En un relato independiente de la distribución, el Patriarcado Latino de Jerusalén documentó una visita pastoral del 17 al 20 de diciembre, con actividades de oración y encuentros con familias palestinas desplazadas. Las lluvias habían agravado sus condiciones de alojamiento. Esto contextualiza el papel comunitario de la parroquia, pero no acredita el número de paquetes.",
-            "Berita Harian también informó de una entrega anterior de refugios para el invierno en el sur de Gaza. Humanity Matters participa, además, en la red SG for Humanity. El ministerio singapurense responsable de Cultura, Comunidad y Juventud anunció el 15 de diciembre un compromiso de más de 200.000 dólares singapurenses para ayuda invernal, incluidos mantas y recipientes de agua.",
-            "Está previsto entregar ese envío distinto a la Media Luna Roja Egipcia en enero de 2027. No debe confundirse con la entrega de alimentos de Navidad ni presentarse como ya realizado. Las necesidades prolongadas de alimentación, agua, alojamiento y atención sanitaria siguen abiertas."
-          ],
-          "editorial": "El amor al prójimo se manifiesta en el cuidado concreto. La colaboración entre comunidades distintas puede ayudar a familias vulnerables sin exigirles una creencia determinada. Animamos a orar por la paz y apoyar una asistencia humanitaria responsable para todos los civiles."
-        },
-        "fr-FR": {
-          "title": "Jordanie et Singapour apportent une aide alimentaire de Noël aux chrétiens de Gaza",
-          "summary": "L’opération, organisée avec le concours de l’église de la Sainte-Famille, a été confirmée le 29 décembre par l'organisme jordanien responsable ; son ampleur totale n'a pas été vérifiée indépendamment.",
-          "body": [
-            "Des organismes humanitaires jordaniens ont collaboré avec Humanity Matters, basé à Singapour, pour remettre des denrées de base aux familles chrétiennes de Gaza à l'occasion de Noël et du Nouvel An. Le 29 décembre, l'agence Petra a relayé un communiqué de l'Organisation caritative hachémite de Jordanie (JHCO), dont le partenaire local a assuré la distribution.",
-            "Deux jours auparavant, le journal singapourien Berita Harian avait décrit la coopération avec l'église de la Sainte-Famille. Une vidéo publiée par Humanity Matters montrait des salariés et bénévoles préparant des colis de farine et d'huile de cuisson destinés à cette paroisse. Le document atteste l'initiative, sans en établir la portée totale.",
-            "Selon JHCO, toutes les familles chrétiennes du territoire ont été atteintes. Ni son communiqué ni l'article de Berita Harian ne donnent un décompte des ménages ou des données permettant de vérifier cette couverture globale de façon indépendante. L'organisme rappelle que l'opération s'inscrit dans une aide plus large aux populations de différentes convictions.",
-            "Le Patriarcat latin de Jérusalem a relaté séparément une visite pastorale effectuée du 17 au 20 décembre. Il décrit des temps de prière et des rencontres avec des familles palestiniennes déplacées dont les conditions de logement ont été aggravées par les pluies. Ce témoignage éclaire le rôle communautaire de la paroisse sans confirmer le nombre de colis.",
-            "Berita Harian évoque aussi une précédente distribution d'abris d'hiver dans le sud de Gaza. Humanity Matters participe également au réseau SG for Humanity. Le ministère singapourien de la Culture, de la Communauté et de la Jeunesse a annoncé le 15 décembre plus de 200 000 dollars singapouriens pour une aide hivernale comprenant couvertures et récipients d'eau.",
-            "La remise de ce chargement distinct au Croissant-Rouge égyptien est prévue pour janvier 2027. Cette aide future n'est pas la distribution alimentaire de Noël déjà réalisée. Les besoins durables en nourriture, en eau, en logement et en soins restent à satisfaire."
-          ],
-          "editorial": "L'amour du prochain prend forme dans des gestes concrets. La coopération entre traditions différentes peut soutenir les plus vulnérables sans condition de croyance. Prions pour la paix et pour une assistance responsable, accessible à tous les civils."
-        },
-        "de-DE": {
-          "title": "Jordanische und singapurische Hilfsorganisationen unterstützen Christen in Gaza zu Weihnachten",
-          "summary": "In Zusammenarbeit mit der Heilige-Familie-Kirche wurden Grundnahrungsmittel ausgegeben. Die Hilfsorganisation berichtete am 29. Dezember darüber; die Gesamtzahl der Empfänger ist nicht unabhängig belegt.",
-          "body": [
-            "Jordanische Hilfsorganisationen und die in Singapur ansässige Humanity Matters haben christliche Haushalte in Gaza zu Weihnachten und Neujahr mit Grundnahrungsmitteln unterstützt. Die jordanische Nachrichtenagentur Petra berichtete am 29. Dezember unter Berufung auf die Jordan Hashemite Charity Organization (JHCO), deren örtlicher Partner die Verteilung durchführte.",
-            "Zwei Tage zuvor berichtete die singapurische Zeitung Berita Harian über die Zusammenarbeit mit der Heilige-Familie-Kirche. Ein Video von Humanity Matters zeigte Mitarbeitende und Freiwillige beim Packen von Mehl und Speiseöl für die Gemeinde. Das Material bestätigt das Hilfsprojekt, nicht dessen gesamte Reichweite.",
-            "JHCO erklärte, sämtliche christlichen Familien des Gebiets seien erreicht worden. Weder die Erklärung noch der Bericht von Berita Harian nennen eine Haushaltszahl oder bieten eine unabhängige Bestätigung dieser vollständigen Abdeckung. Die Organisation ordnet die Weihnachtshilfe in ihre breitere Unterstützung von Menschen unterschiedlicher Überzeugungen ein.",
-            "Das Lateinische Patriarchat von Jerusalem berichtete unabhängig davon über einen Pastoralbesuch vom 17. bis 20. Dezember. Dabei fanden Gebete und Besuche bei vertriebenen palästinensischen Familien statt, deren Unterkünfte durch Regen zusätzlich beeinträchtigt wurden. Der Bericht verdeutlicht die Rolle der Gemeinde, bestätigt aber keine Paketanzahl.",
-            "Laut Berita Harian stellte Humanity Matters bereits zuvor Winterunterkünfte im Süden Gazas bereit. Die Organisation gehört außerdem dem Netzwerk SG for Humanity an. Singapurs Ministerium für Kultur, Gemeinschaft und Jugend meldete am 15. Dezember eine Zusage von über 200.000 Singapur-Dollar für Winterhilfe mit Decken und Wasserbehältern.",
-            "Die Übergabe dieser getrennten Hilfslieferung an den Ägyptischen Roten Halbmond ist für Januar 2027 geplant. Sie darf nicht mit der bereits erfolgten Lebensmittelverteilung zu Weihnachten verwechselt werden. Der langfristige Bedarf an Nahrung, Trinkwasser, Unterkünften und medizinischer Versorgung bleibt bestehen."
-          ],
-          "editorial": "Nächstenliebe wird in konkreter Fürsorge sichtbar. Menschen verschiedener Glaubenstraditionen können gemeinsam helfen, ohne Unterstützung von einer bestimmten Überzeugung abhängig zu machen. Wir beten für Frieden sowie eine verantwortungsvolle humanitäre Hilfe für alle Zivilpersonen."
-        },
-        "it-IT": {
-          "title": "Giordania e Singapore portano aiuti alimentari natalizi ai cristiani di Gaza",
-          "summary": "Il progetto ha coinvolto la chiesa della Sacra Famiglia. La notizia è stata diffusa il 29 dicembre, senza una verifica indipendente del numero complessivo dei beneficiari.",
-          "body": [
-            "Organizzazioni umanitarie giordane e Humanity Matters, con sede a Singapore, hanno collaborato alla distribuzione di alimenti di base alle famiglie cristiane di Gaza durante le festività di Natale e Capodanno. Il 29 dicembre l'agenzia Petra ha riferito l'iniziativa citando la Jordan Hashemite Charity Organization (JHCO), il cui partner locale ha curato la distribuzione.",
-            "Due giorni prima il quotidiano singaporiano Berita Harian aveva raccontato la collaborazione con la chiesa della Sacra Famiglia. Un video pubblicato da Humanity Matters mostrava personale e volontari preparare pacchi di farina e olio da cucina per la parrocchia. Il materiale documenta l'iniziativa, ma non ne stabilisce la portata complessiva.",
-            "JHCO ha dichiarato che l'operazione ha raggiunto tutte le famiglie cristiane del territorio. Né il comunicato né l'articolo di Berita Harian forniscono un numero di nuclei familiari o documentazione sufficiente a verificarne la copertura totale. L'ente inserisce l'intervento natalizio nella sua assistenza più ampia a persone di diverse convinzioni religiose.",
-            "Il Patriarcato latino di Gerusalemme ha documentato separatamente una visita pastorale dal 17 al 20 dicembre, con momenti di preghiera e incontri con famiglie palestinesi sfollate, le cui condizioni abitative erano aggravate dalle piogge. Il racconto spiega il ruolo comunitario della parrocchia, ma non conferma il numero dei pacchi alimentari.",
-            "Berita Harian ha inoltre riferito di una distribuzione precedente di ripari invernali nel sud di Gaza. Humanity Matters fa parte anche della rete SG for Humanity. Il 15 dicembre il ministero singaporiano della Cultura, Comunità e Gioventù ha annunciato un impegno superiore a 200.000 dollari di Singapore per aiuti invernali, tra cui coperte e contenitori per l'acqua.",
-            "È prevista per gennaio 2027 la consegna di questa distinta spedizione alla Mezzaluna Rossa egiziana. Non va confusa con la distribuzione natalizia già avvenuta. Restano aperte le necessità a lungo termine di alimentazione, acqua, alloggio e assistenza sanitaria."
-          ],
-          "editorial": "L'amore per il prossimo si manifesta nella cura concreta. La collaborazione fra tradizioni diverse può sostenere le persone vulnerabili senza imporre una particolare fede. Incoraggiamo la preghiera per la pace e un'assistenza responsabile a tutti i civili."
-        },
-        "zh-CN": {
-          "title": "约旦与新加坡合作，为加沙基督徒家庭提供圣诞食品援助",
-          "summary": "当地圣家教堂参与基本食品分发。约旦慈善机构于12月29日发布消息，但援助总人数尚无独立核实。",
-          "body": [
-            "在圣诞节和新年期间，约旦救援组织与新加坡 Humanity Matters 合作，为加沙基督徒家庭提供基本食品。约旦通讯社 Petra 于12月29日援引约旦哈希姆慈善组织（JHCO）的声明报道此事，其当地合作伙伴负责具体分发。",
-            "两天前，新加坡马来语报纸 Berita Harian 已报道与圣家教堂的合作。Humanity Matters 发布的视频显示，工作人员和志愿者准备面粉、食用油等物品，并送往堂区。这些材料支持食品援助确已开展，但不能确认整体覆盖范围。",
-            "JHCO 表示，行动已覆盖加沙境内所有基督徒家庭。不过，相关声明及报纸报道没有公布家庭数量，也未提供足以独立核实全面覆盖的数据。该组织将此次圣诞活动纳入面向不同宗教信仰民众的整体救援工作。",
-            "耶路撒冷拉丁礼宗主教区另行报道了12月17日至20日的牧灵访问，其中包括祷告和看望流离失所的巴勒斯坦家庭。这些家庭的居住环境受到降雨进一步影响。该报道有助于了解教堂的社区作用，但未证实食品包裹数量。",
-            "Berita Harian 还报道 Humanity Matters 此前曾在加沙南部提供冬季临时住所。该组织也参与 SG for Humanity 援助网络。新加坡文化、社区及青年部于12月15日宣布投入逾20万新加坡元提供冬季用品，包括毯子和储水容器。",
-            "这批独立的冬季援助物资计划于2027年1月移交埃及红新月会，不能作为已经完成的圣诞食品分发计算。民众对食物、饮水、住所和医疗的长期需求仍有待解决。"
-          ],
-          "editorial": "爱邻舍体现在具体的照顾中。不同信仰背景的人和组织可以携手援助弱势家庭，而无需要求受助者接受特定信仰。愿我们为和平祷告，并支持面向所有平民的负责任人道援助。"
-        },
-        "ja-JP": {
-          "title": "ヨルダンとシンガポールの団体、ガザのキリスト者家庭へクリスマスの食料支援",
-          "summary": "聖家族教会と協力して食料品の配布が行われた。12月29日に支援団体が成果を発表したが、全体の対象世帯数は独立した確認が得られていない。",
-          "body": [
-            "クリスマスと新年に合わせ、ヨルダンの援助団体とシンガポールに拠点を置く Humanity Matters がガザのキリスト者家庭に基本的な食料を届けた。ヨルダン通信社 Petra は12月29日、Jordan Hashemite Charity Organization（JHCO）の声明を伝え、現地の協力団体が配布を実施したと報じた。",
-            "その2日前、シンガポールのマレー語紙 Berita Harian は聖家族教会との協力を報道した。Humanity Matters が公開した映像には、職員やボランティアが小麦粉や食用油などを梱包し、教会に届ける準備をする様子が映っていた。支援活動の存在は裏付けられるが、全体規模を示すものではない。",
-            "JHCO はガザのすべてのキリスト者家庭に支援が届いたと説明している。ただし、声明と新聞記事のいずれも世帯数や完全な網羅性を独立して検証できる資料を示していない。団体は今回のクリスマス支援を、さまざまな信仰を持つ住民への幅広い救援活動の一環と位置付けている。",
-            "エルサレムのラテン総大司教区は別の報告で、12月17日から20日の司牧訪問について伝えた。地域での祈りや、降雨で生活環境がさらに悪化した避難家庭との交流について紹介している。教会が地域で果たす役割を理解する資料だが、食料配布数を確認するものではない。",
-            "Berita Harian によると Humanity Matters は以前にもガザ南部で冬季用の避難施設を提供した。同団体は SG for Humanity にも参加しており、シンガポール文化・地域社会・青年省は12月15日、毛布や水容器を含む冬季支援に20万シンガポールドル超の資金を拠出すると発表した。",
-            "この別の援助物資は2027年1月にエジプト赤新月社に引き渡される予定で、既に実施されたクリスマス食料配布とは区別すべきだ。食料、水、住居、医療などの長期的な必要はなお残っている。"
-          ],
-          "editorial": "隣人愛は具体的な気遣いや奉仕に表れる。異なる信仰の人々が協力し、特定の信仰を条件とせずに困難な家庭を支えることができる。平和のために祈り、すべての民間人に責任ある人道支援が届くことを願う。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T21:20:56Z"
     }
   ],
   "editorial_highlight": {
     "date": "2027-01-02",
-    "article_id": "2027-01-02-ir-trump-press-conference-escalation"
+    "article_id": "2027-01-02-ir-trump-press-conference-escalation",
+    "secondary_article_id": "2027-01-02-us-grace-district-free-indeed"
   }
 }

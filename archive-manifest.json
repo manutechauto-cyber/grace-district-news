@@ -574,6 +574,20 @@
         "zh-CN"
       ],
       "sha256": "a19a7deb39502c3921403560809eb32717bc0283a62740cb28121cf5c3ee9130"
+    },
+    {
+      "id": "2027-01-02-us-grace-district-free-indeed",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "736328bcddf3981fe20a62af9f5ad563a5af71f80dbb36962121986ba780cfcc"
     }
   ]
 }
