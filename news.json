@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T02:23:38.029Z",
+  "updated_at": "2027-01-02T08:33:41.579Z",
   "articles": [
+    {
+      "id": "2027-01-02-id-aldi-adilang-faith-testimony-2018",
+      "published_at": "2027-01-02",
+      "published_at_datetime": "2027-01-02T08:33:41.579Z",
+      "country": "ID",
+      "category": "community",
+      "source": "CBN News • 2018 interview",
+      "url": "https://cbn.com/news/news/god-so-great-bible-helps-indonesian-teenager-survive-49-days-sea",
+      "sources": [
+        {
+          "name": "CBN News — interview with Aldi Adilang (November 2018)",
+          "url": "https://cbn.com/news/news/god-so-great-bible-helps-indonesian-teenager-survive-49-days-sea"
+        },
+        {
+          "name": "Associated Press via KSL — September 2018",
+          "url": "https://www.ksl.com/article/46395619/indonesian-teenager-rescued-after-drifting-49-days-at-sea"
+        },
+        {
+          "name": "Sky News — September 2018",
+          "url": "https://news.sky.com/story/aldi-novel-adilang-video-shows-moment-indonesian-teen-rescued-after-49-days-adrift-at-sea-11511422"
+        },
+        {
+          "name": "The Straits Times — September 2018",
+          "url": "https://www.straitstimes.com/asia/indonesian-teen-rescued-after-49-days-at-sea-had-survived-two-similar-experiences"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-02-id-aldi-adilang-faith-testimony-2018.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Faith testimony from 2018: Aldi Adilang survived 49 days at sea",
+          "summary": "A documented story from Indonesia, not a new rescue: Aldi Novel Adilang endured weeks adrift and later described how prayer, Scripture and worship sustained his hope.",
+          "body": [
+            "In 2018, Indonesian teenager Aldi Novel Adilang was working on a floating fishing platform when severe weather broke its moorings. The young man was carried into the Pacific Ocean on a structure meant to remain anchored. He survived 49 days before being rescued near Guam. This is a retrospective of that documented experience, not an incident that occurred in January 2027.",
+            "In an interview with the Associated Press in September 2018, Aldi described supplies running out early in his ordeal and trying to survive with what was available on the platform. A passing ship eventually rescued him on August 31. Indonesian consular officials in Japan helped arrange his return to his family. These accounts, published at the time, establish the basic chronology without relying on a circulating social-media caption.",
+            "The personal dimension of the story emerged from subsequent interviews. Speaking to CBN in November 2018, Aldi explained that he took strength from reading the Bible, praying and singing worship songs. Sky News and other contemporary reports also described his religious practice during the ordeal. His testimony presents faith as a source of courage in a frightening and uncertain situation.",
+            "The rescue also depended on people acting. A ship crew responded, and consular officials assisted with his journey home. That chain of practical assistance matters alongside the testimony. The story should not be read as a guarantee that individuals can safely survive a similar emergency, or as a judgment about those who do not make it home. The contemporary reporting describes an extraordinary outcome.",
+            "Nearly a decade later, Aldi’s account can still prompt an honest conversation about hope, the value of human life and responsibility for those working in hazardous conditions. Its age does not diminish its significance; it does require that readers distinguish the historic rescue from a current news event. The image accompanying this article is an editorial illustration, not an original rescue photograph."
+          ],
+          "editorial": "Grace District reflects on Psalm 46:1, which presents God as refuge and strength in trouble. Aldi’s testimony invites endurance without denying fear, and gratitude without overlooking the people who helped him. Faith and practical care can stand together: pray, encourage others, and respond to suffering with compassion."
+        },
+        "pt-BR": {
+          "title": "Testemunho de fé de 2018: Aldi Adilang sobreviveu 49 dias à deriva",
+          "summary": "Uma história documentada da Indonésia, não um resgate recente: Aldi Novel Adilang passou semanas em alto-mar e contou como a oração, a Bíblia e o louvor sustentaram sua esperança.",
+          "body": [
+            "Em 2018, o jovem indonésio Aldi Novel Adilang trabalhava em uma plataforma flutuante de pesca quando o mau tempo rompeu suas amarras. A estrutura, que deveria permanecer ancorada, foi levada para o Oceano Pacífico. Aldi sobreviveu 49 dias até ser resgatado nas proximidades de Guam. Esta é uma retrospectiva daquela experiência documentada, não um acontecimento de janeiro de 2027.",
+            "Em entrevista à Associated Press em setembro de 2018, Aldi relatou que seus mantimentos se esgotaram poucos dias depois do início da provação e que precisou recorrer ao que havia na plataforma. Uma embarcação o resgatou em 31 de agosto. Representantes do consulado indonésio no Japão ajudaram a organizar seu retorno à família. Os relatos publicados na época estabelecem a cronologia básica, independentemente das publicações que circulam nas redes sociais.",
+            "A dimensão pessoal da história ganhou destaque em entrevistas posteriores. Ao conversar com a CBN em novembro de 2018, Aldi explicou que encontrava forças na leitura da Bíblia, na oração e nas canções de louvor. A Sky News e outras reportagens contemporâneas também registraram suas práticas de fé durante a provação. Trata-se de seu próprio testemunho sobre a coragem que encontrou diante da solidão e da incerteza.",
+            "O desfecho também dependeu de pessoas que agiram. A tripulação de um navio prestou socorro, e funcionários consulares ajudaram na viagem de volta. Essa rede de cuidado concreto é parte fundamental da história. O episódio não representa uma garantia de sobrevivência em uma emergência semelhante, nem permite julgar quem não consegue voltar para casa. Foi uma experiência extraordinária, não uma regra.",
+            "Quase uma década depois, o relato de Aldi continua capaz de alimentar uma conversa honesta sobre esperança, valor da vida e responsabilidade com trabalhadores expostos a condições perigosas. O tempo transcorrido não diminui a força da história, mas exige separar o resgate histórico de uma notícia atual. A capa desta matéria é uma ilustração editorial, não uma fotografia original do salvamento."
+          ],
+          "editorial": "O Grace District reflete à luz de Salmos 46:1, que apresenta Deus como refúgio e fortaleza nas dificuldades. O testemunho de Aldi nos convida à perseverança sem negar o medo e à gratidão sem esquecer as pessoas que o ajudaram. Fé e cuidado prático caminham juntos: ore, encoraje e responda ao sofrimento com compaixão."
+        },
+        "es-ES": {
+          "title": "Testimonio de fe de 2018: Aldi Adilang sobrevivió 49 días a la deriva",
+          "summary": "Una historia documentada de Indonesia, no un rescate reciente: Aldi Novel Adilang pasó semanas en alta mar y contó cómo la oración, la Biblia y la alabanza sostuvieron su esperanza.",
+          "body": [
+            "En 2018, el joven indonesio Aldi Novel Adilang trabajaba en una plataforma flotante de pesca cuando el mal tiempo rompió sus amarras. La estructura, concebida para permanecer anclada, fue arrastrada hacia el océano Pacífico. Aldi sobrevivió 49 días hasta ser rescatado cerca de Guam. Este artículo recuerda aquella experiencia documentada, no un hecho de enero de 2027.",
+            "En una entrevista con Associated Press en septiembre de 2018, Aldi relató que sus provisiones se agotaron al principio de la experiencia y que procuró subsistir con los recursos de la plataforma. Una embarcación lo rescató el 31 de agosto. Funcionarios consulares indonesios en Japón ayudaron a organizar su regreso con su familia. Los relatos de la época permiten establecer la cronología básica sin depender de publicaciones en redes sociales.",
+            "La dimensión personal de la historia quedó reflejada en entrevistas posteriores. Al hablar con CBN en noviembre de 2018, Aldi explicó que encontraba fuerzas al leer la Biblia, orar y cantar alabanzas. Sky News y otros medios de la época también documentaron sus prácticas religiosas. Su testimonio describe la fe como una fuente de ánimo ante una situación aterradora e incierta.",
+            "El rescate también dependió de personas que actuaron. Una tripulación prestó auxilio y el personal consular facilitó el retorno. Esa cadena de ayuda concreta merece atención junto con el testimonio. La historia no garantiza que alguien pueda sobrevivir a una emergencia similar ni permite juzgar a quienes no logran regresar. El desenlace fue extraordinario.",
+            "Casi una década después, el relato de Aldi sigue invitando a conversar sobre la esperanza, el valor de la vida y la responsabilidad hacia quienes trabajan en condiciones peligrosas. El paso del tiempo no reduce su significado, pero exige distinguir aquel rescate de las noticias actuales. La imagen que acompaña este artículo es una ilustración editorial, no una fotografía original del rescate."
+          ],
+          "editorial": "Grace District reflexiona a la luz del Salmo 46:1, que presenta a Dios como refugio y fortaleza en la dificultad. El testimonio de Aldi invita a perseverar sin negar el miedo y a agradecer sin olvidar a quienes ayudaron. La fe y el cuidado práctico pueden caminar juntos: ora, anima y responde al sufrimiento con compasión."
+        },
+        "fr-FR": {
+          "title": "Témoignage de foi de 2018 : Aldi Adilang a survécu 49 jours en mer",
+          "summary": "Cette histoire documentée en Indonésie n’est pas un sauvetage récent. Aldi Novel Adilang a raconté comment la prière, la Bible et les chants de louange ont entretenu son espérance.",
+          "body": [
+            "En 2018, le jeune Indonésien Aldi Novel Adilang travaillait sur une plateforme flottante de pêche lorsque des intempéries ont rompu ses amarres. La structure, conçue pour rester ancrée, a dérivé dans le Pacifique. Aldi a survécu 49 jours avant d’être secouru près de Guam. Il s’agit d’un retour sur cette expérience documentée, et non d’un événement de janvier 2027.",
+            "Dans un entretien accordé à Associated Press en septembre 2018, Aldi a expliqué que ses réserves s’étaient rapidement épuisées et qu’il avait dû se débrouiller avec les ressources de la plateforme. Un navire l’a secouru le 31 août. Des agents consulaires indonésiens au Japon ont contribué à organiser son retour auprès de sa famille. Les récits de l’époque établissent ainsi la chronologie essentielle.",
+            "Des entretiens ultérieurs ont révélé la dimension personnelle de son histoire. En novembre 2018, Aldi a expliqué à CBN qu’il puisait des forces dans la lecture de la Bible, la prière et les chants de louange. Sky News et d’autres médias contemporains ont également évoqué ses pratiques religieuses. Son témoignage décrit la foi comme une source de courage dans une épreuve marquée par l’incertitude.",
+            "Le dénouement dépendait aussi de personnes qui ont agi. Un équipage a porté secours au jeune homme et des agents consulaires ont facilité son retour. Cette chaîne d’aide concrète mérite d’être reconnue. L’histoire ne garantit pas qu’une personne survivrait à une situation semblable et ne saurait justifier un jugement envers ceux qui ne reviennent pas. Son issue demeure exceptionnelle.",
+            "Près d’une décennie plus tard, le récit d’Aldi invite encore à réfléchir à l’espérance, à la valeur de la vie et à la protection des travailleurs exposés à des conditions dangereuses. Son ancienneté n’enlève rien à sa portée, mais il faut distinguer le sauvetage historique d’une actualité récente. L’image accompagnant l’article est une illustration éditoriale et non une photographie originale du sauvetage."
+          ],
+          "editorial": "Grace District médite le Psaume 46:1, qui présente Dieu comme refuge et force dans l’épreuve. Ce témoignage invite à persévérer sans nier la peur et à remercier sans oublier ceux qui ont aidé. La foi et le soin concret vont ensemble : prier, encourager et répondre à la souffrance avec compassion."
+        },
+        "de-DE": {
+          "title": "Glaubenszeugnis aus dem Jahr 2018: Aldi Adilang überlebte 49 Tage auf See",
+          "summary": "Eine dokumentierte Geschichte aus Indonesien, keine aktuelle Rettung: Aldi Novel Adilang berichtete, wie Gebet, Bibellektüre und Lobpreis seine Hoffnung stärkten.",
+          "body": [
+            "Im Jahr 2018 arbeitete der junge Indonesier Aldi Novel Adilang auf einer schwimmenden Fischereiplattform, als Unwetter ihre Verankerung löste. Die eigentlich fest verankerte Konstruktion trieb in den Pazifik. Aldi überlebte 49 Tage, bevor er nahe Guam gerettet wurde. Dieser Beitrag blickt auf das dokumentierte Ereignis zurück; es handelt sich nicht um eine Meldung aus dem Januar 2027.",
+            "In einem Interview mit Associated Press im September 2018 schilderte Aldi, dass seine Vorräte früh zur Neige gingen und er mit den auf der Plattform verfügbaren Mitteln überleben musste. Ein Schiff rettete ihn am 31. August. Indonesische Konsularbeamte in Japan halfen, seine Rückkehr zur Familie zu organisieren. Die zeitgenössischen Berichte belegen die grundlegende Chronologie unabhängig von Beiträgen in sozialen Medien.",
+            "Spätere Interviews machten die persönliche Seite seiner Geschichte deutlich. Im November 2018 erklärte Aldi gegenüber CBN, dass er durch Bibellesen, Gebet und Lobpreislieder Kraft gewann. Sky News und weitere damalige Berichte erwähnten ebenfalls seine religiösen Gewohnheiten. Sein Zeugnis beschreibt Glauben als Quelle des Mutes in einer beängstigenden und ungewissen Lage.",
+            "Die Rettung hing auch von Menschen ab, die handelten. Eine Schiffsbesatzung half, und Konsularbeamte ermöglichten die Heimkehr. Diese praktischen Hilfen verdienen neben dem Glaubenszeugnis Beachtung. Die Geschichte ist keine Überlebensgarantie für ähnliche Notfälle und kein Maßstab, um Menschen zu beurteilen, die nicht nach Hause zurückkehren. Der Ausgang war außergewöhnlich.",
+            "Fast ein Jahrzehnt später regt Aldis Bericht weiterhin dazu an, über Hoffnung, den Wert menschlichen Lebens und die Verantwortung gegenüber Menschen in gefährlichen Arbeitsbedingungen nachzudenken. Das Alter der Geschichte mindert nicht ihre Bedeutung, verlangt aber eine klare Unterscheidung von aktuellen Nachrichten. Das begleitende Bild ist eine redaktionelle Illustration, kein Originalfoto der Rettung."
+          ],
+          "editorial": "Grace District betrachtet Psalm 46,1, der Gott als Zuflucht und Kraft in der Not beschreibt. Aldis Zeugnis lädt zum Durchhalten ein, ohne Angst zu verleugnen, und zur Dankbarkeit, ohne die Helfenden zu vergessen. Glaube und konkrete Fürsorge gehören zusammen: beten, ermutigen und Leid mit Mitgefühl begegnen."
+        },
+        "it-IT": {
+          "title": "Testimonianza di fede del 2018: Aldi Adilang sopravvisse 49 giorni alla deriva",
+          "summary": "Una storia documentata dall’Indonesia, non un salvataggio recente: Aldi Novel Adilang raccontò come la preghiera, la Bibbia e i canti di lode sostennero la sua speranza.",
+          "body": [
+            "Nel 2018 il giovane indonesiano Aldi Novel Adilang lavorava su una piattaforma galleggiante da pesca quando il maltempo ne spezzò gli ormeggi. La struttura, destinata a rimanere ancorata, andò alla deriva nell’oceano Pacifico. Aldi sopravvisse 49 giorni prima di essere soccorso vicino a Guam. Questa è una retrospettiva di quell’esperienza documentata, non un fatto del gennaio 2027.",
+            "In un’intervista ad Associated Press nel settembre 2018, Aldi raccontò che le provviste terminarono presto e che cercò di sopravvivere con le risorse disponibili sulla piattaforma. Una nave lo soccorse il 31 agosto. Funzionari consolari indonesiani in Giappone aiutarono a organizzare il suo ritorno presso la famiglia. Le cronache dell’epoca stabiliscono la sequenza essenziale degli eventi, senza dipendere dai post sui social.",
+            "Le interviste successive misero in luce la dimensione personale della vicenda. Nel novembre 2018 Aldi spiegò a CBN di aver trovato forza nella lettura della Bibbia, nella preghiera e nei canti di lode. Anche Sky News e altri servizi dell’epoca raccontarono le sue pratiche religiose. La sua testimonianza presenta la fede come fonte di coraggio in condizioni di paura e incertezza.",
+            "Il salvataggio dipese anche da persone che agirono. Un equipaggio prestò soccorso e il personale consolare facilitò il ritorno. Questa catena di aiuto concreto è parte integrante della storia. Il racconto non garantisce la sopravvivenza in emergenze simili né autorizza a giudicare chi non fa ritorno. L’esito fu straordinario.",
+            "Quasi un decennio dopo, la vicenda invita ancora a riflettere sulla speranza, sul valore della vita e sulla responsabilità verso chi lavora in condizioni pericolose. Il tempo trascorso non riduce il suo significato, ma impone di distinguere il salvataggio storico da una notizia attuale. L’immagine che accompagna l’articolo è un’illustrazione editoriale, non una fotografia originale del soccorso."
+          ],
+          "editorial": "Grace District riflette sul Salmo 46:1, che presenta Dio come rifugio e forza nelle difficoltà. La testimonianza di Aldi invita a perseverare senza negare la paura e a essere grati senza dimenticare chi ha aiutato. Fede e cura concreta possono camminare insieme: pregare, incoraggiare e rispondere alla sofferenza con compassione."
+        },
+        "zh-CN": {
+          "title": "2018年的信仰见证：阿尔迪·阿迪朗在海上漂流49天后生还",
+          "summary": "这是一段有据可查的印度尼西亚往事，并非近期救援。阿尔迪·诺维尔·阿迪朗讲述了祷告、阅读《圣经》和赞美诗如何支撑他的希望。",
+          "body": [
+            "2018年，印度尼西亚青年阿尔迪·诺维尔·阿迪朗在一座浮动捕鱼平台上工作时，恶劣天气使系泊装置断开。原本应该固定在海上的平台漂向太平洋。他在海上生存了49天，最终在关岛附近获救。本文回顾的是这一有据可查的历史事件，并非2027年1月发生的新事件。",
+            "2018年9月，阿尔迪接受美联社采访时表示，物资在漂流初期就已耗尽，他不得不依靠平台上剩余的资源维持生命。8月31日，一艘船将他救起。印度尼西亚驻日本的领事官员协助安排他回家与家人团聚。当时的报道提供了基本时间线，而不是依赖社交媒体转发的文字。",
+            "之后的采访进一步呈现了这段经历的个人信仰层面。2018年11月，阿尔迪告诉基督教广播网CBN，阅读《圣经》、祷告和唱赞美诗给了他力量。天空新闻等当时的媒体也报道了他漂流期间的信仰生活。他的见证讲述了在恐惧和不确定之中如何寻求勇气。",
+            "这次救援也离不开采取实际行动的人。船员伸出援手，领事工作人员协助他返回家乡。这些具体的帮助与个人见证同样值得关注。这个特殊案例并不意味着在类似的紧急情况下人人都能生还，也不应成为评判未能回家者的依据。",
+            "近十年过去，这段经历依然能够引发关于希望、生命价值以及危险工作环境中劳动者权益的思考。事件发生的时间并不会减损其意义，但必须明确区分历史救援与当下新闻。本文配图为编辑创作的示意图，并非真实救援照片。"
+          ],
+          "editorial": "Grace District从《诗篇》46:1获得启示：上帝是患难中的避难所和力量。阿尔迪的见证提醒我们，坚忍不等于否认恐惧，感恩也不应忘记提供帮助的人。信仰与实际关怀可以并行：祷告、鼓励他人，以怜悯回应苦难。"
+        },
+        "ja-JP": {
+          "title": "2018年の信仰の証し：アルディ・アディランさんは49日間の漂流を生き延びた",
+          "summary": "インドネシアで記録された過去の出来事であり、最近の救助ではありません。アルディ・ノベル・アディランさんは、祈り、聖書、賛美歌が希望を支えたと語りました。",
+          "body": [
+            "2018年、インドネシアの若者アルディ・ノベル・アディランさんは浮体式の漁業施設で働いていましたが、悪天候で係留が外れました。本来は固定されている施設が太平洋を漂流し、アルディさんは49日間を生き延び、グアム近海で救助されました。この記事はその記録を振り返るもので、2027年1月の新しい出来事ではありません。",
+            "2018年9月のAP通信のインタビューで、アルディさんは漂流の早い段階で備蓄が尽き、施設にあるものを頼りに生き延びようとしたと説明しました。8月31日に船舶によって救助され、日本にいるインドネシアの領事関係者が家族のもとへの帰国を支援しました。当時の報道から基本的な経過を確認できます。",
+            "その後のインタビューでは、個人的な信仰についても語られました。2018年11月、アルディさんはCBNの取材に対し、聖書を読み、祈り、賛美歌を歌うことで力を得たと説明しました。Sky Newsなどの当時の報道も漂流中の信仰生活に触れています。恐怖と先の見えない状況において信仰が勇気の源となったという本人の証しです。",
+            "救助には実際に行動した人々も欠かせませんでした。船の乗組員が救助し、領事関係者が帰国を支援しました。こうした具体的な助けにも目を向けることが大切です。この話は同じような非常事態で生き延びられるという保証ではなく、帰還できなかった人々を判断する基準でもありません。結果は例外的なものでした。",
+            "ほぼ十年が過ぎても、この経験は希望、命の価値、危険な労働環境に置かれる人々への責任を考えるきっかけとなります。過去の出来事であることは話の意義を損ないませんが、現在のニュースと混同してはいけません。記事の画像は編集用のイメージで、実際の救助写真ではありません。"
+          ],
+          "editorial": "Grace Districtは、神を苦難の中の避け所と力として描く詩編46:1に思いを寄せます。アルディさんの証しは、恐れを否定せずに耐え、助けてくれた人々を忘れずに感謝することを促します。信仰と実際の支援は共に歩めます。祈り、励まし、苦しみに思いやりをもって応えましょう。"
+        }
+      }
+    },
     {
       "id": "2027-01-01-mz-new-year-religious-freedom-appeal",
       "published_at": "2027-01-01",
@@ -3908,131 +4038,6 @@
         }
       },
       "published_at_datetime": "2026-12-29T21:20:56Z"
-    },
-    {
-      "id": "2026-12-28-us-hulvey-provident",
-      "published_at": "2026-12-28",
-      "country": "US",
-      "category": "music",
-      "source": "Rapzilla",
-      "url": "https://rapzilla.com/2026-12-hulvey-signs-provident-entertainment-reach-records/",
-      "sources": [
-        {
-          "name": "Rapzilla",
-          "url": "https://rapzilla.com/2026-12-hulvey-signs-provident-entertainment-reach-records/"
-        },
-        {
-          "name": "Hallels",
-          "url": "https://www.hallels.com/articles/42384/20261229/hulvey-leaves-lecrae-s-reach-records-for-sony-s-provident-entertainment-in-surprise-year-end-announcement.htm"
-        },
-        {
-          "name": "BMI",
-          "url": "https://www.bmi.com/news/bmi-celebrates-its-57th-annual-gma-dove-awards-winners"
-        },
-        {
-          "name": "Rapzilla – January announcement",
-          "url": "https://rapzilla.com/2026-01-hulvey-announces-final-album-reach-records/"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Hulvey starts a new recording chapter with Provident Entertainment",
-          "summary": "The Christian hip-hop artist has signed with Sony Music’s faith-focused division after his years with Reach Records, Rapzilla reported on December 28.",
-          "body": [
-            "Hulvey is entering 2027 with a different recording partner. Rapzilla reported on December 28 that the Georgia-raised Christian rapper had agreed to a deal with Provident Entertainment, part of Sony Music's faith-focused business. Hallels also covered the announcement the following day.",
-            "The change was not entirely unexpected. In January, Hulvey had already told listeners that his next album would complete his commitment to Reach Records. He expressed appreciation for the opportunity the label had given him, rather than presenting the move as a dispute. Hallels reports that the original agreement dates back to 2019 and was publicly announced in 2020.",
-            "The intervening years included collaborations that brought the artist's rap and worship audiences closer together. Hallels cites his work with Forrest Frank, including No Longer Bound and Altar. These releases provide useful background for understanding why the choice of a new partner is of interest beyond Christian rap's established audience.",
-            "His final Reach album, COULD BE TONIGHT, earned the Christian rap and hip-hop album trophy at the 57th Dove Awards in Nashville on October 6. Music rights organization BMI independently lists the record among that ceremony's winners. The distinction rewards work already released; it does not establish what his next project will sound like.",
-            "Details of the new agreement, including its commercial terms and the release schedule, are not yet established by the cited reports. A new recording partner does not necessarily imply a change of musical genre or message. For listeners, the next confirmed release will be a better basis for evaluating this new phase than speculation around the announcement."
-          ],
-          "editorial": "For Christian hip-hop, this is a useful reminder that career decisions and creative convictions are not identical. A stronger distribution network can create opportunities, but the substance of an artist's work matters more than the logo behind it. We look forward to hearing new material rather than assuming in advance what this partnership will deliver."
-        },
-        "pt-BR": {
-          "title": "Hulvey inicia nova etapa musical com a Provident Entertainment",
-          "summary": "O rapper cristão assinou com a divisão da Sony dedicada à música de fé após sua trajetória na Reach Records, segundo notícia de 28 de dezembro.",
-          "body": [
-            "Hulvey vai entrar em 2027 com uma nova parceira no mercado fonográfico. O Rapzilla noticiou em 28 de dezembro que o rapper cristão, ligado ao estado americano da Geórgia, firmou contrato com a Provident Entertainment, divisão da Sony Music voltada à música de fé. O Hallels repercutiu a notícia no dia seguinte.",
-            "A transição já vinha sendo anunciada. Em janeiro, Hulvey comunicou que seu próximo disco encerraria o compromisso com a Reach Records. Na ocasião, reconheceu as oportunidades recebidas da gravadora, sem apresentar sua decisão como resultado de uma disputa. O Hallels registra que o acordo original remonta a 2019 e foi divulgado publicamente em 2020.",
-            "Nesse período, algumas colaborações aproximaram os públicos do rap cristão e da música de adoração. O Hallels menciona trabalhos com Forrest Frank, entre eles No Longer Bound e Altar. Esse percurso ajuda a compreender por que a mudança interessa também a ouvintes que não acompanham regularmente o hip-hop cristão.",
-            "O último álbum pela Reach, COULD BE TONIGHT, recebeu o troféu de álbum de rap e hip-hop cristão na 57ª edição do Dove Awards, realizada em Nashville em 6 de outubro. A organização de direitos musicais BMI confirma a conquista em sua relação de vencedores. A premiação reconhece uma obra já divulgada, e não antecipa o formato do próximo projeto.",
-            "Os termos comerciais do novo contrato e o cronograma de lançamentos ainda não aparecem nas fontes consultadas. A troca de gravadora não significa necessariamente mudança de gênero musical ou de mensagem. A próxima gravação confirmada será uma base mais segura para avaliar o novo momento do artista do que especulações em torno do anúncio."
-          ],
-          "editorial": "A notícia lembra que decisões profissionais e convicções artísticas não são a mesma coisa. Uma estrutura maior de distribuição pode ampliar oportunidades, mas a mensagem e a qualidade da obra continuam sendo fundamentais. Preferimos aguardar as novas músicas antes de atribuir resultados ou mudanças à parceria."
-        },
-        "es-ES": {
-          "title": "Hulvey abre una nueva etapa discográfica con Provident Entertainment",
-          "summary": "El rapero cristiano ha firmado con la división de música de fe de Sony tras su trayectoria en Reach Records.",
-          "body": [
-            "Rapzilla informó el 28 de diciembre que Hulvey comenzará 2027 con un nuevo sello, Provident Entertainment, perteneciente al negocio de música cristiana de Sony. Hallels publicó la noticia al día siguiente.",
-            "El cambio no era completamente inesperado. En enero, Hulvey había señalado que su próximo disco cerraría su compromiso con Reach Records, agradeciendo las oportunidades recibidas. El acuerdo inicial se remonta a 2019 y se anunció en 2020, según Hallels.",
-            "Su trayectoria incluye colaboraciones con Forrest Frank, como No Longer Bound y Altar, que conectaron públicos del rap y la adoración contemporánea. Ese recorrido explica el interés por esta nueva etapa.",
-            "COULD BE TONIGHT, su último álbum en Reach, ganó el reconocimiento al álbum de rap y hip-hop cristiano en los Dove Awards celebrados el 6 de octubre en Nashville. BMI confirma el premio en su listado.",
-            "Las condiciones del contrato y el calendario de próximos lanzamientos no están acreditados en las fuentes. El nuevo sello no permite anticipar por sí solo ni el estilo ni el contenido de su futura música."
-          ],
-          "editorial": "Una nueva estructura profesional puede ofrecer oportunidades, pero no sustituye la identidad artística. Conviene escuchar la próxima obra antes de juzgar qué aportará el acuerdo."
-        },
-        "fr-FR": {
-          "title": "Hulvey ouvre un nouveau chapitre chez Provident Entertainment",
-          "summary": "Le rappeur chrétien quitte Reach Records pour rejoindre l'activité musicale confessionnelle de Sony.",
-          "body": [
-            "Le 28 décembre, Rapzilla a annoncé que Hulvey avait conclu un accord avec Provident Entertainment, une division de Sony tournée vers la musique chrétienne. Hallels a repris l'information le lendemain.",
-            "Le changement était annoncé depuis janvier : l'artiste avait indiqué que son prochain album serait le dernier chez Reach Records, tout en remerciant son ancien label. D'après Hallels, leur collaboration remonte à 2019 et a été rendue publique en 2020.",
-            "Ses collaborations avec Forrest Frank, notamment No Longer Bound et Altar, ont rapproché les publics du rap chrétien et de la louange. Cette expérience explique l'intérêt suscité par sa nouvelle orientation professionnelle.",
-            "Son dernier disque chez Reach, COULD BE TONIGHT, a reçu le prix de l'album rap et hip-hop chrétien aux Dove Awards du 6 octobre à Nashville. L'organisme musical BMI confirme cette distinction.",
-            "Les sources consultées n'établissent ni les conditions commerciales de l'accord ni les dates de sortie des prochaines chansons. Le choix d'un label ne suffit pas à déterminer le style musical futur."
-          ],
-          "editorial": "Une structure de distribution peut ouvrir des portes, mais l'identité d'une œuvre ne se réduit pas à son label. Attendons les prochaines chansons pour apprécier ce nouveau chapitre."
-        },
-        "de-DE": {
-          "title": "Hulvey beginnt bei Provident Entertainment einen neuen Abschnitt",
-          "summary": "Der christliche Rapper schließt sich nach seinen Jahren bei Reach Records der auf Glaubensmusik ausgerichteten Sony-Sparte an.",
-          "body": [
-            "Rapzilla berichtete am 28. Dezember über Hulveys neuen Vertrag mit Provident Entertainment, einer auf christliche Musik ausgerichteten Sparte von Sony. Hallels griff die Nachricht am folgenden Tag auf.",
-            "Der Wechsel zeichnete sich bereits im Januar ab. Damals kündigte Hulvey an, sein nächstes Album werde seine Verpflichtung gegenüber Reach Records abschließen, und bedankte sich für die erhaltenen Möglichkeiten. Laut Hallels begann die Zusammenarbeit 2019 und wurde 2020 öffentlich bekannt.",
-            "Mit Forrest Frank arbeitete er unter anderem an No Longer Bound und Altar. Diese Veröffentlichungen verbanden das Publikum des christlichen Hip-Hop mit Hörern moderner Anbetungsmusik.",
-            "Sein letztes Reach-Album, COULD BE TONIGHT, gewann bei den Dove Awards am 6. Oktober in Nashville die Auszeichnung als christliches Rap- und Hip-Hop-Album. Die Musikrechtsorganisation BMI bestätigt den Preis.",
-            "Die zitierten Berichte nennen weder die wirtschaftlichen Vertragsbedingungen noch einen Termin für das nächste Projekt. Vom Wechsel der Plattenfirma allein lässt sich keine neue musikalische Ausrichtung ableiten."
-          ],
-          "editorial": "Ein neuer Vertriebspartner kann Chancen schaffen, doch die Substanz einer künstlerischen Arbeit bleibt entscheidend. Erst die kommende Musik wird zeigen, was dieser Schritt bedeutet."
-        },
-        "it-IT": {
-          "title": "Hulvey apre un nuovo capitolo con Provident Entertainment",
-          "summary": "Il rapper cristiano passa alla divisione musicale di fede di Sony dopo gli anni trascorsi con Reach Records.",
-          "body": [
-            "Rapzilla ha riferito il 28 dicembre che Hulvey ha firmato un accordo con Provident Entertainment, divisione della Sony dedicata alla musica cristiana. Hallels ne ha dato notizia il giorno successivo.",
-            "Il passaggio era stato anticipato già a gennaio, quando l'artista aveva annunciato che il suo prossimo album avrebbe concluso il rapporto con Reach Records, esprimendo gratitudine per le opportunità ricevute. Secondo Hallels, l'accordo iniziale risale al 2019 e fu annunciato nel 2020.",
-            "Le collaborazioni con Forrest Frank, tra cui No Longer Bound e Altar, hanno avvicinato il pubblico del rap e quello della musica di adorazione. Questa esperienza aiuta a comprendere l'interesse per il nuovo percorso.",
-            "COULD BE TONIGHT, ultimo album con Reach, ha vinto il premio per il miglior album rap e hip-hop cristiano ai Dove Awards del 6 ottobre a Nashville. L'organizzazione musicale BMI conferma il riconoscimento.",
-            "Le fonti non precisano i termini economici del contratto né la data delle prossime pubblicazioni. La nuova etichetta non consente di prevedere automaticamente lo stile o i contenuti futuri."
-          ],
-          "editorial": "Un nuovo partner discografico può aprire opportunità, ma non sostituisce l'identità artistica. Sarà la prossima musica a mostrare il significato concreto di questo passaggio."
-        },
-        "zh-CN": {
-          "title": "Hulvey 加入 Provident Entertainment，开启唱片事业新阶段",
-          "summary": "据12月28日报道，这位基督教嘻哈歌手在 Reach Records 的合作结束后签约索尼旗下的信仰音乐部门。",
-          "body": [
-            "Rapzilla 于12月28日报道，Hulvey 已与索尼旗下专注基督教音乐的 Provident Entertainment 达成合作。Hallels 次日也报道了这一消息。",
-            "这项转变并非毫无预兆。Hulvey 在今年1月表示，下一张专辑将结束他与 Reach Records 的合约，并感谢此前获得的机会。据 Hallels，双方于2019年开始合作，2020年对外宣布。",
-            "他与 Forrest Frank 合作的 No Longer Bound 和 Altar 等作品使基督教说唱与当代敬拜音乐的听众有了更多交集。这段经历让新的合作受到关注。",
-            "其在 Reach Records 发行的最后一张专辑 COULD BE TONIGHT，于10月6日在纳什维尔举行的 Dove Awards 获得基督教说唱及嘻哈专辑奖。音乐版权机构 BMI 也确认了该奖项。",
-            "现有报道并未披露新合约的商业细节或下一次发行的日期。更换唱片公司本身不足以判断未来作品的风格与内容。"
-          ],
-          "editorial": "新的合作可能扩大传播机会，但艺术作品的价值不能只看唱片公司。我们期待实际的新作品，再评价这次合作的意义。"
-        },
-        "ja-JP": {
-          "title": "Hulvey、Provident Entertainment と新たな契約",
-          "summary": "クリスチャン・ヒップホップのアーティストが Reach Records での活動を終え、Sony の信仰音楽部門へ移籍した。",
-          "body": [
-            "Rapzilla は12月28日、Hulvey が Sony のクリスチャン音楽部門 Provident Entertainment と契約したと報じた。翌日には Hallels もこの発表を取り上げた。",
-            "移籍の可能性はすでに1月に示されていた。Hulvey は次のアルバムで Reach Records との契約を終えると伝え、得られた機会に感謝を表明した。Hallels によれば、両者の関係は2019年に始まり、2020年に公表された。",
-            "Forrest Frank との No Longer Bound や Altar などの共作は、クリスチャン・ラップと現代のワーシップ音楽の聴衆をつなぐ役割を果たした。その歩みが新たな提携への関心につながっている。",
-            "Reach からの最後のアルバム COULD BE TONIGHT は、10月6日にナッシュビルで開催された Dove Awards でクリスチャン・ラップとヒップホップのアルバム賞を受賞した。音楽著作権団体 BMI の発表でも確認できる。",
-            "新契約の商業条件や次の作品の発売日は、確認した報道では明らかになっていない。レーベルの変更だけで今後の音楽性を判断することはできない。"
-          ],
-          "editorial": "新たな流通の機会には期待できるが、作品の価値はレーベル名だけで決まらない。今後の楽曲を聴いてから今回の契約の意味を考えたい。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T17:25:37Z"
     }
   ],
   "editorial_highlight": {
