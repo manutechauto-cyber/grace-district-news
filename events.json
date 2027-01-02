@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:27:59.673Z",
+  "updated_at": "2027-01-02T17:27:06.350Z",
   "events": [
     {
       "id": "new-beginnings-gospel-picnic-midrand-2027",
@@ -1774,6 +1774,203 @@
     }
   ],
   "releases": [
+    {
+      "id": "john-michael-howell-josiah-queen-lion-2027",
+      "country": "US",
+      "artists": [
+        "John Michael Howell",
+        "Josiah Queen"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Apple Music • John Michael Howell",
+        "url": "https://music.apple.com/us/album/lion-single/6854279508"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Lion",
+          "summary": "The two artists open 2027 with a joint single. The 3:33 pop release appears in K-LOVE's Christian music selection; the official lyric video is also available."
+        },
+        "pt-BR": {
+          "title": "Lion",
+          "summary": "Os dois artistas abrem 2027 com um single em parceria. A faixa pop de 3min33s integra a seleção cristã da K-LOVE; o vídeo oficial de letra também está disponível."
+        },
+        "es-ES": {
+          "title": "Lion",
+          "summary": "Los dos artistas abren 2027 con un sencillo conjunto. La canción pop de 3:33 figura en la selección cristiana de K-LOVE y cuenta con un vídeo oficial de letra."
+        },
+        "fr-FR": {
+          "title": "Lion",
+          "summary": "Les deux artistes ouvrent 2027 avec un single commun. Ce titre pop de 3 min 33 s figure dans la sélection chrétienne de K-LOVE et dispose d’une vidéo officielle avec paroles."
+        },
+        "de-DE": {
+          "title": "Lion",
+          "summary": "Die Künstler eröffnen 2027 mit einer gemeinsamen Single. Der 3:33 Minuten lange Popsong steht in der christlichen Auswahl von K-LOVE; ein offizielles Lyric-Video ist verfügbar."
+        },
+        "it-IT": {
+          "title": "Lion",
+          "summary": "I due artisti aprono il 2027 con un singolo in collaborazione. Il brano pop di 3:33 compare nella selezione cristiana di K-LOVE ed è disponibile anche un lyric video ufficiale."
+        },
+        "zh-CN": {
+          "title": "Lion",
+          "summary": "两位艺人以合作单曲开启2027年。这首3分33秒的流行歌曲入选K-LOVE基督教音乐精选，官方歌词视频也已发布。"
+        },
+        "ja-JP": {
+          "title": "Lion",
+          "summary": "2人が2027年の幕開けに共同シングルを発表。3分33秒のポップ曲はK-LOVEのクリスチャン音楽セレクションに入り、公式リリックビデオも公開されている。"
+        }
+      },
+      "checked_at": "2027-01-02T17:27:06.350Z"
+    },
+    {
+      "id": "elijah-oyelade-your-kingdom-live-2027",
+      "country": "NG",
+      "artists": [
+        "Elijah Oyelade"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music • Elijah Oyelade",
+        "url": "https://music.amazon.fr/albums/B0HY4G2BSV"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Your Kingdom (Live)",
+          "summary": "The Nigerian worship artist presents a new live single, running 7:55. The digital catalogue confirms a January 1 release."
+        },
+        "pt-BR": {
+          "title": "Your Kingdom (Live)",
+          "summary": "O ministro de louvor nigeriano apresenta um novo single ao vivo, com 7min55s. O catálogo digital confirma o lançamento em 1º de janeiro."
+        },
+        "es-ES": {
+          "title": "Your Kingdom (Live)",
+          "summary": "El artista de adoración nigeriano presenta un nuevo sencillo en directo de 7:55. El catálogo digital confirma su estreno el 1 de enero."
+        },
+        "fr-FR": {
+          "title": "Your Kingdom (Live)",
+          "summary": "L’artiste de louange nigérian présente un single live de 7 min 55 s. Le catalogue numérique confirme une sortie le 1er janvier."
+        },
+        "de-DE": {
+          "title": "Your Kingdom (Live)",
+          "summary": "Der nigerianische Lobpreiskünstler präsentiert eine neue Live-Single mit 7:55 Minuten Laufzeit. Der Digitalkatalog bestätigt die Veröffentlichung am 1. Januar."
+        },
+        "it-IT": {
+          "title": "Your Kingdom (Live)",
+          "summary": "L’artista nigeriano di adorazione presenta un nuovo singolo dal vivo di 7:55. Il catalogo digitale conferma l’uscita il 1° gennaio."
+        },
+        "zh-CN": {
+          "title": "Your Kingdom (Live)",
+          "summary": "这位尼日利亚敬拜音乐人推出时长7分55秒的现场单曲，数字音乐目录确认发行日期为1月1日。"
+        },
+        "ja-JP": {
+          "title": "Your Kingdom (Live)",
+          "summary": "ナイジェリアのワーシップアーティストが7分55秒のライブシングルを発表。配信カタログで1月1日のリリースを確認できる。"
+        }
+      },
+      "checked_at": "2027-01-02T17:27:06.350Z"
+    },
+    {
+      "id": "christen-kuikoua-jesus-i-will-serve-you-alone-2027",
+      "country": "CM",
+      "artists": [
+        "Christen Kuikoua"
+      ],
+      "release_date": "2027-01-01",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music • Chris Studio X Christen Kuikoua",
+        "url": "https://music.amazon.es/albums/B0HXY3N25C"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "A worship single by the Cameroonian-American singer-songwriter, released January 1. The digital listing confirms a duration of 4:01."
+        },
+        "pt-BR": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "Single de adoração do cantor e compositor camaronês-americano, lançado em 1º de janeiro. O catálogo digital confirma 4min01s."
+        },
+        "es-ES": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "Sencillo de adoración del cantautor camerunés-estadounidense, publicado el 1 de enero. El catálogo digital confirma una duración de 4:01."
+        },
+        "fr-FR": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "Single de louange du chanteur-compositeur camerouno-américain, sorti le 1er janvier. Le catalogue numérique indique 4 min 01 s."
+        },
+        "de-DE": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "Lobpreis-Single des kamerunisch-amerikanischen Singer-Songwriters, veröffentlicht am 1. Januar. Die Laufzeit beträgt laut Digitalkatalog 4:01 Minuten."
+        },
+        "it-IT": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "Singolo di adorazione del cantautore camerunense-americano, pubblicato il 1° gennaio. Il catalogo digitale conferma una durata di 4:01."
+        },
+        "zh-CN": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "这位喀麦隆裔美国歌手兼词曲作者于1月1日发行敬拜单曲，数字音乐目录确认时长为4分01秒。"
+        },
+        "ja-JP": {
+          "title": "Jesus, I Will Serve You Alone",
+          "summary": "カメルーン系米国人シンガーソングライターのワーシップシングル。1月1日配信、カタログによると4分01秒。"
+        }
+      },
+      "checked_at": "2027-01-02T17:27:06.350Z"
+    },
+    {
+      "id": "sonnie-badu-allow-me-2026",
+      "country": "GH",
+      "artists": [
+        "Sonnie Badu"
+      ],
+      "release_date": "2026-12-31",
+      "kind": "single",
+      "source": {
+        "name": "Amazon Music • Sonnie Badu Music",
+        "url": "https://music.amazon.com.au/albums/B0HYCSSZ34"
+      },
+      "status": "released",
+      "locales": {
+        "en-US": {
+          "title": "ALLOW ME",
+          "summary": "The Ghanaian gospel artist closes 2026 with a 2:42 single. The catalogue lists December 31 as the release date, despite subsequent New Year coverage."
+        },
+        "pt-BR": {
+          "title": "ALLOW ME",
+          "summary": "O artista gospel ganês encerra 2026 com um single de 2min42s. O catálogo informa lançamento em 31 de dezembro, apesar da cobertura posterior de Ano Novo."
+        },
+        "es-ES": {
+          "title": "ALLOW ME",
+          "summary": "El artista gospel ghanés cierra 2026 con un sencillo de 2:42. El catálogo indica el 31 de diciembre como fecha de estreno, pese a la cobertura posterior de Año Nuevo."
+        },
+        "fr-FR": {
+          "title": "ALLOW ME",
+          "summary": "L’artiste gospel ghanéen clôture 2026 avec un single de 2 min 42 s. Le catalogue indique le 31 décembre malgré les articles publiés au Nouvel An."
+        },
+        "de-DE": {
+          "title": "ALLOW ME",
+          "summary": "Der ghanaische Gospelkünstler beendet 2026 mit einer 2:42 Minuten langen Single. Trotz der Berichte zum Jahreswechsel nennt der Katalog den 31. Dezember als Veröffentlichungsdatum."
+        },
+        "it-IT": {
+          "title": "ALLOW ME",
+          "summary": "L’artista gospel ghanese chiude il 2026 con un singolo di 2:42. Il catalogo indica il 31 dicembre come data di uscita, nonostante la successiva copertura di Capodanno."
+        },
+        "zh-CN": {
+          "title": "ALLOW ME",
+          "summary": "这位加纳福音歌手以2分42秒的单曲告别2026年。尽管相关报道在新年发布，数字目录记录的发行日期为12月31日。"
+        },
+        "ja-JP": {
+          "title": "ALLOW ME",
+          "summary": "ガーナのゴスペルアーティストが2分42秒のシングルで2026年を締めくくった。新年の報道に先立ち、カタログでは12月31日リリースと記録されている。"
+        }
+      },
+      "checked_at": "2027-01-02T17:27:06.350Z"
+    },
     {
       "id": "get-worship-escolhido-israel-2027",
       "country": "BR",

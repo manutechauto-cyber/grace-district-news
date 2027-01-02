@@ -576,6 +576,20 @@
       "sha256": "a19a7deb39502c3921403560809eb32717bc0283a62740cb28121cf5c3ee9130"
     },
     {
+      "id": "2027-01-02-mz-braga-ocua-mission",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "it-IT",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "sha256": "fdefaa4880580dfcc89d604953af18be6dda73628cc7eac4b63dc07fd0d80903"
+    },
+    {
       "id": "2027-01-02-us-grace-district-free-indeed",
       "locales": [
         "de-DE",

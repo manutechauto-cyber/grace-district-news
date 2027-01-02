@@ -1,7 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:58:15.235Z",
+  "updated_at": "2027-01-02T17:27:06.350Z",
   "articles": [
+    {
+      "id": "2027-01-02-mz-braga-ocua-mission",
+      "published_at": "2027-01-02",
+      "country": "MZ",
+      "category": "missions",
+      "source": "Arquidiocese de Braga • Centro Missionário",
+      "url": "https://arquidiocese-braga.pt/noticia/2027-01-01-juntos-por-ocua-leva-tres-missionarios-de-braga-ao-norte-de-mocambique-6b36905d682cf",
+      "sources": [
+        {
+          "name": "Arquidiocese de Braga • Centro Missionário",
+          "url": "https://arquidiocese-braga.pt/noticia/2027-01-01-juntos-por-ocua-leva-tres-missionarios-de-braga-ao-norte-de-mocambique-6b36905d682cf"
+        },
+        {
+          "name": "UN OCHA • Humanitarian snapshot, November 2026",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt"
+        },
+        {
+          "name": "UN OCHA • Flash update, 8 December 2026",
+          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-escalating-violence-and-new-displacement-cabo-delgado-flash-update-no-2-08-december-2026"
+        },
+        {
+          "name": "UNICEF • Mozambique 2027 humanitarian appeal",
+          "url": "https://www.unicef.org/appeals/mozambique"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/manutechauto-cyber/grace-district-news/main/covers/2027-01-02-mz-braga-ocua-mission.webp",
+        "kind": "editorial-illustration",
+        "presentation": "headline"
+      },
+      "locales": {
+        "en-US": {
+          "title": "Braga mission plans education and nutrition support in northern Mozambique",
+          "summary": "The Portuguese archdiocese announced a three-person mission to communities in the Diocese of Pemba in January and February, with education and child nutrition among its priorities.",
+          "body": [
+            "A church partnership between Portugal and Mozambique is entering a new stage at the beginning of 2027. On January 1, the Archdiocese of Braga announced that a priest and two lay missionaries intend to spend January and February accompanying communities in the Diocese of Pemba. Their planned work includes school support and nutrition, as well as pastoral activities.",
+            "The effort, called Juntos por Ocua (Together for Ocua), is part of cooperation between Braga and Pemba dating to 2014. The organizers expect to work with local pastoral leaders and support projects under the Salama! program. One project helps girls continue their studies; another supports breastfeeding and nutrition. These are announced activities, not completed results.",
+            "The educational focus comes amid substantial pressure on public services. UN humanitarian reports from December describe displacement in Cabo Delgado and the strains on schools, water and health services in receiving communities. Some families have sought shelter in schools, interrupting lessons. For a child whose education has already been disrupted, returning to regular classes can be an important step toward stability.",
+            "UNICEF's humanitarian appeal for Mozambique in 2027 describes overlapping needs, including food insecurity, child protection and learning. It emphasizes integrated assistance through local partners. The Braga initiative is a particular community effort within that much broader response, rather than a solution to the entire emergency. Local priorities and safe access will shape what the team can accomplish.",
+            "The mission centre plans to begin a school sponsorship campaign on January 6; a fundraising dinner in Portugal is scheduled for January 8. The organizers also identify community infrastructure and sanitation as future goals. No confirmed total of students reached, completed construction or humanitarian outcomes has yet been reported for this new mission, and those results should be assessed as work progresses."
+          ],
+          "editorial": "James 2:15–17 challenges believers to make faith visible through practical care. Helping a girl stay in school or a family find the resources to nourish a child can embody that commitment. We encourage prayer for peace and for the communities themselves, with assistance guided by their dignity and needs."
+        },
+        "pt-BR": {
+          "title": "Missão de Braga planeja apoiar educação e nutrição no norte de Moçambique",
+          "summary": "A arquidiocese portuguesa anunciou uma equipe de três missionários para acompanhar comunidades da Diocese de Pemba em janeiro e fevereiro, priorizando também educação e nutrição infantil.",
+          "body": [
+            "Uma parceria entre igrejas de Portugal e Moçambique inicia uma nova etapa em 2027. No dia 1º de janeiro, a Arquidiocese de Braga anunciou que um sacerdote e duas missionárias leigas pretendem acompanhar comunidades da Diocese de Pemba durante janeiro e fevereiro. A programação combina atividades pastorais com apoio à educação e à nutrição.",
+            "A iniciativa Juntos por Ocua integra uma cooperação entre Braga e Pemba iniciada em 2014. Os responsáveis planejam trabalhar com agentes pastorais locais e acompanhar projetos do programa Salama!. Um deles favorece a continuidade dos estudos de meninas; outro oferece apoio ao aleitamento e à nutrição. Trata-se do planejamento divulgado pelos organizadores, não de resultados já alcançados.",
+            "A atenção à educação acontece em um contexto de forte pressão sobre serviços públicos. Relatórios humanitários das Nações Unidas de dezembro descrevem deslocamentos em Cabo Delgado e dificuldades nas escolas, no abastecimento de água e no atendimento de saúde das comunidades que recebem famílias. Algumas pessoas buscaram abrigo em unidades escolares, interrompendo aulas. Para uma criança cuja formação já foi prejudicada, retomar a rotina de estudos é um passo importante para recuperar a estabilidade.",
+            "O apelo humanitário do UNICEF para Moçambique em 2027 também identifica necessidades simultâneas de alimentação, proteção infantil e aprendizagem. A agência propõe uma resposta integrada com parceiros locais. A missão de Braga representa uma contribuição específica de comunidades de fé dentro desse esforço maior, não uma solução para toda a crise. As prioridades locais e as condições de acesso seguro serão determinantes para o trabalho.",
+            "O Centro Missionário prevê lançar uma campanha de apadrinhamento escolar em 6 de janeiro, seguida de um jantar de arrecadação em Portugal no dia 8. Melhorias na infraestrutura comunitária e no saneamento também estão entre os objetivos anunciados. Ainda não há balanço confirmado de alunas atendidas, obras concluídas ou resultados humanitários dessa nova etapa; esses números deverão ser acompanhados à medida que o trabalho avance."
+          ],
+          "editorial": "Tiago 2:15–17 desafia os cristãos a tornar a fé visível por meio de cuidados concretos. Ajudar uma menina a continuar estudando ou uma família a encontrar recursos para alimentar uma criança pode expressar esse compromisso. Oremos pela paz e pelas próprias comunidades, respeitando sua dignidade e suas necessidades."
+        },
+        "es-ES": {
+          "title": "Una misión de Braga prevé apoyar la educación y la nutrición en el norte de Mozambique",
+          "summary": "La archidiócesis portuguesa anunció un equipo de tres misioneros para acompañar a comunidades de la diócesis de Pemba en enero y febrero, con atención a la educación y la nutrición infantil.",
+          "body": [
+            "La colaboración entre iglesias de Portugal y Mozambique inicia una nueva etapa en 2027. El 1 de enero, la archidiócesis de Braga anunció que un sacerdote y dos misioneras laicas viajarán para acompañar a comunidades de la diócesis de Pemba durante enero y febrero. El programa combina actividades pastorales, educación y nutrición.",
+            "La iniciativa Juntos por Ocua forma parte de la cooperación entre Braga y Pemba iniciada en 2014. Los organizadores prevén trabajar con agentes pastorales locales y acompañar proyectos del programa Salama!. Uno busca facilitar la continuidad escolar de las niñas y otro apoya la lactancia y la nutrición. Son acciones previstas, no resultados ya obtenidos.",
+            "El esfuerzo educativo llega en un contexto de presión sobre los servicios públicos. Informes humanitarios de las Naciones Unidas de diciembre describen desplazamientos en Cabo Delgado y dificultades de las escuelas, el suministro de agua y la salud en las comunidades receptoras. Algunas familias se refugiaron en centros escolares, interrumpiendo las clases. Recuperar la rutina de estudio puede aportar estabilidad a los niños que ya han sufrido esas interrupciones.",
+            "El llamamiento humanitario de UNICEF para Mozambique en 2027 señala necesidades simultáneas de alimentación, protección infantil y aprendizaje. La respuesta prevista incluye trabajo integrado con socios locales. La misión de Braga es una contribución comunitaria concreta dentro de ese esfuerzo más amplio, no una solución para toda la emergencia. Las prioridades locales y el acceso seguro determinarán lo que puede lograrse.",
+            "El centro misionero prevé iniciar una campaña de apadrinamiento escolar el 6 de enero y celebrar una cena de recaudación en Portugal el día 8. También se han anunciado objetivos de infraestructura comunitaria y saneamiento. Todavía no se ha confirmado el número de estudiantes atendidas, las obras terminadas ni los resultados de esta nueva etapa."
+          ],
+          "editorial": "Santiago 2:15–17 invita a hacer visible la fe mediante el cuidado concreto. Ayudar a una niña a seguir estudiando o a una familia a alimentar a sus hijos expresa ese compromiso. Oremos por la paz y por las comunidades, respetando su dignidad y necesidades."
+        },
+        "fr-FR": {
+          "title": "Une mission de Braga prévoit de soutenir l’éducation et la nutrition au nord du Mozambique",
+          "summary": "L’archidiocèse portugais a annoncé une équipe de trois missionnaires auprès des communautés du diocèse de Pemba en janvier et février.",
+          "body": [
+            "La coopération entre des Églises portugaises et mozambicaines entre dans une nouvelle phase en 2027. Le 1er janvier, l’archidiocèse de Braga a annoncé qu’un prêtre et deux missionnaires laïques accompagneraient des communautés du diocèse de Pemba en janvier et février. Des activités pastorales, éducatives et nutritionnelles sont envisagées.",
+            "Le projet Juntos por Ocua s’inscrit dans un partenariat entre Braga et Pemba établi en 2014. L’équipe prévoit de travailler avec les responsables pastoraux locaux et de suivre les projets du programme Salama!. Ceux-ci concernent notamment la scolarisation des filles, l’allaitement et la nutrition. Ces activités sont annoncées, mais leurs résultats ne sont pas encore établis.",
+            "Cette initiative intervient alors que les services publics sont soumis à une forte pression. Des rapports humanitaires des Nations unies publiés en décembre décrivent les déplacements au Cabo Delgado et leurs conséquences sur les écoles, l’eau et les soins dans les communautés d’accueil. Certaines familles se sont abritées dans des écoles, perturbant les cours. Reprendre les études peut contribuer à restaurer la stabilité des enfants.",
+            "L’appel humanitaire de l’UNICEF pour le Mozambique en 2027 fait état de besoins simultanés en alimentation, protection de l’enfance et apprentissage. Il prévoit une assistance intégrée avec les partenaires locaux. La mission de Braga constitue une contribution communautaire à cet effort plus vaste, non une réponse à l’ensemble de la crise. Les besoins locaux et les conditions d’accès détermineront les possibilités d’action.",
+            "Le centre missionnaire prévoit une campagne de parrainage scolaire le 6 janvier, puis un dîner de collecte de fonds au Portugal le 8 janvier. Des améliorations d’infrastructures communautaires et d’assainissement sont également envisagées. Aucun bilan confirmé des bénéficiaires, des travaux achevés ou des résultats de cette nouvelle mission n’est encore disponible."
+          ],
+          "editorial": "Jacques 2:15–17 appelle les croyants à manifester leur foi par une aide concrète. Permettre à une fille de poursuivre ses études ou aider une famille à nourrir un enfant en témoigne. Prions pour la paix et les communautés, dans le respect de leur dignité et de leurs besoins."
+        },
+        "de-DE": {
+          "title": "Mission aus Braga plant Bildungs- und Ernährungshilfe im Norden Mosambiks",
+          "summary": "Das portugiesische Erzbistum kündigte ein dreiköpfiges Missionsteam für den Januar und Februar in Gemeinden der Diözese Pemba an.",
+          "body": [
+            "Die kirchliche Zusammenarbeit zwischen Portugal und Mosambik beginnt 2027 eine neue Etappe. Am 1. Januar kündigte das Erzbistum Braga an, dass ein Priester und zwei Laienmissionarinnen im Januar und Februar Gemeinden der Diözese Pemba begleiten sollen. Vorgesehen sind pastorale Aufgaben sowie Unterstützung bei Bildung und Ernährung.",
+            "Juntos por Ocua gehört zur seit 2014 bestehenden Zusammenarbeit von Braga und Pemba. Das Team will mit örtlichen Verantwortlichen arbeiten und Projekte des Programms Salama! begleiten. Dazu zählen die Förderung des Schulbesuchs von Mädchen sowie Still- und Ernährungshilfe. Es handelt sich um geplante Maßnahmen, nicht um bereits nachgewiesene Ergebnisse.",
+            "Die Bildungshilfe fällt in eine Zeit erheblicher Belastung öffentlicher Dienste. Humanitäre Berichte der Vereinten Nationen vom Dezember beschreiben Vertreibung in Cabo Delgado und die Folgen für Schulen, Wasserversorgung und Gesundheitsdienste in aufnehmenden Gemeinden. Familien fanden teilweise in Schulen Schutz, wodurch Unterricht ausfiel. Die Rückkehr zu regelmäßigem Lernen kann Kindern Stabilität geben.",
+            "Auch der UNICEF-Hilfsaufruf für Mosambik 2027 verweist auf Ernährungsunsicherheit, Kinderschutz und Bildung. Die geplante Hilfe verbindet mehrere Bereiche und arbeitet mit lokalen Partnern zusammen. Die Initiative aus Braga ist ein konkreter Beitrag innerhalb dieser umfassenderen Hilfe, keine Lösung der gesamten Krise. Lokale Bedürfnisse und sicherer Zugang werden die Möglichkeiten bestimmen.",
+            "Das Missionszentrum plant für den 6. Januar eine Patenschaftskampagne für den Schulbesuch und für den 8. Januar ein Benefizessen in Portugal. Auch gemeinschaftliche Infrastruktur und sanitäre Einrichtungen gehören zu den angekündigten Vorhaben. Eine bestätigte Bilanz über erreichte Schülerinnen, abgeschlossene Bauarbeiten oder andere Ergebnisse dieser neuen Mission liegt noch nicht vor."
+          ],
+          "editorial": "Jakobus 2,15–17 fordert Gläubige auf, den Glauben in praktischer Fürsorge sichtbar zu machen. Einem Mädchen den weiteren Schulbesuch oder einer Familie die Ernährung eines Kindes zu ermöglichen, kann diesen Auftrag ausdrücken. Beten wir für Frieden und für die Menschen in den Gemeinden, deren Würde und Bedürfnisse im Mittelpunkt stehen."
+        },
+        "it-IT": {
+          "title": "Una missione di Braga progetta sostegno all’istruzione e alla nutrizione nel nord del Mozambico",
+          "summary": "L’arcidiocesi portoghese ha annunciato tre missionari che accompagneranno comunità della diocesi di Pemba nei mesi di gennaio e febbraio.",
+          "body": [
+            "La collaborazione ecclesiale tra Portogallo e Mozambico entra in una nuova fase nel 2027. Il 1° gennaio l’arcidiocesi di Braga ha annunciato che un sacerdote e due missionarie laiche accompagneranno comunità della diocesi di Pemba nei mesi di gennaio e febbraio. Sono previste attività pastorali, educative e nutrizionali.",
+            "Juntos por Ocua si inserisce nella cooperazione tra Braga e Pemba avviata nel 2014. Il gruppo intende collaborare con gli operatori pastorali locali e seguire progetti del programma Salama!. Uno mira a favorire la continuità scolastica delle ragazze, un altro sostiene l’allattamento e la nutrizione. Sono iniziative annunciate, non risultati già conseguiti.",
+            "Il sostegno all’istruzione arriva in un momento di forte pressione sui servizi pubblici. Rapporti umanitari delle Nazioni Unite di dicembre descrivono gli sfollamenti a Cabo Delgado e le difficoltà di scuole, acqua e servizi sanitari nelle comunità di accoglienza. Alcune famiglie hanno cercato riparo nelle scuole, interrompendo le lezioni. Riprendere lo studio può aiutare i bambini a ritrovare stabilità.",
+            "L’appello umanitario UNICEF per il Mozambico nel 2027 individua esigenze simultanee di alimentazione, protezione dell’infanzia e apprendimento. Prevede interventi integrati attraverso partner locali. La missione di Braga è un contributo comunitario specifico a questo sforzo più ampio, non una soluzione dell’intera crisi. Le priorità locali e l’accesso sicuro definiranno le possibilità concrete.",
+            "Il centro missionario intende avviare una campagna di sostegno scolastico il 6 gennaio, seguita da una cena di raccolta fondi in Portogallo l’8 gennaio. Sono inoltre previsti obiettivi per infrastrutture comunitarie e servizi igienici. Non sono ancora disponibili dati confermati sulle alunne raggiunte, sulle opere completate o sui risultati di questa nuova missione."
+          ],
+          "editorial": "Giacomo 2:15–17 invita i credenti a rendere visibile la fede con gesti concreti. Aiutare una ragazza a continuare gli studi o una famiglia a nutrire un bambino può esprimere questo impegno. Preghiamo per la pace e per le comunità, rispettandone la dignità e le necessità."
+        },
+        "zh-CN": {
+          "title": "葡萄牙布拉加宣教团队计划支持莫桑比克北部教育和营养项目",
+          "summary": "葡萄牙布拉加总教区宣布，三名宣教人员将在一月至二月陪伴彭巴教区的社区，重点包括教育和儿童营养。",
+          "body": [
+            "2027年伊始，葡萄牙与莫桑比克教会之间的合作进入新阶段。1月1日，布拉加总教区宣布，一名神父和两名平信徒宣教人员计划在一月至二月前往彭巴教区，与当地社区同行。计划包括牧灵、教育和营养方面的支持。",
+            "名为Juntos por Ocua（携手奥夸）的项目属于布拉加与彭巴自2014年开展的合作。团队计划与当地教牧人员及社区合作，跟进Salama!项目，重点之一是帮助女孩继续学业，另一项是支持母乳喂养和营养。这些是已宣布的计划，并非已经完成的成果。",
+            "教育援助的背景是公共服务承受的压力。联合国12月发布的人道报告指出，德尔加杜角省人口流离失所，接收社区的学校、供水和卫生服务面临困难。部分家庭在学校避难，影响了课程。对已经失去正常学习机会的儿童而言，恢复规律学习有助于重建生活的稳定性。",
+            "联合国儿童基金会2027年莫桑比克人道主义呼吁指出，当地同时面临粮食、儿童保护和学习等需求，拟通过本地伙伴开展综合援助。布拉加项目是这一更广泛应对行动中的具体社区贡献，并非解决整个危机的方案。实际工作将取决于当地需求和安全通行条件。",
+            "宣教中心计划于1月6日发起助学资助活动，并于1月8日在葡萄牙举行筹款晚宴。组织者还提出社区基础设施和卫生设施建设目标。目前尚无这一新阶段受助学生人数、工程完成情况或援助成效的确切报告，仍需持续跟进。"
+          ],
+          "editorial": "《雅各书》2:15–17提醒信徒以实际关怀体现信仰。帮助女孩继续求学，或帮助家庭获得养育儿童的资源，都是这一责任的体现。愿我们为和平和当地社区祷告，尊重他们的尊严与实际需求。"
+        },
+        "ja-JP": {
+          "title": "ブラガの宣教チーム、モザンビーク北部で教育と栄養支援を計画",
+          "summary": "ポルトガルのブラガ大司教区は、3人の宣教チームが1月から2月にかけてペンバ教区の地域社会を支援する計画を発表した。",
+          "body": [
+            "2027年を迎え、ポルトガルとモザンビークの教会間協力が新たな段階に入る。ブラガ大司教区は1月1日、司祭1人と信徒の宣教者2人が1月と2月にペンバ教区の地域社会に寄り添う計画を発表した。司牧活動に加え、教育や栄養への支援を予定している。",
+            "Juntos por Ocua（オクアと共に）と呼ばれる取り組みは、2014年に始まったブラガとペンバの協力の一環だ。チームは現地の教牧関係者と連携し、Salama!プログラムを支援する計画。女子の就学継続と母乳育児・栄養支援が含まれる。これらは発表された予定であり、完了した成果ではない。",
+            "教育支援の背景には公共サービスへの大きな負担がある。国連が12月に公表した人道報告は、カーボデルガード州における避難と、受け入れ地域の学校、水供給、医療への影響を指摘した。学校に避難した家族もおり、授業が中断された。学習の再開は子どもたちの生活の安定を取り戻す一歩となり得る。",
+            "ユニセフの2027年モザンビーク人道支援要請も、食料、子どもの保護、学習が同時に必要とされていることを示す。現地の協力団体を通じた包括的な支援が予定されている。ブラガの活動はその広範な取り組みの中の一つであり、危機全体を解決するものではない。地域のニーズと安全なアクセスが活動の範囲を左右する。",
+            "宣教センターは1月6日に就学支援の募集を開始し、8日にポルトガルで資金調達の夕食会を開く予定だ。地域施設や衛生設備の改善も目標として挙げられている。今回の新段階で支援を受けた生徒数や完成した施設、具体的な成果はまだ確認されておらず、今後の進展を見守る必要がある。"
+          ],
+          "editorial": "ヤコブの手紙2章15–17節は、具体的な行いを通して信仰を示すよう促している。少女の学びを支え、家族が子どもの栄養を確保できるよう助けることも、その実践となる。地域の人々の尊厳と必要を尊重し、平和と彼らのために祈りたい。"
+        }
+      },
+      "published_at_datetime": "2027-01-02T17:27:06.350Z"
+    },
     {
       "id": "2027-01-02-us-grace-district-free-indeed",
       "published_at": "2027-01-02",
@@ -3860,187 +3990,6 @@
         }
       },
       "published_at_datetime": "2026-12-30T02:26:14Z"
-    },
-    {
-      "id": "2026-12-29-mz-church-displaced-families",
-      "published_at": "2026-12-29",
-      "country": "MZ",
-      "category": "humanitarian",
-      "source": "Aid to the Church in Need (ACN)",
-      "url": "https://acninternational.org/mozambique-new-massacre-as-34-christians-beheaded-in-niassa/",
-      "sources": [
-        {
-          "name": "ACI Africa",
-          "url": "https://www.aciafrica.org/news/26251/comboni-missionaries-shelter-over-600-displaced-people-amid-deadly-attacks-on-christians-in-mozambique"
-        },
-        {
-          "name": "Comboni Missionaries",
-          "url": "https://www.comboni.org/en/contenuti/118097"
-        },
-        {
-          "name": "Vatican News (Portuguese)",
-          "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-arcebispo-nampula-denuncia-perseguicoes-cristaos.html"
-        },
-        {
-          "name": "Norwegian Refugee Council",
-          "url": "https://www.nrc.no/news/2026/Northern-Mozambique-people-flee-escalating-violence"
-        },
-        {
-          "name": "UN Office for the Coordination of Humanitarian Affairs",
-          "url": "https://www.unocha.org/publications/report/mozambique/mozambique-new-displacement-cabo-delgado-flash-update-no-2-30-november-2026"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/africa/gunmen-kill-least-34-people-mozambique-church-attack-catholic-charity-says-2026-12-29/"
-        },
-        {
-          "name": "Vatican News — interview with Archbishop Inácio Saúre",
-          "url": "https://www.vaticannews.va/en/church/news/2026-12/archbishop-in-mozambique-speaks-of-christian-persecution.html"
-        },
-        {
-          "name": "ACI Africa — appeal by Bishop Atanásio Amisse Canira",
-          "url": "https://www.aciafrica.org/index.php/news/26227/catholic-bishop-in-mozambique-urges-government-action-after-killing-of-christians-at-prayer"
-        },
-        {
-          "name": "AIM / Revista Tempo (30 Dec 2026)",
-          "url": "https://revista.tempo.co.mz/government-condemns-religious-persecution-reaffirms-commitment-to-protecting-communities"
-        },
-        {
-          "name": "AFP / Arab News (30 Dec 2026)",
-          "url": "https://www.arabnews.com/world/mozambique-condemns-militant-attacks-after-reported-massacre-3018314"
-        },
-        {
-          "name": "South Africa — Department of International Relations and Cooperation (30 Dec 2026)",
-          "url": "https://dirco.gov.za/south-africa-condemns-massacre-in-northern-mozambique/"
-        },
-        {
-          "name": "United Nations — daily briefing (31 Dec 2026)",
-          "url": "https://www.un.org/sg/es/node/401528"
-        }
-      ],
-      "locales": {
-        "en-US": {
-          "title": "Christians killed in Mozambique: church leaders warn of persecution and demand protection",
-          "summary": "Church sources report the deaths of Christians in Niassa. Religious leaders are calling for accountability, civilian protection and assistance for displaced families.",
-          "body": [
-            "Local church leaders in northern Mozambique have reported the deaths of members of a Christian community in Manlia, in Niassa province. Aid to the Church in Need (ACN) documented their accounts. The tragedy has renewed concern for freedom of religion and the safety of people living in the affected region.",
-            "Reuters reported that a provincial police official had acknowledged the incident to local media, but the full circumstances and the responsibility for individual deaths have not been independently established. Church accounts and official confirmation must therefore be distinguished from questions still requiring investigation.",
-            "In a separate Vatican News interview, Nampula Archbishop Inácio Saúre, who heads the country's Catholic bishops' conference, described the situation as persecution of Christians. Bishop Atanásio Amisse Canira also appealed for government action, protection of communities and clarification of the fate of missing residents. The broader characterization is that of the church leaders; it does not establish a motive in every individual case.",
-            "Update, 31 December: The Mozambican government condemned violence against religious communities and reaffirmed its commitment to protecting the population, according to a Defence Ministry statement reported by the national news agency AIM on 30 December and separately by AFP. South Africa's foreign affairs department expressed solidarity, and on 31 December the UN Secretary-General called for civilians to be protected. The UN briefing said authorities had recorded more than 5,900 displaced people across six Niassa districts. These statements reinforce the urgency of relief and protection, but do not independently establish that promised protection has been delivered.",
-            "In northern Mozambique, Christian communities are helping families who have been forced to leave their homes. On December 29, ACI Africa reported that more than 600 displaced people had found shelter through the Comboni Missionaries in Nampula province. The missionary congregation's own published account confirms its involvement in providing temporary refuge.",
-            "The difficulties extend beyond the immediate need for a place to sleep. The Norwegian Refugee Council reports that displaced residents across northern Mozambique face shortages of food, safe drinking water, sanitation, shelter, healthcare and protection services. The organisation has called for increased humanitarian support and described the strain on its own relief response.",
-            "The United Nations Office for the Coordination of Humanitarian Affairs independently identifies displacement in Niassa and Nampula as part of a broader regional emergency. Its reporting describes the challenge of expanding aid when available resources are already limited. The missionary shelter is a local response to that broader crisis, not a measure of the full humanitarian response.",
-            "The reports do not establish how long the families will need temporary accommodation, whether additional shelter capacity will be available, or when conditions will permit safe and voluntary return. Continued humanitarian support, together with civilian protection and attention to the needs of host communities, remains important while those questions are unresolved."
-          ],
-          "editorial": "The freedom to worship should never depend on the willingness to risk one's life. We stand with grieving families, reject religious hatred and call for a credible investigation and protection for all civilians. Prayer and practical aid can go hand in hand; neither should replace a commitment to truth and justice."
-        },
-        "pt-BR": {
-          "title": "Cristãos mortos em Moçambique: líderes religiosos denunciam perseguição e cobram proteção",
-          "summary": "Fontes eclesiásticas relatam mortes de cristãos no Niassa. Lideranças religiosas pedem responsabilização, proteção dos civis e assistência às famílias deslocadas.",
-          "body": [
-            "Lideranças eclesiásticas do norte de Moçambique relataram a morte de membros de uma comunidade cristã em Manlia, na província do Niassa. A Fundação Ajuda à Igreja que Sofre (ACN) reuniu os relatos destas lideranças. A tragédia voltou a expor a preocupação com a liberdade religiosa e a segurança dos moradores da região.",
-            "A Reuters informou que um responsável provincial da polícia reconheceu o ocorrido à imprensa local. As circunstâncias completas e a responsabilidade pelas mortes individuais ainda não foram estabelecidas de forma independente. É necessário distinguir os relatos da Igreja e o reconhecimento oficial das questões que permanecem sob investigação.",
-            "Em entrevista separada ao Vatican News, o arcebispo de Nampula, Inácio Saúre, presidente da conferência episcopal católica do país, descreveu a situação como perseguição aos cristãos. O bispo Atanásio Amisse Canira também cobrou providências do governo, proteção às comunidades e esclarecimentos sobre moradores desaparecidos. A caracterização mais ampla é das lideranças religiosas e não determina, por si só, a motivação de cada caso.",
-            "Atualização de 31 de dezembro: o governo moçambicano condenou a violência contra comunidades religiosas e reafirmou o compromisso de proteger a população, segundo comunicado do Ministério da Defesa noticiado em 30 de dezembro pela agência nacional AIM e, separadamente, pela AFP. O Ministério das Relações Exteriores da África do Sul manifestou solidariedade, e o secretário-geral da ONU pediu proteção aos civis em 31 de dezembro. O boletim da ONU informou que as autoridades registraram mais de 5.900 deslocados em seis distritos do Niassa. As declarações reforçam a urgência da assistência e da proteção, mas não comprovam que as medidas prometidas já tenham sido efetivadas.",
-            "Comunidades cristãs do norte de Moçambique estão prestando assistência a famílias obrigadas a deixar suas casas. Em 29 de dezembro, a ACI Africa informou que mais de 600 pessoas deslocadas encontraram abrigo com o apoio dos Missionários Combonianos na província de Nampula. Uma publicação da própria congregação missionária confirma sua participação no acolhimento temporário.",
-            "As dificuldades vão além da necessidade imediata de um lugar para dormir. O Conselho Norueguês para Refugiados relata que pessoas deslocadas no norte moçambicano enfrentam carência de alimentos, água potável, saneamento, abrigo, atendimento de saúde e serviços de proteção. A organização pediu ampliação do apoio humanitário e descreveu limitações que enfrenta na prestação de socorro.",
-            "O Escritório das Nações Unidas para a Coordenação de Assuntos Humanitários identifica de forma independente os deslocamentos em Niassa e Nampula como parte de uma emergência regional mais ampla. Seus relatórios apontam o desafio de expandir a assistência diante de recursos já limitados. O acolhimento missionário constitui uma resposta local a essa crise, não uma medida de toda a atuação humanitária.",
-            "As fontes não esclarecem por quanto tempo as famílias precisarão de acomodação temporária, se haverá capacidade adicional de acolhimento ou quando as condições permitirão o retorno seguro e voluntário. Enquanto essas questões permanecem abertas, o apoio humanitário contínuo, a proteção civil e a atenção às necessidades das comunidades anfitriãs são fundamentais."
-          ],
-          "editorial": "Ninguém deveria precisar arriscar a própria vida para exercer sua fé. Manifestamos solidariedade às famílias enlutadas, rejeitamos o ódio religioso e defendemos uma investigação confiável e a proteção de todos os civis. A oração e a ajuda prática devem caminhar juntas, sem substituir o compromisso com a verdade e a justiça."
-        },
-        "es-ES": {
-          "title": "Cristianos muertos en Mozambique: líderes religiosos denuncian persecución y reclaman protección",
-          "summary": "Fuentes eclesiásticas informan de muertes de cristianos en Niassa. Los responsables religiosos piden justicia, protección civil y ayuda a las familias desplazadas.",
-          "body": [
-            "Dirigentes eclesiásticos del norte de Mozambique han informado de la muerte de miembros de una comunidad cristiana en Manlia, provincia de Niassa. Ayuda a la Iglesia Necesitada (ACN) documentó sus testimonios. La tragedia vuelve a poner de relieve la preocupación por la libertad religiosa y la seguridad de los habitantes de la región.",
-            "Reuters informó de que un responsable provincial de la policía reconoció el suceso ante medios locales. Las circunstancias completas y la responsabilidad por cada muerte siguen sin esclarecerse de manera independiente. Es necesario diferenciar los testimonios de la Iglesia y el reconocimiento oficial de las cuestiones que requieren investigación.",
-            "En otra entrevista con Vatican News, el arzobispo de Nampula, Inácio Saúre, presidente de la conferencia episcopal católica del país, describió la situación como persecución de cristianos. El obispo Atanásio Amisse Canira también pidió medidas gubernamentales, protección de las comunidades y esclarecimiento del paradero de los desaparecidos. La caracterización general corresponde a los líderes eclesiásticos y no establece el motivo de cada caso.",
-            "Actualización del 31 de diciembre: el Gobierno de Mozambique condenó la violencia contra comunidades religiosas y reafirmó su compromiso de proteger a la población, según un comunicado del Ministerio de Defensa publicado el 30 de diciembre por la agencia nacional AIM y recogido también por AFP. El Ministerio de Asuntos Exteriores de Sudáfrica expresó solidaridad y el secretario general de la ONU pidió proteger a los civiles el 31 de diciembre. El informe de la ONU indicó que las autoridades registraron más de 5.900 desplazados en seis distritos de Niassa. Las declaraciones subrayan la urgencia de la ayuda y la protección, sin demostrar que las medidas prometidas se hayan ejecutado.",
-            "Comunidades cristianas del norte de Mozambique están ayudando a familias obligadas a abandonar sus hogares. ACI Africa informó el 29 de diciembre de que más de 600 personas desplazadas recibieron refugio con el apoyo de los misioneros combonianos en Nampula. Una publicación de la congregación confirma su participación.",
-            "El Consejo Noruego para los Refugiados advierte de necesidades de alimentación, agua potable, saneamiento, alojamiento, servicios sanitarios y protección en el norte de Mozambique. La entidad pide aumentar el apoyo humanitario y describe las dificultades que afrontan las iniciativas de asistencia.",
-            "La Oficina de Coordinación de Asuntos Humanitarios de las Naciones Unidas identifica el desplazamiento en Niassa y Nampula como parte de una emergencia regional más amplia. Sus informes señalan que los recursos disponibles ya son limitados. La acogida misionera es una respuesta local y no refleja la magnitud de toda la operación humanitaria.",
-            "No está establecido cuánto tiempo necesitarán alojamiento las familias, si habrá más capacidad de acogida ni cuándo podrán regresar en condiciones seguras y voluntarias. La asistencia continuada, la protección de la población civil y la atención a las comunidades receptoras siguen siendo esenciales."
-          ],
-          "editorial": "Nadie debería arriesgar su vida para ejercer su fe. Expresamos solidaridad con las familias en duelo, rechazamos el odio religioso y defendemos una investigación fiable y la protección de todos los civiles. La oración y la ayuda práctica pueden acompañarse sin sustituir el compromiso con la verdad y la justicia."
-        },
-        "fr-FR": {
-          "title": "Des chrétiens tués au Mozambique : des responsables religieux dénoncent la persécution et réclament une protection",
-          "summary": "Des sources ecclésiales font état de morts parmi les chrétiens au Niassa. Les responsables religieux demandent justice, protection des civils et aide aux familles déplacées.",
-          "body": [
-            "Des responsables ecclésiaux du nord du Mozambique ont signalé la mort de membres d'une communauté chrétienne à Manlia, dans la province du Niassa. L'Aide à l'Église en détresse (AED/ACN) a recueilli leurs témoignages. Cette tragédie ravive les inquiétudes concernant la liberté religieuse et la sécurité des habitants de la région.",
-            "Reuters a rapporté qu'un responsable provincial de la police avait reconnu les faits auprès des médias locaux. Les circonstances complètes et les responsabilités concernant chaque décès n'ont cependant pas été établies de manière indépendante. Il convient de distinguer les témoignages ecclésiaux et cette reconnaissance officielle des questions qui restent à élucider.",
-            "Dans un entretien distinct avec Vatican News, l'archevêque de Nampula Inácio Saúre, président de la conférence épiscopale catholique du pays, a décrit la situation comme une persécution des chrétiens. L'évêque Atanásio Amisse Canira a également demandé aux autorités d'agir, de protéger les communautés et d'éclaircir le sort des personnes disparues. Cette appréciation générale est celle des responsables ecclésiaux et ne détermine pas le mobile de chaque cas.",
-            "Mise à jour du 31 décembre : le gouvernement mozambicain a condamné les violences contre les communautés religieuses et réaffirmé son engagement à protéger la population, selon un communiqué du ministère de la Défense relayé le 30 décembre par l'agence nationale AIM et, séparément, par l'AFP. Le ministère sud-africain des Affaires étrangères a exprimé sa solidarité et le secrétaire général de l'ONU a demandé la protection des civils le 31 décembre. Le point de presse de l'ONU indique que les autorités ont enregistré plus de 5 900 personnes déplacées dans six districts de Niassa. Ces déclarations soulignent l'urgence de l'aide et de la protection sans établir que les mesures promises ont déjà été mises en œuvre.",
-            "Des communautés chrétiennes du nord du Mozambique viennent en aide à des familles contraintes de quitter leur foyer. ACI Africa a rapporté le 29 décembre que les missionnaires comboniens soutenaient l'accueil de plus de 600 personnes déplacées dans la province de Nampula. La congrégation confirme son implication dans une publication.",
-            "Le Conseil norvégien pour les réfugiés relève des besoins en nourriture, eau potable, assainissement, hébergement, soins médicaux et protection dans le nord du pays. L'organisation appelle à renforcer l'aide humanitaire et décrit les difficultés de la réponse d'urgence.",
-            "Le Bureau des Nations Unies pour la coordination des affaires humanitaires situe les déplacements au Niassa et à Nampula dans le cadre d'une crise régionale plus large. Ses rapports font état de ressources déjà limitées. L'accueil missionnaire constitue une contribution locale et non une mesure de l'ensemble de l'aide.",
-            "La durée nécessaire de l'hébergement, la disponibilité de places supplémentaires et les conditions d'un retour volontaire et sûr restent inconnues. Une assistance durable, la protection des civils et une attention aux communautés d'accueil demeurent indispensables."
-          ],
-          "editorial": "Nul ne devrait avoir à risquer sa vie pour pratiquer sa foi. Nous exprimons notre solidarité envers les familles endeuillées, rejetons la haine religieuse et demandons une enquête crédible ainsi que la protection de tous les civils. La prière et l'aide concrète vont de pair avec l'engagement pour la vérité et la justice."
-        },
-        "de-DE": {
-          "title": "Christen in Mosambik getötet: Kirchenvertreter warnen vor Verfolgung und fordern Schutz",
-          "summary": "Kirchliche Quellen berichten über den Tod von Christen in Niassa. Kirchenvertreter fordern Aufklärung, Schutz der Zivilbevölkerung und Hilfe für vertriebene Familien.",
-          "body": [
-            "Kirchenvertreter im Norden Mosambiks haben den Tod von Mitgliedern einer christlichen Gemeinde in Manlia in der Provinz Niassa gemeldet. Kirche in Not (ACN) dokumentierte ihre Berichte. Die Tragödie verschärft die Sorge um Religionsfreiheit und die Sicherheit der Bewohner der Region.",
-            "Reuters berichtete, ein regionaler Polizeivertreter habe den Vorfall gegenüber lokalen Medien bestätigt. Die vollständigen Umstände und die Verantwortung für die einzelnen Todesfälle sind jedoch nicht unabhängig geklärt. Die kirchlichen Berichte und die behördliche Bestätigung sind von noch offenen Ermittlungsfragen zu unterscheiden.",
-            "In einem weiteren Interview mit Vatican News bezeichnete der Erzbischof von Nampula, Inácio Saúre, Vorsitzender der katholischen Bischofskonferenz des Landes, die Situation als Christenverfolgung. Bischof Atanásio Amisse Canira forderte die Behörden ebenfalls zum Handeln, zum Schutz der Gemeinden und zur Aufklärung des Schicksals vermisster Bewohner auf. Diese allgemeine Einschätzung stammt von Kirchenvertretern und belegt nicht das Motiv jedes Einzelfalls.",
-            "Aktualisierung vom 31. Dezember: Die Regierung Mosambiks verurteilte die Gewalt gegen Religionsgemeinschaften und bekräftigte ihre Verpflichtung zum Schutz der Bevölkerung, wie die nationale Nachrichtenagentur AIM am 30. Dezember und unabhängig davon AFP unter Berufung auf eine Erklärung des Verteidigungsministeriums berichteten. Südafrikas Außenministerium bekundete Solidarität; der UN-Generalsekretär forderte am 31. Dezember den Schutz der Zivilbevölkerung. Laut UN-Briefing registrierten die Behörden mehr als 5.900 Vertriebene in sechs Distrikten der Provinz Niassa. Diese Erklärungen verdeutlichen die Dringlichkeit von Hilfe und Schutz, belegen aber nicht, dass die zugesagten Maßnahmen schon umgesetzt sind.",
-            "Christliche Gemeinden im Norden Mosambiks unterstützen Familien, die ihre Häuser verlassen mussten. ACI Africa berichtete am 29. Dezember, dass mehr als 600 Vertriebene mit Unterstützung der Comboni-Missionare in Nampula Zuflucht gefunden hätten. Die Missionsgemeinschaft bestätigte ihre Beteiligung in einer eigenen Veröffentlichung.",
-            "Der Norwegische Flüchtlingsrat beschreibt weiterhin Engpässe bei Lebensmitteln, Trinkwasser, Sanitärversorgung, Unterkünften, Gesundheitsdiensten und Schutzmaßnahmen im Norden Mosambiks. Die Organisation fordert mehr humanitäre Unterstützung und schildert die Belastungen der bestehenden Hilfsmaßnahmen.",
-            "Auch das UN-Büro für die Koordinierung humanitärer Angelegenheiten ordnet die Vertreibungen in Niassa und Nampula einer größeren regionalen Krise zu. Es verweist auf bereits begrenzte Hilfsmittel. Die Unterkünfte der Missionare sind ein lokaler Beitrag und kein Maß für die gesamte humanitäre Hilfe.",
-            "Die Dauer der vorübergehenden Unterbringung, mögliche zusätzliche Kapazitäten und die Bedingungen einer sicheren freiwilligen Rückkehr bleiben ungeklärt. Fortgesetzte Hilfe, der Schutz von Zivilpersonen und die Berücksichtigung der Bedürfnisse aufnehmender Gemeinden sind weiterhin wichtig."
-          ],
-          "editorial": "Niemand sollte sein Leben riskieren müssen, um seinen Glauben auszuüben. Wir stehen den trauernden Familien bei, lehnen religiösen Hass ab und fordern glaubwürdige Ermittlungen und den Schutz aller Zivilpersonen. Gebet und konkrete Hilfe gehören ebenso dazu wie das Eintreten für Wahrheit und Gerechtigkeit."
-        },
-        "it-IT": {
-          "title": "Cristiani uccisi in Mozambico: responsabili religiosi denunciano la persecuzione e chiedono protezione",
-          "summary": "Fonti ecclesiastiche riferiscono della morte di cristiani a Niassa. I responsabili religiosi chiedono giustizia, protezione dei civili e assistenza alle famiglie sfollate.",
-          "body": [
-            "Responsabili ecclesiastici del nord del Mozambico hanno riferito della morte di membri di una comunità cristiana a Manlia, nella provincia di Niassa. Aiuto alla Chiesa che Soffre (ACS/ACN) ha documentato le loro testimonianze. La tragedia rinnova le preoccupazioni per la libertà religiosa e la sicurezza degli abitanti della regione.",
-            "Reuters ha riferito che un responsabile provinciale della polizia ha riconosciuto l'accaduto ai media locali. Le circostanze complete e le responsabilità per le singole morti non sono però state accertate in modo indipendente. Occorre distinguere le testimonianze ecclesiastiche e il riconoscimento ufficiale dalle questioni ancora da chiarire.",
-            "In un'altra intervista a Vatican News, l'arcivescovo di Nampula Inácio Saúre, presidente della conferenza episcopale cattolica del Paese, ha descritto la situazione come persecuzione dei cristiani. Il vescovo Atanásio Amisse Canira ha chiesto al governo di intervenire, proteggere le comunità e chiarire la sorte delle persone scomparse. Questa valutazione generale appartiene ai responsabili ecclesiastici e non dimostra il movente di ogni singolo caso.",
-            "Aggiornamento del 31 dicembre: il governo del Mozambico ha condannato le violenze contro le comunità religiose e ribadito l'impegno a proteggere la popolazione, secondo una dichiarazione del Ministero della Difesa riportata il 30 dicembre dall'agenzia nazionale AIM e separatamente dall'AFP. Il Ministero degli Esteri sudafricano ha espresso solidarietà e il segretario generale dell'ONU ha chiesto la protezione dei civili il 31 dicembre. Il resoconto delle Nazioni Unite riferisce che le autorità hanno registrato oltre 5.900 sfollati in sei distretti di Niassa. Le dichiarazioni confermano l'urgenza degli aiuti e della protezione, senza dimostrare che le misure promesse siano già state attuate.",
-            "Comunità cristiane del nord del Mozambico stanno aiutando famiglie costrette a lasciare le proprie abitazioni. Il 29 dicembre ACI Africa ha riferito che oltre 600 persone hanno trovato rifugio con il sostegno dei missionari comboniani a Nampula. La congregazione ha confermato il proprio coinvolgimento in una pubblicazione.",
-            "Il Consiglio norvegese per i rifugiati segnala carenze di cibo, acqua potabile, servizi igienici, alloggi, assistenza sanitaria e protezione nel nord del Paese. L'organizzazione chiede un incremento degli aiuti e descrive le difficoltà della risposta umanitaria.",
-            "L'Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari inserisce gli sfollamenti a Niassa e Nampula in un'emergenza regionale più ampia. I suoi rapporti segnalano risorse già limitate. Il rifugio missionario è un contributo locale e non rappresenta la totalità degli aiuti.",
-            "Non sono stabiliti la durata dell'alloggio temporaneo, l'eventuale disponibilità di ulteriori posti né le condizioni per un ritorno sicuro e volontario. Restano fondamentali l'assistenza continuativa, la protezione dei civili e l'attenzione alle comunità ospitanti."
-          ],
-          "editorial": "Nessuno dovrebbe rischiare la propria vita per praticare la fede. Siamo solidali con le famiglie in lutto, rifiutiamo l'odio religioso e chiediamo indagini credibili e protezione per tutti i civili. La preghiera e l'aiuto concreto devono accompagnare, non sostituire, l'impegno per la verità e la giustizia."
-        },
-        "zh-CN": {
-          "title": "莫桑比克基督徒遇难：教会领袖谴责迫害并呼吁保护",
-          "summary": "教会方面报告尼亚萨省发生基督徒死亡事件。宗教领袖呼吁追究责任、保护平民并援助流离失所的家庭。",
-          "body": [
-            "莫桑比克北部教会领袖报告，尼亚萨省曼利亚一个基督教社区的成员遇难。援助受难教会基金会（ACN）记录了这些教会领袖的陈述。这场悲剧再次引发了人们对宗教自由和当地居民安全的担忧。",
-            "路透社报道，当地一名省级警务负责人向本地媒体确认发生了这一事件。但事件的完整情况及每起死亡事件的责任尚未得到独立查明。教会方面的陈述、官方确认与仍待调查的问题需要明确区分。",
-            "在梵蒂冈新闻网另一篇采访中，楠普拉总主教、莫桑比克天主教主教团主席 Inácio Saúre 将当地局势描述为对基督徒的迫害。Atanásio Amisse Canira 主教也呼吁政府采取行动、保护社区，并查明失踪居民的下落。这是教会领袖对整体局势的判断，并不意味着每起个案的动机均已得到证实。",
-            "12月31日更新：据莫桑比克国家通讯社AIM于12月30日转述的国防部声明，以及法新社的独立报道，莫桑比克政府谴责针对宗教群体的暴力，并重申保护民众的承诺。南非外交部门表示声援，联合国秘书长也于12月31日呼吁保护平民。联合国简报指出，当局在尼亚萨省六个地区登记了超过5900名流离失所者。这些声明凸显援助和保护的紧迫性，但并不能证明承诺的措施已经落实。",
-            "莫桑比克北部的基督教社区正帮助被迫离开家园的家庭。ACI Africa 于12月29日报道，600多名流离失所者在楠普拉省获得孔博尼传教会的庇护。该传教团体自己的报告也证实参与了临时安置。",
-            "挪威难民委员会指出，莫桑比克北部仍然面临食物、安全饮水、卫生、住所、医疗及保护服务不足的问题。该组织呼吁扩大人道援助，同时说明现有救援工作承受的压力。",
-            "联合国人道主义事务协调厅独立指出，尼亚萨和楠普拉的流离失所问题是更广泛地区紧急情况的一部分，现有的人道资源已经十分有限。传教会的庇护是其中一项地方应对措施，并不能代表全部援助工作。",
-            "目前尚无法确定家庭需要临时住所多久、能否获得更多安置空间，或何时具备安全自愿返家的条件。持续的人道援助、保护平民，以及关注接收地区社区的需求，仍然十分重要。"
-          ],
-          "editorial": "任何人都不应为了实践自己的信仰而冒生命危险。我们向悲痛的家庭表达慰问，拒绝宗教仇恨，呼吁进行可信的调查并保护所有平民。祷告和实际援助应与追求真相和公义同行。"
-        },
-        "ja-JP": {
-          "title": "モザンビークでキリスト教徒が死亡、教会指導者が迫害を訴え保護を要求",
-          "summary": "ニアサ州でキリスト教徒の死亡が教会関係者から報告された。宗教指導者は責任の究明、民間人の保護、避難家族への支援を求めている。",
-          "body": [
-            "モザンビーク北部の教会指導者は、ニアサ州マンリアのキリスト教共同体の構成員が死亡したと報告した。教会支援団体の Aid to the Church in Need（ACN）は、その証言をまとめた。この悲劇は信教の自由と地域住民の安全への懸念を改めて浮き彫りにしている。",
-            "ロイター通信によると、州の警察関係者が地元メディアに対して事件を認めた。ただし、詳しい状況や個々の死亡に対する責任は独立した検証によって確定していない。教会側の報告と当局の確認を、なお調査が必要な問題と区別することが重要だ。",
-            "バチカンニュースの別のインタビューで、同国のカトリック司教協議会会長でナンプラ大司教の Inácio Saúre 氏は、状況をキリスト教徒への迫害と表現した。Atanásio Amisse Canira 司教も政府の対応、地域住民の保護、行方不明者の安否確認を求めた。これは教会指導者による全体的な評価であり、個々の事件の動機が確定したことを意味しない。",
-            "12月31日追記：モザンビーク政府は宗教共同体に対する暴力を非難し、住民を守るとの方針を改めて表明した。国防省の声明を12月30日に国営通信社AIMが報じ、AFPも別途伝えた。南アフリカの外務当局は連帯を表明し、国連事務総長も31日に民間人の保護を求めた。国連の記者会見によると、当局はニアサ州の6地区で5,900人を超える避難民を登録した。これらの声明は支援と保護の緊急性を示すが、約束された措置がすでに実施されたことを独立に証明するものではない。",
-            "モザンビーク北部のキリスト教会が、自宅を離れることを余儀なくされた家族を支援している。ACI Africa は12月29日、コンボニ宣教会の支援によりナンプラ州で600人を超える避難者が居場所を得たと報じた。宣教会自身の発表でも活動が確認されている。",
-            "ノルウェー難民評議会は、モザンビーク北部で食料、安全な飲み水、衛生設備、住居、医療および保護サービスが必要とされていると報告した。同団体は人道支援の拡大を求め、既存の支援活動にも負担がかかっていると説明している。",
-            "国連人道問題調整事務所も、ニアサ州とナンプラ州での避難は地域全体の緊急事態の一部だと指摘している。援助資源はすでに限られている。宣教会による宿泊支援は、地域全体の人道活動の規模を示すものではなく、その一部を担う地元の対応だ。",
-            "家族が一時的な宿泊を必要とする期間、追加の受け入れ能力、自発的かつ安全な帰還が可能となる条件は明らかではない。継続的な人道支援、民間人の保護、受け入れ地域のニーズへの配慮が引き続き重要である。"
-          ],
-          "editorial": "信仰を守るために命を危険にさらす必要などあってはならない。私たちは遺族に寄り添い、宗教的憎悪を拒み、信頼できる調査とすべての民間人の保護を求める。祈りと実際の支援は、真実と正義を求める姿勢とともにあるべきだ。"
-        }
-      },
-      "published_at_datetime": "2026-12-29T21:23:42Z"
     }
   ],
   "editorial_highlight": {
